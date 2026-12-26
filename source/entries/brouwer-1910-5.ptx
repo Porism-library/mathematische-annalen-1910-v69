@@ -1,8 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="brouwer-1910-5" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Berichtigung zu dem Aufsatz von L. E. J. Brouwer: <q>Über eineindeutige, stetige Transformationen von Flächen in sich</q>, S. 176-180 dieses Bandes</title>
+    <!-- page 592 (PDF 596): the entry stands alone on the last printed page of the volume -->
+    <!-- The heading prints "Berichtigung" in large type, the rest of the title in small type below it. -->
+    <!-- The article corrected is the entry brouwer-1910-2 (S. 176-180 of this volume); no link is made inside the title. -->
+    <title>Berichtigung zu dem Aufsatz von L. E. J. Brouwer: <q>Über eineindeutige, stetige Transformationen von Flächen in sich</q>, S. 176<ndash/>180 dieses Bandes</title>
+    <!-- No byline is printed; the author's name appears only in the title (letterspaced). -->
     <author>L. E. J. Brouwer</author>
+    <!-- The whole entry is set in small type, each correction a paragraph with a hanging indent. -->
     <p>
-        Not yet transcribed (printed pages 592).
+        S. 176, Z. 9 v. u.<!-- XREF: brouwer-1910-2, page 176 (PDF 180), line 9 from the foot of the text, in the paragraph beginning "Unter einer geschlossenen Kurve" -->: statt <q>sie approximierenden</q> lies <q>zylinderförmigen sie approximierenden</q>.
+    </p>
+    <p>
+        S. 177, Z. 4<!-- XREF: brouwer-1910-2, page 177 (PDF 181), line 4, in the paragraph beginning "Ein eigentlicher Kurvenbogen" -->: statt <q>geschränktes</q> lies <q>in einer Kreisfläche enthaltenes</q>.
+    </p>
+    <p>
+        S. 179, Z. 16<!-- XREF: brouwer-1910-2, page 179 (PDF 183), line 16, in the paragraph beginning "Die Grenze von D wird dann gebildet" (Zweiter Fall) -->: statt <q>sich schließenden einfachen</q> lies <q>außerhalb der Enden einfachen</q>.
+    </p>
+    <p>
+        ibid., Z. 18<!-- XREF: brouwer-1910-2, page 179 (PDF 183), line 18, in the paragraph beginning "Diese beiden sich schließenden Kurvenbogen verlaufen hier" (Zweiter Fall) -->: statt <q>sich schließenden</q> lies <q>einfachen</q>.
     </p>
 </chapter>
