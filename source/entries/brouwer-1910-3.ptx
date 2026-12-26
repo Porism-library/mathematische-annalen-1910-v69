@@ -1,8 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="brouwer-1910-3" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Berichtigung zu dem Aufsatze von L. E. J. Brouwer: <q>Die Theorie der endlichen kontinuierlichen Gruppen, unabhängig von den Axiomen von Lie (Erste Mitteilung)</q>. Math. Ann. Bd. 67, S. 246-287.</title>
+    <!-- page 180 (PDF 184): the entry begins below the end of brouwer-1910-2, after a rule -->
+    <!-- The heading prints "Berichtigung" in large type, the rest of the title in small type below it. -->
+    <title>Berichtigung zu dem Aufsatze von L. E. J. Brouwer: <q>Die Theorie der endlichen kontinuierlichen Gruppen, unabhängig von den Axiomen von Lie (Erste Mitteilung)</q>. Math. Ann. Bd. 67, S. 246<ndash/>267.<!-- XREF: Math. Ann. Bd. 67, Brouwer, Erste Mitteilung, not in this book --></title>
+    <!-- No byline is printed; the author's name appears only in the title (letterspaced). -->
     <author>L. E. J. Brouwer</author>
+    <!-- The whole entry is set in small type. -->
     <p>
-        Not yet transcribed (printed pages 180).
+        S. 247<!-- XREF: Math. Ann. Bd. 67, Brouwer, Erste Mitteilung, S. 247, not in this book --> wird zur Herstellung der <m>n</m>-dimensionalen Mannigfaltigkeit ausgegangen
+        von einem endlichen Gebiete des <m>n</m>-dimensionalen Zahlenraumes, in dessen Grenze <m>\mathfrak{G}</m>
+        gewisse Gebiete <m>\gamma</m> derart paarweise eineindeutig und stetig aufeinander abgebildet
+        und identifiziert werden, daß sie auf Gebiete des <m>n</m>-dimensionalen Zahlenraumes
+        eineindeutig und stetig abbildbare Umgebungen bekommen, wonach sie zur
+        Mannigfaltigkeit hinzugerechnet werden.
+    </p>
+    <p>
+        Diese Definition ist dahin zu präzisieren, daß die Abbildung und Identifizierung
+        sich auch auf die Grenzen der Gebiete <m>\gamma</m> erstrecken soll, und daß jeder Punkt
+        von <m>\mathfrak{G}</m>, welcher dabei eine auf ein Gebiet des <m>n</m>-dimensionalen Zahlenraumes
+        eineindeutig und stetig abbildbare Umgebung bekommt, zur Mannigfaltigkeit
+        hinzuzurechnen ist.
+    </p>
+    <p>
+        <!-- The page prints the open-tailed rho (varrho); written \rho, the plain form. -->
+        S. 249<!-- XREF: Math. Ann. Bd. 67, Brouwer, Erste Mitteilung, S. 249, not in this book -->, Z. 8 v. u. lese man <m>\rho(Q_n, Q_\omega)</m> statt <m>\rho(Q'_n, {}_nQ'_\omega)</m>.
     </p>
 </chapter>

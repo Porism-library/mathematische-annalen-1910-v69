@@ -1,0 +1,3 @@
+entry: brouwer-1910-3
+decisions: []
+summary: "The single reviewer (claude) reported no findings. I checked PDF 184 myself and found nothing to add: the title (S. 246–267), both paragraphs and the closing correction formula match the page. I made no change to the transcription. The 'S. 246-287' in job.yml's title is a metadata OCR slip; the page and the transcription both have 246—267."
