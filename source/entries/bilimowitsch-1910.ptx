@@ -1,8 +1,313 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="bilimowitsch-1910" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Die Bewegungsgleichungen konservativer Systeme mit linearen Bewegungsintegralen.</title>
+    <!-- Byline as printed: "Von A. Bilimowitsch in Kiew." -->
     <author>A. Bilimowitsch</author>
+
+    <!-- page 586 (PDF 590) -->
     <p>
-        Not yet transcribed (printed pages 586-591).
+        Es seien <m>q_s</m> <m>(s=1,2,\cdots,n+k)</m> die Koordinaten eines materiellen
+        Systems, <m>T</m> seine lebendige Kraft und <m>U</m> die Kräftefunktion, wobei die
+        Zeit <m>t</m> weder in <m>T</m> noch in <m>U</m> explizit enthalten sein möge. Die
+        Lagrangeschen Bewegungsgleichungen:
+        <md>
+            \frac{d}{dt}\,\frac{\partial T}{\partial q_s'} = \frac{\partial(T+U)}{\partial q_s} \qquad s=1,2,\cdots,n+k
+        </md>
+        mögen die linearen Integralgleichungen:
+        <!-- Original: (1) -->
+        <md number="yes" xml:id="bilimowitsch-1910-eq-1">
+            q_{n+\nu}' = \sum_{i=1}^{n} a_{\nu i}\,q_i' + a_\nu \qquad \nu=1,2,\cdots,k
+        </md>
+        zulassen, wo die <m>a_{\nu i}</m> und <m>a_\nu</m> Funktionen der Koordinaten und der
+        willkürlichen Konstanten bezeichnen. Eliminieren wir aus den Lagrangeschen Gleichungen
+        unter Benutzung von <xref ref="bilimowitsch-1910-eq-1"/> die Geschwindigkeiten
+        <m>q_{n+\nu}'</m> <m>(\nu=1,2,\cdots,k)</m>, indem wir die Funktionen
+        <md>
+            <mrow>\Theta(q_s, q_i') = T(q_s, q_s');\; \theta_\nu(q_s, q_i') = \frac{\partial T}{\partial q_{n+\nu}'}</mrow>
+            <mrow>s=1,2,\cdots,n+k;\; i=1,2,\cdots,n;\; \nu=1,2,\cdots,k</mrow>
+        </md>
+        einführen, so erhalten wir die Gleichungen<fn>Vergl. P. Woronetz, Transformation der
+        dynamischen Gleichungen mit Hilfe von linearen Bewegungsintegralen,
+        <pubtitle>Kiew. Universitäts-Nachrichten</pubtitle> 1906.</fn>:
+        <!-- Original: (2) -->
+        <md>
+            <mrow number="yes" xml:id="bilimowitsch-1910-eq-2">\frac{d}{dt}\,\frac{\partial\Theta}{\partial q_i'} - \frac{\partial(\Theta+U)}{\partial q_i} - \sum_{\nu=1}^{k}\frac{\partial(\Theta+U)}{\partial q_{n+\nu}}\,\frac{\partial q_{n+\nu}'}{\partial q_i'}</mrow>
+            <mrow>\qquad = \sum_{\mu=1}^{k}\theta_\mu\left(\frac{d}{dt}\,\frac{\partial q_{n+\mu}'}{\partial q_i'} - \frac{\partial q_{n+\mu}'}{\partial q_i} - \sum_{\nu=1}^{k}\frac{\partial q_{n+\mu}'}{\partial q_{n+\nu}}\,\frac{\partial q_{n+\nu}'}{\partial q_i'}\right) \qquad i=1,2,\cdots,n.</mrow>
+        </md>
+    </p>
+
+    <!-- page 587 (PDF 591) -->
+    <p>
+        Mit Hilfe des Integrals der lebendigen Kraft:
+        <md>
+            T = U + h,
+        </md>
+        wo <m>h</m> eine willkürliche Konstante bezeichnet, kann noch aus
+        <xref ref="bilimowitsch-1910-eq-1"/> und <xref ref="bilimowitsch-1910-eq-2"/> die Zeit
+        <m>t</m> eliminiert werden, sodaß sich das Problem der Bewegung des materiellen Systems
+        auf die Integration von <m>n-1</m> Differentialgleichungen zweiter Ordnung und <m>k</m>
+        Differentialgleichungen erster Ordnung und auf eine Quadratur reduzieren läßt. Die
+        erwähnten <m>n-1</m> Differentialgleichungen zweiter Ordnung können folgendermaßen
+        aufgestellt werden.
+    </p>
+
+    <!-- Original: run-in heading "I. Der allgemeine Fall." (italic) -->
+    <paragraphs xml:id="bilimowitsch-1910-fall-1">
+        <title>I. Der allgemeine Fall</title>
+        <p>
+            Nach Elimination der abhängigen Geschwindigkeiten <m>q_{n+\nu}'</m>
+            <m>(\nu=1,2,\cdots,k)</m> mit Hilfe von <xref ref="bilimowitsch-1910-eq-1"/> aus der
+            lebendigen Kraft erhalten wir:
+            <md>
+                \Theta = Q + P + N,
+            </md>
+            wo <m>Q</m> und <m>P</m> homogene Funktionen zweiten und ersten Grades der
+            Geschwindigkeiten <m>q_i'</m> <m>(i=1,2,\cdots,n)</m> sind und <m>N</m> unabhängig
+            von <m>q_i'</m> ist.
+        </p>
+        <p>
+            Wir wählen zur unabhängigen Variablen <m>q_1</m>, bezeichnen:
+            <md>
+                k_i = \frac{q_i'}{q_1'} = \frac{dq_i}{dq_1} \qquad i=2,3,\cdots,n
+            </md>
+            und setzen:
+            <md>
+                Q = q_1'^2 G, \quad P = q_1' L,
+            </md>
+            wo <m>G</m> und <m>L</m> Funktionen der Koordinaten und der Differentialquotienten
+            von <m>q_2, q_3, \cdots, q_n</m> nach <m>q_1</m> bezeichnen.
+        </p>
+        <p>
+            Sind die Koordinaten <m>q_2, q_3, \cdots, q_{n+k}</m> durch <m>q_1</m> ausgedrückt,
+            so bestimmen wir die Zeit <m>t</m> aus
+            <!-- Original: (3) -->
+            <md number="yes" xml:id="bilimowitsch-1910-eq-3">
+                dt = \frac{2G}{-L \pm \sqrt{L^2 + 4G(U+h-N)}}\,dq_1
+            </md>
+            durch Quadraturen, wobei das Vorzeichen der Quadratwurzel den Anfangsbedingungen
+            gemäß zu wählen ist.
+        </p>
+        <p>
+            Multiplizieren wir die Formeln <xref ref="bilimowitsch-1910-eq-2"/> mit
+            <m>\frac{dt}{dq_1} = \frac{1}{q_1'}</m>, so ergibt sich:
+            <!-- Original: (4) -->
+            <md>
+                <mrow number="yes" xml:id="bilimowitsch-1910-eq-4">\frac{d}{dq_1}\,\frac{\partial\Theta}{\partial q_i'} - \frac{1}{q_1'}\left[\frac{\partial(\Theta+U)}{\partial q_i} + \sum_{\nu=1}^{k}\frac{\partial(\Theta+U)}{\partial q_{n+\nu}}\,a_{\nu i}\right]</mrow>
+                <mrow>\qquad = \sum_{\mu=1}^{k}\theta_\mu\left[\frac{da_{\mu i}}{dq_1} - \frac{1}{q_1'}\left(\frac{\partial q_{n+\mu}'}{\partial q_i} + \sum_{\nu=1}^{k}\frac{\partial q_{n+\mu}'}{\partial q_{n+\nu}}\,a_{\nu i}\right)\right] \qquad i=2,3,\cdots,n.</mrow>
+            </md>
+            <!-- The last letter of "i = 2, 3, ..., n." is badly printed (only a faint stroke shows); read as n, as in the same range under (5). -->
+        </p>
+        <p>
+            Benutzen wir nun <xref ref="bilimowitsch-1910-eq-3"/> und die Formeln:
+            <md>
+                <mrow>\frac{\partial\Theta}{\partial q_i'} = q_1'\,\frac{\partial G}{\partial k_i} + \frac{\partial L}{\partial k_i};\quad \frac{\partial\Theta}{\partial q_s} = q_1'^2\,\frac{\partial G}{\partial q_s} + q_1'\,\frac{\partial L}{\partial q_s} + \frac{\partial N}{\partial q_s};</mrow>
+                <mrow>\theta_\mu = \sum_{j=1}^{n} b_{\mu j}\,q_j' + b_\mu = q_1'\left(b_{\mu 1} + \sum_{j=2}^{n} b_{\mu j}\,k_j\right) + b_\mu;</mrow>
+            </md>
+            <!-- page 588 (PDF 592) -->
+            <md>
+                <mrow>\frac{1}{q_1'}\,\frac{\partial q_{n+\mu}'}{\partial q_s} = \frac{\partial a_{\mu 1}}{\partial q_s} + \sum_{j=2}^{n}\frac{\partial a_{\mu j}}{\partial q_s}\,k_j + \frac{1}{q_1'}\,\frac{\partial a_\mu}{\partial q_s},</mrow>
+                <mrow>s=1,2,\cdots,n+k;\; i=1,2,\cdots,n;\; \mu=1,2,\cdots,k,</mrow>
+            </md>
+            so können wir <m>t</m> aus <xref ref="bilimowitsch-1910-eq-4"/> eliminieren.
+        </p>
+    </paragraphs>
+
+    <!-- Original: run-in heading "II. Der Fall P = 0." (italic) -->
+    <paragraphs xml:id="bilimowitsch-1910-fall-2">
+        <title>II. Der Fall <m>P = 0</m></title>
+        <p>
+            Es fällt nicht schwer nachzuweisen, daß dieser Fall dann eintritt, wenn
+            <md>
+                \sum_{\nu=1}^{k} a_\nu\,\frac{d}{dq_i'}\,\frac{\partial T}{\partial q_{n+\nu}'} = 0 \qquad i=1,2,\cdots,n
+            </md>
+            ist, wobei <m>\frac{d}{dq_i'}</m> die Differentiation nach <m>q_i'</m> in der
+            Voraussetzung, daß <m>q_i'</m> sowohl explizite wie auch implizite durch
+            <m>q_{n+\nu}'</m> in der betreffenden Funktion enthalten ist, bedeutet.
+        </p>
+        <p>
+            In diesem Fall wird die Zeit <m>t</m> aus
+            <md>
+                dt = \sqrt{\frac{G}{U+h-N}}\,dq_1
+            </md>
+            durch Quadraturen erhalten. Die Gleichungen <xref ref="bilimowitsch-1910-eq-4"/>
+            ergeben unter Benutzung der Bezeichnung <m>R = \sqrt{G(U+h-N)}</m>:
+            <!-- Original: (5) -->
+            <md>
+                <mrow number="yes" xml:id="bilimowitsch-1910-eq-5">\frac{d}{dq_1}\,\frac{\partial R}{\partial k_i} - \left(\frac{\partial R}{\partial q_i} + \sum_{\nu=1}^{k}\frac{\partial R}{\partial q_{n+\nu}}\,a_{\nu i}\right) = \sqrt{\frac{G}{U+h-N}}\left(\frac{\partial N}{\partial q_i} + \sum_{\nu=1}^{k}\frac{\partial N}{\partial q_{n+\nu}}\,a_{\nu i}\right)</mrow>
+                <mrow>\qquad + \frac{1}{2}\sum_{\mu=1}^{k}\theta_\mu\left[\frac{da_{\mu i}}{dq_1} - \frac{1}{q_1'}\left(\frac{\partial q_{n+\mu}'}{\partial q_i} + \sum_{\nu=1}^{k}\frac{\partial q_{n+\mu}'}{\partial q_{n+\nu}}\,a_{\nu i}\right)\right] \qquad i=2,3,\cdots,n.</mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: run-in heading "Beispiel." (letter-spaced), unnumbered -->
+    <example xml:id="bilimowitsch-1910-beispiel-1">
+        <p>
+            Die aufgestellten Gleichungen <xref ref="bilimowitsch-1910-eq-5"/> wollen wir auf
+            das Dreikörperproblem anwenden. Durch die bekannte Jacobische
+            Transformation<fn>C. G. J. Jacobi, Sur l'élimination des noeuds dans le problème
+            des trois corps. <pubtitle>Ges. Werke</pubtitle> IV.</fn> reduziert sich dieses
+            Problem auf das Problem der Bewegung zweier materieller Punkte, wobei die
+            Kräftefunktion nur von den Entfernungen <m>r</m> und <m>r_1</m> dieser Punkte vom
+            Koordinatenursprunge und von dem Kosinus <m>\tau</m> des Winkels <m>V</m> zwischen
+            <m>r</m> und <m>r_1</m> abhängt. Bezeichnen wir mit <m>\mu</m> und <m>\mu_1</m> die
+            Massen der Punkte und benutzen die Jacobischen Koordinaten<fn>ibidem S. 308.</fn>
+            <m>r, v, i;\; r_1, v_1, i_1;\; \Omega</m>, so ist:
+            <md>
+                <mrow>2T = \mu\left[r'^2 + r^2(v' + \Omega'\cos i)^2 + r^2(i'\sin v - \Omega'\cos v\sin i)^2\right]</mrow>
+                <mrow>\qquad + \mu_1\left[r_1'^2 + r_1^2(v_1' + \Omega\cos i_1)^2 + r_1^2(i_1'\sin v_1 - \Omega'\cos v_1\sin i_1)^2\right];</mrow>
+                <mrow>U = \text{fonct}\,(r, r_1, V);\quad \tau = \cos V = \cos v\cos v_1 + \sin v\sin v_1\cos J;\quad J = i_1 - i.</mrow>
+            </md>
+            <!-- As printed: "Omega cos i_1" in the second line, without the prime that Omega' has elsewhere in the line and in the first line. -->
+        </p>
+        <!-- page 589 (PDF 593) -->
+        <p>
+            Die Veränderlichen <m>r, v, i;\; r_1, v_1, i_1;\; \Omega</m>
+            genügen<fn>C. G. J. Jacobi, l. c., S. 313.</fn> den Differentialgleichungen:
+            <md>
+                <mrow>\Omega' = \frac{\sin^2 J}{C}\,\frac{\sin v\sin v_1}{\sin i\sin i_1}\,\frac{\partial U}{\partial\tau} = M_\Omega\,\frac{\partial U}{\partial\tau};</mrow>
+                <mrow>i' = \frac{\sin^2 J}{C}\,\frac{\cos v\sin v_1}{\sin i_1}\,\frac{\partial U}{\partial\tau} = M_i\,\frac{\partial U}{\partial\tau};\quad i_1' = \frac{\sin^2 J}{C}\,\frac{\cos v_1\sin v}{\sin i}\,\frac{\partial U}{\partial\tau} = M_{i_1}\frac{\partial U}{\partial\tau};</mrow>
+                <mrow>v' = -\frac{\sin^2 J}{C}\,\frac{\sin v\sin v_1}{\operatorname{tg} i\sin i_1}\,\frac{\partial U}{\partial\tau} + \frac{c\sin i_1}{\mu r^2\sin J} = M_v\,\frac{\partial U}{\partial\tau} + N_v;</mrow>
+                <mrow>v_1' = -\frac{\sin^2 J}{C}\,\frac{\sin v_1\sin v}{\operatorname{tg} i_1\sin i}\,\frac{\partial U}{\partial\tau} - \frac{c\sin i}{\mu_1 r_1^2\sin J} = M_{v_1}\frac{\partial U}{\partial\tau} + N_{v_1};</mrow>
+                <mrow>\frac{d^2}{dt^2}\,(\mu r^2 + \mu_1 r_1^2) = 2\,U + 4h;\quad T = U + h,</mrow>
+            </md>
+            <!-- As printed: a small c in the numerators of the v' and v_1' lines, where the text names the constant C. -->
+            wo <m>C</m> eine willkürliche Konstante ist.
+        </p>
+        <p>
+            Aus diesen Gleichungen soll nun die Zeit eliminiert werden<fn>Eine solche
+            Elimination hat schon nach einer anderen Methode Cayley (<pubtitle>Report of the
+            British Association</pubtitle>, 32 meeting, S. 215, London 1863) ausgeführt.</fn>.
+        </p>
+        <p>
+            Eliminieren wir aus <m>T, \frac{\partial T}{\partial\Omega'}, \frac{\partial T}{\partial i'}, \cdots, \frac{\partial T}{\partial v_1'}</m>
+            die Größen <m>\Omega', i', i_1', v', v_1'</m>, so wird:
+            <md>
+                <mrow>2\Theta = \mu r'^2 + \mu_1 r_1'^2 + \frac{C^2}{\sin^2 J}\left(\frac{\sin^2 i_1}{\mu r^2} + \frac{\sin^2 i}{\mu_1 r_1^2}\right);\quad \theta_1 = C;\quad \theta_2 = \theta_3 = 0;</mrow>
+                <mrow>\theta_4 = \frac{C}{\sin J}\sin i_1;\quad \theta_5 = -\frac{C}{\sin J}\sin i.</mrow>
+            </md>
+        </p>
+        <p>
+            Setzen wir jetzt <m>k = \frac{r'}{r_1'} = \frac{dr}{dr_1}</m>, so ergibt sich:
+            <md>
+                <mrow>G = \frac{1}{2}(\mu k^2 + \mu_1);\quad R = \sqrt{\frac{1}{2}(\mu k^2 + \mu_1)\,(U_1 + h - N)};</mrow>
+                <mrow>N = \frac{C^2}{2\sin^2 J}\left(\frac{\sin^2 i_1}{\mu r^2} + \frac{\sin^2 i}{\mu_1 r_1^2}\right).</mrow>
+            </md>
+            <!-- As printed: U_1 under the root in R, where U stands elsewhere. -->
+        </p>
+        <p>
+            Die Größen <m>a_{\mu i}</m> sind alle gleich Null, die <m>\theta_\mu</m> von <m>r</m>
+            und <m>r_1</m> unabhängig, und außerdem ist
+            <m>N - \frac{1}{2}\sum_{\mu=1}^{k}\theta_\mu a_\mu = 0</m>.
+        </p>
+        <p>
+            Die Gleichung <xref ref="bilimowitsch-1910-eq-5"/> nimmt also die Form:
+            <!-- Original: (6) -->
+            <md number="yes" xml:id="bilimowitsch-1910-eq-6">
+                \frac{d}{dr_1}\,\frac{\partial R}{\partial k} - \frac{\partial R}{\partial r} = 0
+            </md>
+            an, wobei
+            <md>
+                r_1' = \sqrt{\frac{U+h-N}{G}}
+            </md>
+            <!-- page 590 (PDF 594) -->
+            ist. Das Problem reduziert sich also auf die Integration der Differentialgleichung
+            <xref ref="bilimowitsch-1910-eq-6"/> zweiter Ordnung und der vier
+            Differentialgleichungen erster Ordnung:
+            <md>
+                \frac{di}{M_i\frac{\partial U}{\partial\tau}} = \frac{di_1}{M_{i_1}\frac{\partial U}{\partial\tau}} = \frac{dv}{M_v\frac{\partial U}{\partial\tau} + N_v} = \frac{dv_1}{M_{v_1}\frac{\partial U}{\partial\tau} + N_{v_1}} = \frac{dr_1}{\sqrt{\frac{U+h-N}{G}}}
+            </md>
+            und auf zwei Quadraturen, die <m>\Omega</m> und <m>t</m> einführen.
+        </p>
+    </example>
+
+    <!-- Original: run-in heading "III. Der Fall der zyklischen Koordinaten." (italic) -->
+    <paragraphs xml:id="bilimowitsch-1910-fall-3">
+        <title>III. Der Fall der zyklischen Koordinaten</title>
+        <p>
+            Wenn die Koordinaten <m>q_{n+1}, q_{n+2}, \cdots, q_{n+k}</m> zyklisch sind, so haben
+            wir die Integrale:
+            <md>
+                \theta_\nu = \frac{\partial T}{\partial q_{n+\nu}'} = \Gamma_\nu \qquad \nu=1,2,\cdots,k,
+            </md>
+            wo die <m>\Gamma_\nu</m> willkürliche Konstanten bezeichnen. In diesem Falle ist:
+            <md>
+                P = 0;\quad \frac{\partial R}{\partial q_{n+\nu}} = \frac{\partial N}{\partial q_{n+\nu}} = \frac{\partial q_{n+\nu}'}{\partial q_{n+\nu}} = 0;\quad N = \frac{1}{2}\sum_{\nu=1}^{k}\Gamma_\nu a_\nu,
+            </md>
+            sodaß <xref ref="bilimowitsch-1910-eq-5"/>
+            <md>
+                \frac{d}{dq_1}\,\frac{\partial R}{\partial k_i} - \frac{\partial R}{\partial q_i} = \frac{1}{2}\sum_{\mu=1}^{k}\Gamma_\mu\left(\frac{da_{\mu i}}{dq_1} - \frac{\partial a_{\mu 1}}{\partial q_i} - \sum_{j=2}^{n}\frac{\partial a_{\mu j}}{\partial q_i}\,k_j\right) \qquad i=2,3,\cdots,n
+            </md>
+            ergibt, oder
+            <md>
+                \frac{d}{dq_1}\,\frac{\partial S}{\partial k_i} - \frac{\partial S}{\partial q_i} = 0;\quad S = R - \frac{1}{2}\sum_{\mu=1}^{k}\Gamma_\mu\left(a_{\mu 1} + \sum_{j=2}^{n} a_{\mu j}\,k_j\right) = R - \frac{1}{2}\,\Pi.
+            </md>
+        </p>
+        <p>
+            Diese Gleichungen können auch aus den Routhschen Gleichungen, oder unter Benutzung
+            der <q>modified Lagrangian function</q> aufgestellt werden<fn>Thomson and Tait,
+            <pubtitle>Treatise on Natural Philosophy</pubtitle>, I, art. 319, 1879. Routh,
+            <pubtitle>A treatise on the stability of a given state of motion</pubtitle>, ch. IV,
+            art. 20, London 1877. Helmholtz, Prinzipien der Statik monozyklischer Systemes,
+            <pubtitle>Journ. f. Math.</pubtitle> 97, 1884. Kolossow, <pubtitle>Über einige
+            Abänderungen des Hamiltonschen Prinzips</pubtitle> (Petersburg 1903,
+            russisch).</fn>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: run-in heading "Beispiel." (letter-spaced), unnumbered -->
+    <example xml:id="bilimowitsch-1910-beispiel-2">
+        <p>
+            Um die aufgestellten Formeln an einem Beispiel zu erläutern, betrachten wir das
+            Problem der Rotation eines schweren starren Körpers um einen festen Punkt <m>O</m>.
+        </p>
+        <p>
+            Bezeichnen wir den Nutationswinkel durch <m>\varphi</m>, den Präzessionswinkel durch
+            <m>\psi</m> und den Winkel der reinen Drehung des Körpers durch <m>\theta</m>, so ist
+            <md>
+                <mrow>2T = A(-\psi'\sin\varphi\cos\theta + \varphi'\sin\theta)^2 - B(\psi'\sin\varphi\sin\theta + \varphi'\cos\theta)^2 + C(\psi'\cos\varphi + \theta')^2;</mrow>
+                <mrow>U = -Mg[(a\cos\theta - b\sin\theta)\sin\varphi - c\cos\varphi],</mrow>
+            </md>
+            <!-- As printed: "- B(...)^2" in 2T, a minus sign (checked at 600 dpi). -->
+            wo <m>M</m> die Masse des Körpers, <m>g</m> die Beschleunigung der Schwere,
+            <m>A, B, C</m> die Hauptträgheitsmomente um den Punkt <m>O</m> des Körpers und
+            <m>a, b, c</m> die Koordinaten des Schwerpunktes des Körpers in bezug auf das mit dem
+            <!-- page 591 (PDF 595) -->
+            Körper fest verbundene Koordinatenachsensystem bezeichnen. Die Koordinate
+            <m>\psi</m> ist zyklisch, sodaß
+            <md>
+                \frac{\partial T}{\partial\psi'} = \Gamma = \text{const.}
+            </md>
+            ist. Die Funktionen <m>G, \Pi, N</m> ergeben in diesem Falle, wenn man zur
+            unabhängigen Variablen <m>\theta</m> wählt,
+            <md>
+                <mrow>2G = [(A\sin^2\theta + B\cos^2\theta) - \Delta(B-A)^2\sin^2\theta\cos^2\theta\sin^2\varphi]k^2</mrow>
+                <mrow>\qquad - 2\Delta C(B-A)k\sin\theta\cos\theta\sin\varphi\cos\varphi + C(1 - \Delta C\cos^2\varphi),</mrow>
+                <mrow>\Pi = -\Gamma\Delta[(B-A)k\sin\theta\cos\theta + C\cos\varphi],\quad 2N = \Gamma^2\Delta,</mrow>
+            </md>
+            wo
+            <md>
+                \frac{1}{\Delta} = (A\cos^2\theta + B\sin^2\theta)\sin^2\varphi + C\cos^2\varphi.
+            </md>
+        </p>
+        <p>
+            Die Aufgabe reduziert sich auf die Integration einer Differentialgleichung zweiter
+            Ordnung<fn>Vergl. P. Stäckel, Ausgezeichnete Bewegungen des schweren
+            unsymmetrischen Kreisels. <pubtitle>Mathematische Annalen</pubtitle> Bd. 65,
+            S. 554.</fn> und auf zwei Quadraturen, die <m>\psi</m> und <m>t</m> bestimmen.
+        </p>
+        <p>
+            Die in Rede stehende Gleichung zweiter Ordnung kann auf die Form
+            <md>
+                y'' = P_3 + VP_2\sqrt{WP_2}
+            </md>
+            gebracht werden, wo <m>V, W</m> rationale Funktionen von <m>x</m> und <m>y</m>,
+            <m>P_3</m> und <m>P_2</m> Polynome dritten und zweiten Grades in bezug auf den
+            Differentialquotienten <m>y'</m> mit veränderlichen rationalen Koeffizienten
+            bezeichnen.
+        </p>
+    </example>
+
+    <p>
+        Im April 1910.
     </p>
 </chapter>
