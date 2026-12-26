@@ -3,7 +3,1534 @@
     <title>Grundlagen für eine Theorie der unendlichen Matrizen.</title>
     <author>Ernst Hellinger</author>
     <author>Otto Toeplitz</author>
-    <p>
-        Not yet transcribed (printed pages 289-330).
-    </p>
+    <!-- Byline as printed: "Von Ernst Hellinger in Marburg a. d. L. und Otto Toeplitz in Göttingen." (names in small capitals) -->
+
+    <!-- page 289 (PDF 293) -->
+    <introduction xml:id="hellinger-1910-inhalt">
+        <!-- The printed table of contents ("Inhaltsübersicht.", bold, centred), with its page numbers ("Seite") as printed; its heading is a paragraph of its own. -->
+        <p>Inhaltsübersicht.</p>
+        <!-- "Seite" is printed at the right, below the heading, above the column of page numbers -->
+        <p>
+            Seite
+            <ul marker="">
+                <li><p><xref ref="hellinger-1910-einleitung" text="custom">Einleitung</xref> <ellipsis/> 289</p></li>
+                <li>
+                    <p><xref ref="hellinger-1910-kap-1" text="custom">Erstes Kapitel.</xref>
+                    <ul marker="">
+                        <li><p><xref ref="hellinger-1910-art-1" text="custom">§ 1.</xref> Die Konvergenz der beschränkten Linearformen <ellipsis/> 293</p></li>
+                        <li><p><xref ref="hellinger-1910-art-2" text="custom">§ 2.</xref> Die Konvergenz der beschränkten Bilinearformen <ellipsis/> 295</p></li>
+                        <li><p><xref ref="hellinger-1910-art-3" text="custom">§ 3.</xref> Die Hilbertschen Faltungssätze <ellipsis/> 299</p></li>
+                        <li><p><xref ref="hellinger-1910-art-4" text="custom">§ 4.</xref> Beschränkte quadratische Formen, beschränkte Bilinearformen mit komplexen Koeffizienten, beschränkte Hermitesche Formen <ellipsis/> 303</p></li>
+                        <li><p><xref ref="hellinger-1910-art-5" text="custom">§ 5.</xref> Kriterien der Beschränktheit <ellipsis/> 306</p></li>
+                        <li><p><xref ref="hellinger-1910-art-6" text="custom">§ 6.</xref> Kalkül mit beschränkten Matrizen (Bilinearformen) <ellipsis/> 309</p></li>
+                        <li><p><xref ref="hellinger-1910-art-7" text="custom">§ 7.</xref> Formalsätze über reziproke Formen <ellipsis/> 311</p></li>
+                        <li><p><xref ref="hellinger-1910-art-8" text="custom">§ 8.</xref> Klassifikation der Probleme <ellipsis/> 313</p></li>
+                    </ul></p>
+                </li>
+                <li>
+                    <p><xref ref="hellinger-1910-kap-2" text="custom">Zweites Kapitel.</xref>
+                    <ul marker="">
+                        <li><p><xref ref="hellinger-1910-art-9" text="custom">§ 9.</xref> Gleichmäßige Endlichkeit linearer Formen <ellipsis/> 318</p></li>
+                        <li><p><xref ref="hellinger-1910-art-10" text="custom">§ 10.</xref> Gleichmäßige Endlichkeit bilinearer und quadratischer Formen <ellipsis/> 321</p></li>
+                        <li><p><xref ref="hellinger-1910-art-11" text="custom">§ 11.</xref> Die Vollständigkeit des Systems der beschränkten Matrizen <ellipsis/> 327</p></li>
+                        <li><p><xref ref="hellinger-1910-art-12" text="custom">§ 12.</xref> Die isomorphen Systeme und ihre Unsymmetrie <ellipsis/> 328</p></li>
+                    </ul></p>
+                </li>
+            </ul>
+        </p>
+
+        <!-- Original: unnumbered Einleitung (bold, centred heading).  Kept in the introduction, so that the two Kapitel stay the only sections; an introduction holds no titled division, so the heading is a paragraph of its own, as the Inhaltsübersicht's is. -->
+        <p xml:id="hellinger-1910-einleitung">Einleitung.</p>
+        <p>
+            Die vorliegende Arbeit enthält in ausführlicher Form die Ergebnisse einer gemeinsamen Untersuchung, deren Resultate wir in einer Note gleichen Titels<!-- Original: footnote *) (PDF 293) --><fn xml:id="hellinger-1910-fn-1"><pubtitle>Nachr. d. Kgl. Ges. d. Wiss. zu Göttingen, Math.-phys. Kl.</pubtitle>, 1906, S. 351<ndash/>355.</fn> kurz angezeigt und die wir seither weiter fortgeführt haben (<em>zweites Kapitel</em>). Diese Untersuchung kann als eine axiomatische Behandlung des Kalküls mit unendlichen Matrizen angesehen werden; die beiden Konvergenzsätze (§§ <xref ref="hellinger-1910-art-9" text="custom">9</xref> und <xref ref="hellinger-1910-art-10" text="custom">10</xref>), auf denen sie fußt, bieten jedoch vielleicht auch selbständiges Interesse.
+        </p>
+        <!-- page 290 (PDF 294) -->
+        <p>
+            Wir benutzen indessen zugleich diese Gelegenheit, uns eine <em>Grundlage</em> zu verschaffen, auf die wir uns außer im zweiten Kapitel der vorliegenden Arbeit auch in einigen folgenden Arbeiten wollen berufen können, ohne die Kenntnis anderer Arbeiten aus dem Gebiete der Integralgleichungen und der unendlichvielen Veränderlichen vorauszusetzen (<em>erstes Kapitel</em>). Es handelt sich dabei <em>einerseits</em> um eine Reihe von Konvergenzhilfssätzen <mdash/> darunter (§§ <xref ref="hellinger-1910-art-1" text="custom">1</xref><ndash/><xref ref="hellinger-1910-art-3" text="custom">3</xref>) die sog. Faltungssätze von Herrn Hilbert, deren Beweise er in seiner vierten Mitteilung<!-- Original: footnote *) (PDF 294) --><fn xml:id="hellinger-1910-fn-2"><q>Grundzüge einer allgemeinen Theorie der linearen Integralgleichungen</q> <pubtitle>Nachr. d. Kgl. Ges. d. Wiss. zu Göttingen, Math.-phys. Kl.</pubtitle>, 1906, S. 157 ff., speziell S. 176<ndash/>182).<!-- The closing bracket has no opening one on the page; kept as printed. --></fn> nur angedeutet hat <mdash/>, die im wesentlichen in der einen Tatsache gipfeln, daß man mit passender Vorsicht für unendliche Matrizen (Bilinearformen von unendlichvielen Veränderlichen) einen ebensolchen Kalkül aufstellen kann, wie er sich seit Cayley und Frobenius in der Algebra der Bilinearformen von endlichvielen Veränderlichen eingebürgert hat (§§ <xref ref="hellinger-1910-art-6" text="custom">6</xref> und <xref ref="hellinger-1910-art-7" text="custom">7</xref>). <em>Andererseits</em> erwächst aus diesen Konvergenztatsachen die Möglichkeit, nach dem Muster der Algebra der quadratischen und bilinearen Formen (Elementarteilertheorie) eine Serie von Problemen aufzustellen und zu klassifizieren, die wir in unseren folgenden Arbeiten zwar einzeln formulieren werden, ohne jedoch jedesmal den vollen Zusammenhang wiederholen zu können; diesen zu geben und anzudeuten, wie sich die vorliegende moderne Theorie der unendlichvielen Veränderlichen ihm einordnet, ist der Zweck von <xref ref="hellinger-1910-art-8" text="custom">§ 8</xref>.
+        </p>
+        <p>
+            Den <em>Ausgangspunkt</em> für die Ausarbeitung solcher Grundlagen bildete für uns der Gedanke von Hilbert, die beiden fundamentalen Probleme der Theorie der linearen Integralgleichungen in Probleme einer Theorie der unendlichvielen Veränderlichen zu übertragen. Wir meinen einerseits Fredholms Auflösungstheorie<!-- Original: footnote **) (PDF 294) --><fn xml:id="hellinger-1910-fn-3"><q>Sur une classe d'équations fonctionelles</q>. <pubtitle>Acta math.</pubtitle> 27 (1903), S. 365 ff.</fn> der linearen Integralgleichung 2. Art
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="hellinger-1910-einl-eq-1">f(s) = \varphi(s) + \int_a^b K(s, t)\, \varphi(t)\, dt, \tag{1}</mrow>
+            </md>
+            andererseits Hilberts Eigenwerttheorie<!-- Original: footnote ***) (PDF 294) --><fn xml:id="hellinger-1910-fn-4"><q>Grundzüge <ellipsis/></q>, 1. Mitteil., <pubtitle>Nachr. d. Kgl. Ges. d. Wiss. zu Göttingen, Math.-phys. Kl.</pubtitle>, 1904, S. 49 ff.</fn> der linearen Integralgleichung mit symmetrischem Kern
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="hellinger-1910-einl-eq-2">f(s) = \varphi(s) - \lambda \int_a^b K(s, t)\, \varphi(t)\, dt, \quad \text{wo} \quad K(s, t) = K(t, s). \tag{2}</mrow>
+            </md>
+            Hilbert<!-- Original: footnote †) (PDF 294) --><fn xml:id="hellinger-1910-fn-5"><q>Grundzüge <ellipsis/></q> 5. Mitteil., <pubtitle>Nachr. d. Kgl. Ges. d. Wiss. zu Göttingen, Math.-phys. Kl.</pubtitle>, 1906, S. 439 ff.</fn> findet den Übergang von den Funktionen <m>\varphi(s)</m> der reellen
+            <!-- page 291 (PDF 295) -->
+            Veränderlichen <m>s</m>, die im Intervall <m>a \leqq s \leqq b</m> betrachtet wird, zu den unendlichvielen Variablen, indem er irgend ein orthogonales Funktionensystem (z. B. das trigonometrische) <m>\varphi_1(s), \varphi_2(s), \cdots</m> zugrunde legt und der Funktion <m>\varphi(s)</m> gewissermaßen als ihre Koordinaten die Koeffizienten ihrer nach Fourierscher Art gebildeten Entwicklung, nämlich
+            <md>
+                <mrow>x_1 = \int_a^b \varphi_1(s)\, \varphi(s)\, ds, \qquad x_2 = \int_a^b \varphi_2(s)\, \varphi(s)\, ds, \cdots</mrow>
+            </md>
+            zuordnet. Nach einem bekannten Satze<!-- Original: footnote *) (PDF 295) --><fn xml:id="hellinger-1910-fn-6">Vgl. Hurwitz, <pubtitle>Math. Ann.</pubtitle> Bd. 57, S. 425 ff.; Bd. 59, S. 553.</fn> entsprechen dabei den stetigen Funktionen solche Größenreihen <m>x_1, x_2, \cdots</m>, deren Quadratsumme <m>x_1^2 + x_2^2 + \cdots</m> konvergiert; daß umgekehrt jedes Wertsystem <m>x_1, x_2, \cdots</m> von konvergenter Quadratsumme wo nicht einer stetigen Funktion, so doch einer Funktion einer gewissen weiteren Klasse (<q>im Lebesgueschen Sinne nebst ihrem Quadrat integrabel</q>) entspricht, ist der Inhalt des Fischer-Rieszschen Theorems.<!-- Original: footnote **) (PDF 295) --><fn xml:id="hellinger-1910-fn-7">F. Riesz, <pubtitle>Comptes Rendus de l'acad. des sciences de Paris</pubtitle>, t. 144 (1907), S. 615. <mdash/> E. Fischer, ebenda, S. 1022.</fn> Setzt man zunächst rein formal, d. h. ohne die gebotene Rücksicht auf die Konvergenz der betreffenden Entwicklungen, in <xref ref="hellinger-1910-einl-eq-1" text="custom">(1)</xref> und <xref ref="hellinger-1910-einl-eq-2" text="custom">(2)</xref> für <m>\varphi(s)</m> die Reihe <m>x_1 \varphi_1(s) + x_2 \varphi_2(s) + \cdots</m> ein und analog <m>y_1 \varphi_1(s) + y_2 \varphi_2(s) + \cdots</m> für <m>f(s)</m>, <m>\sum\limits_{(p, q)} a_{pq}\, \varphi_p(s)\, \varphi_q(t)</m> für <m>K(s, t)</m>, so erhält man durch Vergleichung der Entwicklungskoeffizienten rechts und links die unendlichvielen linearen Gleichungen:
+            <!-- Original: (I), the label printed beside the second line of the system -->
+            <md>
+                <mrow>y_1 \amp = (1 + a_{11}) x_1 + a_{12} x_2 + \cdots,</mrow>
+                <mrow xml:id="hellinger-1910-einl-eq-I">y_2 \amp = a_{21} x_1 + (1 + a_{22}) x_2 + \cdots, \tag{I}</mrow>
+                <mrow>\amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+            </md>
+            und
+            <!-- Original: (II), the label printed beside the second line of the system -->
+            <md>
+                <mrow>y_1 \amp = x_1 - \lambda (a_{11} x_1 + a_{12} x_2 + \cdots),</mrow>
+                <mrow xml:id="hellinger-1910-einl-eq-II">y_2 \amp = x_2 - \lambda (a_{21} x_1 + a_{22} x_2 + \cdots), \qquad \text{wo } a_{pq} = a_{qp}. \tag{II}</mrow>
+                <mrow>\amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad ,</mrow>
+            </md>
+        </p>
+        <p>
+            Nachträglich gelingt es leicht, den außer acht gelassenen Konvergenzverhältnissen Rechnung zu tragen und zu beweisen, daß die genannten beiden Probleme der Integralgleichungstheorie in folgende Probleme übergehen:
+        </p>
+        <p>
+            I. die Auflösung der unendlichvielen linearen Gleichungen <xref ref="hellinger-1910-einl-eq-I" text="custom">(I)</xref> mit unendlichvielen Unbekannten durch solche Wertsysteme der Unbekannten, deren Quadratsumme konvergiert;
+        </p>
+        <!-- page 292 (PDF 296) -->
+        <p>
+            II. eine Behandlung der zu <xref ref="hellinger-1910-einl-eq-II" text="custom">(II)</xref> gehörigen quadratischen Form <m>\sum\limits_{(p, q)} a_{pq} x_p x_q</m><!-- Original: footnote *) (PDF 296), printed at the formula's last subscript --><fn xml:id="hellinger-1910-fn-8">Die in Klammern unter das Summenzeichen gesetzten Indizes sollen stets alle ganzzahligen Werte <m>1, 2, \ldots</m> durchlaufen.</fn> von unendlichvielen Veränderlichen, analog der Hauptachsentransformation der quadratischen Formen von <m>n</m> Veränderlichen, wobei wiederum nur solche Wertsysteme der Veränderlichen <m>x_1, x_2, \cdots</m> in Betracht gezogen werden, deren Quadratsumme konvergiert.
+        </p>
+        <p>
+            Natürlich entspringen beide Male aus den Stetigkeits- oder Integrabilitätseinschränkungen, denen man die gegebenen Funktionen <m>K(s, t), f(s)</m> zu unterwerfen hat, gewisse Konvergenzbeschränkungen für die Größen <m>a_{pq}</m> und <m>y_p</m>.
+        </p>
+        <p>
+            Diese Hilbertsche Übertragung und viel mehr noch die wirkliche Behandlung der beiden Probleme in der vierten Mitteilung nach algebraischem Vorbilde legten den Versuch nahe, noch weitere Methoden und Probleme der Algebra auf unendlichviele Variabele zu übertragen. Es handelt sich <em>hinsichtlich der Probleme</em> um diejenigen Partien der Algebra, die man etwa unter dem Sammelnamen einer <em>linearen Algebra</em> vereinigen könnte: bilineare Formen (Rangverhältnisse), Trägheitsgesetz der quadratischen Formen, Formenscharen (Elementarteilertheorie von Weierstraß, Kronecker, Frobenius usw.). <em>Hinsichtlich der Methoden</em> dieser linearen Algebra sind in erster Reihe die Operationen des Matrizenkalküls gemeint, deren Ausführbarkeit unerläßlich ist, um auch nur die vorher erwähnten Problemstellungen für unendlichviele Veränderliche zu formulieren (vgl. <xref ref="hellinger-1910-art-8" text="custom">§ 8</xref>).
+        </p>
+        <p>
+            Der <em>Inhalt des zweiten Kapitels</em> der vorliegenden Arbeit läßt sich an dieser Stelle charakterisieren als eine Untersuchung axiomatischer Natur über die Frage, inwieweit der Bereich der Wertsysteme von konvergenter Quadratsumme, der sich aus der Theorie der Integralgleichungen ergeben hat, ohne Rücksicht auf dieses Anwendungsgebiet von einem algebraischen Standpunkte aus vor Bereichen den Vorzug verdient, die durch andere Konvergenzeinschränkungen festgelegt sind (§ <xref ref="hellinger-1910-art-11" text="custom">11</xref>, <xref ref="hellinger-1910-art-12" text="custom">12</xref>). Als maßgebend für eine solche independente Begründung gilt uns, ob sich für die Gesamtheit der Bilinearformen (Matrizen), die zu dem betreffenden Bereiche gehören, ein dem Cayleyschen nachgebildeter Kalkül etablieren läßt.
+        </p>
+    </introduction>
+
+    <!-- page 293 (PDF 297) -->
+    <!-- Original: Erstes Kapitel. (centred heading) -->
+    <section xml:id="hellinger-1910-kap-1">
+        <title>Erstes Kapitel</title>
+
+        <!-- Original: § 1. -->
+        <subsection xml:id="hellinger-1910-art-1">
+            <title>Die Konvergenz der beschränkten Linearformen</title>
+
+            <!-- Original: unnumbered run-in head "Die Schwarzsche Ungleichung.*)" (letter-spaced italic), statement in italics (PDF 297).  A title holds no footnote, so the footnote *) is hung on the first words of the statement. -->
+            <theorem xml:id="hellinger-1910-schwarz">
+                <title>Die Schwarzsche Ungleichung</title>
+                <statement>
+                    <p>
+                        Sind<!-- Original: footnote *) on the heading (PDF 297) --><fn xml:id="hellinger-1910-fn-9">Wir übernehmen diesen Namen von der seit Poincaré (<pubtitle>Acta Math.</pubtitle> 20, S. 73) als <q>Schwarzsche Ungleichung</q> bekannten Integralungleichheit <m>\displaystyle \left| \int_a^b u(s)\, v(s)\, ds \right| \leqq \sqrt{\int_a^b \{u(s)\}^2\, ds}\, \sqrt{\int_a^b \{v(s)\}^2\, ds}</m> (vgl. H. A. Schwarz, <pubtitle>Ges. math. Abh.</pubtitle> I, S. 251), welcher sie genau analog ist.</fn><!-- The footnote prints its inequality as a display; a PreTeXt fn holds no md, so it is inline here, set in display style. --> <m>u_1, u_2, \cdots</m> und <m>v_1, v_2, \cdots</m> zwei Folgen von je abzählbar unendlichvielen reellen Größen und konvergieren die Reihen
+                        <md>
+                            <mrow>\sum_{(p)} u_p^2 = u_1^2 + u_2^2 + \cdots, \qquad \sum_{(p)} v_p^2 = v_1^2 + v_2^2 + \cdots,</mrow>
+                        </md>
+                        so konvergiert auch <m>u_1 v_1 + u_2 v_2 + \cdots</m> absolut, und es ist
+                        <md>
+                            <mrow>\left| \sum_{(p)} u_p v_p \right| \leqq \sqrt{\sum_{(p)} u_p^2}\, \sqrt{\sum_{(p)} v_p^2}.</mrow>
+                        </md><!-- Original: footnote **) printed inside the display, after its full stop (PDF 297); a display holds no footnote, so it is hung after it --><fn xml:id="hellinger-1910-fn-10">Mit dem Quadratwurzelzeichen ist stets die positive Wurzel gemeint.</fn>
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Der <em>Beweis</em> ergibt sich aus der Tatsache, daß <m>\sum\limits_{p=1}^{n} (\lambda u_p + \mu v_p)^2</m> eine positiv-definite quadratische Form der Veränderlichen <m>\lambda, \mu</m> ist, wobei <m>\lambda, \mu</m> reelle Größen bedeuten:
+                <md>
+                    <mrow>\lambda^2 \sum_{p=1}^{n} u_p^2 + 2 \lambda\mu \sum_{p=1}^{n} u_p v_p + \mu^2 \sum_{p=1}^{n} v_p^2 \geqq 0.</mrow>
+                </md>
+                Daraus folgt nämlich, daß die Diskriminante dieser Form
+                <md>
+                    <mrow>\left( \sum_{p=1}^{n} u_p v_p \right)^2 - \sum_{p=1}^{n} u_p^2 \sum_{p=1}^{n} v_p^2 \leqq 0</mrow>
+                </md><!-- Original: footnote ***) printed inside the display, after the 0 (PDF 297); hung after it --><fn xml:id="hellinger-1910-fn-11">Es folgt dies auch aus der sog. Lagrangeschen Identität, d. h. aus dem Multiplikationstheorem für rechteckige Systeme.</fn>
+                ist, oder
+                <!-- Original: (1) -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-1-eq-1">\left| \sum_{p=1}^{n} u_p v_p \right| \leqq \sqrt{\sum_{p=1}^{n} u_p^2}\, \sqrt{\sum_{p=1}^{n} v_p^2}. \tag{1}</mrow>
+                </md>
+                Sind nun die Größen <m>u_1, u_2, \cdots; v_1, v_2, \cdots</m> zunächst alle <em>positiv</em>, so
+                <!-- page 294 (PDF 298) -->
+                folgt aus <xref ref="hellinger-1910-art-1-eq-1" text="custom">(1)</xref> unmittelbar der obige Satz. Denn nach dessen Voraussetzung bleiben die Wurzelausdrücke auf der rechten Seite der Relation <xref ref="hellinger-1910-art-1-eq-1" text="custom">(1)</xref> mit wachsendem <m>n</m> unter endlicher Grenze, und mithin auch die Summe linker Hand. Als Summe <em>positiver</em> Summanden konvergiert sie also.
+            </p>
+            <p>
+                Werden dagegen die Größen <m>u_1, u_2, \cdots; v_1, v_2, \cdots</m> lediglich als reell vorausgesetzt, so hat man die eben gebrauchte Schlußweise nur auf die Folgen der Beträge
+                <md>
+                    <mrow>|u_1|, |u_2|, \cdots; |v_1|, |v_2|, \cdots</mrow>
+                </md>
+                anzuwenden, um die Konvergenz von <m>|u_1|\,|v_1| + |u_2|\,|v_2| + \cdots</m>, d. h. die absolute Konvergenz von <m>u_1 v_1 + u_2 v_2 + \cdots</m> zu erkennen.
+            </p>
+            <p>
+                Nachdem so der erste Teil der Behauptung erwiesen ist, folgt der zweite unmittelbar aus <xref ref="hellinger-1910-art-1-eq-1" text="custom">(1)</xref> durch Grenzübergang.
+            </p>
+            <p>
+                Gewissermaßen eine <em>Umkehrung</em> der Schwarzschen Ungleichung bedeutet die folgende Bemerkung, die von der Definition ausgeht:
+            </p>
+            <!-- Original: unnumbered run-in head "Definition." (letter-spaced italic), statement in italics (PDF 298) -->
+            <definition xml:id="hellinger-1910-def-linearform">
+                <statement>
+                    <p>
+                        Eine Folge reeller Größen <m>a_1, a_2, \cdots</m> oder die aus ihnen (<em>rein formal</em>) gebildete <q>Linearform von unendlichvielen Veränderlichen</q> <m>a_1 x_1 + a_2 x_2 + \cdots</m> heiße <q>beschränkt</q>, wenn eine nicht nur von den <m>x_p</m>, sondern auch von <m>n</m> unabhängige positive Größe <m>M</m> existiert, sodaß für jedes <m>n</m> und für solche <m>x_1, \cdots, x_n</m>, deren Quadratsumme <m>x_1^2 + \cdots + x_n^2 \leqq 1</m> ist, der absolute Betrag des <q><m>n^{\text{ten}}</m> Abschnitts</q> der unendlichen Linearform
+                        <md>
+                            <mrow>\left| \sum_{p=1}^{n} a_p x_p \right| = |a_1 x_1 + \cdots + a_n x_n| \leqq M</mrow>
+                        </md>
+                        ist, oder <mdash/> was auf dasselbe hinausläuft <mdash/> wenn eine nicht nur von den <m>x_p</m>, sondern auch von <m>n</m> unabhängige Größe <m>M</m> existiert, sodaß für jedes <m>n</m> und beliebige <m>x_1, \cdots, x_n</m>
+                        <md>
+                            <mrow>\left| \sum_{p=1}^{n} a_p x_p \right| = |a_1 x_1 + \cdots + a_n x_n| \leqq M \sqrt{x_1^2 + \cdots + x_n^2}</mrow>
+                        </md>
+                        ist.
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                Besagt unter Benutzung dieser Terminologie die Schwarzsche Ungleichung unter anderem auch, daß eine Linearform von unendlichvielen Veränderlichen beschränkt ist, wenn die Quadratsumme ihrer Koeffizienten konvergiert, so kann dem also jetzt an die Seite gestellt werden, daß umgekehrt die Quadratsumme der Koeffizienten einer beschränkten Linearform stets konvergiert.
+            </p>
+            <p>
+                In der Tat: Setzt man speziell
+                <md>
+                    <mrow>x_1 = a_1, \cdots, x_n = a_n,</mrow>
+                </md>
+                <!-- page 295 (PDF 299) -->
+                so besagt die Voraussetzung (in ihrer zweiten Form), daß für jedes <m>n</m>
+                <md>
+                    <mrow>|a_1 a_1 + \cdots + a_n a_n| \leqq M \sqrt{a_1^2 + \cdots + a_n^2}</mrow>
+                </md>
+                und mithin
+                <md>
+                    <mrow>a_1^2 + \cdots + a_n^2 \leqq M^2</mrow>
+                </md>
+                gilt. Als Reihe positiver Größen konvergiert also <m>a_1^2 + a_2^2 + \cdots</m> und ist unter dem Quadrat der oberen Grenze <m>M</m> der Linearform gelegen. Da nunmehr nach der Schwarzschen Ungleichung
+                <md>
+                    <mrow>|a_1 x_1 + a_2 x_2 + \cdots + a_n x_n| \leqq \sqrt{a_1^2 + a_2^2 + \cdots}\, \sqrt{x_1^2 + x_2^2 + \cdots}</mrow>
+                </md>
+                ist, ist <m>\sqrt{a_1^2 + a_2^2 + \cdots}</m> selbst eine obere Schranke; sie ist zugleich ein wirkliches Maximum, da sie für das spezielle Wertsystem von konvergenter Quadratsumme 1: <m>\dfrac{a_1}{\sqrt{a_1^2 + a_2^2 + \cdots}}, \dfrac{a_2}{\sqrt{a_1^2 + a_2^2 + \cdots}}, \cdots</m>, wirklich erreicht wird.
+            </p>
+            <!-- Original: unnumbered run-in head "Konvergenzsatz über Linearformen von unendlichvielen Veränderlichen.*)" (letter-spaced italic), statement in italics (PDF 299).  The footnote *) on the heading is hung on the first words of the statement. -->
+            <theorem xml:id="hellinger-1910-konvergenzsatz-linearformen">
+                <title>Konvergenzsatz über Linearformen von unendlichvielen Veränderlichen</title>
+                <statement>
+                    <p>
+                        Eine Linearform<!-- Original: footnote *) on the heading (PDF 299) --><fn xml:id="hellinger-1910-fn-12">Dieser Konvergenzsatz ist wesentlich verschieden von demjenigen aus dem ersten Paragraphen des zweiten Kapitels (<xref ref="hellinger-1910-art-9" text="custom">§ 9</xref>), welcher ähnlich lautet, aber weit mehr besagt.</fn> <m>a_1 x_1 + a_2 x_2 + \cdots</m> von unendlichvielen Veränderlichen ist dann und nur dann beschränkt, wenn die Quadratsumme ihrer Koeffizienten <m>a_1^2 + a_2^2 + \cdots</m> konvergiert. Wegen der Schwarzschen Ungleichung konvergiert also die Linearform für jedes Wertsystem <m>x_1, x_2, \cdots</m> von konvergenter Quadratsumme. <m>M = \sqrt{a_1^2 + a_2^2 + \cdots}</m> ist die genaue obere Grenze ihrer Werte für alle solche Wertsysteme <m>x_1, x_2, \cdots</m>, deren Quadratsumme <m>\leqq 1</m> ist, übrigens zugleich wirkliches Maximum.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: § 2. -->
+        <subsection xml:id="hellinger-1910-art-2">
+            <title>Die Konvergenz der beschränkten Bilinearformen</title>
+
+            <p>
+                Zur Orientierung sei die folgende Bemerkung über Bilinearformen mit endlicher Variabelnzahl vorangestellt. Eine Bilinearform von <m>m + n</m> Veränderlichen <m>x_1, \cdots, x_m; y_1, \cdots, y_n</m>
+                <md>
+                    <mrow>A = A(x, y) \amp = a_{11} x_1 y_1 + \cdots + a_{1n} x_1 y_n</mrow>
+                    <mrow>\amp + \quad \cdot \quad \cdot \quad \cdot \qquad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                    <mrow>\amp + a_{m1} x_m y_1 + \cdots + a_{mn} x_m y_n</mrow>
+                </md>
+                bleibt ihrem Betrage nach für alle diejenigen Wertsysteme der beiden Reihen von Veränderlichen, für die <m>x_1^2 + \cdots + x_m^2 \leqq 1</m>, <m>y_1^2 + \cdots + y_n^2 \leqq 1</m> ist, unter einer festen Grenze <m>M</m>. Denn eine stetige Funktion von <m>m + n</m>, also einer endlichen Anzahl von Veränderlichen besitzt in einem ganz im Endlichen gelegenen Gebiete dieser Veränderlichen ein Maximum,
+                <!-- page 296 (PDF 300) -->
+                daher a fortiori eine obere Grenze. <mdash/> Man kann dieselbe Tatsache übrigens auch so formulieren, daß zu einer reellen Bilinearform mit endlicher Variabelnzahl stets eine positive Größe <m>M</m> existiert, sodaß für beliebige Werte der Veränderlichen, auch solche, deren Quadratsumme über 1 gelegen ist,
+                <md>
+                    <mrow>\left| \sum_{p=1}^{m} \sum_{q=1}^{n} a_{pq} x_p y_q \right| \leqq M \sqrt{\sum_{p=1}^{m} x_p^2}\, \sqrt{\sum_{q=1}^{n} y_q^2}</mrow>
+                </md>
+                gilt.
+            </p>
+            <p>
+                Nunmehr definieren wir mit Hilbert:
+            </p>
+            <!-- Original: unnumbered run-in head "Definition." (letter-spaced italic), statement in italics (PDF 300) -->
+            <definition xml:id="hellinger-1910-def-bilinearform">
+                <statement>
+                    <p>
+                        Eine Doppelfolge (<em>Koeffizientenschema, Matrix</em>) reeller Größen
+                        <md>
+                            <mrow>\amp a_{11} \quad a_{12} \quad a_{13} \cdots</mrow>
+                            <mrow>\amp a_{21} \quad a_{22} \quad a_{23} \cdots</mrow>
+                            <mrow>\amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                        </md>
+                        oder die aus ihnen (<em>rein formal</em>) gebildete <q>Bilinearform von unendlichvielen Veränderlichen</q>
+                        <md>
+                            <mrow>A = A(x, y) \amp = \sum_{p=1}^{\infty} \sum_{q=1}^{\infty} a_{pq} x_p y_q = \sum_{(p, q)} a_{pq} x_p y_q</mrow>
+                            <mrow>\amp = a_{11} x_1 y_1 + a_{12} x_1 y_2 + \cdots</mrow>
+                            <!-- As printed: "a_{21} x_1 y_1" (zoomed at 600 dpi, PDF 300); the scheme would give a_{21} x_2 y_1. -->
+                            <mrow>\amp + a_{21} x_1 y_1 + a_{22} x_2 y_2 + \cdots</mrow>
+                            <mrow>\amp + \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                        </md>
+                        heiße <q><em>beschränkt</em></q>, wenn eine nicht nur von den <m>x_p, y_q</m>, sondern auch von <m>n</m> unabhängige positive Größe <m>M</m> existiert, sodaß für jedes <m>n</m> und für solche <m>x_1, \cdots, x_n; y_1, \cdots, y_n</m>, deren Quadratsummen <m>x_1^2 + \cdots + x_n^2 \leqq 1</m>, <m>y_1^2 + \cdots + y_n^2 \leqq 1</m> sind, der absolute Betrag des <q><m>n^{\text{ten}}</m> Abschnitts</q> der unendlichen Bilinearform:
+                        <md>
+                            <mrow>\left| \sum_{p=1}^{n} \sum_{q=1}^{n} a_{pq} x_p y_q \right| \leqq M</mrow>
+                        </md>
+                        ist, oder <mdash/> was auf dasselbe hinausläuft <mdash/> wenn eine nicht nur von den <m>x_p, y_q</m>, sondern auch von <m>n</m> unabhängige positive Größe <m>M</m> existiert, sodaß für jedes <m>n</m> und beliebige <m>x_1, \cdots, x_n; y_1, \cdots, y_n</m>
+                        <md>
+                            <mrow>\left| \sum_{p=1}^{n} \sum_{q=1}^{n} a_{pq} x_p y_q \right| \leqq M \sqrt{\sum_{p=1}^{n} x_p^2}\, \sqrt{\sum_{q=1}^{n} y_q^2}</mrow>
+                        </md>
+                        ist.
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                Über solche beschränkte Formen gelten die folgenden Konvergenzsätze, die der zunächst rein formal hingeschriebenen Bilinearform von unendlichvielen Veränderlichen einen konkreteren Inhalt verleihen und
+                <!-- page 297 (PDF 301) -->
+                zugleich die Grundlage für die Beweise der im nächsten Paragraphen folgenden Hilbertschen Faltungssätze abgeben.
+            </p>
+            <!-- Original: Satz 1. (letter-spaced italic head, statement in italics; PDF 301).  The Sätze are numbered afresh in each §; the printed label is kept as the title. -->
+            <theorem xml:id="hellinger-1910-art-2-satz-1">
+                <title>Satz 1</title>
+                <statement>
+                    <p>
+                        Die Quadratsumme der Größen irgend einer Zeile oder auch irgend einer Kolonne aus dem Koeffizientenschema einer beschränkten Bilinearform konvergiert und liegt ihrem absoluten Werte nach unter dem Quadrate <m>M^2</m> der oberen Grenze <m>M</m> der Bilinearform selbst.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Betrachtet man nämlich die Definition der Beschränktheit für solche Wertsysteme, bei denen <m>x_2 = 0, \cdots, x_n = 0</m>, dagegen <m>x_1; y_1, \cdots, y_n</m> beliebig sind, so hat man <m>|a_{11} x_1 y_1 + \cdots + a_{1n} x_1 y_n| \leqq M \sqrt{x_1^2}\, \sqrt{y_1^2 + \cdots + y_n^2}</m>, oder <m>|a_{11} y_1 + \cdots + a_{1n} y_n| \leqq M \sqrt{y_1^2 + \cdots + y_n^2}</m>, d. h. <m>a_{11} y_1 + a_{12} y_2 + \cdots</m> ist eine beschränkte Linearform der unendlichvielen Veränderlichen <m>y_1, y_2, \cdots</m>. Der <xref ref="hellinger-1910-konvergenzsatz-linearformen" text="custom">Konvergenzsatz über Linearformen (§ 1)</xref> ergibt dann die Konvergenz von <m>a_{11}^2 + a_{12}^2 + \cdots \leqq M^2</m>. Und ähnlich, wie hier die Konvergenz der Quadratsumme der Elemente der <em>ersten</em> Zeile, folgt die jeder anderen Zeile und die jeder Kolonne.
+            </p>
+            <p>
+                Zugleich ergibt die Schwarzsche Ungleichung, daß für alle <m>y_1, y_2, \cdots</m> von konvergenter Quadratsumme
+                <md>
+                    <mrow>|a_{11} x_1 y_1 + a_{12} x_1 y_2 + \cdots|</mrow>
+                </md>
+                absolut konvergiert und
+                <md>
+                    <mrow>\leqq M \sqrt{x_1^2}\, \sqrt{y_1^2 + y_2^2 + \cdots}</mrow>
+                </md>
+                ist, daß also auch jede einzelne Zeile des Doppelreihenschemas einer beschränkten Bilinearform absolut konvergiert und ihrem absoluten Werte nach unter der oberen Grenze <m>M</m> der Bilinearform gelegen ist, wenn man nur Variabelnsysteme zuläßt, deren Quadratsumme 1 nicht übersteigt.
+            </p>
+            <p>
+                In ähnlicher Weise erkennt man, indem man <m>x_1, \cdots, x_\nu</m> beliebig, <m>x_{\nu+1} = 0, \cdots, x_n = 0</m> setzt und die Definition der Beschränktheit beobachtet, daß die Summe der ersten <m>\nu</m> Zeilen im Doppelreihenschema der Bilinearform die gleiche Eigenschaft hat:
+                <!-- Original: (1) -->
+                <md>
+                    <!-- As printed: the last root is the sum over (q) of y_p^2 (zoomed at 600 dpi, PDF 301). -->
+                    <mrow xml:id="hellinger-1910-art-2-eq-1">\left| \sum_{p=1}^{\nu} \Bigl( \sum_{(q)} a_{pq} y_q \Bigr) x_p \right| \leqq M \sqrt{\sum_{p=1}^{\nu} x_p^2}\, \sqrt{\sum_{(q)} y_p^2}. \tag{1}</mrow>
+                </md>
+                Die Summe linkerhand darf übrigens nach Belieben umgeordnet werden.
+            </p>
+            <p>
+                Die letztere Bemerkung ist das wesentliche Hilfsmittel zum Beweise von
+            </p>
+            <!-- Original: Satz 2. (letter-spaced italic head "Satz 2. Zeilenweise Konvergenz*) der beschränkten Bilinearformen.", statement in italics; PDF 301).  The footnote *) on the head is hung on the first words of the statement. -->
+            <theorem xml:id="hellinger-1910-art-2-satz-2">
+                <title>Satz 2. Zeilenweise Konvergenz der beschränkten Bilinearformen</title>
+                <statement>
+                    <p>
+                        Eine beschränkte Bilinearform<!-- Original: footnote *) on the word "Konvergenz" of the head (PDF 301) --><fn xml:id="hellinger-1910-fn-13">Die Erörterungen des Textes setzen die bekannte Theorie der Doppelreihenkonvergenz (vgl. <pubtitle>Encykl. d. math. Wiss.</pubtitle> I A 3, 35 (Teil I, S. 97) sowie <pubtitle>Édition française</pubtitle> I 4, 16 (Vol. 1, S. 249)), welcher Begriffe und Namen entlehnt sind, <em>nicht</em> voraus.</fn> konvergiert für alle Wertsysteme
+                        <!-- page 298 (PDF 302) -->
+                        ihrer beiden Variabelnreihen von konvergenten Quadratsummen <m>x_1^2 + x_2^2 + \cdots</m>, <m>y_1^2 + y_2^2 + \cdots</m> zeilenweise im Sinne der zeilenweisen Konvergenz einer Doppelreihe, d. h. es konvergiert die Summe jeder einzelnen Zeile und alsdann die Summe der Zeilensummenwerte:
+                        <md>
+                            <mrow>\left| \sum_{(p)} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr) \right| = |A(x, y)| \leqq M \sqrt{\sum_{(p)} x_p^2}\, \sqrt{\sum_{(q)} y_q^2}.</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                In der Tat: man überlege nur, was die behauptete Konvergenz der Summe der Zeilensummen bedeutet <mdash/> denn daß diese Zeilensummen selbst existieren, ist schon im voraus erörtert. Es bedeutet, daß sich zu gegebenem <m>\varepsilon</m> ein Index <m>n</m> bestimmen läßt, sodaß
+                <!-- Original: (2) -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-2-eq-2">\left| \sum_{p=1}^{n+h} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr) - \sum_{p=1}^{n} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr) \right| = \left| \sum_{p=n+1}^{n+h} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr) \right| \lt \varepsilon \tag{2}</mrow>
+                </md>
+                ist für jedes <m>h > 0</m>. Aus Gleichung <xref ref="hellinger-1910-art-2-eq-1" text="custom">(1)</xref> folgt aber, wenn man <m>\nu = n + h</m>, jedoch <m>x_1 = 0, \cdots, x_n = 0</m> wählt:
+                <md>
+                    <!-- As printed: the last root is the sum over (q) of y_p^2, as in (1) (PDF 302). -->
+                    <mrow>\left| \sum_{p=n+1}^{n+h} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr) \right| \leqq M \sqrt{\sum_{p=n+1}^{n+h} x_p^2}\, \sqrt{\sum_{(q)} y_p^2}.</mrow>
+                </md>
+                Nun kann man <m>n</m> so groß wählen, daß <m>x_{n+1}^2 + \cdots + x_{n+h}^2</m>, dieser Ausschnitt aus einer als konvergent vorausgesetzten Reihe, für jedes <m>h > 0</m> beliebig klein ist, also auch so groß, daß <xref ref="hellinger-1910-art-2-eq-2" text="custom">(2)</xref> für ein vorgegebenes <m>\varepsilon</m> und jedes <m>h > 0</m> erfüllt ist, w. z. b. w.
+            </p>
+            <!-- Original: Satz 3. (letter-spaced italic head "Satz 3. Abschnittsweise Konvergenz der beschränkten Bilinearformen.", statement in italics; PDF 302) -->
+            <theorem xml:id="hellinger-1910-art-2-satz-3">
+                <title>Satz 3. Abschnittsweise Konvergenz der beschränkten Bilinearformen</title>
+                <statement>
+                    <p>
+                        Eine beschränkte Bilinearform konvergiert für alle Wertsysteme ihrer beiden Variabelnreihen von konvergenten Quadratsummen <m>x_1^2 + x_2^2 + \cdots</m>, <m>y_1^2 + y_2^2 + \cdots</m> abschnittsweise im Sinne der abschnittsweisen Konvergenz einer Doppelreihe und zwar gegen denselben Wert wie bei zeilenweiser Summation, d. h. es existiert der Limes:
+                        <md>
+                            <mrow>\lim_{n=\infty} \Bigl( \sum_{p, q=1}^{n} a_{pq} x_p y_q \Bigr) = \lim_{n=\infty} A_n(x, y) = \sum_{(p)} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr) = A(x, y).</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Beide Teile der Behauptung sollen gemeinsam bewiesen werden, indem gezeigt wird, daß von einem hinreichend großen <m>n</m> ab <m>A_n(x, y)</m> von <m>A(x, y)</m> beliebig wenig abweicht. Zu diesem Ende vergleiche man für gegebene <m>x_p, y_q</m> den Wert des <m>n^{\text{ten}}</m> Abschnitts mit der Summe der ersten <m>n</m> Zeilen der Bilinearform:
+                <!-- Original: (3) -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-2-eq-3">\sum_{p=1}^{n} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr) - \sum_{p, q=1}^{n} a_{pq} x_p y_q = \sum_{p=1}^{n} \Bigl( \sum_{q=n+1}^{\infty} a_{pq} x_p y_q \Bigr). \tag{3}</mrow>
+                </md>
+                <!-- page 299 (PDF 303) -->
+                Diese Differenz wird mit wachsendem <m>n</m> beliebig klein. Denn wählt man, ähnlich wie beim Beweise der zeilenweisen Konvergenz, in <xref ref="hellinger-1910-art-2-eq-1" text="custom">(1)</xref> <m>\nu = n</m>; <m>y_1 = 0, \cdots, y_n = 0</m>, so findet man, daß der Betrag des Ausdrucks <xref ref="hellinger-1910-art-2-eq-3" text="custom">(3)</xref> unter
+                <!-- Original: (4) -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-2-eq-4">M \sqrt{\sum_{p=1}^{n} x_p^2}\, \sqrt{\sum_{q=n+1}^{\infty} y_q^2} \tag{4}</mrow>
+                </md>
+                gelegen ist. Wählt man <m>n</m> bei vorgelegtem <m>\varepsilon</m> so groß, daß <m>\sum\limits_{q=n+1}^{\infty} y_q^2 \lt \left( \frac{\varepsilon}{2M} \right)^2</m> ist, so wird der Ausdruck <xref ref="hellinger-1910-art-2-eq-4" text="custom">(4)</xref> kleiner als <m>\frac{\varepsilon}{2}</m>, für dieses und alle späteren <m>n</m>. Nun kann man gleichzeitig dafür sorgen, daß für dieses und alle folgenden <m>n</m> die Summe der ersten <m>n</m> Zeilen von <m>A(x, y)</m> um weniger als <m>\frac{\varepsilon}{2}</m> abweicht <mdash/> wobei man <xref ref="hellinger-1910-art-2-satz-2" text="custom">Satz 2</xref> benutzt <mdash/>; so findet man endlich, daß man <m>n</m> bei vorgegebenem <m>\varepsilon</m> so groß wählen kann, daß <m>A_n(x, y)</m> sich von <m>A(x, y)</m> für diesen und jeden folgenden Wert von <m>n</m> um weniger als <m>\varepsilon</m> unterscheidet, d. h. aber, <m>\lim\limits_{n=\infty} A_n(x, y)</m> existiert und ist gleich <m>A(x, y)</m>.<!-- Original: footnote *) (PDF 303) --><fn xml:id="hellinger-1910-fn-14">Der Beweis enthält implizit auch die Konvergenz des Doppellimes <m>\displaystyle \lim_{m, n=\infty} \Bigl( \sum_{p=1}^{m} \sum_{q=1}^{n} a_{pq} x_p y_q \Bigr)</m>.</fn><!-- The footnote prints its limit as a display; a PreTeXt fn holds no md, so it is inline here, set in display style. --> <mdash/>
+            </p>
+            <!-- Original: Satz 4. (letter-spaced italic head, statement in italics; PDF 303) -->
+            <theorem xml:id="hellinger-1910-art-2-satz-4">
+                <title>Satz 4</title>
+                <statement>
+                    <p>
+                        In Analogie zu den beiden vorangehenden Sätzen konvergiert eine beschränkte Bilinearform auch kolonnenweise und gegen denselben Wert wie im Sinne abschnittsweiser Konvergenz. Aus allem diesem zusammen geht endlich hervor, daß sie zeilenweise und kolonnenweise gegen denselben Wert <m>A(x, y)</m> konvergiert, gegen den auch die Abschnitte konvergieren; dieser soll deshalb als Wert der Bilinearform schlechthin bezeichnet werden.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: § 3. -->
+        <subsection xml:id="hellinger-1910-art-3">
+            <title>Die Hilbertschen Faltungssätze</title>
+
+            <p>
+                Sind <m>A = \sum\limits_{(p, q)} a_{pq} x_p y_q</m> und <m>B = \sum\limits_{(p, q)} b_{pq} x_p y_q</m> zwei beschränkte Bilinearformen, so ergibt <xref ref="hellinger-1910-art-2-satz-1" text="custom">Satz 1 des vorigen Paragraphen</xref> in Verbindung mit der Schwarzschen Ungleichung die absolute Konvergenz der Reihe
+                <md>
+                    <mrow>\sum_{(\alpha)} a_{p\alpha} b_{\alpha q} = a_{p1} b_{1q} + a_{p2} b_{2q} + \cdots,</mrow>
+                </md>
+                wobei <m>p, q</m> irgend zwei Indizeswerte bedeuten. Sei <m>c_{pq}</m> der Wert dieser
+                <!-- page 300 (PDF 304) -->
+                unendlichen Reihe, so nennt Hilbert die Bilinearform <m>C = \sum\limits_{(p, q)} c_{pq} x_p y_q</m> die <q><em>Faltung</em></q> der beiden gegebenen <m>A</m> und <m>B</m>.<!-- Original: footnote *) (PDF 304); its two paragraphs are run together, since a PreTeXt fn holds no p --><fn xml:id="hellinger-1910-fn-15">a. a. O. S. 179. Hilbert benutzt daselbst für die Faltung zweier Formen <m>A, B</m> die symbolische Schreibweise <m>A(x, \cdot)\, B(\cdot, y)</m>; wir benutzen schon an dieser Stelle die der Schreibweise des Matrizenkalküls nachgebildete <m>AB</m>, von welcher <xref ref="hellinger-1910-art-6" text="custom">§ 6</xref> ausführlich handelt. Die Beweise der Faltungssätze vgl. a. a. O. S. 178<ndash/>180. Die beiden <q>Faltungssätze</q> entsprechen dem Hilfssatz 2, 3 und Hilfssatz 4 bei Hilbert.</fn>
+            </p>
+            <!-- Original: unnumbered run-in head "Der erste Hilbertsche Faltungssatz." (letter-spaced italic), statement in italics (PDF 304) -->
+            <theorem xml:id="hellinger-1910-faltungssatz-1">
+                <title>Der erste Hilbertsche Faltungssatz</title>
+                <statement>
+                    <p>
+                        Die Faltung
+                        <md>
+                            <mrow>C = AB = \sum_{(p, q)} c_{pq} x_p y_q = \sum_{(p, q)} \Bigl( \sum_{(\alpha)} a_{p\alpha} b_{\alpha q} \Bigr) x_p y_q</mrow>
+                        </md>
+                        zweier beschränkter Bilinearformen
+                        <md>
+                            <mrow>A = \sum_{(p, q)} a_{pq} x_p y_q \quad \text{und} \quad B = \sum_{(p, q)} b_{pq} x_p y_q</mrow>
+                        </md>
+                        existiert nicht nur, sondern ist selbst wieder beschränkt.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Die behauptete Beschränktheit bedeutet die Existenz einer oberen Schranke für den <m>n^{\text{ten}}</m> Abschnitt der Faltung <m>C</m>, d. h. für den Ausdruck:
+                <!-- Original: (1) -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-3-eq-1">\left| \sum_{p, q=1}^{n} \Bigl( \sum_{(\alpha)} a_{p\alpha} b_{\alpha q} \Bigr) x_p y_q \right|. \tag{1}</mrow>
+                </md>
+                Dieser ist eine dreifache Summe; aber nur der eine ihrer Indizes läuft bis <m>\infty</m>, und da diese Summation eine absolut konvergente ist, ist der ganze Ausdruck eine Summe von endlichvielen absolut konvergenten Reihen, ist also selbst absolut konvergent und darf beliebig umgeordnet werden, solange <m>n</m> endlich ist. Demnach kann man ihm auch folgende Gestalt geben:
+                <!-- Original: (2) -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-3-eq-2">\left| \sum_{(\alpha)} \left( \sum_{p=1}^{n} a_{p\alpha} x_p \right) \left( \sum_{q=1}^{n} b_{\alpha q} y_q \right) \right|. \tag{2}</mrow>
+                </md>
+                Die Schwarzsche Ungleichung würde für diesen Ausdruck eine obere Schranke ergeben, wenn Konvergenz und obere Schranken für die beiden Ausdrücke
+                <!-- Original: (3) -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-3-eq-3">\sum_{(\alpha)} \left( \sum_{p=1}^{n} a_{p\alpha} x_p \right)^2 \quad \text{und} \quad \sum_{(\alpha)} \left( \sum_{q=1}^{n} b_{\alpha q} y_q \right)^2 \tag{3}</mrow>
+                </md>
+                bekannt wären; und zwar würde die Quadratwurzel aus dem Produkt dieser beiden Schranken eine solche für <xref ref="hellinger-1910-art-3-eq-2" text="custom">(2)</xref> sein. Es wird also hinreichen, folgenden Satz über <em>nur eine</em> beschränkte Bilinearform zu beweisen:
+            </p>
+            <!-- page 301 (PDF 305) -->
+            <!-- Original: unnumbered statement, set indented in upright type with no heading (PDF 305); marked up as a theorem, as the reviewers' rules ask. -->
+            <theorem xml:id="hellinger-1910-art-3-hilfssatz">
+                <statement>
+                    <p>
+                        Wenn <m>\sum\limits_{(p, q)} a_{pq} x_p y_q</m> beschränkt ist, existiert <m>\sum\limits_{(\alpha)} \left( \sum\limits_{p=1}^{n} a_{p\alpha} x_p \right)^2</m> und bleibt seinem Betrage nach unter einer von <m>x_1, x_2, \cdots</m> und <m>n</m> unabhängigen Grenze, die übrigens gleich dem Quadrate <m>M^2</m> der oberen Grenze <m>M</m> von <m>\sum\limits_{(p, q)} a_{pq} x_p y_q</m> ist.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Zum Beweise dieser Tatsache gehe man von der Bemerkung aus, daß
+                <!-- Original: (4) -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-3-eq-4">\left| \sum_{p=1}^{n} \sum_{q=1}^{\nu} a_{pq} x_p y_q \right| \leqq M \sqrt{\sum_{p=1}^{n} x_p^2}\, \sqrt{\sum_{q=1}^{\nu} y_q^2} \tag{4}</mrow>
+                </md>
+                ist, wenn <m>M</m> die obere Grenze von <m>A</m> bedeutet. Ordnet man die endliche Summe linker Hand wie folgt:
+                <md>
+                    <mrow>\sum_{q=1}^{\nu} \left( \sum_{p=1}^{n} a_{pq} x_p \right) y_q,</mrow>
+                </md>
+                so besagt <xref ref="hellinger-1910-art-3-eq-4" text="custom">(4)</xref>, daß die Linearform der unendlichvielen Veränderlichen <m>y_1, y_2, \cdots</m>
+                <md>
+                    <mrow>\sum_{(q)} \left( \sum_{p=1}^{n} a_{pq} x_p \right) y_q</mrow>
+                </md>
+                beschränkt ist (vgl. <xref ref="hellinger-1910-art-1" text="custom">§ 1</xref>). Nach dem <xref ref="hellinger-1910-konvergenzsatz-linearformen" text="custom">Konvergenzsatze über Linearformen</xref> konvergiert also die Quadratsumme ihrer Koeffizienten und es ist
+                <md>
+                    <mrow>\sum_{(q)} \left( \sum_{p=1}^{n} a_{pq} x_p \right)^2 \leqq M^2 \sum_{p=1}^{n} x_p^2;</mrow>
+                </md>
+                das ist aber genau, was noch zu beweisen übrig war, wenn noch der Summationsbuchstabe <m>q</m> durch den anderen <m>\alpha</m> ersetzt wird.
+            </p>
+            <p>
+                Zugleich folgt, daß <m>M \cdot N</m> eine Schranke für die Faltung <m>AB</m> ist, daß also die genaue obere Grenze der Faltung nicht größer als das Produkt der Grenzen der gefalteten Formen ist.<!-- Original: footnote *) (PDF 305-306); its paragraphs are run together, and its displays set inline in display style, since a PreTeXt fn holds neither p nor md --><fn xml:id="hellinger-1910-fn-16">Vielfach ist auch folgende Bemerkung von Nutzen, welche bei Hilbert an der Spitze der Entwicklung steht: <em>Corollar zum ersten Faltungssatz.</em> <em>Der Wert der Faltung <m>C(x, y)</m> wird auch durch die folgende einfache, absolut konvergente Reihe dargestellt:</em> <m>\displaystyle C(x, y) = \sum_{(\alpha)} \Bigl( \sum_{(p)} a_{p\alpha} x_p \Bigr) \Bigl( \sum_{(q)} b_{\alpha q} y_q \Bigr) = \sum_{(\alpha)} \frac{\partial A}{\partial y_\alpha}\, \frac{\partial B}{\partial x_\alpha}</m>. <em>Beweis.</em> Der Wert von <m>C(x, y)</m> ist nach <xref ref="hellinger-1910-art-2-satz-2" text="custom">Satz 2 des § 2</xref> dargestellt als <m>\displaystyle C(x, y) = \sum_{(p)} x_p \Bigl( \sum_{(q)} y_q c_{pq} \Bigr) = \sum_{(p)} x_p \Bigl\{ \sum_{(q)} y_q \Bigl( \sum_{(\alpha)} a_{p\alpha} b_{\alpha q} \Bigr) \Bigr\}</m>. Der Koeffizient von <m>x_p</m> im letzten Ausdruck ist der Wert der Bilinearform <m>B(x, y)</m><!-- page 302 (PDF 306): the footnote continues --> für <m>x_\alpha = a_{p\alpha}</m>, berechnet durch kolonnenweise Summation. Nach <xref ref="hellinger-1910-art-2-satz-4" text="custom">Satz 4 von § 2</xref> darf man dafür auch zeilenweise summieren: <m>\displaystyle C(x, y) = \sum_{(p)} x_p \Bigl\{ \sum_{(\alpha)} a_{p\alpha} \Bigl( \sum_{(q)} b_{\alpha q} y_q \Bigr) \Bigr\}</m>. Dies ist aber der Wert der Bilinearform <m>A(x, y)</m>, wo für <m>y_\alpha</m> geschrieben ist <m>\sum\limits_{(q)} b_{\alpha q} y_q</m>. Durch Wiederholung desselben Schlusses erhält man daher <m>\displaystyle C(x, y) = \sum_{(\alpha)} \Bigl( \sum_{(q)} b_{\alpha q} y_q \Bigr) \Bigl( \sum_{(p)} a_{p\alpha} x_p \Bigr)</m>, und das ist die Behauptung.</fn> <mdash/>
+            </p>
+            <!-- page 302 (PDF 306) -->
+            <!-- Original: unnumbered run-in head "Der zweite Hilbertsche Faltungssatz." (letter-spaced italic), statement in italics (PDF 306) -->
+            <theorem xml:id="hellinger-1910-faltungssatz-2">
+                <title>Der zweite Hilbertsche Faltungssatz</title>
+                <statement>
+                    <p>
+                        Für drei beschränkte Bilinearformen
+                        <md>
+                            <mrow>A = \sum_{(p, q)} a_{pq} x_p y_q, \quad B = \sum_{(p, q)} b_{pq} x_p y_q, \quad C = \sum_{(p, q)} c_{pq} x_p y_q</mrow>
+                        </md>
+                        gilt die Beziehung <m>A(BC) = (AB)C</m>, d. h.:
+                        <md>
+                            <mrow>\sum_{(p, q)} \Bigl\{ \sum_{(\alpha)} a_{p\alpha} \Bigl( \sum_{(\beta)} b_{\alpha\beta} c_{\beta q} \Bigr) \Bigr\} x_p y_q = \sum_{(p, q)} \Bigl\{ \sum_{(\beta)} \Bigl( \sum_{(\alpha)} a_{p\alpha} b_{\alpha\beta} \Bigr) c_{\beta q} \Bigr\} x_p y_q.</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Um diese Identität zweier Bilinearformen festzustellen, hat man die Übereinstimmung ihrer einzelnen Koeffizienten zu beweisen, d. h. man hat zu beweisen, daß
+                <!-- Original: (5) -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-3-eq-5">\sum_{(\alpha)} a_{p\alpha} \Bigl( \sum_{(\beta)} b_{\alpha\beta} c_{\beta q} \Bigr) = \sum_{(\beta)} \Bigl( \sum_{(\alpha)} a_{p\alpha} b_{\alpha\beta} \Bigr) c_{\beta q} \tag{5}</mrow>
+                </md>
+                für jedes Indizespaar <m>p, q</m> richtig ist. In eine einzelne dieser Relationen gehen die <m>b_{pq}</m> sämtlich ein; sie sind nach Voraussetzung die Koeffizienten einer beschränkten Bilinearform. Von den <m>a_{pq}</m> dagegen geht in die einzelne Formel <xref ref="hellinger-1910-art-3-eq-5" text="custom">(5)</xref> nur eine Zeile ein, und deren Elemente haben nach <xref ref="hellinger-1910-art-2-satz-1" text="custom">§ 2 Satz 1</xref> eine konvergente Quadratsumme; ebenso konvergiert die Quadratsumme der Kolonne der <m>c_{pq}</m>, die in die einzelne Formel <xref ref="hellinger-1910-art-3-eq-5" text="custom">(5)</xref> eingeht. Setzt man also etwa
+                <md>
+                    <mrow>a_{p1} = x_1, \ a_{p2} = x_2, \ \cdots,</mrow>
+                    <mrow>c_{1q} = y_1, \ c_{2q} = y_2, \ \cdots,</mrow>
+                </md>
+                so besagt die behauptete Gültigkeit von <xref ref="hellinger-1910-art-3-eq-5" text="custom">(5)</xref> nichts anderes, als daß <m>\sum\limits_{(\alpha, \beta)} b_{\alpha\beta} x_\alpha y_\beta</m> bei zeilenweiser Summation denselben Wert ergibt wie bei kolonnenweiser. Der zweite Faltungssatz erscheint mithin als eine unmittelbare Folge des zusammenfassenden <xref ref="hellinger-1910-art-2-satz-4" text="custom">Satzes 4 von § 2</xref>.
+            </p>
+        </subsection>
+
+        <!-- page 303 (PDF 307) -->
+        <!-- Original: § 4. -->
+        <subsection xml:id="hellinger-1910-art-4">
+            <title>Beschränkte quadratische Formen, beschränkte Bilinearformen mit komplexen Koeffizienten, beschränkte Hermitesche Formen</title>
+
+            <!-- Original: unnumbered run-in head "Definition." (letter-spaced italic), statement in italics (PDF 307) -->
+            <definition xml:id="hellinger-1910-def-quadratische-form">
+                <statement>
+                    <p>
+                        Eine quadratische Form von unendlichvielen Veränderlichen <m>A(x, x) = \sum\limits_{(p, q)} a_{pq} x_p x_q</m> <m>(a_{pq} = a_{qp})</m> heißt beschränkt, wenn eine von <m>x_1, x_2, \cdots</m> und <m>n</m> unabhängige positive Größe <m>M</m> existiert, sodaß für alle <m>x_1, \cdots, x_n</m>, deren Quadratsumme <m>\leqq 1</m> ist, und für jedes <m>n</m>
+                        <md>
+                            <mrow>\left| \sum_{p, q=1}^{n} a_{pq} x_p x_q \right| \leqq M</mrow>
+                        </md>
+                        ist, oder also für beliebige <m>x_1, \cdots, x_n</m>:
+                        <md>
+                            <mrow>\left| \sum_{p, q=1}^{n} a_{pq} x_p x_q \right| \leqq M \sum_{p=1}^{n} x_p^2.</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                Mit der quadratischen Form <m>A(x, x) = \sum\limits_{(p, q)} a_{pq} x_p x_q</m> ist eine Bilinearform naturgemäß verbunden, nämlich ihre sog. <q>Polarform</q> <m>A(x, y) = \sum\limits_{(p, q)} a_{pq} x_p y_q</m>. Und jede Bilinearform ist umgekehrt auf diese Art an eine quadratische Form geknüpft, wenn ihre Koeffizienten die Symmetriebedingung <m>a_{pq} = a_{qp}</m> erfüllen. Es gilt nun der Satz, mit dessen Hilfe sich alle Konvergenzbetrachtungen der vorangehenden Paragraphen auf beschränkte quadratische Formen übertragen:
+            </p>
+            <!-- Original: Satz 1. (letter-spaced italic head, statement in italics; PDF 307) -->
+            <theorem xml:id="hellinger-1910-art-4-satz-1">
+                <title>Satz 1</title>
+                <statement>
+                    <p>
+                        Ist die quadratische Form <m>A(x, x) = \sum\limits_{(p, q)} a_{pq} x_p x_q</m> beschränkt, so ist es auch ihre Polarform, d. h. die Bilinearform <m>A(x, y) = \sum\limits_{(p, q)} a_{pq} x_p y_q</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Es ist nämlich <mdash/> rein algebraisch <mdash/>
+                <md>
+                    <mrow>A_n(x + y,\ x + y) \amp = A_n(x, x) + 2 A_n(x, y) + A_n(y, y),</mrow>
+                    <mrow>A_n(x - y,\ x - y) \amp = A_n(x, x) - 2 A_n(x, y) + A_n(y, y),</mrow>
+                </md>
+                mithin
+                <md>
+                    <mrow>A_n(x, y) = \tfrac{1}{4} \{ A_n(x + y, x + y) - A_n(x - y, x - y) \}.</mrow>
+                </md>
+                Es ist ferner, wenn <m>M</m> die obere Grenze der Form <m>A(x, x)</m> bedeutet,
+                <md>
+                    <mrow>|A_n(x + y, x + y)| \amp \leqq M \sum_{p=1}^{n} (x_p + y_p)^2,</mrow>
+                    <mrow>|A_n(x - y, x - y)| \amp \leqq M \sum_{p=1}^{n} (x_p - y_p)^2,</mrow>
+                </md>
+                <!-- page 304 (PDF 308) -->
+                mithin
+                <md>
+                    <mrow>|A_n(x, y)| \amp \leqq \tfrac{1}{4} \left\{ M \sum_{p=1}^{n} (x_p + y_p)^2 + M \sum_{p=1}^{n} (x_p - y_p)^2 \right\}</mrow>
+                    <mrow>\amp \leqq \frac{M}{2} \left\{ \sum_{p=1}^{n} x_p^2 + \sum_{p=1}^{n} y_p^2 \right\};</mrow>
+                </md>
+                speziell für solche Wertsysteme also, für die
+                <md>
+                    <mrow>x_1^2 + \cdots + x_n^2 \leqq 1, \quad y_1^2 + \cdots + y_n^2 \leqq 1</mrow>
+                </md>
+                ist, ist
+                <md>
+                    <mrow>|A_n(x, y)| \leqq M,</mrow>
+                </md>
+                d. h. <m>A(x, y)</m> ist beschränkt, und <m>M</m> ist zugleich eine obere Schranke dafür. Da unter den Werten, deren die Polarform <m>A(x, y)</m> fähig ist, speziell aber auch alle Werte inbegriffen sind, deren <m>A(x, x)</m> fähig ist, ist <m>M</m> zugleich auch die <em>genaue</em> Grenze von <m>A(x, y)</m>.
+            </p>
+            <p>
+                <em>Die Polarform hat dieselbe genaue obere Grenze, wie die quadratische Form, zu der sie gehört.</em><!-- Original: footnote *) (PDF 308); its paragraphs are run together, and its displays set inline in display style, since a PreTeXt fn holds neither p nor md --><fn xml:id="hellinger-1910-fn-17">Im Zusammenhange hiermit sei noch erwähnt: Faltet man eine beliebige beschränkte Bilinearform <m>A</m> mit ihrer offenbar ebenfalls beschränkten <q>transponierten</q> Form <m>A'(x, y) = A(y, x)</m>, so hat man in <m>AA'</m> eine symmetrische Bilinearform; auf diese Weise gehört also zu jeder symmetrischen oder unsymmetrischen Bilinearform <m>A</m> eine quadratische Form <m>AA'(x, x)</m>, und ähnlich noch die zweite <m>A'A(x, x)</m>. Beide quadratischen Formen sind definit, und zwar hat man <m>\displaystyle AA'(x, x) = \sum_{(\alpha)} \Bigl( \sum_{(p)} a_{p\alpha} x_p \Bigr)^2, \quad A'A(x, x) = \sum_{(\alpha)} \Bigl( \sum_{(q)} a_{\alpha q} x_q \Bigr)^2</m>. Übrigens sind <em>die oberen Grenzen der Formen <m>AA'(x, x)</m> und <m>A'A(x, x)</m> beide gleich dem Quadrate <m>M^2</m> der oberen Grenze <m>M</m> von <m>A(x, y)</m>.</em> Denn einmal ist eine jede nach dem ersten Faltungssatze kleiner als <m>M \cdot M</m>, andererseits folgt aus der Schwarzschen Ungleichung <m>\displaystyle |A(x, y)| = \Bigl| \sum_{(\alpha)} y_\alpha \Bigl( \sum_{(p)} a_{p\alpha} x_p \Bigr) \Bigr| \leqq \sqrt{\sum_{(\alpha)} y_\alpha^2 \cdot AA'(x, x)}</m>; also kann auch umgekehrt die obere Grenze von <m>A</m> die Quadratwurzel aus der von <m>AA'</m> nicht übersteigen.</fn>
+            </p>
+            <!-- A short centred rule is printed here (PDF 308), between the part on quadratic forms and the part on complex coefficients. -->
+            <!-- Original: unnumbered run-in head "Definition." (letter-spaced italic), statement in italics (PDF 308-309) -->
+            <definition xml:id="hellinger-1910-def-komplex">
+                <statement>
+                    <p>
+                        Eine Bilinearform mit komplexen Koeffizienten
+                        <md>
+                            <mrow>\sum_{(p, q)} c_{pq} x_p y_q = \sum_{(p, q)} (a_{pq} + i b_{pq}) x_p y_q</mrow>
+                        </md>
+                        heißt beschränkt, wenn eine von den Veränderlichen und von <m>n</m> unabhängige positive Größe <m>M</m> existiert, sodaß
+                        <md>
+                            <mrow>\left| \sum_{p, q=1}^{n} c_{pq} x_p y_q \right| \leqq M</mrow>
+                        </md>
+                        <!-- page 305 (PDF 309) -->
+                        ist für alle <m>x_p, y_q</m>, die den Bedingungen
+                        <md>
+                            <mrow>x_1 \bar{x}_1 + \cdots + x_n \bar{x}_n = |x_1|^2 + \cdots + |x_n|^2 \leqq 1,</mrow>
+                            <mrow>y_1 \bar{y}_1 + \cdots + y_n \bar{y}_n = |y_1|^2 + \cdots + |y_n|^2 \leqq 1</mrow>
+                        </md>
+                        genügen; dabei ist durch Überstreichen der Übergang zur konjugiert-imaginären Größe angedeutet.
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                Für reelle Wertsysteme der Veränderlichen folgt speziell, daß
+                <md>
+                    <mrow>\left| \sum_{p, q=1}^{n} a_{pq} x_p y_q + i \sum_{p, q=1}^{n} b_{pq} x_p y_q \right| \leqq M</mrow>
+                </md>
+                ist, falls <m>x_1^2 + \cdots + x_n^2 \leqq 1</m>, <m>y_1^2 + \cdots + y_n^2 \leqq 1</m>, d. h.
+                <md>
+                    <mrow>\left( \sum_{p, q=1}^{n} a_{pq} x_p y_q \right)^2 + \left( \sum_{p, q=1}^{n} b_{pq} x_p y_q \right)^2 \leqq M^2,</mrow>
+                </md>
+                woraus
+                <md>
+                    <mrow>\left| \sum_{p, q=1}^{n} a_{pq} x_p y_q \right| \leqq M, \qquad \left| \sum_{p, q=1}^{n} b_{pq} x_p y_q \right| \leqq M</mrow>
+                </md>
+                hervorgeht, d. h. reeller und imaginärer Teil sind einzeln beschränkte Formen im Sinne reeller Formen. Die Umkehrung hiervon ist nicht minder evident.
+            </p>
+            <!-- Original: Satz 2. (letter-spaced italic head, statement in italics; PDF 309) -->
+            <theorem xml:id="hellinger-1910-art-4-satz-2">
+                <title>Satz 2</title>
+                <statement>
+                    <p>
+                        Eine Bilinearform mit komplexen Koeffizienten
+                        <md>
+                            <mrow>C = \sum_{(p, q)} c_{pq} x_p y_q = \sum_{(p, q)} a_{pq} x_p y_q + i \sum_{(p, q)} b_{pq} x_p y_q = A + iB</mrow>
+                        </md>
+                        ist dann und nur dann beschränkt, wenn reeller und imaginärer Bestandteil einzeln im Sinne reeller Bilinearformen beschränkt sind.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Mit Hilfe dieses Satzes übertragen sich die Konvergenzsätze der vorangehenden Paragraphen unmittelbar auf Formen mit komplexen Koeffizienten.
+            </p>
+            <!-- A short centred rule is printed here (PDF 309), before the part on Hermitian forms. -->
+            <!-- Original: unnumbered run-in head "Definition." (letter-spaced italic), statement in italics (PDF 309) -->
+            <definition xml:id="hellinger-1910-def-hermitesch">
+                <statement>
+                    <p>
+                        Eine Hermitesche Form von unendlichvielen Veränderlichen, d. h. eine Form <m>H(x, \bar{x}) = \sum\limits_{(p, q)} h_{pq} x_p \bar{x}_q = \sum\limits_{(p, q)} (s_{pq} + i t_{pq}) x_p \bar{x}_q = S + iT</m>, wo <m>h_{pq} = \bar{h}_{qp}</m>, also <m>s_{pq} = s_{qp}</m>, <m>t_{pq} = -t_{qp}</m> ist, heißt beschränkt, wenn eine von den Veränderlichen und von <m>n</m> unabhängige positive Größe <m>M</m> existiert, sodaß
+                        <md>
+                            <mrow>\left| \sum_{p, q=1}^{n} h_{pq} x_p \bar{x}_q \right| \leqq M,</mrow>
+                        </md>
+                        falls
+                        <md>
+                            <mrow>x_1 \bar{x}_1 + \cdots + x_n \bar{x}_n = |x_1|^2 + \cdots + |x_n|^2 \leqq 1</mrow>
+                        </md>
+                        ist.
+                    </p>
+                </statement>
+            </definition>
+            <!-- page 306 (PDF 310) -->
+            <p>
+                Indem man die Schwarzsche Ungleichung wie folgt auf komplexe Größen überträgt:
+                <md>
+                    <mrow>\left| \sum_{(p)} u_p v_p \right| \leqq \sqrt{\sum_{(p)} u_p \bar{u}_p}\, \sqrt{\sum_{(p)} v_p \bar{v}_p},</mrow>
+                </md>
+                und analog wie zu Anfang dieses Paragraphen bei den quadratischen Formen schließt, erhält man
+            </p>
+            <!-- Original: Satz 3. (letter-spaced italic head, statement in italics; PDF 310) -->
+            <theorem xml:id="hellinger-1910-art-4-satz-3">
+                <title>Satz 3</title>
+                <statement>
+                    <p>
+                        Ist die Hermitesche Form <m>\sum\limits_{(p, q)} h_{pq} x_p \bar{x}_q</m> beschränkt, so ist es auch die zugehörige Bilinearform <m>\sum\limits_{(p, q)} h_{pq} x_p y_q</m>, und beide haben dieselbe genaue obere Grenze.<!-- Original: footnote *) (PDF 310) --><fn xml:id="hellinger-1910-fn-18">Analog der <xref ref="hellinger-1910-fn-17" text="custom">Anmerkung S. 304</xref> gehören zu jeder komplexen, beschränkten Bilinearform zwei beschränkte definite Hermitesche Formen, <m>A\bar{A}'(x, \bar{x})</m> und <m>\bar{A}'A(x, \bar{x})</m>, deren obere Grenzen beide mit dem Quadrate der oberen Grenze von <m>|A(x, y)|</m> übereinstimmen.</fn>
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: § 5. (the heading "Kriterien der Beschränktheit.**)" carries a footnote, hung on the first words of the §) -->
+        <subsection xml:id="hellinger-1910-art-5">
+            <title>Kriterien der Beschränktheit</title>
+
+            <!-- Original: unnumbered run-in head "Erste Bemerkung." (letter-spaced), statement in italics (PDF 310).  A remark is set upright by PreTeXt, so the italic statement is em. -->
+            <remark xml:id="hellinger-1910-bemerkung-1">
+                <title>Erste Bemerkung</title>
+                <p>
+                    <em><xref ref="hellinger-1910-art-2-satz-1" text="custom">Satz 1 von § 2</xref></em><!-- Original: footnote **) on the heading of § 5 (PDF 310), hung on the first words of the § --><fn xml:id="hellinger-1910-fn-19">Die Bemerkungen dieses Paragraphen werden in den übrigen Entwicklungen nicht unmittelbar benutzt.</fn> <em>gibt zwar eine notwendige, aber keine hinreichende Bedingung für die Beschränktheit einer Bilinearform.</em>
+                </p>
+            </remark>
+            <p>
+                Die Bilinearform <m>\sum\limits_{(p, q)} \frac{1}{(p + q)^{1 - \varepsilon}} x_p y_q</m> gibt nämlich, wenn <m>0 \lt \varepsilon \lt \frac{1}{2}</m> ist, ein Beispiel einer Bilinearform, in deren Koeffizientenschema die Quadratsumme jeder Zeile und jeder Kolonne offenbar konvergiert und mit wachsendem Zeilen- bzw. Kolonnenindex nicht nur unter endlicher Grenze bleibt, sondern sogar unbegrenzt klein wird, und die doch nicht beschränkt ist. Denn sonst müßte speziell für <m>x_p = y_p = \frac{1}{p^{1/2 + \eta}}</m> <m>(\eta > 0)</m> die Doppelsumme positiver Größen
+                <md>
+                    <mrow>A(x, y) = \sum_{(p, q)} \frac{1}{(p + q)^{1 - \varepsilon}}\, \frac{1}{p^{1/2 + \eta}}\, \frac{1}{q^{1/2 + \eta}}</mrow>
+                </md>
+                konvergieren; durch Verkleinerung ihrer Glieder verwandelt sich aber diese Reihe in
+                <md>
+                    <mrow>\sum_{(p, q)} \frac{1}{(p + q)^{1 - \varepsilon}}\, \frac{1}{(p + q)^{1/2 + \eta}}\, \frac{1}{(p + q)^{1/2 + \eta}} = \sum_{(p, q)} \frac{1}{(p + q)^{2 - \varepsilon + 2\eta}},</mrow>
+                </md>
+                und es ist
+                <md>
+                    <mrow>\sum_{(p, q)} \frac{1}{(p + q)^m} = \frac{1}{2^m} + \frac{2}{3^m} + \frac{3}{4^m} + \cdots</mrow>
+                </md>
+                <!-- page 307 (PDF 311) -->
+                divergent für <m>m - 1 \leqq 1</m>, d. i. <m>m \leqq 2</m>. Es genügt also, <m>2 - \varepsilon + 2\eta \leqq 2</m>, mithin <m>\eta \leqq \frac{\varepsilon}{2}</m> zu wählen, um die obige Form als nicht beschränkt zu erkennen. <mdash/>
+            </p>
+            <!-- Original: unnumbered run-in head "Zweite Bemerkung." (letter-spaced), statement in italics, with "keine notwendige" letter-spaced inside it (PDF 311); that emphasis within the italics is set upright here. -->
+            <remark xml:id="hellinger-1910-bemerkung-2">
+                <title>Zweite Bemerkung</title>
+                <p>
+                    <em>Konvergiert die Quadratdoppelsumme <m>\sum\limits_{(p, q)} a_{pq}^2</m>, so ist <m>\sum\limits_{(p, q)} a_{pq} x_p y_q</m> beschränkt; es ist dies jedoch</em> keine notwendige <em>Bedingung für die Beschränktheit.</em>
+                </p>
+            </remark>
+            <p>
+                Das letztere lehrt schon das einfache Beispiel der Form
+                <md>
+                    <mrow>E(x, y) = x_1 y_1 + x_2 y_2 + x_3 y_3 + \cdots,</mrow>
+                </md>
+                deren Beschränktheit nur eine andere Formulierung der Schwarzschen Ungleichung ist, während die Quadratsumme ihrer Koeffizienten, in der die 1 unendlich oft auftritt, divergiert.
+            </p>
+            <p>
+                Andererseits folgt aber durch zweimalige Anwendung der Schwarzschen Ungleichung:
+                <md>
+                    <mrow>\Bigl( \sum_{(p, q)} a_{pq} x_p y_q \Bigr)^2 = \Bigl( \sum_{(q)} \Bigl( \sum_{(p)} a_{pq} x_p \Bigr) y_q \Bigr)^2 \amp \leqq \sum_{(q)} \Bigl( \sum_{(p)} a_{pq} x_p \Bigr)^2 \sum_{(q)} y_q^2</mrow>
+                    <mrow>\amp \leqq \sum_{(q)} \Bigl( \sum_{(p)} a_{pq}^2 \sum_{(p)} x_p^2 \Bigr) \sum_{(q)} y_q^2 \leqq \sum_{(p, q)} a_{pq}^2 \sum_{(p)} x_p^2 \sum_{(q)} y_q^2,</mrow>
+                </md>
+                sodaß <m>\sqrt{\sum\limits_{(p, q)} a_{pq}^2}</m> zugleich eine obere Schranke der Form ist.
+            </p>
+            <p>
+                Übrigens ist bei den Formen von konvergenter Quadratdoppelsumme die genaue obere Grenze stets zugleich wirkliches Maximum der Werte der Form im Bereich <m>\sum\limits_{(p)} x_p^2 \leqq 1</m>, <m>\sum\limits_{(q)} y_q^2 \leqq 1</m>. Sie teilen nämlich mit den Bilinearformen von endlichvielen Veränderlichen die Eigenschaft der Stetigkeit in einem so weitgehenden Maße, daß der Weierstraßsche Schluß für die Existenz des Maximums angewendet werden darf<!-- Original: footnote *) (PDF 311) --><fn xml:id="hellinger-1910-fn-20">Übrigens ist mit den Formen von konvergenter Doppelquadratsumme die Klasse der Formen mit der in Rede stehenden Eigenschaft nicht erschöpft; vgl. Hilbert, 4. Mitteilung, S. 203 (Satz VI).</fn>; diese Eigenschaft ist folgende: <em>Ist eine Folge von Stellen <m>x_1^{(n)}, x_2^{(n)}, \cdots; y_1^{(n)}, y_2^{(n)}, \cdots</m> <m>(n = 1, 2, \cdots)</m> vorgelegt, für die jeder einzelne Limes</em>
+                <md>
+                    <mrow>\lim_{n=\infty} x_1^{(n)} = x_1, \ \lim_{n=\infty} x_2^{(n)} = x_2, \cdots; \ \lim_{n=\infty} y_1^{(n)} = y_1, \ \lim_{n=\infty} y_2^{(n)} = y_2, \cdots</mrow>
+                </md>
+                <em>existiert, so existiert <m>\lim\limits_{n=\infty} A(x^{(n)}, y^{(n)})</m> und ist gleich <m>A(x, y)</m>.</em> Diese Eigen<!-- page 308 (PDF 312) -->schaft nennen wir mit Hilbert<!-- Original: footnote *) (PDF 312) --><fn xml:id="hellinger-1910-fn-21">4. Mitteilung S. 200; in der 5. Mitteilung (S. 439) sagt Hilbert dafür schlechtweg <q>Stetigkeit</q>, während er die im Text an zweiter Stelle genannte Eigenschaft als <q>beschränkte Stetigkeit</q> bezeichnet.</fn> <q><em>Vollstetigkeit</em></q>, im Gegensatz zu der weniger besagenden <q><em>Stetigkeit</em></q>, welche allen beschränkten Formen zukommt und welche die Existenz jenes Limes nur unter der Bedingung fordert, daß
+                <md>
+                    <mrow>\lim_{n=\infty} \{ (x_1 - x_1^{(n)})^2 + (x_2 - x_2^{(n)})^2 + \cdots \} = 0,</mrow>
+                    <mrow>\lim_{n=\infty} \{ (y_1 - y_1^{(n)})^2 + (y_2 - y_2^{(n)})^2 + \cdots \} = 0</mrow>
+                </md>
+                ist.
+            </p>
+            <p>
+                Daß nicht jede beschränkte Bilinearform vollstetig ist, geht aus der anderen Bemerkung hervor, daß nicht jede beschränkte Bilinearform ihre genaue obere Grenze zum Maximum hat. Denn es ist z. B. die Form
+                <md>
+                    <mrow>\tfrac{1}{2} x_1 y_1 + \tfrac{2}{3} x_2 y_2 + \tfrac{3}{4} x_3 y_3 + \cdots</mrow>
+                </md>
+                beschränkt; sie erreicht aber ihre obere Grenze 1 nicht, der sie für
+                <md>
+                    <mrow>x_1 = y_1 = 0, \cdots, x_{n-1} = y_{n-1} = 0, \ x_n = y_n = 1, \ x_{n+1} = y_{n+1} = 0, \cdots</mrow>
+                </md>
+                beliebig nahe kommt. Es ist nämlich nach der Schwarzschen Ungleichung
+                <md>
+                    <mrow>\left| \tfrac{1}{2} x_1 y_1 + \tfrac{2}{3} x_2 y_2 + \tfrac{3}{4} x_3 y_3 + \cdots \right| \leqq \sqrt{\tfrac{1}{2} x_1^2 + \tfrac{2}{3} x_2^2 + \cdots}\, \sqrt{\tfrac{1}{2} y_1^2 + \tfrac{2}{3} y_2^2 + \cdots},</mrow>
+                </md>
+                und die rechte Seite wird nur dann gleich <m>\sqrt{x_1^2 + x_2^2 + \cdots}\, \sqrt{y_1^2 + y_2^2 + \cdots}</m> sein, wenn sämtliche <m>x_p</m> und <m>y_p</m> verschwinden.
+            </p>
+            <!-- Original: unnumbered run-in head "Dritte Bemerkung." (letter-spaced), statement in italics (PDF 312) -->
+            <remark xml:id="hellinger-1910-bemerkung-3">
+                <title>Dritte Bemerkung</title>
+                <p>
+                    <em>Es gibt beschränkte Bilinearformen, welche ihre obere Grenze nicht erreichen, welche also nicht vollstetig sind.</em>
+                </p>
+            </remark>
+            <p>
+                Weit schwieriger ist die Begründung von folgender Tatsache:
+            </p>
+            <!-- Original: unnumbered run-in head "Vierte Bemerkung." (letter-spaced), statement in italics (PDF 312) -->
+            <remark xml:id="hellinger-1910-bemerkung-4">
+                <title>Vierte Bemerkung</title>
+                <p>
+                    <em>Eine beschränkte Bilinearform <m>\sum\limits_{(p, q)} a_{pq} x_p y_q</m> ist nicht notwendig <q>absolut-beschränkt</q>, d. h. <m>\sum\limits_{(p, q)} |a_{pq}| x_p y_q</m> braucht nicht notwendig beschränkt zu sein, m. a. W. die Form braucht keine absolut-konvergente Doppelsumme vorzustellen.</em>
+                </p>
+            </remark>
+            <p>
+                Wir führen ohne Beweis nur an, daß dies aus dem Beispiel <m>\sum\limits_{(p \neq q)} \frac{1}{p - q} x_p y_q</m><!-- The sign under the sum looks like + at this resolution, as everywhere in this book; read as the not-equal sign (conventions.md), since p - q stands in the denominator (PDF 312). --> hervorgeht.<!-- Original: footnote **) (PDF 312) --><fn xml:id="hellinger-1910-fn-22">Daß diese Form beschränkt ist, hat zuerst Hilbert in einem Vortrage in der math. Gesellsch. in Göttingen bewiesen (Februar 1907). Ein anderer Beweis dafür von Herrn I. Schur wird, wie er uns mitteilt, demnächst im <pubtitle>Journ. f. Math.</pubtitle> erscheinen. Daß jene Form nicht absolut-beschränkt ist, ist etwa in Satz 1 von Nr. 3 der Arbeit <q>Zur Transformation der Scharen bilinearer Formen von unendlichvielen Veränderlichen</q> von O. Toeplitz enthalten (<pubtitle>Nachr. d. Kgl. Ges. d. Wiss. zu Göttingen, Math.-phys. Klasse</pubtitle>, 1907, S. 110; eine ausführliche Darstellung mit Beweisen folgt demnächst in diesen <pubtitle>Annalen</pubtitle>).</fn>
+            </p>
+        </subsection>
+
+        <!-- page 309 (PDF 313) -->
+        <!-- Original: § 6. -->
+        <subsection xml:id="hellinger-1910-art-6">
+            <title>Kalkül mit beschränkten Matrizen (Bilinearformen)</title>
+
+            <p>
+                Man kann die Hilbertschen Faltungssätze einfach dahin interpretieren, daß man <em>für beschränkte unendliche Matrizen den für endliche Matrizen üblichen Kalkül aufstellen kann.</em> An der Spitze stehen dabei die
+            </p>
+            <!-- Original: unnumbered run-in head "Definitionen:*)" (letter-spaced italic), statement in italics (PDF 313).  The footnote *) on the head is hung on the first words of the statement. -->
+            <definition xml:id="hellinger-1910-def-matrix">
+                <title>Definitionen</title>
+                <statement>
+                    <p>
+                        Unter einer unendlichen Matrix<!-- Original: footnote *) on the head (PDF 313) --><fn xml:id="hellinger-1910-fn-23">Vgl. Cayley, Remarques sur la notation des fonctions algébriques, <pubtitle>J. f. Math.</pubtitle> 50, S. 282; Frobenius, <pubtitle>J. f. Math.</pubtitle> 84, S. 1.</fn> wird eine unendliche Doppelfolge von Größen
+                        <md>
+                            <mrow>A = (a_{pq}) = \begin{pmatrix} a_{11} \amp a_{12} \amp \cdot \amp \cdot \\ a_{21} \amp a_{22} \amp \cdot \amp \cdot \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ \cdot \amp \cdot \amp \cdot \amp \cdot \end{pmatrix}</mrow>
+                        </md>
+                        verstanden. Insbesondere heißt eine unendliche Matrix <q>beschränkt</q>, wenn die zugehörige Bilinearform <m>\sum\limits_{(p, q)} a_{pq} x_p y_q</m> beschränkt ist.
+                    </p>
+                </statement>
+            </definition>
+            <!-- Original: unnumbered run-in head "Addition." (letter-spaced), statement in italics (PDF 313) -->
+            <definition xml:id="hellinger-1910-def-addition">
+                <title>Addition</title>
+                <statement>
+                    <p>
+                        Unter der Summe zweier beschränkten Matrizen <m>A = (a_{pq})</m>, <m>B = (b_{pq})</m> versteht man die offenbar ebenfalls beschränkte Matrix
+                        <md>
+                            <mrow>C = (c_{pq}) = (a_{pq} + b_{pq}) = A + B,</mrow>
+                        </md>
+                        oder ausgeschrieben:
+                        <md>
+                            <mrow>C = \begin{pmatrix} a_{11} \amp a_{12} \amp \cdots \\ a_{21} \amp a_{22} \amp \cdots \\ \cdot \amp \cdot \amp \cdot \end{pmatrix} + \begin{pmatrix} b_{11} \amp b_{12} \amp \cdots \\ b_{21} \amp b_{22} \amp \cdots \\ \cdot \amp \cdot \amp \cdot \end{pmatrix} = \begin{pmatrix} a_{11} + b_{11} \amp a_{12} + b_{12} \amp \cdot \ \cdot \\ a_{21} + b_{21} \amp a_{22} + b_{22} \amp \cdots \\ \cdot \amp \cdot \amp \cdot \end{pmatrix}.</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </definition>
+            <!-- Original: unnumbered run-in head "Multiplikation." (letter-spaced), statement in italics (PDF 313) -->
+            <definition xml:id="hellinger-1910-def-multiplikation">
+                <title>Multiplikation</title>
+                <statement>
+                    <p>
+                        Unter dem Produkt zweier beschränkten Matrizen <m>A = (a_{pq})</m>, <m>B = (b_{pq})</m> versteht man die nach dem ersten Faltungssatz existierende und selbst wieder beschränkte Matrix
+                        <md>
+                            <mrow>C = (c_{pq}) = \Bigl( \sum_{(\alpha)} a_{p\alpha} b_{\alpha q} \Bigr) = AB,</mrow>
+                        </md>
+                        oder ausgeschrieben:
+                        <md>
+                            <mrow>C = \begin{pmatrix} a_{11} \amp a_{12} \amp \cdots \\ a_{21} \amp a_{22} \amp \cdots \\ \cdot \amp \cdot \amp \cdot \end{pmatrix} \cdot \begin{pmatrix} b_{11} \amp b_{12} \amp \cdots \\ b_{21} \amp b_{22} \amp \cdots \\ \cdot \amp \cdot \amp \cdot \end{pmatrix} = \begin{pmatrix} a_{11} b_{11} + a_{12} b_{21} + \cdots \amp a_{11} b_{12} + a_{12} b_{22} + \cdots \amp \cdots \\ a_{21} b_{11} + a_{22} b_{21} + \cdots \amp a_{21} b_{12} + a_{22} b_{22} + \cdots \amp \cdots \\ \cdot \amp \cdot \amp \cdot \end{pmatrix},</mrow>
+                        </md>
+                        die in der bei dem Multiplikationstheorem der Determinanten üblichen Art durch Komposition von Zeilen der ersten und Kolonnen der zweiten Matrix gebildet ist.
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                Bezeichnet man noch die lediglich mit Nullen besetzte Matrix mit 0, so unterliegt die eben definierte Addition beschränkter unendlicher Matrizen denselben formalen Gesetzen, wie die Addition gemeiner Zahlen. Mit der
+                <!-- page 310 (PDF 314) -->
+                Multiplikation steht es, wie schon bei endlichen Matrizen, anders, jedoch genau so wie bei endlichen Matrizen, solange die Umkehrung der Multiplikation nicht in Betracht gezogen wird; erst bei der Division tritt ein Unterschied der beschränkten unendlichen gegenüber den endlichen Matrizen auf. Im einzelnen gestaltet sich dies folgendermaßen.
+            </p>
+            <p>
+                Zunächst gilt das kommutative Gesetz der Multiplikation ebensowenig wie bei endlichen Matrizen; danach ist also zwischen <m>AB</m> und <m>BA</m> zu unterscheiden. Die Gültigkeit des assoziativen Gesetzes für die Multiplikation <m>A(BC) = (AB)C</m> besagt der <xref ref="hellinger-1910-faltungssatz-2" text="custom">zweite Hilbertsche Faltungssatz</xref>; die des distributiven Gesetzes ist ohne weiteres evident, da es sich bei diesem nur um absolut-konvergente einfache, nicht um möglicherweise<!-- Original: footnote *) (PDF 314) --><fn xml:id="hellinger-1910-fn-24">Vgl. <xref ref="hellinger-1910-bemerkung-4" text="custom">§ 5, Vierte Bemerkung</xref>.</fn> nur bedingt-konvergente Doppelsummen handelt. <mdash/> Daß ein Produkt nur verschwindet, wenn ein Faktor verschwindet, ist wie bei endlichen Matrizen unrichtig. <mdash/> Mit <m>E = (e_{pq})</m> werde endlich die <q>Einheitsmatrix</q> bezeichnet, die zu der Bilinearform <m>x_1 y_1 + x_2 y_2 + \cdots</m> gehört:
+                <md>
+                    <mrow>E = (e_{pq}) = \begin{pmatrix} 1 \amp 0 \amp 0 \amp \cdot \amp \cdot \\ 0 \amp 1 \amp 0 \amp \cdot \amp \cdot \\ 0 \amp 0 \amp 1 \amp \cdot \amp \cdot \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \end{pmatrix};</mrow>
+                </md>
+                es sei also <m>e_{pq} = 1</m> für <m>p = q</m>, <m>e_{pq} = 0</m> für <m>p \neq q</m>. Es gilt dann unmittelbar für jede Matrix <m>A</m>:
+                <md>
+                    <mrow>AE = A, \quad EA = A.</mrow>
+                </md>
+            </p>
+            <p>
+                Wie bei endlichen Matrizen ist es nützlich, die Matrix
+                <md>
+                    <mrow>\begin{pmatrix} a \amp 0 \amp 0 \amp \cdot \amp \cdot \\ 0 \amp a \amp 0 \amp \cdot \amp \cdot \\ 0 \amp 0 \amp a \amp \cdot \amp \cdot \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \end{pmatrix}</mrow>
+                </md>
+                mit dem kleinen Buchstaben <m>a</m> zu bezeichnen, speziell also <m>E</m> nebenbei mit 1. <m>aA = Aa</m> wird dann die Matrix <m>(a a_{pq})</m> bedeuten, woraus hervorgeht, daß eine solche Matrix <m>a</m> mit jeder anderen <m>A</m> hinsichtlich der Reihenfolge bei der Multiplikation vertauschbar ist.
+            </p>
+            <p>
+                Ist <m>A = (a_{pq})</m> irgend eine beschränkte Matrix, so soll die andere offenbar ebenfalls beschränkte Matrix
+                <md>
+                    <mrow>A' = (a_{qp}) = \begin{pmatrix} a_{11} \amp a_{21} \amp \cdot \amp \cdot \\ a_{12} \amp a_{22} \amp \cdot \amp \cdot \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ \cdot \amp \cdot \amp \cdot \amp \cdot \end{pmatrix}</mrow>
+                </md>
+                <!-- page 311 (PDF 315) -->
+                die zu <m>A</m> <q><em>transponierte</em> Matrix</q> <m>A'</m> heißen, sodaß das Koeffizientenschema einer quadratischen Form durch <m>A = A'</m> charakterisiert ist, das einer Hermiteschen Form durch <m>A = \bar{A}'</m>. <mdash/> Es gilt formal <m>(AB)' = B'A'</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: § 7. -->
+        <subsection xml:id="hellinger-1910-art-7">
+            <title>Formalsätze über reziproke Formen</title>
+
+            <p>
+                Wir untersuchen nun die <em>Division</em> von Matrizen, d. h. die Frage nach der Existenz der durch die beiden Matrizengleichungen
+                <!-- Original: (1) -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-7-eq-1">AX = E, \quad YA = E, \tag{1}</mrow>
+                </md>
+                definierten <em>vorderen Reziproken</em> <m>X</m> und <em>hinteren Reziproken</em> <m>Y</m><!-- Original: footnote *) (PDF 315) --><fn xml:id="hellinger-1910-fn-25">Hilbert gebraucht hierfür in einem etwas anderen Zusammenhange den Ausdruck <q><em>Resolvente</em></q> (vierte Mitt. S. 160 ff.).</fn> von <m>A</m>. Bei endlichen Matrizen ist die Lösbarkeit beider Gleichungen <xref ref="hellinger-1910-art-7-eq-1" text="custom">(1)</xref> an das Nichtverschwinden der Determinante der Matrix <m>A</m> geknüpft, sodaß die Lösbarkeit der einen die der anderen zur Folge hat, und jede ist höchstens auf eine Weise lösbar. Dagegen lehrt das Beispiel der Matrizen
+                <!-- Original: (2), printed "(2\" with a broken bracket -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-7-eq-2">A = \begin{pmatrix} 0 \amp 1 \amp 0 \amp 0 \amp \cdot \\ 0 \amp 0 \amp 1 \amp 0 \amp \cdot \\ 0 \amp 0 \amp 0 \amp 1 \amp \cdot \\ 0 \amp 0 \amp 0 \amp 0 \amp \cdot \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \end{pmatrix}, \quad X = \begin{pmatrix} w_1 \amp w_2 \amp w_3 \amp w_4 \amp \cdot \\ 1 \amp 0 \amp 0 \amp 0 \amp \cdot \\ 0 \amp 1 \amp 0 \amp 0 \amp \cdot \\ 0 \amp 0 \amp 1 \amp 0 \amp \cdot \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \end{pmatrix}, \tag{2}</mrow>
+                </md>
+                daß <m>AX = E</m> nicht nur eine, sondern sogar unendlich viele Lösungen haben kann (die <m>w_1, w_2, \cdots</m> sind ganz willkürlich), während zugleich <m>YA = E</m> unlösbar ist. In Anbetracht dieses Tatbestandes wird es nützlich sein, zu bemerken, daß für endliche wie für beschränkt-unendliche Matrizen folgende Sätze gelten, die nicht an die Natur der Matrizen, sondern rein formal an die für Matrizen geltenden Rechnungsregeln geknüpft sind<!-- Original: footnote **) (PDF 315) --><fn xml:id="hellinger-1910-fn-26">Vgl. O. Toeplitz, Die Jacobische Transformation der quadratischen Formen von unendlichvielen Veränderlichen,<!-- A speck after the comma may be a closing quotation mark with no opening one (PDF 315); left out. --> <pubtitle>Nachr. d. Kgl. Ges. d. Wiss. zu Göttingen, Math.-phys. Kl.</pubtitle>, 1907, S. 101 ff., § 4. <mdash/> Der formale Charakter dieser Sätze bewirkt es, daß sie und mit ihnen die Problemstellungen des <xref ref="hellinger-1910-art-8" text="custom">§ 8</xref> sich unmittelbar auch auf die finiten, zeilenfiniten etc. Systeme übertragen.</fn>:
+            </p>
+            <!-- Original: unnumbered run-in head "Erster Formalsatz." (letter-spaced italic), statement in italics (PDF 315) -->
+            <theorem xml:id="hellinger-1910-formalsatz-1">
+                <title>Erster Formalsatz</title>
+                <statement>
+                    <p>
+                        Besitzt eine beschränkte Matrix sowohl eine vordere als auch eine hintere beschränkte Reziproke, sind also die beiden Gleichungen <m>AX = E</m>, <m>YA = E</m> lösbar, so sind die Lösungen beider einander gleich und also die einzigen.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Denn durch vordere Multiplikation der einen Gleichung mit <m>Y</m> folgt <m>YAX = Y</m>, durch hintere Multiplikation der anderen mit <m>X</m> ebenso <m>YAX = X</m>, also <m>X = Y</m>.
+            </p>
+
+            <!-- page 312 (PDF 316) -->
+            <p>
+                Da im Falle <m>A = A'</m> aus <m>AX = E</m> sofort <m>E' = (AX)' = X'A</m> folgt, so ergibt sich unmittelbar das
+            </p>
+            <!-- Original: unnumbered run-in head "Korollar." (letter-spaced italic), statement in italics (PDF 316) -->
+            <corollary xml:id="hellinger-1910-korollar">
+                <title>Korollar</title>
+                <statement>
+                    <p>
+                        Eine beschränkte, symmetrische Matrix besitzt entweder keine beschränkte Reziproke oder nur eine einzige, zugleich vordere und hintere; dieselbe ist selbst symmetrisch.
+                    </p>
+                </statement>
+            </corollary>
+            <p>
+                Eine Umkehrung des ersten Formalsatzes stellt der zweite dar:
+            </p>
+            <!-- Original: unnumbered run-in head "Zweiter Formalsatz." (letter-spaced italic), statement in italics (PDF 316) -->
+            <theorem xml:id="hellinger-1910-formalsatz-2">
+                <title>Zweiter Formalsatz</title>
+                <statement>
+                    <p>
+                        Besitzt eine beschränkte Matrix eine und nur eine hintere Reziproke, so ist diese zugleich auch vordere, und also auch die einzige.
+                    </p>
+                </statement>
+                <!-- Original: run-in "Beweis:" (letter-spaced, PDF 316) -->
+                <proof>
+                    <p>
+                        Sei <m>X</m> die hintere Reziproke, <m>AX = E</m>, und sei <m>XA = U</m>, so folgt <m>AXA = A</m> oder <m>AU = A</m>, <m>A(E - U) = 0</m>; also ist mit <m>X</m> zugleich auch <m>X + (E - U)</m> eine hintere Reziproke von <m>A</m>:
+                        <md>
+                            <mrow>A(X + E - U) = AX + A(E - U) = E + 0 = E;</mrow>
+                        </md>
+                        die vorausgesetzte Eindeutigkeit der hinteren Reziproken gibt <m>X + E - U = X</m> oder <m>E - U = 0</m>, <m>U = E</m>, d. h. <m>XA = E</m>, w. z. b. w.
+                    </p>
+                </proof>
+            </theorem>
+            <p>
+                Bezüglich der Reziproken hat man danach im ganzen die <em>vier Möglichkeiten</em>:
+                <ol marker="1.">
+                    <li xml:id="hellinger-1910-fall-1"><m>A</m> hat eine einzige beschränkte Reziproke, vorn und hinten dieselbe, die alsdann durch <m>A^{-1}</m> bezeichnet werden darf;</li>
+                    <li><m>A</m> hat weder eine vordere, noch eine hintere beschränkte Reziproke;</li>
+                    <li xml:id="hellinger-1910-fall-3"><m>A</m> hat keine vordere, unendlich viele hintere Reziproken;</li>
+                    <li xml:id="hellinger-1910-fall-4"><m>A</m> hat keine hintere, unendlich viele vordere Reziproken.</li>
+                </ol>
+            </p>
+            <p>
+                Bei endlichen Matrizen kommen die Fälle <xref ref="hellinger-1910-fall-3" text="custom">3.</xref> und <xref ref="hellinger-1910-fall-4" text="custom">4.</xref> nicht vor.
+            </p>
+            <p>
+                Der Nutzen des Matrizenkalküls beruht <mdash/> bei endlichen wie bei unendlichen Matrizen <mdash/> auf der doppelten Bedeutung der Matrix: als Koeffizientenschema einer bilinearen (quadratischen) Form und als Koeffizientenschema einer linearen, homogenen Transformation. Insbesondere erhält man die Bilinearform <m>B(\xi, \eta)</m>, die aus einer anderen <m>A(x, y)</m> hervorgeht, wenn man darin die lineare Substitution <m>x = U(\xi)</m>, <m>y = V(\eta)</m> einführt, im Matrizenkalkül als <m>B = U'AV</m>, also speziell die quadratische Form <m>B(\xi, \xi)</m>, die aus <m>A(x, x)</m> durch die Substitution <m>x = W(\xi)</m> entsteht, als <m>B = W'AW</m>. Andererseits geht eine lineare Transformation <m>y = A(x)</m>, deren beide Variabelnreihen man den linearen Substitutionen <m>x = U(\xi)</m>, <m>y = V(\eta)</m> unterwirft, in <m>\eta = B(\xi)</m> über, wo <m>B = V^{-1}AU</m> ist, also speziell in <m>B = U^{-1}AU</m>, wenn man beide Variabelnreihen derselben Transformation unterwirft.
+            </p>
+            <p>
+                Endlich ist eine Matrix <m>R</m> offenbar das Koeffizientenschema einer orthogonalen Substitution, wenn <m>RR' = E</m> und <m>R'R = E</m> ist. Daß, anders als bei Matrizen von <m>n</m> Zeilen und Kolonnen, keine dieser beiden Relationen eine Folge der anderen ist, lehrt zugleich das Beispiel <xref ref="hellinger-1910-art-7-eq-2" text="custom">(2)</xref>.
+            </p>
+        </subsection>
+
+        <!-- page 313 (PDF 317) -->
+        <!-- Original: § 8. -->
+        <subsection xml:id="hellinger-1910-art-8">
+            <title>Klassifikation der Probleme</title>
+
+            <p>
+                Die Hilbertschen Faltungssätze (§§ <xref ref="hellinger-1910-art-1" text="custom">1</xref><ndash/><xref ref="hellinger-1910-art-4" text="custom">4</xref>) oder, anders ausgedrückt, die Begründung des Kalküls mit beschränkten Matrizen (§§ <xref ref="hellinger-1910-art-6" text="custom">6</xref>, <xref ref="hellinger-1910-art-7" text="custom">7</xref>) gestatten es, eine wesentliche Gruppe von Problemen der linearen Algebra unmittelbar für unendlichviele Veränderliche zu formulieren. Es sei eine Übersicht über diese algebraischen Probleme vorangestellt, die sich nachträglich vermöge einer geringfügigen Modifikation der Formulierung sofort auf unendlichviele Veränderliche übertragen.
+            </p>
+            <p>
+                Die Theorie der linearen Gleichungssysteme, wenn man das gesamte System ihrer Tatsachen im Auge behält, wie sie sich etwa an das Wort <q>Rang eines Gleichungssystems</q> anknüpfen, kommt auf das sog. Problem der Äquivalenz bilinearer Formen hinaus oder subsumiert sich ihm wenigstens; dieses Problem präzisiert sich folgendermaßen:
+            </p>
+            <!-- Original: run-in head "Ia. Äquivalenz bilinearer Formen." (label upright, name letter-spaced italic), statement in italics (PDF 317).  The problems Ia to IIIb are definitions; their printed labels are kept in the titles. -->
+            <definition xml:id="hellinger-1910-problem-ia">
+                <title>Ia. Äquivalenz bilinearer Formen</title>
+                <statement>
+                    <p>
+                        Zwei Bilinearformen
+                        <md>
+                            <mrow>A = \sum_{p, q=1}^{n} a_{pq} x_p y_q, \qquad B = \sum_{p, q=1}^{n} b_{pq} \xi_p \eta_q</mrow>
+                        </md>
+                        heißen äquivalent, wenn sie durch lineare Transformationen der beiden Variabelnreihen <m>x_p = \sum\limits_{\alpha=1}^{n} u_{p\alpha} \xi_\alpha</m>, <m>y_q = \sum\limits_{\beta=1}^{n} v_{q\beta} \eta_\beta</m> von nicht verschwindenden Determinanten <m>|u_{pq}| \neq 0</m>, <m>|v_{pq}| \neq 0</m> ineinander übergeführt werden können. Im Matrizenkalkül heißt das
+                        <md>
+                            <mrow>U'AV = B, \quad |U| \neq 0, \ |V| \neq 0.</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                Die Beantwortung dieses Problems lautet, daß zwei Bilinearformen mit endlicher Variabelnzahl dann und nur dann übereinstimmen, wenn sie denselben Rang haben. Es ist leicht, aus diesem Resultat alle geläufigen Sätze über die Auflösung linearer Gleichungssysteme abzuleiten, soweit der Begriff der Determinante<!-- Original: footnote *) (PDF 317) --><fn xml:id="hellinger-1910-fn-27">Wie man diesen von einem solchen Standpunkte aus entwickeln kann, ist in Kroneckers <q>Vorlesungen über die Theorie der Determinanten</q>, Band 1 (Leipzig 1903) durchgeführt.</fn> darin nicht vorkommt.
+            </p>
+            <p>
+                Das Trägheitsgesetz der quadratischen Formen subsumiert sich folgendem Problem:
+            </p>
+            <!-- Original: run-in head "Ib. Kongruenz quadratischer Formen." (PDF 317), statement in italics -->
+            <definition xml:id="hellinger-1910-problem-ib">
+                <title>Ib. Kongruenz quadratischer Formen</title>
+                <statement>
+                    <p>
+                        Zwei quadratische Formen
+                        <md>
+                            <mrow>A = \sum_{p, q=1}^{n} a_{pq} x_p x_q, \qquad B = \sum_{p, q=1}^{n} b_{pq} \xi_p \xi_q \quad (a_{pq} = a_{qp}, \ b_{pq} = b_{qp})</mrow>
+                        </md>
+                        <!-- page 314 (PDF 318) -->
+                        heißen kongruent, wenn sie durch eine lineare Transformation der Veränderlichen <m>x_p = \sum\limits_{\alpha=1}^{n} w_{p\alpha} \xi_\alpha</m><!-- The sign after x_p prints as a single thick bar at 600 dpi (PDF 318), likely a worn =; read as =, the only reading that makes the sentence a transformation. --> von nicht verschwindender Determinante <m>|w_{pq}| \neq 0</m> ineinander übergeführt werden können. Im Matrizenkalkül heißt das:
+                        <md>
+                            <mrow>W'AW = B, \ |W| \neq 0.</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                Auch hier lautet die Antwort <mdash/> was keine selbstverständliche Folge der vorigen ist <mdash/>, daß zwei quadratische Formen dann und nur dann kongruent sind, wenn sie im Range übereinstimmen. <mdash/>
+            </p>
+            <p>
+                Das Hauptachsenproblem der Kurven und Flächen 2. Ordnung subsumiert sich als sehr spezieller Fall dem Problem der Elementarteilertheorie, wie es Weierstraß zuerst gelöst hat, genauer dem zweiten der beiden folgenden:
+            </p>
+            <!-- Original: run-in head "IIa. Äquivalenz von Scharen bilinearer Formen." (PDF 318), statement in italics -->
+            <definition xml:id="hellinger-1910-problem-iia">
+                <title>IIa. Äquivalenz von Scharen bilinearer Formen</title>
+                <statement>
+                    <p>
+                        Zwei Scharen <m>A_1 - \lambda A_2</m>, <m>B_1 - \lambda B_2</m>, oder besser zwei Paare <m>A_1(x, y)</m>, <m>A_2(x, y)</m>; <m>B_1(\xi, \eta)</m>, <m>B_2(\xi, \eta)</m> von bilinearen Formen heißen äquivalent, wenn sie durch lineare Transformationen der beiden Variabelnreihen von nicht verschwindenden Determinanten gleichzeitig ineinander transformiert werden können; im Matrizenkalkül:
+                        <md>
+                            <mrow>UA_1V = B_1, \quad UA_2V = B_2, \quad |U| \neq 0, \ |V| \neq 0,</mrow>
+                        </md>
+                        oder, mit der Unbestimmten <m>\lambda</m> in eine einzige Relation kombiniert:
+                        <md>
+                            <mrow>U(A_1 - \lambda A_2)V = B_1 - \lambda B_2, \quad |U| \neq 0, \ |V| \neq 0,</mrow>
+                        </md>
+                        wo nur hervorzuheben ist, daß die <m>u_{pq}, v_{pq}</m> von <m>\lambda</m> unabhängig sein müssen.
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                Die Übereinstimmung der <q>charakteristischen Größen</q>, d. h. der Nullstellen der Polynome bezüglich <m>\lambda</m>
+                <md>
+                    <mrow>|A_1 - \lambda A_2|, \quad |B_1 - \lambda B_2|</mrow>
+                </md>
+                ist eine notwendige, aber keine hinreichende Bedingung für die Äquivalenz zweier Scharen von Bilinearformen; auch die Übereinstimmung der genaueren Rangzahlen der Systeme <m>A_1 - \lambda A_2</m>, <m>B_1 - \lambda B_2</m> für alle und insbesondere die charakteristischen Werte des Parameters <m>\lambda</m> reicht nicht aus. Vielmehr müssen zu den charakteristischen Größen noch gewisse Anzahlinvarianten hinzutreten, um sie zu einem vollen Invariantensystem zu ergänzen; eine genauere Zerfällung der charakteristischen Polynome in ihre sog. <em>Elementarteiler</em> muß vorgenommen werden.
+            </p>
+            <!-- Original: run-in head "IIb. Kongruenz von Scharen quadratischer Formen." (PDF 318-319), statement in italics -->
+            <definition xml:id="hellinger-1910-problem-iib">
+                <title>IIb. Kongruenz von Scharen quadratischer Formen</title>
+                <statement>
+                    <p>
+                        Zwei Scharen <m>A_1 - \lambda A_2</m>, <m>B_1 - \lambda B_2</m> oder, besser zwei Paare <m>A_1(x, x)</m>, <m>A_2(x, x)</m>; <m>B_1(\xi, \xi)</m>, <m>B_2(\xi, \xi)</m> von quadratischen Formen heißen kongruent, wenn sie durch eine lineare Transformation der Veränderlichen von nicht verschwindender Determinante gleichzeitig ineinander transformiert werden können; im Matrizenkalkül:
+                        <!-- page 315 (PDF 319) -->
+                        <md>
+                            <mrow>W'A_1W = B_1, \quad W'A_2W = B_2, \quad |W| \neq 0,</mrow>
+                        </md>
+                        oder mit der Unbestimmten <m>\lambda</m> in eine einzige Relation kombiniert:
+                        <md>
+                            <mrow>W'(A_1 - \lambda A_2)W = B_1 - \lambda B_2, \quad |W| \neq 0,</mrow>
+                        </md>
+                        wo nur hervorzuheben ist, daß die <m>w_{pq}</m> von <m>\lambda</m> unabhängig sein sollen.
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                Wiederum ist <mdash/> was auch hier nicht selbstverständlich folgt <mdash/> für die Kongruenz wie für die Äquivalenz außer der Übereinstimmung der charakteristischen Größen und der zugehörigen Rangzahlen noch diejenige der Elementarteiler erforderlich, um die notwendigen Bedingungen zu hinreichenden zu ergänzen. <mdash/>
+            </p>
+            <p>
+                <em>Wählt man als zweites Formenpaar in beiden Fällen die Einheitsform</em>
+                <md>
+                    <mrow>E = x_1 y_1 + \cdots + x_n y_n \quad \text{bzw.} \quad = x_1^2 + \cdots + x_n^2,</mrow>
+                </md>
+                so wird aus <xref ref="hellinger-1910-problem-iia" text="custom">IIa</xref> das sog. Ähnlichkeitsproblem:
+            </p>
+            <!-- Original: run-in head "IIIa. Ähnlichkeit von Bilinearformen." (PDF 319), statement in italics -->
+            <definition xml:id="hellinger-1910-problem-iiia">
+                <title>IIIa. Ähnlichkeit von Bilinearformen</title>
+                <statement>
+                    <p>
+                        Zwei Bilinearformen <m>A, B</m> heißen ähnlich, wenn eine dritte <m>U</m> von nicht verschwindender Determinante existiert, sodaß <m>U^{-1}AU = B</m> ist.
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                Sie sind es, wenn ihre charakteristischen Größen und überdies die Elementarteiler übereinstimmen.
+            </p>
+            <p>
+                Aus <xref ref="hellinger-1910-problem-iib" text="custom">IIb</xref> dagegen wird, wenn man zugleich alle vorkommenden Größen als reelle versteht, das Hauptachsenproblem, da <m>W'W = E</m> nur im Matrizenkalkül ausdrückt, daß <m>W</m> das Koeffizientenschema einer orthogonalen Transformation ist:
+            </p>
+            <!-- Original: run-in head "IIIb. Orthogonaläquivalenz quadratischer Formen." (PDF 319), statement in italics -->
+            <definition xml:id="hellinger-1910-problem-iiib">
+                <title>IIIb. Orthogonaläquivalenz quadratischer Formen</title>
+                <statement>
+                    <p>
+                        Zwei reelle quadratische Formen heißen orthogonaläquivalent, wenn sie sich orthogonal ineinander transformieren lassen.
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                Sie sind es, wenn die charakteristischen Größen (d. s. die Wurzeln der Säkulargleichung), die in diesem Falle bekanntlich selbst reell sind, übereinstimmen; die Hinzunahme der Elementarteiler ist in diesem Spezialfalle nicht nötig. <mdash/>
+            </p>
+            <p>
+                Alle diese <em>Problemformulierungen</em> übertragen sich unmittelbar auf Formen unendlichvieler Veränderlicher von konvergenter Quadratsumme, wenn man statt endlicher überall <em>beschränkte</em> unendliche Matrizen, <em>beschränkte</em> bilineare und quadratische Formen in Betracht zieht. Es bedarf nur noch der einen <em>Modifikation</em>, daß man statt von <q>linearen Transformationen mit nicht verschwindender Determinante</q> von solchen redet, die <q>eindeutig invertierbar</q> sind (<xref ref="hellinger-1910-fall-1" text="custom">Fall 1. des Schemas am Ende von § 7</xref>). Bei endlicher Variablenzahl ist dies nur eine andere Ausdrucksweise, und bei unendlichvielen wird es auf diese Weise möglich, einen passenden analogen Begriff zu bilden, ohne den Begriff einer unendlichen Determinante zu gebrauchen,
+                <!-- page 316 (PDF 320) -->
+                der nur bei ganz speziellen beschränkten Matrizen ausgebildet worden ist und sich für den vorliegenden Zweck eben auch als unnötig erweist.
+            </p>
+            <p>
+                Die charakteristischen Größen definieren sich dann als diejenigen Werte des Parameters <m>\lambda</m>, für welche <m>A_1 - \lambda A_2</m> keine eindeutige beschränkte Reziproke hat. Nach Hilbert nennen wir die Gesamtheit dieser Werte das <em>Spektrum</em> der Formenschar.
+            </p>
+            <!-- Original: unnumbered run-in head "Definition." (letter-spaced italic), statement in italics (PDF 320) -->
+            <definition xml:id="hellinger-1910-def-spektrum">
+                <statement>
+                    <p>
+                        <!-- As printed: "A_2 - λA_2" in the first formula (zoomed at 600 dpi, PDF 320), where the rest of the sentence has A_1 - λA_2. -->
+                        Das Spektrum einer Formenschar <m>A_2 - \lambda A_2</m> ist die Gesamtheit derjenigen Werte des Parameters <m>\lambda</m>, für welche <m>A_1 - \lambda A_2</m> keine eindeutige beschränkte Reziproke hat. Spektrum einer einzelnen Form <m>A</m> schlechthin heißt das Spektrum der Formenschar <m>A - \lambda E</m>.
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                Unmittelbar aus den Formalsätzen des <xref ref="hellinger-1910-art-7" text="custom">§ 7</xref> folgt der
+            </p>
+            <!-- Original: unnumbered run-in head "Satz von der Invarianz des Spektrums." (letter-spaced italic), statement in italics (PDF 320) -->
+            <theorem xml:id="hellinger-1910-invarianz-spektrum">
+                <title>Satz von der Invarianz des Spektrums</title>
+                <statement>
+                    <p>
+                        Die Übereinstimmung der Spektra ist eine notwendige Bedingung für Äquivalenz, Kongruenz, Ähnlichkeit und Orthogonaläquivalenz. Z. B. haben also zwei orthogonaläquivalente quadratische Formen sicher dasselbe Spektrum.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- A short centred rule is printed here (PDF 320). -->
+            <p>
+                Das Problem <xref ref="hellinger-1910-problem-iiib" text="custom">IIIb</xref> bildet den Hauptgegenstand der vierten Mitteilung von Hilbert. Anders als bei endlicher Variabelnzahl erschöpft hier das Spektrum der quadratischen Form bei weitem nicht das volle Invariantensystem. In dem ersten Teil der vierten Mitt. (bis S. 199), in der anschließenden Dissertation<!-- Original: footnote *) (PDF 320) --><fn xml:id="hellinger-1910-fn-28">Die Orthogonalinvarianten quadratischer Formen von unendlichvielen Variabelen. Göttingen 1907.</fn> von E. Hellinger sowie in der von beiden unabhängigen Darstellung in der Habilitationsschrift<!-- Original: footnote **) (PDF 320) --><fn xml:id="hellinger-1910-fn-29">Neue Begründung der Theorie quadratischer Formen von unendlichvielen Veränderlichen. <pubtitle>Journ. f. Math.</pubtitle> 136 (1909), S. 210<ndash/>271.</fn> des letzteren. wird dies Problem in gewissem Sinne vollständig gelöst.<!-- As printed: a full stop after "des letzteren" before the lower-case "wird" (PDF 320). --> Andererseits gibt Hilbert (a. a. O. S. 200<ndash/>203) die vollständige Lösung des Problemes <xref ref="hellinger-1910-problem-iiib" text="custom">IIIb</xref> für die besondere Klasse der vollstetigen<!-- Original: footnote ***) (PDF 320) --><fn xml:id="hellinger-1910-fn-30">Vgl. § 5, <xref ref="hellinger-1910-bemerkung-2" text="custom">zweite</xref> und <xref ref="hellinger-1910-bemerkung-3" text="custom">dritte Bemerkung</xref>.</fn> beschränkten quadratischen Formen, sowie Anwendungen auf einen gewissen Spezialfall des Problemes <xref ref="hellinger-1910-problem-iib" text="custom">IIb</xref> und auf analoge Probleme für Hermitesche und schiefsymmetrische vollstetige Formen (S. 209<ndash/>218). Diese Theorie unterscheidet sich von der zuvor erwähnten allgemeinen Theorie darin, daß ihre Resultate denen der Algebra genau analog sind: die Übereinstimmung der Spektra erweist sich auch als hinreichende Bedingung für die Orthogonaläquivalenz zweier vollstetigen Formen. Diese spezielle Theorie gestattet auch (5. Mitt.), die Resultate der 1. Mitt. von Hilbert, insbesondere die Existenz der Eigenwerte und die Entwicklung nach Eigenfunktionen, durch Rückkehr zu den Integralgleichungen abzuleiten, da die stetigen oder nur hinreichend integrablen Kernen
+                <!-- page 317 (PDF 321) -->
+                <m>K(s, t)</m> entsprechenden quadratischen Formen unter den vollstetigen enthalten sind.<!-- Original: footnote *) (PDF 321); its paragraphs (an introduction and three references, each on a line of its own) are run together, since a PreTeXt fn holds no p --><fn xml:id="hellinger-1910-fn-31">An dieser Stelle sind eine Reihe neuer Arbeiten zu erwähnen, welche an sich Integralgleichungen betreffen, aber, auf unendlichviele Veränderliche übertragen, einen Beitrag zur Theorie des Ähnlichkeitsproblemes (IIa)<!-- As printed: "(IIa)" (zoomed at 600 dpi, PDF 321); the similarity problem is IIIa in the text. --> für vollstetige Formen bedeuten würden: J. Plemelj, Zur Theorie der Fredholmschen Funktionalgleichungen, <pubtitle>Monatshefte f. Math. u. Phys.</pubtitle> 15 (1904) S. 93. E. Goursat, Recherches sur les équations intégrales linéaires, <pubtitle>Annales de la faculté des sciences de l'université de Toulouse</pubtitle>, 1908, S. 6. I. Schur, <pubtitle>Math. Ann.</pubtitle> Bd. 66, S. 488 ff., insbesondere 501<ndash/>510.</fn>
+            </p>
+            <p>
+                Zugleich gibt Hilbert (a. a. O. S. 218<ndash/>227) alles, um die Fredholmschen Sätze abzuleiten; mit anderen Worten, er behandelt das Problem <xref ref="hellinger-1910-problem-ia" text="custom">Ia</xref> für vollstetige Bilinearformen.<!-- Original: footnote **) (PDF 321) --><fn xml:id="hellinger-1910-fn-32">Der erste, der eine systematische Theorie einer gewissen Klasse linearer, unendlicher Gleichungssysteme von einiger Allgemeinheit gegeben hat, ist Helge von Koch (Sur les déterminants infinis et les équations différentielles linéaires, <pubtitle>Acta Math.</pubtitle> 16 (1892), S. 217 ff. <mdash/> insbesondere S. 245<ndash/>249). Seine Auflösungsformeln, die sich aus unendlichen Determinanten aufbauen, kann man kurz durch die Bemerkung beschreiben, daß sie, auf Integralgleichungen überschrieben, in die Formeln von Fredholm übergehen. Übrigens hat Helge von Koch neuerdings (Sur la convergence des déterminants infinis, <pubtitle>Rend. del Circ. Mat. di Palermo</pubtitle>, 28 (2. Sem. 1909), S. 255 ff.) unter Ausdehnung seiner früheren Konvergenzeinschränkungen seine Methoden auf die Forderung konvergenter Quadratsumme und auf eine wesentlich umfassendere Teilklasse der vollstetigen Formen angewandt.</fn> Unter das allgemeine Problem <xref ref="hellinger-1910-problem-ia" text="custom">Ia</xref> fallen dann die Arbeiten über Auflösung linearer Gleichungssysteme mit unendlichvielen Unbekannten, soweit sie die Konvergenz der Quadratsumme der Unbekannten fordern: E. Schmidt<!-- Original: footnote ***) (PDF 321) --><fn xml:id="hellinger-1910-fn-33">Über die Auflösung linearer Gleichungen mit unendlich vielen Unbekannten, <pubtitle>Rend. del. Circ. Mat. di Palermo</pubtitle>, 25, 1. Semestre 1908, S. 53<ndash/>77.</fn>, der noch weniger als Beschränktheit des Koeffizientensystems voraussetzt, nämlich nur die Konvergenz der Quadratsumme der Koeffizienten jeder einzelnen Gleichung, und eine vollständige Auflösungstheorie entwickelt; O. Toeplitz<!-- Original: footnote †) (PDF 321) --><fn xml:id="hellinger-1910-fn-34">Die Jacobische Transformation der quadratischen Formen von unendlichvielen Veränderlichen, <pubtitle>Nachr. d. Kgl. Ges. d. Wiss. zu Göttingen, Math.-phys. Kl.</pubtitle>, 1907, S. 101<ndash/>109.</fn>, der ein notwendiges und hinreichendes Kriterium für die Existenz einer eindeutigen, beschränkten Reziproken gibt; E. Hilb<!-- Original: footnote ††) (PDF 321) --><fn xml:id="hellinger-1910-fn-35">Über die Auflösung linearer Gleichungen mit unendlichvielen Unbekannten, <pubtitle>Sitzungsber. d. phys.-med. Soc. in Erlangen</pubtitle>, Bd. 40 (1908), S. 84.</fn>, der dasselbe Kriterium einfacher ableitet.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- page 318 (PDF 322) -->
+    <!-- Original: Zweites Kapitel. (centred heading) -->
+    <section xml:id="hellinger-1910-kap-2">
+        <title>Zweites Kapitel</title>
+
+        <!-- Original: § 9. -->
+        <subsection xml:id="hellinger-1910-art-9">
+            <title>Gleichmäßige Endlichkeit linearer Formen</title>
+
+            <!-- Original: unnumbered run-in head "Satz von der gleichmäßigen Endlichkeit der Linearformen unendlichvieler Veränderlicher." (letter-spaced italic), statement in italics, with "einzelnen", "gleichmäßig" and "beschränkte" letter-spaced inside it (PDF 322); that emphasis within the italics is em. -->
+            <theorem xml:id="hellinger-1910-endlichkeit-linearformen">
+                <title>Satz von der gleichmäßigen Endlichkeit der Linearformen unendlichvieler Veränderlicher</title>
+                <statement>
+                    <p>
+                        Konvergiert die mit reellen Koeffizienten <m>a_1, a_2, \cdots</m> gebildete Reihe (Linearform)
+                        <md>
+                            <mrow>a(x) = \sum_{(p)} a_p x_p = a_1 x_1 + a_2 x_2 + \cdots</mrow>
+                        </md>
+                        für jedes Wertsystem <m>x_1, x_2, \cdots</m> der unendlichvielen Veränderlichen, dessen Quadratsumme <m>\sum\limits_{(p)} x_p^2</m> konvergiert und <m>\leqq 1</m> ist, so gibt es eine reelle positive Zahl <m>M</m> derart, daß für alle jene Wertsysteme der Wert der Linearform, absolut genommen, unterhalb <m>M</m> liegt:
+                        <!-- Original: (1) -->
+                        <md>
+                            <mrow xml:id="hellinger-1910-art-9-eq-1">|a(x)| = \Bigl| \sum_{(p)} a_p x_p \Bigr| \leqq M \quad \text{für} \quad \sum_{(p)} x_p^2 \leqq 1. \tag{1}</mrow>
+                        </md>
+                        Mit anderen Worten: Eine an jedem <em>einzelnen</em> Punkte innerhalb der Einheitskugel <m>\sum\limits_{(p)} x_p^2 \leqq 1</m> endliche Linearform bleibt in ihr <em>gleichmäßig</em> endlich und ist demnach eine <em>beschränkte</em> Linearform.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Man könnte<!-- Original: footnote *) (PDF 322) --><fn xml:id="hellinger-1910-fn-36">Vgl. <xref ref="hellinger-1910-konvergenzsatz-linearformen" text="custom">§ 1, Konvergenzsatz über Linearformen</xref>.</fn> die Behauptung dieses Satzes auch in der äquivalenten Form aussprechen, daß <m>\sum\limits_{(p)} a_p^2</m> konvergiert.<!-- Original: footnote **) (PDF 322) --><fn xml:id="hellinger-1910-fn-37">Die hier gegebene Formulierung entspricht genau dem im nächsten Paragraphen aufzustellenden Satz über quadratische bezw. bilineare Formen, bei denen ein solches einfaches Kriterium, aus den Koeffizienten die Beschränktheit zu erkennen, nicht vorhanden ist; wir werden auch den Beweis so führen, daß der jenes Satzes als genaue Verallgemeinerung erscheint. Das dürfte für eine begrifflich einfache Gestaltung des Beweises auch dieses einfachen Satzes vorteilhaft sein, obwohl man auf anderem Wege, von der Konvergenz der Quadratsumme <m>\sum\limits_{(p)} a_p^2</m> ausgehend, vielleicht etwas schneller zum Ziele kommt. Diesen letzteren Weg geht sowohl der erste Beweis, den wir einer mündlichen Mitteilung von E. Steinitz verdanken (1906) und der der Veröffentlichung des Wortlautes von diesem Satz in unserer gemeinsamen Note zugrunde lag, als auch der Beweis von E. Landau für den allgemeinen Fall, daß die Konvergenzbedingung <m>\sum\limits_{(p)} x_p^2 \leqq 1</m> durch die allgemeinere <m>\sum\limits_{(p)} x_p^s \leqq 1</m> (wo <m>s > 1</m>) ersetzt ist (<pubtitle>Nachr. d. Kgl. Ges. d. Wiss. zu Göttingen, Math.-phys. Kl.</pubtitle>, 1907, S. 25).</fn>
+            </p>
+            <p>
+                Der Beweis des Satzes verläuft indirekt:
+            </p>
+            <!-- page 319 (PDF 323) -->
+            <p>
+                Ist die Behauptung <xref ref="hellinger-1910-art-9-eq-1" text="custom">(1)</xref> nicht erfüllt, so muß es eine Folge unendlichvieler Wertsysteme:
+                <md>
+                    <mrow>\amp x_1', x_2', \cdots,</mrow>
+                    <mrow>\amp x_1'', x_2'', \cdots,</mrow>
+                    <mrow>\amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                </md>
+                geben, <mdash/> ein jedes von einer Quadratsumme <m>\leqq 1</m> <mdash/>, für die die Linearform <m>a(x)</m> Werte von beliebig großem absolutem Betrage annimmt. Unter diesen werden gewiß unendlichviele positive oder unendlichviele negative Werte vorhanden sein; wir können jedenfalls ev. durch einen Zeichenwechsel der <m>a_p</m> bewirken, daß unendlichviele beliebig große <em>positive</em> Werte <m>a(x'), a(x''), \cdots</m> auftreten. Indem wir ferner von jeder dieser Reihen eine hinreichend hohe Partialsumme <m>a_{n'}(x'), a_{n''}(x''), \cdots</m> nehmen, erhalten wir auch eine Folge <em>endlicher</em> Abschnitte der Linearform <m>a(x)</m>, die für jene Wertsysteme beliebig große positive Werte annehmen. Dabei können wir unter <m>n', n'', \cdots</m> und <m>x_p', x_p'', \cdots</m> von vornherein solche Indizes und Systeme verstehen, daß die Zahlen <m>a_{n'}(x'), a_{n''}(x''), \cdots</m> <em>beliebig rasch</em> wachsen. Indem wir von dieser Freiheit Gebrauch machen, werden wir aus den Wertsystemen <m>x_p', x_p'', \cdots</m> in bestimmter Weise ein einziges Wertsystem <m>\xi_p</m> wiederum von konvergenter Quadratsumme <m>\leqq 1</m> herstellen können, für das die Abschnitte <m>a_{n'}(\xi), a_{n''}(\xi), \cdots</m> über jede endliche Grenze wachsen, d. h. für das die Reihe <m>a(\xi)</m> gewiß nicht mehr konvergiert <mdash/> entgegen der Voraussetzung unseres Satzes.
+            </p>
+            <p>
+                Zu diesem Ende bestimmen wir <em>erstens</em> den Index <m>n'</m> und die Werte <m>x_1', \cdots, x_{n'}'</m> so, daß
+                <!-- Original: (2') -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-9-eq-2p">a_{n'}(x') = \sum_{p=1}^{n'} a_p x_p' > \frac{1}{c'}, \quad \text{während} \quad \sum_{p=1}^{n'} x_p'^2 \leqq 1. \tag{2'}</mrow>
+                </md>
+                Hierbei bedeutet <m>c'</m> die erste einer Reihe sonst beliebig bestimmter positiver Zahlen, die nur eine konvergente Quadratsumme <m>\leqq 1</m> besitzen:
+                <!-- Original: (3) -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-9-eq-3">c'^2 + c''^2 + \cdots \leqq 1; \quad \text{z. B.} \quad c' = \tfrac{1}{2}, \ c'' = \tfrac{1}{3}, \ c''' = \tfrac{1}{4}, \cdots \tag{3}</mrow>
+                </md>
+                Wir führen nun das oben erwähnte Wertsystem <m>\xi_p</m> ein, indem wir setzen (die Faktoren <m>c', c'', \cdots</m> hier und später werden die Konvergenz der Quadratsumme der <m>\xi_p</m> bewirken):
+                <!-- Original: (4') -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-9-eq-4p">\xi_1 = c' x_1', \quad \xi_2 = c' x_2', \cdots, \ \xi_{n'} = c' x_{n'}', \tag{4'}</mrow>
+                </md>
+                während <m>\xi_{n'+1}, \cdots</m> vorläufig noch unbestimmt bleiben. Dann ist in Anbetracht von <xref ref="hellinger-1910-art-9-eq-3" text="custom">(3)</xref> die Quadratsumme
+                <!-- Original: (5') -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-9-eq-5p">\sum_{p=1}^{n'} \xi_p^2 = c'^2 \sum_{p=1}^{n'} x_p'^2 \leqq c'^2 \cdot 1 \leqq 1, \tag{5'}</mrow>
+                </md>
+                <!-- page 320 (PDF 324) -->
+                und zufolge <xref ref="hellinger-1910-art-9-eq-2p" text="custom">(2')</xref> wird:
+                <!-- Original: (6') -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-9-eq-6p">a_{n'}(\xi) = \sum_{p=1}^{n'} a_p c' x_p' > 1, \quad \text{während} \quad \sum_{p=1}^{n'} \xi_p^2 \leqq c'^2 \leqq 1. \tag{6'}</mrow>
+                </md>
+            </p>
+            <p>
+                Nach diesem ersten Schritt bestimmen wir <em>zweitens</em> einen Index <m>n'' > n'</m> und ein Wertsystem <m>x_1'', x_2'', \cdots, x_{n''}''</m> so, daß
+                <!-- Original: (2'') -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-9-eq-2pp">a_{n''}(x'') = \sum_{p=1}^{n''} a_p x_p'' > \frac{1 + M'}{c''}, \quad \text{während} \quad \sum_{p=1}^{n''} x_p''^2 \leqq 1. \tag{2''}</mrow>
+                </md>
+                Hierbei ist <m>c''</m> die zweite der Größen <xref ref="hellinger-1910-art-9-eq-3" text="custom">(3)</xref>, und <m>M'</m> bedeutet das notwendig existierende Maximum der absoluten Beträge der endlichen Linearform <m>a_{n'}(x)</m> unter der Nebenbedingung <m>\sum\limits_{p=1}^{n'} x_p^2 \leqq 1</m> für ihre <m>n'</m> Veränderlichen:
+                <!-- Original: (7') -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-9-eq-7p">|a_{n'}(x)| = \Bigl| \sum_{p=1}^{n'} a_p x_p \Bigr| \leqq M' \quad \text{für} \quad \sum_{p=1}^{n'} x_p^2 \leqq 1. \tag{7'}</mrow>
+                </md>
+                Legen wir nun, indem wir die <m>n'</m> Werte <xref ref="hellinger-1910-art-9-eq-4p" text="custom">(4')</xref> beibehalten, weitere <m>n'' - n'</m> Koordinaten <m>\xi_p</m> fest durch
+                <!-- Original: (4'') -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-9-eq-4pp">\xi_{n'+1} = c'' x_{n'+1}'', \cdots, \ \xi_{n''} = c'' x_{n''}'', \tag{4''}</mrow>
+                </md>
+                so bleibt auch die Quadratsumme aller <m>n''</m> <m>\xi</m>-Koordinaten:
+                <!-- Original: (5'') -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-9-eq-5pp">\sum_{p=1}^{n''} \xi_p^2 \leqq c'^2 + c''^2 \cdot \sum_{p=n'+1}^{n''} x_p''^2 \leqq c'^2 + c''^2 \cdot 1 \leqq 1. \tag{5''}</mrow>
+                </md>
+                Bilden wir nun
+                <md>
+                    <mrow>a_{n''}(\xi) = a_{n'}(\xi) + \sum_{p=n'+1}^{n''} a_p \xi_p,</mrow>
+                </md>
+                so weicht der zweite Summand von dem durch <xref ref="hellinger-1910-art-9-eq-2pp" text="custom">(2'')</xref> gegebenen Werte
+                <md>
+                    <mrow>c'' \cdot a_{n''}(x'') = \sum_{p=1}^{n'} a_p c'' x_p'' + \sum_{p=n'+1}^{n''} a_p \xi_p > 1 + M'</mrow>
+                </md>
+                ab um den Wert der Form <m>a_{n'}(x)</m> für die Variablenwerte <m>c'' x_1'', \cdots, c'' x_{n'}''</m>; da deren Quadratsumme <m>\sum\limits_{p=1}^{n'} (c'' x_p'')^2 \leqq c''^2 \leqq 1</m> ist, so ist dieser Wert nach <xref ref="hellinger-1910-art-9-eq-7p" text="custom">(7')</xref> absolut kleiner als <m>M'</m>, und daher ist jener zweite Summand selbst sicher noch größer als <m>(1 + M') - M' = 1</m>. Da ferner der erste Summand <m>a_{n'}(\xi)</m> in <xref ref="hellinger-1910-art-9-eq-6p" text="custom">(6')</xref> abgeschätzt ist, so folgt
+                <!-- Original: (6'') -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-9-eq-6pp">a_{n''}(\xi) > 1 + 1 = 2. \tag{6''}</mrow>
+                </md>
+            </p>
+            <!-- page 321 (PDF 325) -->
+            <p>
+                Dieses Verfahren können wir nun <em>wörtlich wiederholen:</em> Bezeichnet <m>M''</m> das Maximum der endlichen Form <m>a_{n''}(x)</m> unter der Nebenbedingung <m>\sum\limits_{p=1}^{n''} x_p^2 \leqq 1</m>, so bestimmen wir <m>n''' > n''</m> und <m>x_1''', \cdots, x_{n'''}'''</m> so, daß
+                <!-- Original: (2''') -->
+                <md>
+                    <!-- As printed: "a_p x_p" in the sum, without the primes of x_p''' (PDF 325). -->
+                    <mrow xml:id="hellinger-1910-art-9-eq-2ppp">a_{n'''}(x''') = \sum_{p=1}^{n'''} a_p x_p > \frac{1 + M''}{c'''}, \quad \text{während} \quad \sum_{p=1}^{n'''} x_p'''^2 \leqq 1. \tag{2'''}</mrow>
+                </md>
+                Setzen wir alsdann
+                <!-- Original: (4''') -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-9-eq-4ppp">\xi_{n''+1} = c''' x_{n''+1}''', \cdots, \ \xi_{n'''} = c''' x_{n'''}''', \tag{4'''}</mrow>
+                </md>
+                so folgt geradeso wie zuvor:
+                <!-- Original: (5''') and (6'''), one label on each line -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-9-eq-5ppp">\sum_{p=1}^{n'''} \xi_p^2 \leqq c'^2 + c''^2 + c'''^2 \cdot \sum_{p=n''+1}^{n'''} x_p'''^2 \leqq c'^2 + c''^2 + c'''^2 \cdot 1 \leqq 1, \tag{5'''}</mrow>
+                    <mrow xml:id="hellinger-1910-art-9-eq-6ppp">a_{n'''}(\xi) > 3. \tag{6'''}</mrow>
+                </md>
+            </p>
+            <p>
+                Durch immer wiederholte Fortsetzung dieser Betrachtung erhalten wir also schließlich ein bestimmtes unendliches Wertsystem <m>\xi_1, \xi_2, \cdots</m> von der Quadratsumme
+                <!-- Original: (5) -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-9-eq-5">\sum_{(p)} \xi_p^2 \leqq c'^2 + c''^2 + \cdots \leqq 1, \tag{5}</mrow>
+                </md>
+                für das die Reihe <m>\sum\limits_{(p)} a_p \xi_p</m> sicher nicht mehr konvergiert, da für unendlichviele Abschnitte
+                <!-- Original: (6) -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-9-eq-6">a_{n^{(\alpha)}}(\xi) > \alpha \qquad (\alpha = 1, 2, \cdots) \tag{6}</mrow>
+                </md>
+                gilt. Damit ist der gewünschte Widerspruch hergeleitet.
+            </p>
+        </subsection>
+
+        <!-- Original: § 10. -->
+        <subsection xml:id="hellinger-1910-art-10">
+            <title>Gleichmäßige Endlichkeit bilinearer und quadratischer Formen</title>
+
+            <!-- Original: unnumbered run-in head "Satz von der gleichmäßigen Endlichkeit bilinearer Formen unendlichvieler Veränderlicher." (letter-spaced italic), statement in italics, with "einzelne", "gleichmäßig" and "beschränkte" letter-spaced inside it (PDF 325-326) -->
+            <theorem xml:id="hellinger-1910-endlichkeit-bilinearformen">
+                <title>Satz von der gleichmäßigen Endlichkeit bilinearer Formen unendlichvieler Veränderlicher</title>
+                <statement>
+                    <p>
+                        Konvergiert die mit den Elementen einer reellen Matrix als Koeffizienten gebildete Doppelreihe
+                        <md>
+                            <mrow>A(x, y) = \sum_{(p)} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr)</mrow>
+                        </md>
+                        im Sinne zeilenweiser Konvergenz für je zwei Wertsysteme <m>x_1, x_2, \cdots</m>; <m>y_1, y_2, \cdots</m> der unendlichvielen Veränderlichen, deren Quadratsummen <m>\sum\limits_{(p)} x_p^2</m>, <m>\sum\limits_{(p)} y_p^2</m> konvergieren und <m>\leqq 1</m> bleiben, so gibt es eine reelle positive Zahl <m>M</m>
+                        <!-- page 322 (PDF 326) -->
+                        derart, daß für alle jene Wertsysteme der Wert der Reihe, absolut genommen, unterhalb <m>M</m> liegt:
+                        <!-- Original: (1) -->
+                        <md>
+                            <mrow xml:id="hellinger-1910-art-10-eq-1">|A(x, y)| = \Bigl| \sum_{(p)} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr) \Bigr| \leqq M \quad \text{für} \quad \sum_{(p)} x_p^2 \leqq 1, \ \sum_{(q)} y_q^2 \leqq 1. \tag{1}</mrow>
+                        </md>
+                        Mit anderen Worten: Eine für jedes <em>einzelne</em> Punktepaar der Einheitskugel <m>\sum\limits_{(p)} x_p^2 \leqq 1</m> endliche bilineare Form bleibt innerhalb dieser <em>gleichmäßig</em> endlich und ist demnach eine <em>beschränkte</em> Bilinearform.<!-- Original: footnote *) (PDF 326) --><fn xml:id="hellinger-1910-fn-38">In unserer vorläufigen Note in den Göttinger Nachrichten ist dieser Satz nur unter der Voraussetzung <em>absoluter</em> Konvergenz der Reihe <m>\sum\limits_{(p, q)} a_{pq} x_p y_q</m> ausgesprochen. Unseren Beweis für diesen speziellen Satz teilten wir Herrn E. Landau mit, der ihn darauf wesentlich vereinfachte. Unter Benutzung seines vereinfachenden Gedankens gelang uns dann der Beweis des allgemeinen, oben ausgesprochenen Satzes (mit nicht absoluter Konvergenz). Dieser Satz und dieser Beweis ist es, den Herr E. Schmidt (<pubtitle>Rend. del Circ. mat. di Pal.</pubtitle>, 25, S. 54) erwähnt. Er stimmt nicht mit dem im Text gegebenen Beweise überein, welcher uns für die Zwecke der Darstellung geeigneter erschien. <mdash/> Für den Fall absoluter Konvergenz teilte uns übrigens später Herr F. Riesz einen anderen, einfachen Beweis mündlich mit.</fn>
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Zunächst sei bemerkt, daß aus der Behauptung <xref ref="hellinger-1910-art-10-eq-1" text="custom">(1)</xref> tatsächlich unmittelbar folgt, daß <m>A</m> im früher (<xref ref="hellinger-1910-art-2" text="custom">§ 2</xref>) definierten Sinne beschränkt ist; denn indem man alle Variablen <m>x_p</m> und <m>y_q</m> von der <m>(n + 1)^{\text{ten}}</m> an gleich Null setzt, folgt <m>|A_n(x, y)| \leqq M</m>, und nach <xref ref="hellinger-1910-art-2-satz-3" text="custom">Satz III des § 2</xref><!-- As printed: "Satz III", where § 2 numbers its Sätze 1 to 4 in Arabic figures (PDF 326); the statement meant is Satz 3. --> ist der Wert <m>\lim\limits_{n=\infty} A_n(x, y)</m> der bilinearen Form tatsächlich der zeilenweise summierten Reihe <m>A(x, y)</m> gleich.
+            </p>
+            <p>
+                Den Beweis von <xref ref="hellinger-1910-art-10-eq-1" text="custom">(1)</xref> führen wir nun indirekt genau gemäß dem Gedankengange des vorigen Paragraphen. Ist <xref ref="hellinger-1910-art-10-eq-1" text="custom">(1)</xref> nicht erfüllt, so können wir genau wie dort die Existenz einer Folge unendlichvieler Wertsysteme
+                <md>
+                    <mrow>\amp x_1', x_2', \cdots; \ y_1', y_2', \cdots,</mrow>
+                    <mrow>\amp x_1'', x_2'', \cdots; \ y_1'', y_2'', \cdots,</mrow>
+                    <mrow>\amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                </md>
+                behaupten, für die <m>A(x, y)</m> beliebig rasch wachsende, sogar durchweg positive Werte annimmt; das gilt auch, wenn wir anstatt der äußeren unendlichen Summation jedesmal nur eine bis zu einem hinreichend hohen Index <m>n', n'', \cdots</m> erstreckte Partialsumme
+                <md>
+                    <!-- As printed: single primes on x_p', y_q' in the second partial sum too (zoomed at 600 dpi, PDF 326). -->
+                    <mrow>\sum_{p=1}^{n'} \Bigl( \sum_{(q)} a_{pq} x_p' y_q' \Bigr), \quad \sum_{p=1}^{n''} \Bigl( \sum_{(q)} a_{pq} x_p' y_q' \Bigr), \cdots</mrow>
+                </md>
+                verwenden.
+            </p>
+            <p>
+                Wir beginnen nun <em>erstens</em> wieder mit der danach gewiß möglichen
+                <!-- page 323 (PDF 327) -->
+                Bestimmung eines Index <m>n'</m> und eines Wertsystemes <m>x_1', x_2', \cdots, x_{m'}'</m>;<!-- As printed: "x'_{m'}" (zoomed at 600 dpi, PDF 327), where the index n' is meant. --> <m>y_1', y_2', \cdots</m>, für das
+                <!-- Original: (2') -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-10-eq-2p">A_{n'}(x', y') = \sum_{p=1}^{n'} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr) > \frac{2}{c'^2}, \tag{2'}</mrow>
+                </md>
+                während
+                <md>
+                    <mrow>\sum_{p=1}^{n'} x_p'^2 \leqq 1, \quad \sum_{(q)} y_q'^2 \leqq 1.</mrow>
+                </md>
+                Hierbei bedeutet <m>c'</m> die erste der oben bereits benutzten, der Bedingung
+                <!-- Original: (3), the label of § 9 printed again -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-10-eq-3">c'^2 + c''^2 + \cdots \leqq 1 \tag{3}</mrow>
+                </md>
+                genügenden Zahlen. Setzen wir nunmehr
+                <!-- Original: (4'), one label for the two braced lines -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-10-eq-4p">\left\{ \begin{aligned} \amp \xi_1 = c' x_1', \ \xi_2 = c' x_2', \cdots, \ \xi_{n'} = c' x_n'; \\ \amp \eta_1' = c' y_1', \ \eta_2' = c' y_2', \cdots \ (\text{in infin.}), \end{aligned} \right. \tag{4'}</mrow>
+                </md>
+                so wird ganz analog wie früher wegen <xref ref="hellinger-1910-art-10-eq-3" text="custom">(3)</xref>
+                <!-- Original: (5') -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-10-eq-5p">\sum_{p=1}^{n'} \xi_p^2 \leqq c'^2 \sum_{p=1}^{n'} x_p'^2 \leqq c'^2 \leqq 1; \quad \sum_{(p)} \eta_p'^2 \leqq c'^2 \sum_{(p)} y_p'^2 \leqq c'^2 \leqq 1, \tag{5'}</mrow>
+                </md>
+                und ferner wegen <xref ref="hellinger-1910-art-10-eq-2p" text="custom">(2')</xref>
+                <!-- Original: (6') -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-10-eq-6p">A_{n'}(\xi, \eta') = \sum_{p=1}^{n'} \Bigl( \sum_{(q)} a_{pq} \xi_p \eta_q' \Bigr) = c'^2 A_{n'}(x', y') > 2. \tag{6'}</mrow>
+                </md>
+                In dieser Summe treten zwar nur endlichviele <m>\xi_p</m>, aber möglicherweise <em>alle</em> <m>\eta_q'</m> auf, wir müssen daher noch eine ergänzende Betrachtung einschieben, wenn wir den früheren Beweisgang durchführen wollen, der nun die Möglichkeit der Abänderung auch eines Teiles der <m>\eta_q'</m> verlangt.
+            </p>
+            <p>
+                Dazu bemerken wir, daß nach der Voraussetzung auch jede einzelne der inneren Reihen <m>\sum\limits_{(q)} a_{pq} x_p y_q</m> stets konvergieren muß, d. h. jede Linearform <m>\sum\limits_{(q)} a_{pq} y_q</m> konvergiert in der ganzen Einheitskugel und ist daher nach dem <xref ref="hellinger-1910-endlichkeit-linearformen" text="custom">Satze des vorigen Paragraphen</xref> eine beschränkte Linearform; insbesondere konvergiert daher jede der Quadratsummen <m>\sum\limits_{(q)} a_{pq}^2</m> <m>(p = 1, 2, \cdots)</m>. Nunmehr spalten wir von <m>A_{n'}(x, y)</m> den gesamten, die <m>m' > n'</m> ersten Veränderlichen <m>y_1, \cdots, y_m</m> enthaltenden Teil ab:
+                <md>
+                    <mrow>A_{n'}(x, y) = \sum_{p=1}^{n'} \sum_{q=1}^{m'} a_{pq} x_p y_q + \sum_{p=1}^{n'} \Bigl( \sum_{q=m'+1}^{\infty} a_{pq} x_p y_q \Bigr);</mrow>
+                </md>
+                für den zweiten Summanden erhalten wir durch zweimalige Anwendung der Schwarzschen Ungleichung
+                <!-- page 324 (PDF 328) -->
+                <md>
+                    <mrow>\left\{ \sum_{p=1}^{n'} \Bigl( \sum_{q=m'+1}^{\infty} a_{pq} x_p y_q \Bigr) \right\}^2 \leqq \sum_{p=1}^{n'} \sum_{q=m'+1}^{\infty} a_{pq}^2 \cdot \sum_{p=1}^{n'} x_p^2 \cdot \sum_{q=m'+1}^{\infty} y_q^2.</mrow>
+                </md>
+                Da nun jede der <m>n'</m> Reihen <m>\sum\limits_{(q)} a_{pq}^2</m> konvergiert, können wir <m>m'</m> so groß wählen, daß der erste Faktor rechts beliebig klein wird, und daß damit auch die in Rede stehende Teilform für <em>alle</em> den Bedingungen <m>\sum\limits_{(p)} x_p^2 \leqq 1</m>, <m>\sum\limits_{(q)} y_q^2 \leqq 1</m> genügenden Wertsysteme beliebig klein wird. Für den Wert der Form <m>A_{n'}(x, y)</m> sind dann also von den <m>y_q</m> nur die ersten <m>m'</m> Koordinaten <m>y_1, \cdots, y_{m'}</m> entscheidend, und speziell können wir im Hinblick auf <xref ref="hellinger-1910-art-10-eq-6p" text="custom">(6')</xref> aussagen, daß bei hinreichend großem <m>m'</m> <m>\Bigl(</m>für das nur <m>\sum\limits_{p=1}^{n'} \sum\limits_{q=m'+1}^{\infty} a_{pq}^2 \lt 1\Bigr)</m> jedenfalls
+                <!-- Original: (7') -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-10-eq-7p">A_{n'}(\xi, \eta) > 1 \tag{7'}</mrow>
+                </md>
+                ist für das in <xref ref="hellinger-1910-art-10-eq-4p" text="custom">(4')</xref> definierte Wertsystem <m>\xi</m> (von dem ja <m>\xi_{n'+1}, \cdots</m> ohnehin noch unbestimmt sind) und für jedes sonst beliebige Wertsystem <m>\eta</m>, das nur in den ersten <m>m'</m> Koordinaten mit dem in <xref ref="hellinger-1910-art-10-eq-4p" text="custom">(4')</xref> definierten Wertsystem übereinstimmt und eine Quadratsumme <m>\leqq 1</m> hat:
+                <!-- Original: (8') -->
+                <md>
+                    <!-- As printed: "η_1 = y_1' = c'η_1'" (zoomed at 600 dpi, PDF 328), where the m'-th term reads η_{m'} = η'_{m'} = c'y'_m. -->
+                    <mrow xml:id="hellinger-1910-art-10-eq-8p">\eta_1 = y_1' = c' \eta_1', \cdots, \ \eta_{m'} = \eta_{m'}' = c' y_m', \quad \text{und} \quad \sum_{(p)} \eta_p^2 \leqq 1. \tag{8'}</mrow>
+                </md>
+            </p>
+            <p>
+                Nunmehr beginnen wir den <em>zweiten</em> Schritt, der einen weiteren Teil der schließlich die Divergenz von <m>A</m> bewirkenden Werte <m>\xi_p, \eta_q</m> festlegen wird. Wir bestimmen <m>n'' > n'</m> und <m>x_1'', x_2'', \cdots, x_{n''}''</m>; <m>y_1'', y_2'', \cdots</m>, sodaß
+                <!-- Original: (2'') -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-10-eq-2pp">A_{n''}(x'', y'') = \sum_{p=1}^{n''} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr) > \frac{2 + M' + 2m'}{c''^2}, \tag{2''}</mrow>
+                </md>
+                während
+                <md>
+                    <mrow>\sum_{p=1}^{n''} x_p^2 \leqq 1, \quad \sum_{(q)} y_q^2 \leqq 1.</mrow>
+                </md>
+                Hierbei ist <m>c''</m> die zweite der Größen <xref ref="hellinger-1910-art-10-eq-3" text="custom">(3)</xref>, und es bedeuten <m>M'</m> und <m>m'</m> die absoluten Maxima der notwendig beschränkten Formen
+                <md>
+                    <!-- As printed: the upper limit of the first sum is n'' (zoomed at 600 dpi, PDF 328); (9') has n'. -->
+                    <mrow>A_{n'}(x, y) = \sum_{p=1}^{n''} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr) \quad \text{und} \quad \sum_{p=n'+1}^{\infty} \left( \sum_{q=1}^{m'} a_{pq} x_p y_q \right)</mrow>
+                </md>
+                unter den üblichen Nebenbedingungen <mdash/> beschränkt darum, weil sie als Summen von endlichvielen (<m>n'</m> bzw. <m>m'</m>) beschränkten Linearformen
+                <md>
+                    <mrow>x_p \cdot \sum_{(q)} a_{pq} y_q \quad \text{bzw.} \quad y_q \cdot \sum_{p=n'+1}^{\infty} a_{pq} x_p</mrow>
+                </md>
+                <!-- page 325 (PDF 329) -->
+                darstellbar sind:
+                <!-- Original: (9'), one label for the two braced lines -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-10-eq-9p">\left. \begin{aligned} |A_{n'}(x, y)| = \Bigl| \sum_{p=1}^{n'} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr) \Bigr| \amp \leqq M' \\ \Bigl| \sum_{p=n'+1}^{\infty} \Bigl( \sum_{q=1}^{m'} a_{pq} x_p y_q \Bigr) \Bigr| \amp \leqq m' \end{aligned} \right\} \quad \text{für} \quad \sum_{(p)} x_p^2 \leqq 1, \ \sum_{(q)} y_q^2 \leqq 1. \tag{9'}</mrow>
+                </md>
+                Die Einführung dieser Größen in die Ungleichung <xref ref="hellinger-1910-art-10-eq-2pp" text="custom">(2'')</xref> wird uns nämlich jetzt die Abschätzung des Wertes von <m>A_{n''}</m> für folgende Wertsysteme <m>\xi, \eta''</m> gestatten, bei denen die ersten <m>n'</m> Werte <m>\xi_p</m> und die ersten <m>m'</m> Werte <m>\eta_p''</m> aus <xref ref="hellinger-1910-art-10-eq-4p" text="custom">(4')</xref> bzw. <xref ref="hellinger-1910-art-10-eq-8p" text="custom">(8')</xref> übernommen sind:
+                <!-- Original: (4''), one label for the two braced lines -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-10-eq-4pp">\left\{ \begin{aligned} \amp \xi_1, \cdots\cdots, \xi_{n'}, \qquad \xi_{n'+1} = c'' x_{n'+1}'', \cdots, \ \xi_{n''} = c'' x_{n''}'' \\ \amp \eta_1'' = \eta_1, \cdots, \ \eta_{m'}'' = \eta_{m'}, \ \eta_{m'+1}'' = c'' y_{m'+1}'', \cdots \ (\text{in infin.}); \end{aligned} \right. \tag{4''}</mrow>
+                </md>
+                für sie ist zunächst gemäß <xref ref="hellinger-1910-art-10-eq-5p" text="custom">(5')</xref> und <xref ref="hellinger-1910-art-10-eq-3" text="custom">(3)</xref>
+                <!-- Original: (5''), one label for the two braced lines -->
+                <md>
+                    <!-- As printed: the lower limit of the second line's sum is n'+1 (PDF 329). -->
+                    <mrow xml:id="hellinger-1910-art-10-eq-5pp">\left\{ \begin{aligned} \amp \sum_{p=1}^{n''} \xi_p^2 \leqq c'^2 + c''^2 \cdot \sum_{p=n'+1}^{n''} x_p''^2 \leqq c'^2 + c''^2 \leqq 1 \\ \amp \sum_{(p)} \eta_p''^2 \leqq c'^2 + c''^2 \cdot \sum_{p=n'+1}^{\infty} y_p''^2 \leqq c'^2 + c''^2 \leqq 1. \end{aligned} \right. \tag{5''}</mrow>
+                </md>
+                Bilden wir nun
+                <md>
+                    <mrow>A_{n''}(\xi, \eta'') = A_{n'}(\xi, \eta'') + \sum_{p=n'+1}^{n''} \Bigl( \sum_{(q)} a_{pq} \xi_p \eta_q'' \Bigr),</mrow>
+                </md>
+                so können wir den zweiten Summanden wegen <xref ref="hellinger-1910-art-10-eq-4pp" text="custom">(4'')</xref> umschreiben in:
+                <md>
+                    <mrow>\amp c''^2 \sum_{p=n'+1}^{n''} \Bigl( \sum_{(q)} a_{pq} x_p'' y_q'' \Bigr) + \sum_{p=n'+1}^{n''} \sum_{q=1}^{m'} a_{pq} \xi_p \bigl( \eta_q'' - c'' y_q'' \bigr)</mrow>
+                    <mrow>\amp = c''^2 A_{n''}(x'', y'') - A_{n'}(c'' x'', c'' y'') + \sum_{p=n'+1}^{n''} \sum_{q=1}^{m'} a_{pq} \xi_p (\eta_q'' - c'' y_q'');</mrow>
+                </md>
+                er unterscheidet sich also von dem in <xref ref="hellinger-1910-art-10-eq-2pp" text="custom">(2'')</xref> abgeschätzten Werte <m>c''^2 A_{n''}(x'', y'')</m> nur um Werte der beiden in <xref ref="hellinger-1910-art-10-eq-9p" text="custom">(9')</xref> aufgestellten Formen (die für Wertsysteme <m>c'' x'', c'' y''</m>; <m>\xi, \eta''</m>; <m>\xi, c' y''</m><!-- As printed: "c'y''" with a single prime on c (PDF 329). --> sämtlich von einer Quadratsumme <m>\leqq 1</m> gebildet sind), und ist daher auch im ungünstigsten Falle noch größer als
+                <md>
+                    <mrow>(2 + M' + 2m') - M' - 2m' = 2.</mrow>
+                </md>
+                Berücksichtigen wir ferner, daß nach <xref ref="hellinger-1910-art-10-eq-4pp" text="custom">(4'')</xref> die Wertsysteme <m>\xi, \eta''</m> die für die Gültigkeit von <xref ref="hellinger-1910-art-10-eq-7p" text="custom">(7')</xref> erforderlichen Bedingungen erfüllen, also <m>A_{n'}(\xi, \eta'') > 1</m> ist, so folgt
+                <!-- Original: (6'') -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-10-eq-6pp">A_{n''}(\xi, \eta'') > 1 + 2 = 3. \tag{6''}</mrow>
+                </md>
+            </p>
+            <!-- page 326 (PDF 330) -->
+            <p>
+                Nunmehr können wir endlich, genau wie oben für <m>A_{n'}</m>, eine Zahl <m>m''</m> bestimmen, so daß auch für jedes andere Wertsystem <m>\eta</m>, für das nur
+                <!-- Original: (8'') -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-10-eq-8pp">\eta_1 = \eta_1'', \ \eta_2 = \eta_2'', \cdots, \ \eta_{m''} = \eta_{m''}'', \quad \text{und} \quad \sum_{(p)} \eta_p^2 \leqq 1 \tag{8''}</mrow>
+                </md>
+                ist, auch
+                <!-- Original: (7'') -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-10-eq-7pp">A_{n''}(\xi, \eta) > 2 \tag{7''}</mrow>
+                </md>
+                gilt.
+            </p>
+            <p>
+                Jetzt wird das soeben ausführlich beschriebene Verfahren genau wiederholt: es werden dadurch eine neue Anzahl von Veränderlichen <m>\xi_{n''+1}, \cdots, \xi_{n'''}</m> und <m>\eta_{m''+1}, \cdots, \eta_{m'''}</m> zu den bisher bereits festgelegten <m>n''</m> bzw. <m>m''</m> Koordinaten hinzu bestimmt, sodaß für sonst beliebige <m>\eta_{m'''+1}, \cdots</m>
+                <!-- Original: (7''') -->
+                <md>
+                    <mrow xml:id="hellinger-1910-art-10-eq-7ppp">A_{n'''}(\xi, \eta) > 3 \tag{7'''}</mrow>
+                </md>
+                wird, während
+                <md>
+                    <mrow>\sum_{(p)} \xi_p^2 \leqq 1, \quad \sum_{(p)} \eta_p^2 \leqq 1.</mrow>
+                </md>
+            </p>
+            <p>
+                So fortgehend erhält man schließlich zwei wohlbestimmte Wertsysteme <m>\xi_1, \xi_2, \cdots; \eta_1, \eta_2, \cdots</m> von der Quadratsumme <m>\leqq 1</m>, für welche die Reihe <m>A(\xi, \eta)</m> gewiß nicht mehr konvergiert, da für unendlichviele Partialsummen mit den Indizes <m>n', n'', \cdots, n^{(\alpha)}, \cdots</m>
+                <md>
+                    <mrow>A_{n^{(\alpha)}}(\xi, \eta) = \sum_{p=1}^{n^{(\alpha)}} \Bigl( \sum_{(q)} a_{pq} \xi_p \eta_q \Bigr) > \alpha \qquad (\alpha = 1, 2, \cdots)</mrow>
+                </md>
+                gilt. Damit ist aber die der Behauptung widersprechende Annahme widerlegt und der Beweis beendet.
+            </p>
+            <p>
+                Es sei hier noch die <em>Bemerkung</em> angeschlossen (die im folgenden jedoch nicht gebraucht werden wird), daß man die Beschränktheit der Form <m>A(x, y)</m> auch unter der Voraussetzung <em>abschnittsweiser</em> Konvergenz der Reihe <m>\sum\limits_{(p, q)} a_{pq} x_p y_q</m> für jedes einzelne Wertsystem <m>x, y</m> von konvergenter Quadratsumme erweisen kann; der Beweis verläuft ganz genau wie der soeben gegebene, er vereinfacht sich sogar ihm gegenüber noch dadurch, daß in den Grenzwerten <m>\sum\limits_{p, q=1}^{n^{(\alpha)}} a_{pq} \xi_p \eta_q</m>, deren beliebig starkes Anwachsen gezeigt wird, genau wie bei den Linearformen jedesmal nur endlichviele der Koordinaten <m>\xi_p, \eta_q</m> auftreten.
+            </p>
+            <p>
+                Als leichte Folge endlich gilt noch der
+            </p>
+            <!-- Original: unnumbered run-in head "Satz von der gleichmäßigen Endlichkeit quadratischer Formen unendlichvieler Veränderlicher." (letter-spaced italic), statement in italics, with "einzelnen", "gleichmäßig" and "beschränkte" letter-spaced inside it (PDF 330-331) -->
+            <theorem xml:id="hellinger-1910-endlichkeit-quadratische-formen">
+                <title>Satz von der gleichmäßigen Endlichkeit quadratischer Formen unendlichvieler Veränderlicher</title>
+                <statement>
+                    <p>
+                        Konvergiert die mit den Elementen einer reellen symmetrischen Matrix als Koeffizienten gebildete Doppelreihe
+                        <md>
+                            <mrow>A(x, x) = \sum_{(p, q)} a_{pq} x_p x_q \qquad (a_{pq} = a_{qp})</mrow>
+                        </md>
+                        <!-- page 327 (PDF 331) -->
+                        bei zeilenweiser oder abschnittsweiser Summation für jedes Wertsystem <m>x_1, x_2, \cdots</m> mit konvergenter Quadratsumme <m>\leqq 1</m>, so gibt es eine reelle positive Zahl <m>M</m> derart, daß für alle diese Wertsysteme der Wert der Reihe, absolut genommen, unterhalb <m>M</m> liegt:
+                        <md>
+                            <mrow>|A(x, x)| = \Bigl| \sum_{(p, q)} a_{pq} x_p x_q \Bigr| \leqq M \quad \text{für} \quad \sum_{(p)} x_p^2 \leqq 1.</mrow>
+                        </md>
+                        Mit anderen Worten: Eine für jeden <em>einzelnen</em> Punkt der Einheitskugel endliche quadratische Form bleibt innerhalb dieser <em>gleichmäßig</em> endlich und ist demnach eine <em>beschränkte</em> Form.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Zum Beweise braucht man nur zu bedenken, daß für je zwei Wertsysteme <m>x, y</m> von konvergenter Quadratsumme aus der Voraussetzung die Konvergenz der Reihe <m>A(x + y, x + y) = \sum\limits_{(p, q)} a_{pq} (x_p + y_p)(x_q + y_q)</m>, und mithin auch die Konvergenz der Reihe <m>\sum\limits_{(p, q)} a_{pq} x_p y_q</m> folgt, wodurch der <xref ref="hellinger-1910-endlichkeit-bilinearformen" text="custom">Satz über Bilinearformen</xref> anwendbar wird und zum Ziele führt.
+            </p>
+        </subsection>
+
+        <!-- Original: § 11. -->
+        <subsection xml:id="hellinger-1910-art-11">
+            <title>Die Vollständigkeit des Systems der beschränkten Matrizen</title>
+
+            <p>
+                Die beiden vorangehenden Paragraphen enthalten die wesentlichen Hilfsmittel, um folgendes Theorem zu beweisen:
+            </p>
+            <!-- Original: unnumbered run-in head "Vollständigkeitstheorem für das System der beschränkten Matrizen." (letter-spaced italic), statement in italics (PDF 331) -->
+            <theorem xml:id="hellinger-1910-vollstaendigkeitstheorem">
+                <title>Vollständigkeitstheorem für das System der beschränkten Matrizen</title>
+                <statement>
+                    <p>
+                        Man kann das System der beschränkten Matrizen nicht derart erweitern, daß das erweiterte System noch die folgenden Forderungen befriedigt:
+                        <ol marker="1)">
+                            <li xml:id="hellinger-1910-forderung-1">die Summe zweier Matrizen des Systems gehört selbst dem System an,</li>
+                            <li xml:id="hellinger-1910-forderung-2">das Produkt zweier Matrizen <m>(a_{pq})</m>, <m>(b_{pq})</m> des Systems existiert (d. h. <m>\sum\limits_{(\alpha)} a_{p\alpha} b_{\alpha q}</m> konvergiert für jedes einzelne Wertepaar <m>p, q</m>) und gehört selbst dem System an.<!-- Original: footnote *) (PDF 331) --><fn xml:id="hellinger-1910-fn-39">Die Voranzeige in den Göttinger Nachrichten enthält ein von dem hier gegebenen Theorem etwas abweichendes, insofern es sich nicht auf beschränkte, sondern auf absolut-beschränkte Formen bezieht<!-- As printed: no full stop after "bezieht" (PDF 331). --> Dieses Resultat scheint uns jetzt neben dem anderen, hier gegebenen kein selbständiges Interesse mehr zu besitzen, seitdem wir den für uns damals noch ungeklärten Unterschied zwischen absoluter Beschränktheit und Beschränktheit schlechthin kennen (vgl. <xref ref="hellinger-1910-bemerkung-4" text="custom">§ 5, vierte Bemerkung</xref>).</fn></li>
+                        </ol>
+                    </p>
+                </statement>
+                <!-- Original: run-in "Beweis." (letter-spaced, PDF 331) -->
+                <proof>
+                    <p>
+                        Es ist unschwer zu überlegen, daß eine Matrix <m>Y</m> stets beschränkt ist, wenn in ihrer ersten Kolonne eine Größenreihe <m>y_1, y_2, \cdots</m> von konvergenter Quadratsumme steht, in allen übrigen Kolonnen überall Nullen:
+                        <!-- page 328 (PDF 332) -->
+                        <md>
+                            <mrow>Y = \begin{pmatrix} y_1 \amp 0 \amp 0 \amp \cdot \\ y_2 \amp 0 \amp 0 \amp \cdot \\ y_3 \amp 0 \amp 0 \amp \cdot \\ \cdot \amp \cdot \amp \cdot \amp \cdot \end{pmatrix}.</mrow>
+                        </md>
+                        Sei jetzt <m>A = (a_{pq})</m> irgendeine Matrix eines Systems, das den Forderungen <xref ref="hellinger-1910-forderung-1" text="custom">1)</xref> und <xref ref="hellinger-1910-forderung-2" text="custom">2)</xref> genügt und das System der beschränkten Matrizen als Teilsystem enthält, so wird wegen <xref ref="hellinger-1910-forderung-2" text="custom">2)</xref> das Produkt von <m>(a_{pq})</m> mit jeder beschränkten Matrix der eben beschriebenen besonderen Art existieren müssen; faßt man lediglich die Kompositionen der ersten Zeile von <m>(a_{pq})</m> mit der ersten Kolonne <m>y_1, y_2, \cdots</m> ins Auge, so besagt dies, daß <m>\sum\limits_{(q)} a_{1q} y_q</m> konvergiert für jede Größenreihe <m>y_1, y_2, \cdots</m> von konvergenter Quadratsumme. Nach dem <xref ref="hellinger-1910-endlichkeit-linearformen" text="custom">Satz von der gleichmäßigen Endlichkeit der Linearformen (§ 9)</xref> ergibt sich daraus, daß die Quadratsumme der ersten und ähnlich die jeder Zeile (und ebenso jeder Kolonne) von <m>(a_{pq})</m> konvergiert.
+                    </p>
+                    <p>
+                        Multipliziert man jetzt die Produktmatrix <m>AY</m> vorn mit einer Matrix <m>X</m>, deren erste <em>Zeile</em> eine Größenreihe <m>x_1, x_2, \cdots</m> von konvergenter Quadratsumme enthält, während in allen übrigen Zeilen nur Nullen stehen, so folgt weiter aus <xref ref="hellinger-1910-forderung-2" text="custom">2)</xref>, daß <m>\sum\limits_{(p)} \Bigl( \sum\limits_{(q)} a_{pq} y_q \Bigr) x_p</m> für alle <m>x_p</m> von konvergenter Quadratsumme konvergiert, mit anderen Worten, daß die Doppelreihe <m>\sum\limits_{(p, q)} a_{pq} x_p y_q</m> zeilenweise konvergiert für alle <m>x_p, y_q</m> von konvergenten Quadratsummen. Nach dem <xref ref="hellinger-1910-endlichkeit-bilinearformen" text="custom">Satz von der gleichmäßigen Endlichkeit der Bilinearformen (§ 10)</xref> ist mithin <m>(a_{pq})</m> beschränkt. Also ist jede Matrix des betrachteten Systems beschränkt, und dieses ist keine Erweiterung des Systems der beschränkten Matrizen, sondern mit ihm identisch.
+                    </p>
+                </proof>
+            </theorem>
+        </subsection>
+
+        <!-- Original: § 12. -->
+        <subsection xml:id="hellinger-1910-art-12">
+            <title>Die isomorphen Systeme und ihre Unsymmetrie</title>
+
+            <p>
+                Betrachtet man das System aller Matrizen <m>\left( a_{pq} \frac{p}{q} \right)</m>, wo <m>a_{pq}</m> die Koeffizienten aller möglichen beschränkten Matrizes bedeuten, so genügt auch dieses System den Forderungen <xref ref="hellinger-1910-forderung-1" text="custom">1)</xref> und <xref ref="hellinger-1910-forderung-2" text="custom">2)</xref>. Um nur von <xref ref="hellinger-1910-forderung-2" text="custom">2)</xref> zu reden, so konvergiert die Summe
+                <md>
+                    <mrow>\sum_{(\alpha)} \left( a_{p\alpha} \frac{p}{\alpha} \right) \left( b_{\alpha q} \frac{\alpha}{q} \right) = \sum_{(\alpha)} \left( a_{p\alpha} b_{\alpha q} \frac{p}{q} \right) = \Bigl( \sum_{(\alpha)} a_{p\alpha} b_{\alpha q} \Bigr) \frac{p}{q} = c_{pq} \frac{p}{q},</mrow>
+                </md>
+                und stellt das Element einer Matrix derselben Art dar. Jedoch enthält dieses System Matrizen, welche nicht beschränkt sind. Setzt man nämlich in die erste Kolonne von <m>A</m> die Größen <m>1, \frac{1}{2}, \frac{1}{3}, \cdots</m>, deren Quadrat<!-- page 329 (PDF 333) -->summe konvergiert, in alle übrigen Zeilen Nullen, so ist <m>A</m> beschränkt, dagegen besteht in <m>\left( a_{pq} \frac{p}{q} \right)</m> die erste Kolonne aus den Größen <m>1, 1, 1, \cdots</m>, deren Quadratsumme nicht konvergiert; nach <xref ref="hellinger-1910-art-2-satz-1" text="custom">Satz 1 von § 2</xref> ist diese Matrix also nicht beschränkt.
+            </p>
+            <p>
+                <em>Es gibt also Systeme von Matrizen, die den Forderungen <xref ref="hellinger-1910-forderung-1" text="custom">1)</xref> und <xref ref="hellinger-1910-forderung-2" text="custom">2)</xref> genügen, aber weder selbst Teilsysteme des Systems der beschränkten Matrizen sind noch dieses enthalten.</em>
+            </p>
+            <p>
+                Man kann das Prinzip, nach welchem dieses neue System gebildet war, etwas allgemeiner beschreiben, wenn man die beiden Matrizen
+                <md>
+                    <mrow>U = \begin{pmatrix} 1 \amp 0 \amp 0 \cdots \\ 0 \amp 2 \amp 0 \cdots \\ 0 \amp 0 \amp 3 \cdots \\ \cdot \amp \cdot \amp \cdot \ \cdot \ \cdot \end{pmatrix}, \quad U^{-1} = \begin{pmatrix} 1 \amp 0 \amp 0 \cdots \\ 0 \amp \frac{1}{2} \amp 0 \cdots \\ 0 \amp 0 \amp \frac{1}{3} \cdots \\ \cdot \amp \cdot \amp \cdot \ \cdot \ \cdot \end{pmatrix}</mrow>
+                </md>
+                (von denen <m>U</m> offenbar nicht beschränkt ist) betrachtet, und bemerkt, daß die Matrizen des neuen Systemes durch <m>UAU^{-1}</m> dargestellt sind, wenn <m>A</m> sämtliche beschränkten Matrizen durchläuft. Das neue System ist danach demjenigen der beschränkten Matrizen in einfacher Weise isomorph.
+            </p>
+            <p>
+                Man kann natürlich sofort unendlichviele andere solche im allgemeinen voneinander und von dem System der beschränkten Matrizen verschiedene isomorphe Systeme erhalten, wenn man an Stelle jener speziellen Matrix <m>U</m> irgend eine andere nicht beschränkte Matrix <m>U</m> verwendet, für die nur eine Reziproke <m>U^{-1}</m> existiert (<m>UU^{-1} = U^{-1}U = E</m>) und für die ferner für alle beschränkten Matrizen <m>A</m> die Produkte <m>UA</m>, <m>AU^{-1}</m>, <m>U(AU^{-1}) = (UA)U^{-1}</m> existieren und der Gleichung
+                <md>
+                    <mrow>(UAU^{-1})(UBU^{-1}) = U(AB)U^{-1}</mrow>
+                </md>
+                genügen. Indessen kann man leicht zeigen, daß unter allen diesen Systemen dasjenige der beschränkten Matrizen durch eine einfache Forderung eindeutig charakterisiert ist:
+            </p>
+            <!-- Original: unnumbered run-in head "Symmetrietheorem für das System der beschränkten Matrizen." (letter-spaced italic), statement in italics, with "symmetrische" letter-spaced inside it (PDF 333-334).  The proof that follows has no "Beweis" heading, so it is plain paragraphs. -->
+            <theorem xml:id="hellinger-1910-symmetrietheorem">
+                <title>Symmetrietheorem für das System der beschränkten Matrizen</title>
+                <statement>
+                    <p>
+                        Unter allen denjenigen zum Systeme der beschränkten Matrizen isomorphen, den Forderungen <xref ref="hellinger-1910-forderung-1" text="custom">1)</xref>, <xref ref="hellinger-1910-forderung-2" text="custom">2)</xref> genügenden Systemen von Matrizen, die durch die Matrizen (im soeben definierten Sinne)
+                        <md>
+                            <mrow>\mathfrak{A} = UAU^{-1}</mrow>
+                        </md>
+                        gebildet werden, wo <m>A</m> bei festem <m>U</m> die Gesamtheit der beschränkten Matrizen durchläuft<!-- Original: footnote *) (PDF 333-334); its formulas are set inline, as in the print --><fn xml:id="hellinger-1910-fn-40">Analog der Definition der beschränkten Matrizen genügt jedes solche System der Forderung: der <m>n^{\text{te}}</m> Abschnitt <m>\mathfrak{A}_n = \sum\limits_{p, q=1}^{n} \mathfrak{a}_{pq} x_p y_q</m> bleibe absolut unterhalb<!-- page 330 (PDF 334): the footnote continues --> einer festen endlichen Grenze <m>M</m> für jedes Wertsystem <m>x_1, \cdots, x_n</m>, für das <m>\sum\limits_{(\alpha)} \Bigl( \sum\limits_{p=1}^{n} u_{p\alpha} x_p \Bigr)^2</m>, und <m>y_1, \cdots, y_n</m>, für das <m>\sum\limits_{(\beta)} \Bigl( \sum\limits_{q=1}^{n} v_{\beta q} y_q \Bigr)^2</m> konvergiert und unterhalb 1 bleibt; an Stelle der Einheitsform in der Definition der beschränkten Formen treten hier also die definiten Formen <m>UU'</m> und <m>V'V = U'^{-1} U^{-1}</m>.</fn>, ist das System der beschränkten Matrizen das einzige <em>symmetrische</em>, d. h. das einzige der folgenden Forderung genügende:
+                    </p>
+                    <!-- page 330 (PDF 334) -->
+                    <p xml:id="hellinger-1910-forderung-3">
+                        3) Mit jeder Matrix <m>\mathfrak{A}</m> gehört auch die transponierte <m>\mathfrak{A}'</m> dem Systeme an.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Zum Beweise setzen wir
+                <md>
+                    <mrow>U = (u_{pq}), \quad U^{-1} = V = (v_{pq}),</mrow>
+                </md>
+                und verwenden für <m>A</m> diejenige schon in <xref ref="hellinger-1910-art-11" text="custom">§ 11</xref> benutzte spezielle beschränkte Matrix <m>Y</m>, die in der ersten Kolonne beliebige Größen <m>y_1, y_2, \cdots</m> von konvergenter Quadratsumme enthält, während in allen übrigen Kolonnen Nullen stehen. Dann ist das allgemeine Glied der zugehörigen Matrix <m>\mathfrak{Y} = UYU^{-1}</m> aus dem System der <m>\mathfrak{A}</m>:
+                <md>
+                    <mrow>\mathfrak{y}_{pq} = \sum_{(\alpha)} u_{p\alpha} y_\alpha v_{1q} = v_{1q} \cdot \sum_{(\alpha)} u_{p\alpha} y_\alpha,</mrow>
+                </md>
+                und nach Voraussetzung müssen die <m>u_{pq}</m> so beschaffen sein, daß die hier auftretenden Reihen für jedes Wertsystem der <m>y</m> mit konvergenter Quadratsumme konvergieren; denn wegen <m>VU = E</m> ist <m>\sum\limits_{(q)} v_{1q} u_{q1} = 1</m> und daher können nicht alle <m>v_{1q}</m> verschwinden. Soll nun auch Forderung <xref ref="hellinger-1910-forderung-3" text="custom">3)</xref> erfüllt sein, so muß auch <m>\mathfrak{Y}' = (\mathfrak{y}_{qp})</m> dem Systeme angehören, also auch das Produkt <m>\mathfrak{Y}'\mathfrak{Y}</m> existieren, und insbesondere müssen die seine Diagonalelemente darstellenden Summen
+                <md>
+                    <mrow>\sum_{(p)} \mathfrak{y}_{pq}^2 = v_{1q}^2 \cdot \sum_{(p)} \Bigl( \sum_{(\alpha)} u_{p\alpha} y_\alpha \Bigr)^2</mrow>
+                </md>
+                konvergieren. Ist nun weiterhin <m>x_1, x_2, \cdots</m> irgendein zweites Wertsystem von konvergenter Quadratsumme, so konvergiert nach der Schwarzschen Ungleichung auch
+                <md>
+                    <mrow>\Bigl| \sum_{(p)} x_p \sum_{(\alpha)} u_{p\alpha} y_\alpha \Bigr| \leqq \sqrt{\sum_{(p)} x_p^2 \sum_{(p)} \Bigl( \sum_{(\alpha)} u_{p\alpha} y_\alpha \Bigr)^2}</mrow>
+                </md>
+                <mdash/> und dies gilt für <em>jedes</em> Wertsystem <m>x, y</m> von konvergenter Quadratsumme. Der <xref ref="hellinger-1910-endlichkeit-bilinearformen" text="custom">Satz von der gleichmäßigen Endlichkeit der Bilinearformen (§ 10)</xref> ergibt also, daß <m>U</m> eine beschränkte Bilinearform ist; genau ebenso kann man, von einer Form <m>X</m> mit nur einer nicht mit Nullen besetzten <em>Zeile</em> ausgehend, die Beschränktheit von <m>V</m> erweisen. Also sind auch alle Matrizen <m>\mathfrak{A} = UAV</m> beschränkt, und damit ist der Beweis erbracht.<!-- Original: footnote *) (PDF 334) --><fn xml:id="hellinger-1910-fn-41">Außer diesen isomorphen Systemen gibt es noch andere (z. B. die Systeme <m>\mathfrak{A}</m>, <m>\mathfrak{B}</m> unserer Voranzeige, die wir jetzt zeilenfinit [kolonnenfinit] bzw. finit nennen), die die Forderungen <xref ref="hellinger-1910-forderung-1" text="custom">1)</xref>, <xref ref="hellinger-1910-forderung-2" text="custom">2)</xref> bzw. <xref ref="hellinger-1910-forderung-1" text="custom">1)</xref>, <xref ref="hellinger-1910-forderung-2" text="custom">2)</xref> und <xref ref="hellinger-1910-forderung-3" text="custom">3)</xref> befriedigen, ohne den bis hierher betrachteten isomorph zu sein. Von diesen und weiteren derartigen Systemen soll eine Fortsetzung der vorliegenden Arbeit handeln.</fn>
+            </p>
+            <!-- A short centred rule closes the article (PDF 334); the next entry (Haar) begins on PDF 335. -->
+        </subsection>
+    </section>
 </chapter>
