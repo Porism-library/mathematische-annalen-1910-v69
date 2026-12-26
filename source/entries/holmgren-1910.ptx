@@ -1,8 +1,708 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="holmgren-1910" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 498 (PDF 502) -->
     <title>Das Dirichletsche Prinzip und die Theorie der linearen Integralgleichungen.</title>
+    <!-- Byline as printed: "Von E. Holmgren in Upsala." (name in small capitals) -->
     <author>E. Holmgren</author>
-    <p>
-        Not yet transcribed (printed pages 498-513).
-    </p>
+
+    <introduction>
+        <p>
+            In der Abhandlung <q>Über das Dirichletsche Prinzip</q><!-- Original: footnote *) (PDF 502) --><fn xml:id="holmgren-1910-fn-1"><pubtitle>Festschrift zur Feier des 150jährigen Bestehens der K. Ges. d. Wiss. zu Göttingen</pubtitle> (1901), abgedruckt in <pubtitle>Math. Annalen</pubtitle> Bd. 59.<!-- XREF: Mathematische Annalen, Band 59, not in this book --></fn> hat Hilbert auf Grund dieses Prinzips eine strenge Methode zum Nachweise der Lösbarkeit der Randwertaufgabe in der Theorie des ebenen Potentials geschaffen.
+        </p>
+        <p>
+            Der Zweck dieses Aufsatzes ist zu zeigen, daß diese Methode sich anwenden läßt, um in der Theorie der linearen Integralgleichungen zweiter Art die bekannten Sätze von Hilbert<!-- Original: footnote **) (PDF 502) --><fn xml:id="holmgren-1910-fn-2"><pubtitle>Nachrichten der K. Ges. d. Wiss. zu Göttingen, Math.-Phys. Klasse</pubtitle>, 1904, Heft 3.<!-- XREF: Göttinger Nachrichten 1904, not in this book --> Schmidt, <pubtitle>Math. Ann.</pubtitle> Bd. 63.<!-- XREF: Mathematische Annalen, Band 63, not in this book --></fn> und Schmidt über die Existenz der Eigenfunktionen und die Entwickelbarkeit willkürlicher Funktionen nach ihnen abzuleiten.
+        </p>
+        <p>
+            Diese Methode scheint mir wegen ihrer voraussichtlichen Verallgemeinerungsfähigkeit von Interesse zu sein.<!-- Original: footnote ***) (PDF 502) --><fn xml:id="holmgren-1910-fn-3">Der Aufsatz ist die Reproduktion einer im <q><pubtitle>Arkiv för matematik</pubtitle></q> (Februar 1906) erschienenen Arbeit, die sich einer früheren Publikation <q>Über Randwertaufgaben bei einer linearen Differentialgleichung der zweiten Ordnung</q> (<pubtitle>Arkiv för matematik</pubtitle> 1904) anschließt.<!-- XREF: Arkiv för matematik 1904 and 1906, not in this book --></fn>
+        </p>
+    </introduction>
+
+    <!-- Original: 1. -->
+    <section xml:id="holmgren-1910-s1">
+        <title/>
+        <p>
+            Wir stellen uns zuerst das folgende Problem.<!-- Original: footnote †) (PDF 502) --><fn xml:id="holmgren-1910-fn-4">Vergl. die in Note <xref ref="holmgren-1910-fn-2" text="custom">**)</xref> zitierte Arbeit von Hilbert, S. 78<ndash/>81.<!-- XREF: Göttinger Nachrichten 1904, pp. 78-81, not in this book --></fn>
+        </p>
+
+        <!-- Original: Problem A₁. (spaced run-in head, PDF 502) -->
+        <problem xml:id="holmgren-1910-problem-A1">
+            <title><m>\mathrm{A}_1</m></title>
+            <statement>
+                <p>
+                    Es werden die Funktionen <m>u(s)</m> gesucht, welche dem Integral
+                    <md>
+                        <mrow xml:id="holmgren-1910-eq-1" number="yes">J(u) = \int_a^b \int_a^b K(s, t)\, u(s)\, u(t)\, ds\, dt,</mrow>
+                    </md>
+                    wo <m>K(s, t)</m> eine symmetrische Funktion von <m>s</m> und <m>t</m> ist, seinen größten Wert geben unter der Voraussetzung, daß die Gleichung
+                    <!-- page 499 (PDF 503) -->
+                    <md>
+                        <mrow xml:id="holmgren-1910-eq-2" number="yes">\int_a^b u^2(s)\, ds = 1</mrow>
+                    </md>
+                    erfüllt ist.
+                </p>
+            </statement>
+        </problem>
+
+        <p>
+            Der Einfachheit wegen setzen wir voraus, daß <m>K(s, t)</m> überall in dem Integrationsgebiet stetig ist. Wie man leicht ersieht, gelten jedoch die folgenden Entwicklungen unter den allgemeineren Voraussetzungen, die Schmidt in der zitierten Abhandlung § 12<!-- XREF: Schmidt, Math. Ann. Bd. 63, § 12, not in this book --> macht.
+        </p>
+        <p>
+            Das Integral <m>J(u)</m> hat eine endliche obere Grenze, wenn für <m>u(s)</m> alle möglichen stetigen Funktionen in Betracht gezogen werden, die der Bedingung <xref ref="holmgren-1910-eq-2"/> genügen.<!-- Original: footnote *) (PDF 503) --><fn xml:id="holmgren-1910-fn-5">Man hat nämlich, wenn die obere Grenze von <m>|K(s,t)|</m> mit <m>M</m> bezeichnet wird, wegen der Ungleichung <m>|ab| \lt \frac{1}{2}(a^2 + b^2)</m>
+            <!-- Printed as a display of two lines; a PreTeXt fn holds no md, so it is inline here, in display style -->
+            <m>\displaystyle \begin{aligned} |J(u)| \amp \lt \frac{1}{2} \left| \int_a^b \int_a^b K(s,t) [u^2(s) + u^2(t)]\, ds\, dt \right| \\ \amp = \left| \int_a^b u^2(t) \left( \int_a^b K(s,t)\, ds \right) dt \right| \lt M(b - a). \end{aligned}</m></fn> Wir bezeichnen diese Grenze, die positiv oder Null ist<!-- Original: footnote **) (PDF 503) --><fn xml:id="holmgren-1910-fn-6">Siehe Fußnote <xref ref="holmgren-1910-fn-15" text="custom">S. 506</xref>.</fn>, mit <m>\frac{1}{\lambda_1}</m>.
+        </p>
+        <p>
+            Denken wir uns jetzt eine unendliche Reihe von stetigen Funktionen ausgewählt
+            <md>
+                <mrow xml:id="holmgren-1910-eq-3" number="yes">u_1(s),\ u_2(s),\ \cdots,\ u_n(s),\ \cdots,</mrow>
+            </md>
+            die die Gleichung <xref ref="holmgren-1910-eq-2"/> befriedigen und für welche
+            <md>
+                <mrow xml:id="holmgren-1910-eq-4" number="yes">\lim_{n = \infty} J(u_n) = \frac{1}{\lambda_1}.</mrow>
+            </md>
+        </p>
+        <p>
+            Ferner sei
+            <md>
+                <mrow>w_1(s),\ w_2(s),\ \cdots,\ w_n(s),\ \cdots</mrow>
+            </md>
+            eine unendliche Reihe von stetigen Funktionen, welche den Gleichungen
+            <md>
+                <mrow xml:id="holmgren-1910-eq-5" number="yes">\int_a^b u_n(s)\, w_n(s)\, ds = 0</mrow>
+            </md>
+            genügen und so gewählt sind, daß
+            <md>
+                <mrow xml:id="holmgren-1910-eq-6" number="yes">\int_a^b w_n^2(s)\, ds \lt L,</mrow>
+            </md>
+            wo <m>L</m> eine positive Konstante ist.
+        </p>
+        <!-- page 500 (PDF 504) -->
+        <p>
+            Dann gilt das folgende
+        </p>
+
+        <!-- Original: Fundamentallemma:*) (spaced run-in head, PDF 504) -->
+        <lemma xml:id="holmgren-1910-fundamentallemma">
+            <title>Fundamentallemma</title>
+            <statement>
+                <!-- The footnote mark *) is printed after the heading "Fundamentallemma:"; PreTeXt allows no footnote in a title, so the note hangs at the start of the statement -->
+                <p><fn xml:id="holmgren-1910-fn-7">Vergl. Riemann-Weber, <pubtitle>Partielle Differentialgleichungen der math. Physik</pubtitle>, Bd. II, S. 287; Hilbert, <pubtitle>Festschrift</pubtitle>; Max Mason, Inauguraldissertation, Göttingen 1903; Holmgren, <pubtitle>Arkiv för matematik</pubtitle>, Bd. 1 (1904).<!-- XREF: works outside this book --></fn>
+                    <md>
+                        <mrow xml:id="holmgren-1910-eq-7" number="yes">\lim_{n = \infty} J(u_n, w_n) = \lim_{n = \infty} \int_a^b \int_a^b K(s, t)\, u_n(s)\, w_n(t)\, ds\, dt = 0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </lemma>
+
+        <!-- Original: "Beweis." (spaced) -->
+        <proof>
+            <p>
+                Nehmen wir an, daß der Satz nicht richtig wäre. Dann würde man aus der unendlichen Reihe von Funktionenpaaren
+                <md>
+                    <mrow>u_1,\ w_1;\ u_2,\ w_2;\ \cdots;\ u_n,\ w_n;\ \cdots</mrow>
+                </md>
+                eine unendliche Reihe
+                <md>
+                    <mrow>u_1',\ w_1';\ u_2',\ w_2';\ \cdots;\ u_n',\ w_n';\ \cdots</mrow>
+                </md>
+                auswählen können, derart, daß für jeden Wert von <m>n</m> entweder
+                <md>
+                    <mrow>J(u_n', w_n') \geqq \rho \quad \text{oder} \quad J(u_n', w_n') \leqq - \rho,</mrow>
+                </md>
+                wo <m>\rho</m> eine von <m>n</m> unabhängige positive Konstante bedeutet.
+            </p>
+            <p>
+                Wir betrachten dann die Funktionen
+                <md>
+                    <mrow>u_n^*(s) = (1 + \alpha^2 \beta_n)\, u_n'(s) + \alpha w_n'(s) \qquad (n = 1, 2, 3, \cdots),</mrow>
+                </md>
+                wo <m>\alpha</m> und <m>\beta_n</m> Konstanten sind. Wir wählen diese Konstanten derart, daß die Relationen
+                <md>
+                    <mrow>\int_a^b u_n^{*2}(s)\, ds = 1</mrow>
+                </md>
+                erfüllt werden. Dadurch werden die <m>\beta_n</m> als Funktionen von <m>\alpha</m> durch die Gleichungen
+                <md>
+                    <mrow>1 + \alpha^2 \beta_n = + \sqrt{1 - \alpha^2 \int_a^b w_n'^2(s)\, ds}</mrow>
+                </md>
+                bestimmt. Wenn <m>\alpha^2 \lt \frac{1}{L}</m> angenommen wird <mdash/> eine Annahme, die wir jetzt machen <mdash/> dann sind die <m>\beta_n</m> reell, und man sieht leicht, daß sie den absoluten Beträgen nach unter einer endlichen, von <m>n</m> unabhängigen Größe liegen.
+            </p>
+            <p>
+                Durch Einsetzen von <m>u_n^*(s)</m> in das Integral <m>J(u)</m> finden wir
+                <md>
+                    <mrow>J(u_n^*) \amp = (1 + \alpha^2 \beta_n)^2\, J(u_n') + 2 \alpha (1 + \alpha^2 \beta_n)\, J(u_n', w_n') + \alpha^2 J(w_n')</mrow>
+                    <mrow>\amp = J(u_n') + 2 \alpha J(u_n', w_n') + \alpha^2 H_n.</mrow>
+                </md>
+                Man sieht leicht<!-- Original: footnote **) (PDF 504) --><fn xml:id="holmgren-1910-fn-8">Vergl. Fußnote <xref ref="holmgren-1910-fn-5" text="custom">S. 499</xref>.</fn>, daß <m>|H_n| \lt M</m>, wo <m>M</m> eine endliche, von <m>n</m> unabhängige Größe bedeutet.
+            </p>
+            <!-- page 501 (PDF 505) -->
+            <p>
+                Wir nehmen jetzt an, daß <m>|\alpha| \lt \frac{\rho}{M}</m>, und wählen <m>\alpha \gt 0</m>, wenn <m>J(u_n', w_n') \gt 0</m>, und <m>\alpha \lt 0</m>, wenn <m>J(u_n', w_n') \lt 0</m>.
+            </p>
+            <p>
+                Dann bekommen wir, wenn <m>J(u_n', w_n') \gt 0</m>,
+                <md>
+                    <mrow>2 \alpha J(u_n', w_n') + \alpha^2 H_n \gt 2 \alpha \rho - \alpha^2 M \gt \alpha \rho \gt 0,</mrow>
+                </md>
+                und wenn <m>J(u_n', w_n') \lt 0</m>,
+                <md>
+                    <mrow>2 \alpha J(u_n', w_n') + \alpha^2 H_n \gt - 2 \alpha \rho - \alpha^2 M \gt - \alpha \rho \gt 0.</mrow>
+                </md>
+                Wird <m>n</m> jetzt so groß genommen, daß
+                <!-- A speck stands over the minus sign after J(u_n') (PDF 505); read as a plain minus -->
+                <md>
+                    <mrow>J(u_n') - \frac{1}{\lambda_1} \gt - \frac{|\alpha| \rho}{2},</mrow>
+                </md>
+                so bekommt man
+                <md>
+                    <mrow>J(u_n^*) \gt \frac{1}{\lambda_1} + \frac{|\alpha| \rho}{2},</mrow>
+                </md>
+                was unmöglich ist, da die obere Grenze von <m>J(u)</m> gleich <m>\frac{1}{\lambda_1}</m> ist. Das Lemma ist somit bewiesen.
+            </p>
+        </proof>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="holmgren-1910-s2">
+        <title/>
+        <p>
+            Wir wählen jetzt die Funktionen <m>w_n(s)</m> folgendermaßen
+            <md>
+                <mrow xml:id="holmgren-1910-eq-8" number="yes">w_n(s) = v_n(s) - u_n(s) \int_a^b u_n(r)\, v_n(r)\, dr,</mrow>
+            </md>
+            wo die <m>v_n(s)</m> stetige Funktionen sind, welche die Bedingung <m>\int_a^b v_n^2(s)\, ds \lt L_1</m> (<m>L_1</m> eine positive, von <m>n</m> unabhängige Konstante) erfüllen. Die Bedingungen <xref ref="holmgren-1910-eq-5"/> und <xref ref="holmgren-1910-eq-6"/> sind offenbar erfüllt. Durch Eintragung in die Formel <xref ref="holmgren-1910-eq-7"/> erhält man
+            <md>
+                <mrow>\lim_{n = \infty} \int_a^b \int_a^b K(s, t)\, u_n(s) \left[ v_n(t) - u_n(t) \int_a^b u_n(r)\, v_n(r)\, dr \right] ds\, dt = 0</mrow>
+            </md>
+            und ferner, wenn man die Gleichung <xref ref="holmgren-1910-eq-4"/> und die Ungleichung
+            <md>
+                <mrow>\left| \int_a^b u_n(r)\, v_n(r)\, dr \right| \lt \frac{1}{2} (1 + L_1)</mrow>
+            </md>
+            berücksichtigt,
+            <md>
+                <mrow xml:id="holmgren-1910-eq-9" number="yes">\lim_{n = \infty} \int_a^b v_n(t) \left[ \int_a^b K(s, t)\, u_n(s)\, ds - \frac{1}{\lambda_1}\, u_n(t) \right] dt = 0.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="holmgren-1910-s3">
+        <title/>
+        <p>
+            Wir betrachten jetzt das Integral
+            <md>
+                <mrow>\int_a^b K(s, t)\, u_n(s)\, ds.</mrow>
+            </md>
+            Es repräsentiert eine Funktion von <m>t</m>, die offenbar zwischen zwei von <m>n</m> und <m>t</m> unabhängigen endlichen Grenzen eingeschlossen ist.
+        </p>
+        <!-- page 502 (PDF 506) -->
+        <p>
+            Nach dem Auswahlsverfahren von Hilbert<!-- Original: footnote *) (PDF 506) --><fn xml:id="holmgren-1910-fn-9">Siehe <pubtitle>Festschrift</pubtitle>, S. 14.<!-- XREF: Hilbert, Festschrift (Göttingen 1901), p. 14, not in this book --></fn> können wir aus der unendlichen Reihe <xref ref="holmgren-1910-eq-3"/> eine neue unendliche Reihe
+            <md>
+                <mrow xml:id="holmgren-1910-eq-10" number="yes">u_1^*(s),\ u_2^*(s),\ \cdots,\ u_n^*(s),\ \cdots</mrow>
+            </md>
+            derart auswählen, daß
+            <md>
+                <mrow>\lim_{n = \infty} \int_a^b K(s, t)\, u_n^*(s)\, ds</mrow>
+            </md>
+            für jeden rationalen Wert von <m>t</m> einen eindeutig bestimmten Wert besitzt.
+        </p>
+        <p>
+            In der Folge bezeichnen wir die Funktionen der Reihe <xref ref="holmgren-1910-eq-10"/> der Einfachheit wegen mit <m>u_1(s), u_2(s), \cdots, u_n(s), \cdots</m>.
+        </p>
+        <p>
+            Wir setzen
+            <md>
+                <mrow xml:id="holmgren-1910-eq-11" number="yes">\psi_1(t) = \lambda_1 \lim_{n = \infty} \int_a^b K(s, t)\, u_n(s)\, ds.</mrow>
+            </md>
+            <!-- Original: footnote **) (PDF 506); its mark is printed inside display (11), after "ds." -->
+            <fn xml:id="holmgren-1910-fn-10"><m>\lambda_1 = \infty</m> ist hier ausgeschlossen.</fn>
+            Durch diese Formel ist <m>\psi_1(t)</m> für jeden rationalen Wert als eindeutige Funktion definiert; für einen irrationalen Wert von <m>t</m> stellt <m>\psi_1(t)</m> eine beliebige von den Grenzen des Ausdrucks <m>\lambda_1 \int_a^b K(s, t)\, u_n(s)\, ds</m> dar. Es ist leicht zu ersehen, daß <m>\psi_1(t)</m> auch für die irrationalen Werte von <m>t</m> eindeutig ist, und daß sie eine stetige Funktion von <m>t</m> für alle Werte zwischen <m>a</m> und <m>b</m> darstellt. Nach der Schwarzschen Ungleichung bekommt man nämlich
+            <md>
+                <mrow>\left\{ \int_a^b K(s, t')\, u_n(s)\, ds - \int_a^b K(s, t)\, u_n(s)\, ds \right\}^2 \lt \int_a^b [K(s, t') - K(s, t)]^2\, ds</mrow>
+                <mrow>(n = 1, 2, 3, \cdots),</mrow>
+            </md>
+            wo <m>t</m> und <m>t'</m> zwei beliebige Werte von <m>t</m> sind. Durch Grenzübergang ergibt sich ferner
+            <md>
+                <mrow>[\psi_1(t') - \psi_1(t)]^2 \lt \lambda_1^2 \int_a^b [K(s, t') - K(s, t)]^2\, ds.</mrow>
+            </md>
+        </p>
+        <p>
+            Aus dieser Beziehung sieht man sofort, daß <m>\psi_1(t)</m> die genannten Eigenschaften besitzt.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="holmgren-1910-s4">
+        <title/>
+        <p>
+            Wir werden jetzt beweisen, daß <m>\psi_1(t)</m> eine Lösung unseres Problemes ist. Zu diesem Zweck setzen wir in der Formel <xref ref="holmgren-1910-eq-9"/>, wo jetzt <m>u_1(s), u_2(s), \cdots, u_n(s), \cdots</m> die Funktionen der Reihe <xref ref="holmgren-1910-eq-10"/> bedeuten mögen, <m>v_n(t) = K(s, t)</m> und bekommen
+            <!-- page 503 (PDF 507) -->
+            <md>
+                <mrow>\lim_{n = \infty} \int_a^b K(s, t) \left[ \int_a^b K(s, t)\, u_n(s)\, ds - \frac{1}{\lambda_1}\, u_n(t) \right] dt = 0,</mrow>
+            </md>
+            d. h.
+            <md>
+                <mrow xml:id="holmgren-1910-eq-12" number="yes">\psi_1(s) = \lambda_1 \int_a^b K(s, t)\, \psi_1(t)\, dt.</mrow>
+            </md>
+            <!-- Original: footnote *) (PDF 507); its mark is printed inside display (12), after "dt." -->
+            <fn xml:id="holmgren-1910-fn-11">Aus <xref ref="holmgren-1910-eq-9"/> folgt, daß eine stetige Lösung <m>\psi_1(s)</m> unseres Problems die Gleichung <xref ref="holmgren-1910-eq-12"/> befriedigen<!-- The e of "be-" is damaged and looks like an a or an inverted e (PDF 507, zoomed at 600 dpi); read as "befriedigen" --> muß. Denn setzt man <m>u_n(t) = \psi(t)</m> und <m>v_n(t) = v(t)</m>, was offenbar erlaubt ist, so bekommt man
+            <!-- Footnote displays (PDF 507): a PreTeXt fn holds no md, so they are inline here, in display style -->
+            <m>\displaystyle \int_a^b v(t) \left[ \int_a^b K(s, t)\, \psi(s)\, ds - \frac{1}{\lambda_1}\, \psi(t) \right] dt = 0,</m>
+            woraus wegen der Willkürlichkeit von <m>v(s)</m> die Behauptung sich ergibt. Ist <m>\lambda_1 = \infty</m>, so bekommt man
+            <m>\displaystyle \int_a^b K(s, t)\, \psi(s)\, ds = 0.</m></fn>
+        </p>
+        <p>
+            Um zu zeigen, daß <m>\psi_1(s)</m> die Gleichung <xref ref="holmgren-1910-eq-2"/> befriedigt und also nicht identisch gleich Null sein kann, setzen wir in <xref ref="holmgren-1910-eq-9"/>
+            <md>
+                <mrow>v_n(t) = \int_a^b K(s, t)\, u_n(s)\, ds</mrow>
+            </md>
+            und bekommen
+            <md>
+                <mrow>\lim_{n = \infty} \int_a^b \int_a^b K(s, t)\, u_n(s)\, ds \left[ \int_a^b K(s, t)\, u_n(s)\, ds - \frac{1}{\lambda_1}\, u_n(t) \right] dt = 0,</mrow>
+            </md>
+            d. h.
+            <md>
+                <mrow>\int_a^b \psi_1^2(s)\, ds = 1.</mrow>
+            </md>
+        </p>
+        <p>
+            Schließlich finden wir, wenn wir die beiden Glieder der Gleichung <xref ref="holmgren-1910-eq-12"/> mit <m>\psi_1(s)\, ds</m> multiplizieren und zwischen <m>a</m> und <m>b</m> integrieren,
+            <md>
+                <mrow>J(\psi_1) = \frac{1}{\lambda_1}.</mrow>
+            </md>
+            Unsere Behauptung ist also erwiesen.<!-- Original: footnote **) (PDF 507, continued on PDF 508) --><fn xml:id="holmgren-1910-fn-12">Ist <m>\lambda_1 = \infty</m>, so gelten unsere Entwicklungen nicht unverändert. Setzen wir dann <m>\psi(t) = \lim_{n = \infty} \int_a^b K(s, t)\, u_n(t)\, dt</m>, so ist <m>\psi(t)</m> eine Lösung der Gleichung
+            <!-- Printed as a display (PDF 507); inline in display style, since a fn holds no md -->
+            <m>\displaystyle \int_a^b K(s, t)\, \psi(t)\, dt = 0.</m>
+            Statt der Gleichung <xref ref="holmgren-1910-eq-2"/> bekommen wir <m>\int_a^b \psi^2(t)\, dt = 0</m>, d. h. <m>\psi(t) \equiv 0</m>. Unsere Methode ergibt also keine Lösung des gestellten Problems. Besitzt<!-- The first t of "Besitzt" is broken and looks like an i (PDF 507) --> die Gleichung <!-- the footnote continues at the foot of page 504 (PDF 508) --><m>\int_a^b K(s, t)\, \psi(t)\, dt = 0</m> keine andere stetige Lösung (der Kern ist dann nach der Terminologie von Hilbert <q>abgeschlossen</q>) als <m>\psi(t) = 0</m>, so hat das Problem überhaupt keine stetige Lösung.</fn>
+        </p>
+        <!-- page 504 (PDF 508) -->
+        <p>
+            Die Funktion <m>\psi_1(s)</m>, deren Existenz jetzt nachgewiesen worden ist, stellt eine zu dem Kerne <m>K(s, t)</m> und dem Eigenwert <m>\lambda_1</m> gehörige Eigenfunktion dar.
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="holmgren-1910-s5">
+        <title/>
+        <p>
+            Durch geeignete Abänderung des anfangs gestellten Problems <xref ref="holmgren-1910-problem-A1" text="custom"><m>\mathrm{A}_1</m></xref> können wir eine Reihe von Problemen stellen, deren Lösungen die sämtlichen zu dem Kern <m>K(s, t)</m> gehörigen Eigenfunktionen ergeben.
+        </p>
+        <p>
+            Wir stellen zunächst das folgende Problem.
+        </p>
+
+        <!-- Original: Problem A₂. (spaced run-in head, PDF 508) -->
+        <problem xml:id="holmgren-1910-problem-A2">
+            <title><m>\mathrm{A}_2</m></title>
+            <statement>
+                <p>
+                    Es werden die Funktionen <m>u(s)</m> gesucht, welche dem Integral <m>J(u)</m> seinen größten Wert geben unter der Voraussetzung, daß die Gleichung <xref ref="holmgren-1910-eq-2"/> und die Gleichung
+                    <md>
+                        <mrow xml:id="holmgren-1910-eq-13" number="yes">\int_a^b \psi_1(s)\, u(s)\, ds = 0</mrow>
+                    </md>
+                    erfüllt sind.
+                </p>
+            </statement>
+        </problem>
+
+        <p>
+            Es sei <m>\frac{1}{\lambda_2}</m> die obere Grenze von <m>J(u)</m>. Sie ist positiv oder Null.<!-- Original: footnote *) (PDF 508) --><fn xml:id="holmgren-1910-fn-13">Beweis siehe <xref ref="holmgren-1910-fn-15" text="custom">S. 506</xref>, Fußnote. Ist <m>\lambda_2 = \infty</m>, erhalten wir keine Lösung des Problems. Wie bei dem Problem <xref ref="holmgren-1910-problem-A1" text="custom"><m>\mathrm{A}_1</m></xref> zeigt man, daß eine Lösung die Gleichung
+            <!-- Printed as a display (PDF 508); inline in display style, since a fn holds no md -->
+            <m>\displaystyle \int_a^b K(s, t)\, \psi(t)\, dt = 0</m>
+            erfüllen muß.</fn>
+        </p>
+        <p>
+            Wir denken uns jetzt, genau wie bei dem Problem <xref ref="holmgren-1910-problem-A1" text="custom"><m>\mathrm{A}_1</m></xref>, eine unendliche Reihe stetiger Funktionen ausgewählt,
+            <md>
+                <mrow>u_1(s),\ u_2(s),\ \cdots,\ u_n(s),\ \cdots,</mrow>
+            </md>
+            welche die Gleichungen <xref ref="holmgren-1910-eq-2"/> und <xref ref="holmgren-1910-eq-13"/> erfüllen, und für welche <m>J(u_n) = \frac{1}{\lambda_2}</m>. Man sieht leicht, daß unser Fundamentallemma, das durch die Gleichung <xref ref="holmgren-1910-eq-7"/> ausgedrückt ist, gültig wird, wenn wir den Funktionen <m>w_n(s)</m> die weiteren Bedingungen
+            <md>
+                <mrow xml:id="holmgren-1910-eq-14" number="yes">\int_a^b \psi_1(s)\, w_n(s)\, ds = 0 \qquad (n = 1, 2, 3, \cdots)</mrow>
+            </md>
+            auferlegen.
+        </p>
+        <p>
+            Wir wählen jetzt
+            <md>
+                <mrow>w_n(s) = v_n(s) - \psi_1(s) \int_a^b \psi_1(r)\, v_n(r)\, dr - u_n(s) \int_a^b u_n(r)\, v_n(r)\, dr</mrow>
+            </md>
+            <!-- page 505 (PDF 509) -->
+            und bekommen durch Einsetzen in <xref ref="holmgren-1910-eq-8"/>
+            <md>
+                <mrow xml:id="holmgren-1910-eq-15" number="yes">\lim_{n = \infty} \int_a^b v_n(t) \left[ \int_a^b K(s, t)\, u_n(s)\, ds - \frac{1}{\lambda_2}\, u_n(t) \right] dt = 0.</mrow>
+            </md>
+            <!-- Original: footnote *) (PDF 509); its mark is printed inside display (15), after "= 0." -->
+            <fn xml:id="holmgren-1910-fn-14">Aus <xref ref="holmgren-1910-eq-15"/> folgt (siehe Fußnote <xref ref="holmgren-1910-fn-11" text="custom">*) S. 503</xref>), daß eine stetige Lösung des Problems <xref ref="holmgren-1910-problem-A2" text="custom"><m>\mathrm{A}_2</m></xref> die Gleichung <xref ref="holmgren-1910-eq-16"/> befriedigen muß.</fn>
+            Wie vorher können wir voraussetzen, daß die Funktionen <m>u_1(s), u_2(s), \cdots, u_n(s), \cdots</m> die Eigenschaft haben, daß der Ausdruck
+            <md>
+                <mrow>\psi_2(t) = \lambda_2 \lim_{n = \infty} \int_a^b K(s, t)\, u_n(s)\, ds</mrow>
+            </md>
+            eine eindeutige und stetige Funktion von <m>t</m> darstellt. Sie ist dann eine Lösung des Problems. Wir finden nämlich in derselben Weise wie bei dem Problem <xref ref="holmgren-1910-problem-A1" text="custom"><m>\mathrm{A}_1</m></xref>
+            <md>
+                <mrow xml:id="holmgren-1910-eq-16" number="yes">\psi_2(s) = \lambda_2 \int_a^b K(s, t)\, \psi_2(t)\, ds,</mrow>
+                <mrow>\int_a^b \psi_2^2(s)\, ds = 1, \quad J(\psi_2) = \frac{1}{\lambda_2}.</mrow>
+            </md>
+            Setzen wir in <xref ref="holmgren-1910-eq-15"/> <m>v_n(t) = \psi_1(t)</m>, so bekommen wir ferner die Gleichung
+            <md>
+                <mrow xml:id="holmgren-1910-eq-17" number="yes">\int_a^b \psi_1(s)\, \psi_2(s)\, ds = 0.</mrow>
+            </md>
+            Die Behauptung ist also erwiesen.
+        </p>
+        <p>
+            Wir haben also die Existenz einer zweiten, wegen der Gleichung <xref ref="holmgren-1910-eq-17"/> von <m>\psi_1(s)</m> unabhängigen Eigenfunktion <m>\psi_2(s)</m> erwiesen, welche zu dem Eigenwerte <m>\lambda_2</m> gehört (<m>\lambda_2 \geqq \lambda_1</m>).
+        </p>
+        <p>
+            Wir modifizieren jetzt das Problem <xref ref="holmgren-1910-problem-A2" text="custom"><m>\mathrm{A}_2</m></xref> durch Zufügen der neuen Bedingungsgleichung
+            <md>
+                <mrow>\int_a^b \psi_2(s)\, u(s)\, ds = 0</mrow>
+            </md>
+            (Problem <m>\mathrm{A}_3</m>).
+        </p>
+        <p>
+            Durch dasselbe Verfahren, welches wir nun zweimal angewandt haben, beweisen wir die Existenz einer Lösung <m>\psi_3(s)</m> dieses Problems. Diese erfüllt also die Gleichungen
+            <md>
+                <mrow>\psi_3(s) = \lambda_3 \int_a^b K(s, t)\, \psi_3(t)\, dt,</mrow>
+                <mrow>\int_a^b \psi_3^2(s)\, ds = 1, \quad \int_a^b \psi_1(s)\, \psi_3(s)\, ds = 0, \quad \int_a^b \psi_2(s)\, \psi_3(s)\, ds = 0, \quad J(\psi_3) = \frac{1}{\lambda_3}.</mrow>
+            </md>
+        </p>
+        <!-- page 506 (PDF 510) -->
+        <p>
+            Sie stellt eine dritte Eigenfunktion dar, die zu dem Eigenwert <m>\lambda_3</m> gehört (<m>\lambda_3 \geqq \lambda_2 \geqq \lambda_1</m>).
+        </p>
+        <p>
+            Indem wir so fortfahren und sukzessiv neue Bedingungsgleichungen <m>\left( \int_a^b \psi_3(s)\, u(s)\, ds = 0 \text{ etc.} \right)</m> hinzufügen, bekommen wir eine unbegrenzte Reihe neuer Probleme (Problem <m>\mathrm{A}_4, \mathrm{A}_5, \cdots</m>), welche wir sukzessiv in derselben Weise behandeln wie die früheren<!-- Original: footnote *) (PDF 510) --><fn xml:id="holmgren-1910-fn-15">Wir wollen zeigen, daß die obere Grenze <m>\frac{1}{\lambda_n}</m> von <m>J(u)</m> bei dem Problem <m>\mathrm{A}_n</m> positiv oder Null ist. Es genügt zu zeigen, daß <m>|J(u)|</m> beliebig kleiner Werte fähig ist. Es seien <m>a_1 b_1, \cdots, a_2 b_2, \cdots, a_n b_n</m> innerhalb <m>ab</m> gelegene Intervalle ohne gemeinsame Stellen. Es sei <m>u_i(s)</m> (<m>i = 1, 2, \cdots</m>) eine stetige Funktion, die überall gleich Null ist mit Ausnahme des Intervalls <m>a_i b_i</m>. Wir setzen
+            <!-- The six displays of this footnote (PDF 510) are inline here, in display style, since a fn holds no md -->
+            <m>\displaystyle u(s) = c_1 u_1(s) + c_2 u_2(s) + \cdots + c_n u_n(s)</m>
+            und bestimmen die Konstanten aus den <m>n</m> Bedingungsgleichungen des Problems
+            <m>\displaystyle c_1^2 \int_a^b u_1^2(s)\, ds + \cdots + c_n^2 \int_a^b u_n^2(s)\, ds = 1</m>
+            und
+            <m>\displaystyle A_{i1} c_1 + A_{i2} c_2 + \cdots + A_{i,n} c_n = 0 \qquad (i = 1, 2, \cdots, n - 1),</m>
+            <!-- The letter under the integral is printed as a phi (PDF 510, zoomed at 600 dpi), where the text elsewhere has psi; kept as printed -->
+            wo <m>A_{ik} = \int_a^b \varphi_i(s)\, u_k\, ds</m>, was möglich ist, wenn die Funktionen <m>u_i(s)</m> so gewählt sind, daß
+            <m>\displaystyle \begin{vmatrix} A_{11} \amp \cdots \amp A_{1, n - 1} \\ \vdots \amp \amp \vdots \\ A_{n - 1, 1} \amp \cdots \amp A_{n - 1, n - 1} \end{vmatrix} \neq 0.</m>
+            Wir bekommen dann
+            <m>\displaystyle |J(u)| = \left| \sum_{i, k = 1}^{n} \int_{a_i}^{b_i} \int_{a_k}^{b_k} K(s, t)\, u(s)\, u(t)\, ds\, dt \right| \lt n^2 M \Delta,</m>
+            wenn <m>b_i - a_i \lt \Delta</m> und <m>|K(s, t)| \lt M</m>. Da <m>\Delta</m> sich beliebig klein nehmen läßt, so ist die Behauptung bewiesen.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="holmgren-1910-s6">
+        <title/>
+        <p>
+            Wir haben jetzt zu zeigen, daß wir in dieser Weise ein vollständiges System von Eigenfunktionen erhalten, welche zu den positiven Eigenwerten <m>\lambda_1 \leqq \lambda_2 \leqq \lambda_3 \leqq \cdots</m> gehören, und daß diese die einzigen positiven Eigenwerte sind.
+        </p>
+        <p>
+            Wir bemerken zunächst:
+            <ol marker="1.">
+                <li>
+                    <p>
+                        Die Anzahl der Eigenfunktionen, die wir durch unser Verfahren erhalten und welche zu demselben Eigenwert gehören, ist endlich (d. h. dieselbe Zahl kann nur endlich oft in der Reihe <m>\lambda_1, \lambda_2, \cdots, \lambda_n, \cdots</m> auftreten).
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Wenn es unendlich viele Zahlen <m>\lambda_n</m> gibt, so muß sein
+                        <md>
+                            <mrow>\lim_{n = \infty} \lambda_n = \infty.</mrow>
+                        </md>
+                    </p>
+                </li>
+            </ol>
+        </p>
+        <!-- page 507 (PDF 511) -->
+        <p>
+            Diese Behauptungen ergeben sich unmittelbar aus der Beziehung<!-- Original: footnote *) (PDF 511) --><fn xml:id="holmgren-1910-fn-16">Siehe Schmidt l. c., S. 445.<!-- XREF: Schmidt, Math. Ann. Bd. 63, p. 445, not in this book --> Nach der Besselschen Ungleichung hat man
+            <!-- Printed as a display (PDF 511); inline in display style, since a fn holds no md -->
+            <m>\displaystyle \sum_n \frac{\psi_n^2(s)}{\lambda_n^2} = \sum_n \left( \int_a^b K(s, t)\, \psi_n(t)\, dt \right)^2 \lt \int_a^b K(s, t)^2\, dt.</m>
+            Durch Integration erhält man die Ungleichung des Textes.</fn>
+            <md>
+                <mrow>\sum_n \frac{1}{\lambda_n^2} \lt \int_a^b \int_a^b K(s, t)^2\, ds\, dt,</mrow>
+            </md>
+            wo die Summe über eine beliebige Anzahl von Gliedern erstreckt ist.
+        </p>
+        <p>
+            Dieses vorausgeschickt, nehmen wir an, daß wir (nach dem angegebenen Verfahren) <m>p</m> Funktionen <m>\psi_n(s), \psi_{n+1}(s), \cdots, \psi_{n+p-1}(s)</m> erhalten haben, die zu demselben Eigenwert <m>\lambda_n = \lambda_{n+1} = \cdots = \lambda_{n+p-1}</m> gehören (<m>\lambda_{n+p} \gt \lambda_{n+p-1}</m>). Jede Lösung <m>\psi(s)</m> der Gleichung
+            <md>
+                <mrow xml:id="holmgren-1910-eq-18" number="yes">\psi(s) = \lambda_n \int_a^b K(s, t)\, \psi(t)\, dt</mrow>
+            </md>
+            läßt sich dann linear mit konstanten Koeffizienten durch diese Lösungen ausdrücken.
+        </p>
+        <p>
+            Zu diesem Zweck setzen wir
+            <md>
+                <mrow>u(s) = l \left[ \psi(s) - \sum_{r=0}^{p-1} c_r\, \psi_{n+r}(s) \right],</mrow>
+            </md>
+            wo
+            <md>
+                <mrow>c_r = \int_a^b \psi(s)\, \psi_{n+r}(s)\, ds</mrow>
+            </md>
+            und <m>l</m> so gewählt ist, daß
+            <md>
+                <mrow>\int_a^b u^2(s)\, ds = 1.</mrow>
+            </md>
+            Die <m>c_r</m> sind so bestimmt, daß
+            <md>
+                <mrow>\int_a^b \psi_{n+r}(s)\, u(s)\, ds = 0 \qquad (r = 0, 1, 2, \cdots, p - 1).</mrow>
+            </md>
+            Da <m>u(s)</m> eine Eigenfunktion ist, die zu einem Eigenwert <m>\lambda_n</m> gehört, der von den Eigenwerten <m>\lambda_1, \lambda_2, \cdots, \lambda_{n-1}</m> verschieden ist, so hat man
+            <md>
+                <mrow xml:id="holmgren-1910-eq-19" number="yes">\int_a^b \psi_i(s)\, u(s)\, ds = 0 \qquad (i = 1, 2, \cdots, n - 1).</mrow>
+            </md>
+            <!-- Original: footnote **) (PDF 511); its mark is printed inside display (19), after "= 0" -->
+            <fn xml:id="holmgren-1910-fn-17">Siehe z. B. Schmidt l. c., S. 441.<!-- XREF: Schmidt, Math. Ann. Bd. 63, p. 441, not in this book --></fn>
+        </p>
+        <!-- page 508 (PDF 512) -->
+        <p>
+            Die Funktion <m>u(s)</m> befriedigt also die Gleichungen
+            <md>
+                <mrow>\int_a^b u^2(s)\, ds = 1, \quad \int_a^b \psi_i(s)\, u(s)\, ds = 0 \quad (i = 1, 2, \cdots, n + p - 1).</mrow>
+            </md>
+            Da ferner <m>u(s)</m> die Gleichung <xref ref="holmgren-1910-eq-18"/> erfüllt, haben wir <m>J(u) = \frac{1}{\lambda_n}</m>. Dieses ist aber unmöglich, da der größte Wert von <m>J(u)</m> unter den genannten Bedingungen gleich <m>\frac{1}{\lambda_{n+p}}</m> ist, d. h. kleiner als <m>\frac{1}{\lambda_n}</m>. Wir haben also <m>u(s) = 0</m>, d. h. <m>\psi(s) = \sum_{r=0}^{p-1} c_r\, \psi_{n+r}(s)</m>. Wenn <m>\sum_{r=0}^{p-1} c_r^2 = 1</m> ist, so stellt dieser Ausdruck die allgemeine Lösung des Problems <m>\mathrm{A}_n</m> dar.
+        </p>
+        <p>
+            Zuletzt zeigen wir, daß kein positiver Eigenwert <m>\lambda_*</m> existieren kann, der nicht in der Reihe <m>\lambda_1, \lambda_2, \cdots, \lambda_n, \cdots</m> vorhanden ist.
+        </p>
+        <p>
+            Wir nehmen an, daß <m>\lambda_n</m> der erste Eigenwert in dieser Reihe ist, welcher größer als <m>\lambda_*</m> ist. (Wenn keiner vorhanden ist, so nehmen wir <m>\lambda_n = \infty</m>.)
+        </p>
+        <p>
+            Nach der Voraussetzung besitzt die Gleichung
+            <md>
+                <mrow xml:id="holmgren-1910-eq-20" number="yes">\psi(s) = \lambda_* \int_a^b K(s, t)\, \psi(t)\, dt</mrow>
+            </md>
+            eine Lösung <m>\psi(s)</m>. Wir können annehmen, daß <m>\int_a^b \psi^2(s)\, ds = 1</m>. Diese Lösung befriedigt offenbar die Gleichungen
+            <md>
+                <mrow>\int_a^b \psi_i(s)\, \psi(s)\, ds = 0 \qquad (i = 1, 2, \cdots, n - 1).</mrow>
+            </md>
+            Also haben wir <m>J(\psi) \leqq \frac{1}{\lambda_n}</m>, was unmöglich ist, da nach <xref ref="holmgren-1910-eq-20"/> <m>J(\psi) = \frac{1}{\lambda_*}</m> ist. Der Eigenwert <m>\lambda_*</m> existiert also nicht.
+        </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="holmgren-1910-s7">
+        <title/>
+        <p>
+            In derselben Weise, wie wir die Existenz der positiven Eigenwerte und der zugehörigen Eigenfunktionen erwiesen haben, können wir die Existenz der negativen Eigenwerte und der zugehörigen Eigenfunktionen nachweisen.
+        </p>
+        <p>
+            Wir gehen von dem Problem <xref ref="holmgren-1910-problem-A1" text="custom"><m>\mathrm{A}_1</m></xref> aus, fragen aber statt nach dem größten Wert des Integrals <m>J(u)</m> nach dem kleinsten (Problem <m>\mathrm{B}_1</m>). Wenn die untere Grenze von <m>J(u)</m> gleich <m>\frac{1}{\lambda_{-1}}</m> ist (<m>\lambda_{-1} \lt 0</m>), so bekommt man nach derselben Methode eine Lösung dieses Problems <m>\psi_{-1}(s)</m>, welche eine zu dem Eigenwert <m>\lambda_{-1}</m> gehörige Eigenfunktion ist.<!-- Original: footnote *) (PDF 512) --><fn xml:id="holmgren-1910-fn-18">Die untere Grenze von <m>J(u)</m> in dem Problem <m>\mathrm{A}_n</m> (<m>n = 2, 3, \cdots</m>) ist auch gleich <m>\frac{1}{\lambda_{-1}}</m> und wird von denselben Funktionen erreicht wie im Problem <m>\mathrm{B}_1</m>.<!-- The A of "A_n" is italic in this footnote, roman elsewhere (PDF 512) --></fn> Weiter fügen wir zu dem Problem <m>\mathrm{B}_1</m> die neue Nebenbedingung hinzu
+            <!-- page 509 (PDF 513) -->
+            <!-- As printed: no "= 0" in this condition (PDF 513) -->
+            <md>
+                <mrow>\int_a^b \psi_{-1}(s)\, u(s)\, ds \qquad (\text{Problem } \mathrm{B}_2).</mrow>
+            </md>
+        </p>
+        <p>
+            Nach derselben Methode bekommen wir, wenn die untere Grenze von <m>J(u)</m> mit <m>\frac{1}{\lambda_{-2}}</m> bezeichnet wird, als Lösung eine neue Eigenfunktion <m>\psi_{-2}(s)</m>, die zu dem Eigenwert <m>\lambda_{-2}</m> gehört.
+        </p>
+        <p>
+            Durch Hinzufügung der Gleichung
+            <md>
+                <mrow>\int_a^b \psi_{-2}(s)\, u(s)\, ds = 0 \qquad (\text{Problem } \mathrm{B}_3)</mrow>
+            </md>
+            bekommt man dann die Eigenfunktion <m>\psi_{-3}(s)</m>, die zu dem Eigenwert <m>\lambda_{-3}</m> gehört usw.
+        </p>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="holmgren-1910-s8">
+        <title/>
+        <p>
+            Wir bezeichnen in dieser und den folgenden Nummern die Zahlen der beiden Reihen <m>\lambda_1, \lambda_2, \cdots, \lambda_n, \cdots;\ \lambda_{-1}, \lambda_{-2}, \cdots, \lambda_{-n}, \cdots</m> mit
+            <md>
+                <mrow xml:id="holmgren-1910-eq-21" number="yes">\lambda^{(1)},\ \lambda^{(2)},\ \cdots,\ \lambda^{(n)},\ \cdots.</mrow>
+            </md>
+            Wir nehmen an, daß dieselben nach wachsenden absoluten Beträgen geordnet sind und zwar derart, daß bei gleichem absolutem Betrag die positiven Zahlen den negativen vorangehen.
+        </p>
+        <p>
+            Die Eigenfunktionen, die zu diesen Zahlen gehören, mögen
+            <md>
+                <mrow xml:id="holmgren-1910-eq-22" number="yes">\psi^{(1)}(s),\ \psi^{(2)}(s),\ \cdots,\ \psi^{(n)}(s),\ \cdots</mrow>
+            </md>
+            sein (wo <m>\psi^{(n)}(s)</m> zu <m>\lambda^{(n)}</m> gehört).
+        </p>
+        <p>
+            Dann gilt
+            <md>
+                <mrow>\psi^{(i)}(s) = \lambda^{(i)} \int_a^b K(s, t)\, \psi^{(i)}(t)\, dt,</mrow>
+                <mrow>\int_a^b \psi^{(i)2}(s)\, ds = 1, \quad \int_a^b \psi^{(i)}(s)\, \psi^{(j)}(s)\, ds = 0 \qquad i \neq j.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 9. -->
+    <section xml:id="holmgren-1910-s9">
+        <title/>
+        <p>
+            Die weiteren allgemeinen Sätze von Hilbert<!-- Original: footnote *) (PDF 513) --><fn xml:id="holmgren-1910-fn-19"><pubtitle>Göttinger Nachrichten</pubtitle> 1904, Heft 3.<!-- XREF: Göttinger Nachrichten 1904, not in this book --></fn> über die Fredholmsche Gleichung können wir jetzt leicht ableiten.
+        </p>
+        <p>
+            Zuerst suchen wir die Bedingung, welche gelten muß, wenn zu dem Kerne <m>K(s, t)</m> nur eine endliche Anzahl von Eigenwerten gehören soll.
+        </p>
+        <p>
+            Wir nehmen also an, daß die Reihe <xref ref="holmgren-1910-eq-21"/> endlich ist und die <m>m</m> Zahlen
+            <md>
+                <mrow xml:id="holmgren-1910-eq-23" number="yes">\lambda^{(1)},\ \lambda^{(2)},\ \cdots,\ \lambda^{(m)}</mrow>
+            </md>
+            enthält.
+        </p>
+        <p>
+            Es sei dann <m>u(s)</m> eine beliebige stetige Funktion, die den Gleichungen
+            <md>
+                <mrow>\int_a^b u^2(s)\, ds = 1, \quad \int_a^b \psi^{(i)}(s)\, u(s)\, ds = 0 \qquad (i = 1, 2, \cdots, m)</mrow>
+            </md>
+            genügt.
+        </p>
+        <!-- page 510 (PDF 514) -->
+        <p>
+            Ich behaupte, daß <m>J(u) = 0</m> sein muß.
+        </p>
+        <p>
+            Nehmen wir das Gegenteil an. Es sei <m>\frac{1}{\lambda}</m> die obere, <m>\frac{1}{\lambda'}</m> die untere Grenze von <m>J(u)</m> für die in Betracht kommenden Funktionen (<m>\lambda \gt 0</m>, <m>\lambda' \lt 0</m>).
+        </p>
+        <p>
+            Es sei <m>\lambda^{(r)}</m> die letzte positive und <m>\lambda^{(s)}</m> die letzte negative Zahl in der Reihe <xref ref="holmgren-1910-eq-23"/>.
+        </p>
+        <p>
+            Dann haben wir nach <xref ref="holmgren-1910-s6" text="custom">Nr. 6</xref> <m>\lambda \gt \lambda^{(r)}</m> uud<!-- As printed: "uud" (PDF 514, zoomed) --> <m>\lambda' \lt \lambda^{(s)}</m>. Dieses führt zu einem Widerspruch, denn <m>\lambda</m> und <m>\lambda'</m> sind offenbar Eigenwerte, wenn sie endlich sind. Also muß <m>J(u) = 0</m> sein.
+        </p>
+        <p>
+            Dieses vorausgeschickt, setzen wir<!-- Original: footnote *) (PDF 514) --><fn xml:id="holmgren-1910-fn-20">Wir nehmen an, daß <m>u(s)</m> nicht identisch gleich Null ist.</fn>
+            <!-- As printed: c_1 twice (PDF 514, zoomed at 600 dpi) -->
+            <md>
+                <mrow xml:id="holmgren-1910-eq-24" number="yes">u(s) = v(s) - c_1 \psi^{(1)}(s) - c_1 \psi^{(2)}(s) - \cdots - c_m \psi^{(m)}(s),</mrow>
+            </md>
+            wo <m>v(s)</m> eine stetige Funktion ist, und
+            <md>
+                <mrow>c_i = \int_a^b \psi^{(i)}(s)\, v(s)\, ds.</mrow>
+            </md>
+            Wir haben
+            <md>
+                <mrow>\int_a^b \psi^{(i)}(s)\, u(s)\, ds = 0 \qquad (i = 1, 2, \cdots, m),</mrow>
+                <mrow>\int_a^b u^2(s)\, ds = \int_a^b v^2(s)\, ds - \sum_{i=1}^{m} c_i^2.</mrow>
+            </md>
+            Durch Multiplikation von <m>v(s)</m> mit einer geeigneten Konstanten können wir die letzte Gleichung durch die folgende ersetzen
+            <md>
+                <mrow>\int_a^b u^2(s)\, ds = 1.</mrow>
+            </md>
+        </p>
+        <p>
+            Nach dem Gesagten ist dann <m>J(u) = 0</m>. Nach einer einfachen Rechnung finden wir
+            <md>
+                <mrow>J(u) = \int_a^b \int_a^b v(s)\, v(t) \left[ K(s, t) - \sum_{i=1}^{m} \frac{\psi^{(i)}(s)\, \psi^{(i)}(t)}{\lambda^{(i)}} \right] ds\, dt = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Da <m>v(s)</m> willkürlich ist, so ergibt sich leicht<!-- Original: footnote **) (PDF 514, continued on PDF 515) --><fn xml:id="holmgren-1910-fn-21">Es sei <m>H(s, t) = K(s, t) - \sum_{i=1}^{m} \frac{\psi^{(i)}(s)\, \psi^{(i)}(t)}{\lambda^{(i)}}</m>. Wir beweisen, 1) daß <m>H(s, s) = 0</m>. Nehmen wir an, daß <m>H(s_1, s_1)</m> von Null verschieden wäre, z. B. positiv. Dann ist <!-- the footnote continues at the foot of page 511 (PDF 515) --><m>H(s, s) \gt 0</m> in einem kleinen Intervalle, in dem <m>s_1</m> gelegen ist. Wir nehmen für <m>v(s)</m> eine Funktion, die überall Null ist mit Ausnahme dieses Intervalles, wo <m>v(s) \gt 0</m> sein soll. Dann muß <m>J(u) = \int_{a_1}^{b_1} \int_{a_1}^{b_1} H(s, t)\, v(s)\, v(t)\, ds\, dt</m> größer als Null sein, was der Annahme widerspricht.<!-- The full stop after "widerspricht" is faint (PDF 515) --> 2) Daß <m>H(s, t) = 0</m> in einem beliebigen Punkte. Nehmen wir an, daß <m>H(s_1, t_1)</m> von Null verschieden wäre. Man kann dann ein Intervall <m>a_1 b_1</m>, zu dem <m>s_1</m> gehört, und ein Intervall <m>a_2 b_2</m>, zu dem <m>t_1</m> gehört, angeben, die so gewählt sind, daß <m>|H(s, t)| \gt A</m> (wo <m>A</m> eine positive Größe ist). Wir nehmen für <m>v(s)</m> eine Funktion, die in den genannten Intervallen positiv ist, außerhalb derselben gleich Null, und welche der Bedingung <m>\int_{a_1}^{b_1} v(s)\, ds = \int_{a_2}^{b_2} v(s)\, ds</m> genügt. Dann haben wir
+            <!-- The two displays of this footnote (PDF 515) are inline here, in display style, since a fn holds no md -->
+            <m>\displaystyle \begin{aligned} J(u) = 2 \int_{a_1}^{b_1} \int_{a_2}^{b_2} H(s, t)\, v(s)\, v(t)\, ds\, dt \amp + \int_{a_1}^{b_1} \int_{a_1}^{b_1} H(s, t)\, v(s)\, v(t)\, ds\, dt \\ \amp + \int_{a_2}^{b_2} \int_{a_2}^{b_2} H(s, t)\, v(s)\, v(t)\, ds\, dt. \end{aligned}</m>
+            In den beiden letzten Integralen kann <m>|H(s, t)|</m> kleiner als <m>\varepsilon</m> angenommen werden, wo <m>\varepsilon</m> eine beliebig kleine positive Zahl bedeutet. Wir finden dann leicht
+            <m>\displaystyle |J(u)| \gt 2(A - \varepsilon) \left( \int_{a_1}^{b_1} v(s)\, ds \right)^2,</m>
+            was zu einem Widerspruch führt.</fn> aus dieser Gleichung das Resultat von Hilbert
+            <md>
+                <mrow>K(s, t) = \sum_{i=1}^{m} \frac{\psi^{(i)}(s)\, \psi^{(i)}(t)}{\lambda^{(i)}}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 10. -->
+    <section xml:id="holmgren-1910-s10">
+        <title/>
+        <!-- page 511 (PDF 515) -->
+        <p>
+            Wir gehen zu dem allgemeinen Fall über, in dem die Reihe <xref ref="holmgren-1910-eq-21"/> unendlich ist.
+        </p>
+        <p>
+            Wir setzen
+            <md>
+                <mrow xml:id="holmgren-1910-eq-25" number="yes">u(s) = c_1 \psi^{(1)}(s) + c_2 \psi^{(2)}(s) + \cdots + c_n \psi^{(n)}(s) + r_n(s),</mrow>
+            </md>
+            wo
+            <md>
+                <mrow>c_i = \int_a^b \psi^{(i)}(s)\, u(s)\, ds.</mrow>
+            </md>
+            Die Gleichungen
+            <md>
+                <mrow>\int_a^b \psi^{(i)}(s)\, r_n(s)\, ds = 0 \qquad (i = 1, 2, \cdots, n)</mrow>
+            </md>
+            sind hier erfüllt, und also finden wir nach <xref ref="holmgren-1910-s6" text="custom">Nr. 6</xref>
+            <md>
+                <mrow>|J(r_n)| \leqq \frac{1}{|\lambda^{(n+1)}|} \int_a^b r_n^2(s)\, ds.</mrow>
+            </md>
+            Wegen der Beziehung
+            <md>
+                <mrow>\int_a^b r_n^2(s)\, ds = \int_a^b u^2(s)\, ds - \sum_{i=1}^{n} c_i^2 \lt \int_a^b u^2(s)\, ds</mrow>
+            </md>
+            <!-- page 512 (PDF 516) -->
+            ergibt sich ferner
+            <md>
+                <mrow xml:id="holmgren-1910-eq-26" number="yes">|J(r_n)| \leqq \frac{1}{|\lambda^{(n+1)}|} \int_a^b u^2(s)\, ds.</mrow>
+            </md>
+        </p>
+        <p>
+            Führen wir den Ausdruck <xref ref="holmgren-1910-eq-25"/> in <m>J(u)</m> ein, so ergibt sich
+            <md>
+                <mrow>J(u) = \sum_{i=1}^{n} \frac{c_i^2}{\lambda^{(i)}} + J(r_n)</mrow>
+            </md>
+            und also nach <xref ref="holmgren-1910-eq-26"/>
+            <md>
+                <mrow xml:id="holmgren-1910-eq-27" number="yes">J(u) = \sum_{i=1}^{\infty} \frac{c_i^2}{\lambda^{(i)}},</mrow>
+            </md>
+            wo die Reihe absolut und gleichmäßig für alle Funktionen <m>u(s)</m> konvergiert, welche die Bedingung <m>\int_a^b u^2(s)\, ds \lt M</m> (<m>M</m> eine beliebige positive Konstante) erfüllen.
+        </p>
+        <p>
+            Ferner setzen wir <m>u(s) = x(s) + y(s)</m>, wo <m>x(s)</m> und <m>y(s)</m> zwei beliebige Funktionen sind, und führen die Bezeichnungen ein
+            <md>
+                <mrow>a_i = \int_a^b \psi^{(i)}(s)\, x(s)\, ds, \quad b_i = \int_a^b \psi^{(i)}(s)\, y(s)\, ds.</mrow>
+            </md>
+            Da die Reihe <m>\sum_{i=1}^{\infty} |a_i b_i|</m> konvergent ist<!-- Original: footnote *) (PDF 516) --><fn xml:id="holmgren-1910-fn-22">Weil <m>\sum_{i=1}^{\infty} |a_i b_i| \lt \frac{1}{2} \sum_{i=1}^{\infty} (a_i^2 + b_i^2)</m> und die beiden Reihen <m>\sum_{i=1}^{\infty} a_i^2</m> und <m>\sum_{i=1}^{\infty} b_i^2</m> konvergieren.</fn>, so erschließen wir leicht aus <xref ref="holmgren-1910-eq-27"/> durch Einsetzen von <m>u(s) = x(s) + y(s)</m>, daß
+            <md>
+                <mrow xml:id="holmgren-1910-eq-28" number="yes">\int_a^b \int_a^b K(s, t)\, x(s)\, y(t)\, ds\, dt = \sum_{i=1}^{\infty} \frac{a_i b_i}{\lambda^{(i)}}.</mrow>
+            </md>
+        </p>
+        <p>
+            Dies ist die fundamentale Formel von Hilbert, aus welcher sich die Entwickelungssätze für eine willkürliche Funktion nach Eigenfunktionen leicht ableiten lassen.
+        </p>
+        <p>
+            Den Hauptsatz von Hilbert und Schmidt erhält man z. B. folgendermaßen:
+        </p>
+        <p>
+            Es sei <m>f(t)</m> eine stetige Funktion, darstellbar durch die Gleichung
+            <md>
+                <mrow>f(t) = \int_a^b K(s, t)\, x(s)\, ds,</mrow>
+            </md>
+            <!-- page 513 (PDF 517) -->
+            wo <m>x(s)</m> eine stetige Funktion ist. Die Formel <xref ref="holmgren-1910-eq-28"/> ergibt
+            <md>
+                <mrow>\int_a^b y(t) \left[ f(t) - \sum_{i=1}^{\infty} \psi^{(i)}(t) \int_a^b \psi^{(i)}(r)\, f(r)\, dr \right] dt = 0,</mrow>
+            </md>
+            wie man leicht findet, da die Reihe
+            <md>
+                <mrow>\sum_{i=1}^{\infty} \psi^{(i)}(t) \int_a^b \psi^{(i)}(r)\, f(r)\, dr \amp = \sum_{i=1}^{\infty} \frac{\psi^{(i)}(t)}{\lambda^{(i)}} \int_a^b x(s)\, \psi^{(i)}(s)\, ds</mrow>
+                <mrow>\amp = \sum_{i=1}^{\infty} \int_a^b x(s)\, \psi^{(i)}(s)\, ds \int_a^b K(s, t)\, \psi^{(i)}(s)\, ds</mrow>
+            </md>
+            nach dem Konvergenzsatz von Schmidt (§ 2 in der zitierten Abhandlung<!-- XREF: Schmidt, Math. Ann. Bd. 63, § 2, not in this book -->) absolut und gleichmäßig konvergiert.
+        </p>
+        <p>
+            Wegen der Willkürlichkeit der Funktion <m>y(t)</m> folgt dann
+            <md>
+                <mrow>f(t) = \sum_{i=1}^{\infty} \psi^{(i)}(t) \int_a^b \psi^{(i)}(r)\, f(r)\, dr.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 11. -->
+    <section xml:id="holmgren-1910-s11">
+        <title/>
+        <p>
+            Die hier für einen symmetrischen Kern entwickelte Methode ist auch anwendbar bei einem nicht symmetrischen Kern. Man erhält leicht die Sätze von Schmidt (l. c.).<!-- Original: footnote *) (PDF 517); its two paragraphs are joined, since a fn holds no p --><fn xml:id="holmgren-1910-fn-23">Statt unseres Problems <xref ref="holmgren-1910-problem-A1" text="custom"><m>\mathrm{A}_1</m></xref> hat man zu diesem Zwecke das folgende zu betrachten: Es werden die Funktionen <m>u(s)</m> und <m>v(s)</m> gesucht, die dem Integral
+            <!-- The two displays of this footnote (PDF 517) are inline here, in display style, since a fn holds no md -->
+            <m>\displaystyle J(u, v) = \int_a^b \int_a^b K(s, t)\, u(s)\, v(t)\, ds\, dt</m>
+            seinen größten Wert geben unter der Voraussetzung, daß die Nebenbedingungen
+            <m>\displaystyle \int_a^b u^2(s)\, ds = 1, \qquad \int_a^b v^2(s)\, ds = 1</m>
+            erfüllt sind. Die weiteren Entwicklungen ergeben sich von selbst.</fn>
+        </p>
+    </section>
 </chapter>

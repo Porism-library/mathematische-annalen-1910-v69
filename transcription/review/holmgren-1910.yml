@@ -1,0 +1,10 @@
+entry: holmgren-1910
+decisions:
+  - pdf_page: 502
+    where: "Byline below the title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The page prints 'Von E. Holmgren in Upsala.' Every entry in this volume (brill, dehn, haar, klein, brouwer, faber, ...) puts only the name in <author> and keeps the full byline with the place in an XML comment. This entry does the same, so the file needs no change."
+summary: "Claude reported nothing. Codex's one finding, the place 'in Upsala' in the byline, is rejected: the volume always keeps the place in a byline comment. The transcription is unchanged."
