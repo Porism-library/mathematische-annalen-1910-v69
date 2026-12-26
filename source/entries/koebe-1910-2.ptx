@@ -1,8 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="koebe-1910-2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Berichtigung</title>
+    <!-- No byline is printed: the note follows the end of Koebe's article on the same page; author from the survey. -->
     <author>Paul Koebe</author>
+
+    <!-- page 81 (PDF 85) -->
+    <!-- The entry begins below a short rule that closes koebe-1910 on the same page. -->
     <p>
-        Not yet transcribed (printed pages 81).
+        In der Abhandlung <q>Über die Uniformisierung der algebraischen Kurven I</q> (<pubtitle>Math. Ann.</pubtitle> Bd. 67)<!-- XREF: Koebe, Math. Ann. Bd. 67, not in this book -->
+    </p>
+
+    <p>
+        pag. 149 Zeile 5: Statt III lies IV.<!-- XREF: Math. Ann. Bd. 67, page 149, not in this book -->
+    </p>
+
+    <p>
+        pag. 164 Zeile 1: Statt <m>\sum_{\alpha=1}^{n} \frac{l_{\alpha-1}}{l_\alpha}</m> lies <m>m \sum_{\alpha=1}^{n} \frac{l_\alpha - 1}{l_\alpha}</m>.<!-- XREF: Math. Ann. Bd. 67, page 164, not in this book -->
+        <!-- A speck below "lies" (between the two sums) is a blemish of the scan, not a mark of the text. -->
     </p>
 </chapter>
