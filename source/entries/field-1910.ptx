@@ -1,8 +1,291 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="field-1910" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>On the Circuits of a plane Curve, II.</title>
+    <!-- page 218 (PDF 222): the article begins mid-page, below the end of blaschke-1910 -->
+    <title>On the Circuits of a plane Curve. II.</title>
+    <!-- Byline as printed: "By Peter Field of Ann Arbor (U. S. A.)." (name in small capitals) -->
     <author>Peter Field</author>
+
     <p>
-        Not yet transcribed (printed pages 218-222).
+        The index of a circuit of a plane curve has been defined as the minimum number of
+        real points in which it is met by any line in the plane. Two theorems relating to the
+        index have been published (C. A. Scott, <articletitle>On the circuits of a plane
+        Curve</articletitle>, <pubtitle>Trans. of the Am. Math. Soc.</pubtitle> Vol. 3<!-- XREF: Transactions of the American Mathematical Society, vol. 3, not in this book -->;
+        Peter Field, <articletitle>On the Circuits of a plane Curve</articletitle>,
+        <pubtitle>Math. Annalen</pubtitle> 67, p. 126<!-- XREF: Mathematische Annalen, Band 67, not in this book -->).
+        In the paper by Prof. Scott it is shown that <q><em>There exist curves for every
+        order</em> <m>n</m>, <m>p = 0</m> <em>or</em> <m>1</m>, <em>composed of a single
+        circuit of index</em> <m>n - 2</m>. <em>In case</em> <m>p = 1</m> <em>the curve may
+        also have a simple oval.</em></q> In my paper the following theorem is established
+        for curves without singular points. <q><em>For every order</em> <m>n</m>
+        <!-- The sign is printed as > with a single horizontal bar ABOVE it (zoomed at 1200 dpi, PDF 222); written \geq (see notes) -->
+        (<m>n \geq 4</m>) <em>there exist curves,</em>
+        <m>p = \frac{1}{2}(n - 1)(n - 2)</m>, <em>composed of a single circuit of
+        index</em> <m>n - 4</m></q>. The part of Prof. Scotts theorem which relates to curves
+        of deficiency zero (Peter Field, <articletitle>On the Forms of unicursal quintic
+        Curves</articletitle>, <pubtitle>Am. Journal of Math.</pubtitle>, 1904<!-- XREF: American Journal of Mathematics, 1904, not in this book -->)
+        is easily proved by considering an equation such as
+        <!-- The exponent of y is faint and could be 2 or 3; read 2, as the degree n of the curve requires (see notes) -->
+        <md>
+            <mrow>(y^2 + x^2)\left(y - \frac{1}{2}x\right)\left(y - \frac{3}{2}x\right) \cdots \left(y - \frac{2n - 5}{2}x\right) - y(y - x)(y - 2x) \cdots (y - \overline{n - 2}x) = 0,</mrow>
+        </md>
+        which represents a curve of the form shown in
+        <xref ref="field-1910-fig-1" text="custom">Fig. 1</xref> for <m>n = 5</m> (none of
+        the figures are intended to be anything but very rough general outlines). The curve
+        is readily sketched by finding its intersections with a line <m>y = mx</m>. This
+        gives, aside from its intersections at the origin
+        <md>
+            <mrow>x = \frac{m(m - 1)(m - 2) \cdots (m - \overline{n - 2})}{(m^2 + 1)\left(m - \frac{1}{2}\right)\left(m - \frac{3}{2}\right) \cdots \left(m - \frac{2n - 5}{2}\right)}</mrow>
+            <mrow>y = mx = \frac{m^2(m - 1) \cdots (m - \overline{n - 2})}{(m^2 + 1)\left(m - \frac{1}{2}\right) \cdots \left(m - \frac{2n - 5}{2}\right)}</mrow>
+        </md>
+        which are parametric equations of the curve. It is now proposed to show
+        <!-- page 219 (PDF 223) -->
+        that the part of the theorem relating to curves of deficiency 1 can be proved by
+        constructing a curve with an <m>n - 2</m> fold point which has the desired property
+        and also that the theorem can be generalized to read: <q><em>There exist for every
+        order</em> <m>n</m>, <m>p = r</m> (<m>r = 1, 2, \cdots, n - 2</m>) <em>curves
+        composed of</em> <m>r</m> <em>circuits the sum of whose indices is</em> <m>n - 2</m>.
+        <em>There may also be in addition a simple oval. For</em> <m>p = 0</m> <em>there
+        exists a curve composed of a single circuit of index</em> <m>n - 2</m>.</q>
+    </p>
+
+    <p>
+        Incidentally it may be noticed that a curve composed of <m>r</m> circuits with
+        indices <m>q_1, q_2, \cdots, q_r</m> will in general have as its minimum number of
+        real intersections with any line in its plane, a number
+        <m>Q \geqq q_1 + q_2, + \cdots + q_r</m>. Figure 1 in my former paper is an
+        illustration where <m>Q > q_1 + q_2 \cdots q_r</m>. The curve is composed of 3 ovals
+        which are so situated that <m>Q = 2</m> while <m>q_1 = q_2 = q_3 = 0</m>. In the
+        above theorem <m>q_1 + q_2 \cdots + q_r = n - 2</m> and of course in that case
+        <m>Q = n - 2</m>.
+    </p>
+
+    <p>
+        The likelihood of the existence of the kind of curves mentioned in the above theorem
+        as well as an idea of their form can be obtained by deforming
+        <xref ref="field-1910-fig-1" text="custom">Fig. 1</xref> into
+        <xref ref="field-1910-fig-2" text="custom">Fig. 2</xref>. If the curve is supposed to
+        break away at <m>a</m> alone (<xref ref="field-1910-fig-2" text="custom">Fig. 2</xref>)
+        in the manner indicated by the dotted lines, there results a curve, <m>p = 1</m>,
+        composed of a single circuit of index <m>n - 2</m>. If the breaking away at <m>a</m>
+        takes place as indicated by the thin continuous lines, the resulting curve has the
+        additional simple oval. For <m>p = 2</m> let the form of the curve also be changed as
+        indicated by the dotted lines at <m>b</m> and there results a curve composed of two
+        circuits the sum of whose indices is <m>n - 2</m>. The oval will be present or absent
+        according as one chooses the continuous or dotted<!-- a speck is printed over the final d (PDF 223) --> lines at <m>a</m>.
+        Similarly for <m>p = 3</m>, the form of the curve in the neighborhood of <m>c</m> can
+        be changed as indicated in <xref ref="field-1910-fig-2" text="custom">Fig. 2</xref>.
+    </p>
+
+    <!-- Original: Figs. 1 and 2, side by side on PDF 223, between the lines "... break away" and "at a alone" -->
+    <sidebyside widths="45% 33%" margins="auto" valign="bottom">
+        <figure xml:id="field-1910-fig-1">
+            <caption></caption>
+            <image source="field-1910-figure-1">
+                <description>
+                    <p>
+                        Three branches of a curve pass through one point, each running from
+                        lower left to upper right, their ends numbered 1, 2, 3 at the bottom
+                        and 1, 2, 3 at the top. One branch makes a loop to the upper left
+                        of the common point.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <figure xml:id="field-1910-fig-2">
+            <caption></caption>
+            <image source="field-1910-figure-2">
+                <description>
+                    <p>
+                        The same three branches, numbered 1, 2, 3 at both ends, now meeting
+                        in pairs at separate points instead of all at one: a loop at the left
+                        is joined to the rest at a point marked a, and further crossings
+                        are marked b and c. Small dotted marks at a and b show where the
+                        curve may break away.
+                    </p>
+                </description>
+            </image>
+        </figure>
+    </sidebyside>
+
+    <!-- page 220 (PDF 224) -->
+    <p>
+        After having an idea of the form of the curves sought, it is easy to build the
+        corresponding equations. This will now be done for the case <m>n = 5</m> and the
+        extension to any value of <m>n</m> will be apparent. The equation of a quintic with a
+        triple point at the origin is
+        <md>
+            <mrow>U_5 + U_4 + U_3 = 0,</mrow>
+        </md>
+        where <m>U_5</m>, <m>U_4</m>, and <m>U_3</m> are homogeneous expressions of degree 5,
+        4, and 3 in the variables <m>x</m> and <m>y</m>. The intersections with the line
+        <m>y = mx</m> are obtained by solving a quadratic equation of the form
+        <md>
+            <mrow>f_5(m)x^2 - 2\varepsilon f_4(m)x - f_3(m) = 0,</mrow>
+        </md>
+        so
+        <md>
+            <mrow>x = \frac{\varepsilon f_4(m) \pm \sqrt{\varepsilon^2 f_4^2(m) + f_3(m)f_5(m)}}{f_5(m)}</mrow>
+        </md>
+        and
+        <md>
+            <mrow>y = mx = m\frac{\varepsilon f_4(m) \pm \sqrt{\varepsilon^2 f_4^2(m) + f_3(m)f_5(m)}}{f_5(m)}.</mrow>
+        </md>
+        The <m>\varepsilon</m> is inserted for convenience. When the two points whose
+        coordinates have just been determined coincide, the line either is a tangent or else
+        passes through a double point. The two cases are however easily distinguished. In the
+        first case, <m>m_1</m> being the given slope, <m>m_1 - m</m> is a factor of
+        <md>
+            <mrow>\varepsilon^2 f_4^2(m) + f_3(m)f_5(m)</mrow>
+        </md>
+        while in the second case <m>(m_1 - m)^2</m> is a factor. This follows from the fact
+        that as the line passes through a position of tangency the points of intersection
+        change from real to imaginary while this is not true for the double point unless it
+        is a cusp and in that case <m>(m_1 - m)^3</m> is a factor of
+        <m>\varepsilon^2 f_4^2(m) + f_3(m)f_5(m)</m>. If the curve is to be of deficiency 1,
+        it is necessary that
+        <md>
+            <mrow>\varepsilon^2 f_4^2(m) + f_3(m)f_5(m)</mrow>
+        </md>
+        contain two pairs of equal factors. Take <m>\varepsilon</m> small, then the factors of
+        <m>f_3(m)</m> and <m>f_5(m)</m> differ but a very little from the factors of
+        <m>\varepsilon^2 f_4^2(m) + f_3(m)f_5(m)</m>. Such a case would be obtained
+        (<xref ref="field-1910-fig-3" text="custom">Fig. 3</xref>) by taking
+        <md>
+            <mrow>\varepsilon^2 f_4^2(m) + f_3(m)f_5(m) = (1 - m)^2(2 - m)^2 m(3 - m)(a_2^2 + \overline{m + b_2}^2)k_2^2.</mrow>
+        </md>
+        Under these circumstances it is possible for <m>f_3(m)</m>, <m>f_5(m)</m>, and
+        <m>f_4(m)</m> to be chosen as follows,
+        <md>
+            <mrow>f_3(m) = m(1 + e_1' - m)(2 + e_2' - m),</mrow>
+            <mrow>f_5(m) = (3 - m)(1 - e_1 - m)(2 - e_2 - m)(a_1^2 + \overline{m + b_1}^2)k_1^2,</mrow>
+            <mrow>f_4(m) = m(3 - m)\left(\frac{3}{2} - m\right)(4 - m).</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Fig. 3, PDF 224, set at the left beside the lines "else passes through a double point" to "curve is to be of deficiency 1" -->
+    <figure xml:id="field-1910-fig-3">
+        <caption></caption>
+        <image source="field-1910-figure-3" width="17%">
+            <description>
+                <p>
+                    Three branches, numbered 1, 2, 3 at the bottom and 3, 2, 1 at the top,
+                    crossing near the middle; one branch bends round to make two nearby
+                    crossings with another instead of passing through one point.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page 221 (PDF 225) -->
+    <p>
+        Then
+        <md>
+            <mrow>x = \frac{\varepsilon m(3 - m)\left(\frac{3}{2} - m\right)(4 - m) \pm (1 - m)(2 - m)\sqrt{m(3 - m)(a_2^2 + \overline{m + b_2}^2)k_2^2}}{(3 - m)(1 - e_1 - m)(2 - e_2 - m)(a_1^2 + \overline{m + b_1}^2)k_1^2}</mrow>
+        </md>
+        <md>
+            <mrow>y = mx = m\frac{\varepsilon m(3 - m)\left(\frac{3}{2} - m\right)(4 - m) \pm (1 - m)(2 - m)\sqrt{m(3 - m)(a_2^2 + \overline{m + b_2}^2)k_2^2}}{(3 - m)(1 - e_1 - m)(2 - e_2 - m)(a_1^2 + \overline{m + b_1}^2)k_1^2}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        In the above equations as well as in all that follows the <m>e</m>'s are small
+        positive constants, <m>a_2</m>, <m>b_2</m>, <m>k_2</m> are any constants and
+        <m>a_1</m>, <m>b_1</m>, <m>k_1</m> are constants differing but a little from
+        <m>a_2</m>, <m>b_2</m>, <m>k_2</m>. To get a curve which has an oval in addition
+        <m>(a_2^2 + \overline{m + b_2}^2)</m> might be replaced by <m>(3 + m)(4 + m)</m>.
+        <m>(a_1^2 + \overline{m + b_1}^2)</m> would then be replaced by an expression of the
+        form <m>(3 + e_3 + m)(4 - e_4 + m)</m>.
+    </p>
+
+    <p>
+        For <m>p = 2</m> (<xref ref="field-1910-fig-4" text="custom">Fig. 4</xref>) take
+        <md>
+            <mrow>\varepsilon^2 f_4^2(m) + f_3(m)f_5(m) = (1 - m)^2\left(\frac{7}{4} - m\right)\left(\frac{9}{4} - m\right)m(3 - m)(a_2^2 + \overline{m + b_2}^2)k_2^2,</mrow>
+            <mrow>f_3(m) = m(1 + e_1' - m)\left(\frac{9}{4} + e_2' - m\right),</mrow>
+            <mrow>f_5(m) = (3 - m)(1 - e_1 - m)\left(\frac{7}{4} - e_2 - m\right)(a_1^2 + \overline{m + b_1}^2)k_1^2,</mrow>
+            <mrow>f_4(m) = m(3 - m)\left(\frac{3}{2} - m\right)(4 - m);</mrow>
+        </md>
+        <!-- As printed: the parenthesis opened at "(1 - m" before the radical is not closed (PDF 225, zoomed); the y display below has "(1 - m)" -->
+        <md>
+            <mrow>x = \frac{\varepsilon m(3 - m)\left(\frac{3}{2} - m\right)(4 - m) \pm (1 - m \sqrt{\left(\frac{7}{4} - m\right)\left(\frac{9}{4} - m\right)m(3 - m)(a_2^2 + \overline{m + b_2}^2)k_2^2}}{(3 - m)(1 - e_1 - m)\left(\frac{7}{4} - e_2 - m\right)(a_1^2 + \overline{m + b_1}^2)k_1^2}</mrow>
+        </md>
+        <md>
+            <mrow>y = mx = m\frac{\varepsilon m(3 - m)\left(\frac{3}{2} - m\right)(4 - m) \pm (1 - m)\sqrt{\left(\frac{7}{4} - m\right)\left(\frac{9}{4} - m\right)m(3 - m)(a_2^2 + \overline{m + b_2}^2)k_2^2}}{(3 - m)(1 - e_1 - m)\left(\frac{7}{4} - e_2 - m\right)(a_1^2 + \overline{m + b_1}^2)k_1^2}.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Figs. 4 and 5, side by side at the foot of PDF 225 -->
+    <sidebyside widths="25% 36%" margins="auto" valign="bottom">
+        <figure xml:id="field-1910-fig-4">
+            <caption></caption>
+            <image source="field-1910-figure-4">
+                <description>
+                    <p>
+                        Three branches, numbered 1, 2, 3 at the bottom and 3, 2, 1 at the
+                        top, crossing near the middle; two of them wind round each other
+                        below the crossing, as in Fig. 3 but with a further change.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <figure xml:id="field-1910-fig-5">
+            <caption></caption>
+            <image source="field-1910-figure-5">
+                <description>
+                    <p>
+                        Three branches, numbered 1, 2, 3 at the lower left and 3, 2, 1 at the
+                        upper right, running close together through a common region at the
+                        upper right, each with a wavy bend.
+                    </p>
+                </description>
+            </image>
+        </figure>
+    </sidebyside>
+
+    <!-- page 222 (PDF 226) -->
+    <p>
+        To get the additional oval one can make the same changes as for the case <m>p = 1</m>.
+    </p>
+
+    <p>
+        Finally for <m>p = 3</m> (<xref ref="field-1910-fig-5" text="custom">Fig. 5</xref>) put
+        <md>
+            <mrow>\varepsilon^2 f_4^2(m) + f_3(m)f_5(m) = \left(\frac{3}{4} - m\right)\left(\frac{5}{4} - m\right)\left(\frac{7}{4} - m\right)\left(\frac{9}{4} - m\right)m(3 - m)(a_2^2 + \overline{m + b_2}^2)k_2^2,</mrow>
+            <mrow>f_3(m) = m\left(\frac{5}{4} + e_1' - m\right)\left(\frac{9}{4} + e_2' - m\right),</mrow>
+            <mrow>f_5(m) = (3 - m)\left(\frac{3}{4} - e_1 - m\right)\left(\frac{7}{4} - e_2 - m\right)(a_1^2 + \overline{m + b_1}^2)k_1^2,</mrow>
+            <mrow>f_4(m) = m(3 - m)\left(\frac{3}{2} - m\right)(4 - m).</mrow>
+        </md>
+        And again the equation can be modified so as to have the oval just as for the case
+        <m>p = 1</m>. (The existence of a curve composed of <m>n - 2</m> odd branches is also
+        shown in Prof. Scotts Paper.)
+    </p>
+
+    <p>
+        The matter can be carried out in an analogous manner for the general case. The
+        equation of a curve with an <m>(n - 2)</m>-fold point at the origin can be written
+        <md>
+            <mrow>U_n + U_{n-1} + U_{n-2} = 0.</mrow>
+        </md>
+        The coordinates of the points of intersection with the line <m>y = mx</m> are
+        <md>
+            <mrow>x = \frac{\varepsilon f_{n-1}(m) \pm \sqrt{\varepsilon^2 f_{n-1}^2(m) + f_n(m)f_{n-2}(m)}}{f_n(m)},</mrow>
+        </md>
+        <md>
+            <mrow>y = mx = m\frac{\varepsilon f_{n-1}(m) \pm \sqrt{\varepsilon^2 f_{n-1}^2(m) + f_n(m)f_{n-2}(m)}}{f_n(m)}.</mrow>
+        </md>
+    </p>
+
+    <p>
+        If it is desired to have <m>p = 1</m>, one can take
+        <md>
+            <mrow>\varepsilon^2 f_{n-1}^2(m) + f_n(m)f_{n-2}(m)</mrow>
+            <mrow>= (1 - m)^2(2 - m)^2 \cdots (n - 3 - m)^2 m(n - 2 - m)(a_2^2 + \overline{m + b_2}^2)k_2^2</mrow>
+            <mrow>f_{n-2}(m) = m(1 + e_1' - m)(2 + e_2' - m) \cdots (n - 3 + e_{n-3}' - m)</mrow>
+            <mrow>f_n(m) = (n - 2 - m)(1 - e_1 - m)(2 - e_2 - m) \cdots (n - 3 - e_{n-3} - m)(a_1^2 + \overline{m + b_1}^2)k_1^2</mrow>
+            <mrow>f_{n-1}(m) = m(n - 2 - m)\left(\frac{3}{2} - m\right)\left(\frac{5}{2} - m\right) \cdots \left(\frac{2n - 7}{2} - m\right)(n - 1 - m).</mrow>
+        </md>
+        The modification of the equation for larger values of <m>p</m> as well as for
+        obtaining the oval are sufficiently clear from the illustration that is given for
+        <m>n = 5</m> and will therefore not be written out.
     </p>
 </chapter>

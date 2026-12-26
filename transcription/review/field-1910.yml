@@ -1,0 +1,32 @@
+entry: field-1910
+decisions:
+  - pdf_page: 222
+    where: "byline below the title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "A chapter's author element in PreTeXt holds only the name; the printed byline 'By Peter Field of Ann Arbor (U. S. A.).' is kept word for word in the XML comment, as every other entry in this book does (e.g. Bernstein, Brouwer, Brill)."
+  - pdf_page: 222
+    where: "the word 'deficiency' (also PDF 223, 224)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    pdf_pages: [222, 223, 224]
+    note: "The page plainly prints 'deficiency'; 'deficieney' is the OCR text layer misreading c as e."
+  - pdf_page: 222
+    where: "the quoted theorem, '(n \\geq 4)'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Zoomed: the sign is > with a single straight bar above it, not the book's two-bar ≧. conventions.md says a single-bar form is written with the single-bar macro and noted; the file writes \\geq with a comment describing the printed glyph. The meaning (n at least 4) is the theorem's, since the index n - 4 must be non-negative."
+  - pdf_page: 223
+    where: "paragraph 'Incidentally ...', line ends '... + q_r' and '... q_r'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed: a small full stop stands right after the subscript r at both line ends, so the two stops in the file are on the page."
+summary: "All four findings were rejected after zooming the scan: the full stops after q_r on PDF 223 are printed, 'deficiency' is printed correctly (the OCR layer had it wrong), the single-bar ⋝ is written \\geq with a note as the conventions require, and the affiliation stays in the byline comment because a PreTeXt chapter author holds only the name. The entry is unchanged."
