@@ -2,7 +2,56 @@
 <chapter xml:id="zindler-1910" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Bemerkungen zum Berichte des Herrn Sannia über seine Arbeiten zur differentiellen Liniengeometrie.</title>
     <author>Konrad Zindler</author>
+    <!-- Byline as printed: "Von Konrad Zindler in Innsbruck." -->
+
+    <!-- page 446 (PDF 450) -->
     <p>
-        Not yet transcribed (printed pages 446-448).
+        Herr Sannia hat über seine Arbeiten zur Differentialgeometrie der Strahlenkongruenzen, die seit 1908 erschienen sind, im 68. Bande dieser Annalen einen Bericht<!-- XREF: Mathematische Annalen, Band 68 (Sannia's Bericht), not in this book --> veröffentlicht, worin er hervorhebt, daß er die zweite Kummersche Differentialform durch die Form
+        <md>
+            <mrow>-\mu = D du^2 + 2D' du\, dv + D'' dv^2</mrow>
+        </md>
+        ersetzt habe, worin <m>\mu</m> das Moment zweier benachbarten Geraden bedeutet. Eben diesen Schritt vollzog ich aber schon im zweiten Bande meiner Liniengeometrie, der im April 1906 erschienen ist. Denn aus der Gleichung für das Moment zweier beliebigen Stäbe leitete ich dort (§ 22) das Moment zweier Nachbarstäbe ab und erhielt so die Differentialform
+        <!-- Original: (1) -->
+        <md>
+            <mrow xml:id="zindler-1910-eq-1" number="yes">R du^2 + 2S du\, dv + T dv^2,</mrow>
+        </md>
+        die zuerst im Zähler der Formel für den Verteilungsparameter <m>P</m> in Gleichung (46) (a. a. O. S. 84) auftritt, wenn man Zähler und Nenner mit <m>\mathfrak{u}^2 = du^2</m><!-- The first letter is upright and heavy, unlike the italic u of du^2 beside it; read as Fraktur u (PDF 450). See notes. --> multipliziert (später auch selbständig auf S. 103). Setzt man die Stablänge <m>p = 1</m>, so wird diese Gleichung (46) mit der für <m>p</m> bei Herrn Sannia (S. 411 des Berichtes<!-- XREF: Sannia's Bericht, Math. Ann. 68, page 411, not in this book -->) bis auf die Bezeichnung identisch. Auf diese Form <xref ref="zindler-1910-eq-1"/> und auf die erste Kummersche Form gründete ich nun, wie Herr Sannia, die Differentialgeometrie der Strahlenkongruenzen<fn>Auch habe ich gelegentlich bemerkt (a. a. O. S. 85, Anm.), daß dadurch die Analogie mit der Flächentheorie hervortritt.</fn>. Der einzige Unterschied besteht darin, daß in der Definition der Größen <m>D, D', D''</m> bei Herrn Sannia noch die Kummersche Ausgangsfläche auftritt und erst nachträglich in § 7 des Berichtes<!-- XREF: Sannia's Bericht, Math. Ann. 68, § 7, not in this book --> Linienkoordinaten eingeführt werden, während ich mich durch deren Gebrauch von vornherein
+        <!-- page 447 (PDF 451) -->
+        von der Ausgangsfläche frei gemacht habe. Setzt man übrigens in den Definitionsgleichungen der Größen <m>R, S, T</m> (S. 85 meines Buches)
+        <md>
+            <mrow>p_1 = X,\ p_2 = Y,\ p_3 = Z;\quad p_4 = l,\ p_5 = m,\ p_6 = n,</mrow>
+        </md>
+        so erhält man Herrn Sannias Gleichungen für <m>-D</m>, <m>-2D'</m>, <m>-D''</m> auf S. 416 des Berichtes<!-- XREF: Sannia's Bericht, Math. Ann. 68, page 416, not in this book -->, d. h. Herrn Sannias Formeln gehen aus den meinigen wieder hervor, indem man die Stablänge gleich Eins setzt.
     </p>
+
+    <p>
+        Da also die Koeffizienten seiner zweiten Fundamentalform mit denen der meinigen bis auf einen gemeinsamen Faktor übereinstimmen, wird es erklärlich, daß der geringfügige Unterschied in der Art der Einführung im folgenden keine Rolle spielt, wie auch ein Blick auf die weitere Entwicklung lehrt: Man braucht nur die Symbole <m>U, W, V</m> meiner Gleichungen durch <m>E, F, G</m> zu ersetzen, ebenso <m>R, S, T</m> durch <m>-D, -D', -D''</m>, um zu Formeln des Herrn Sannia zu gelangen. So sind seine Gleichungen für die extremen Werte des Verteilungsparameters (bei ihm <m>p_1</m>, <m>p_2</m>, bei mir <m>A</m>, <m>B</m>) mit den meinigen (52) (a. a. O. S. 85) identisch, wenn man hier <m>p = 1</m> setzt. Ebenso verhält es sich mit den Bedingungen für die Kreisstrahlen und die Normalstrahlen (bei mir (53) und (53a)) und dementsprechend für die isotropen Kongruenzen und die Normalenkongruenzen u. dgl. m. Seine Differentialgleichungen für die abwickelbaren Flächen und für die Krümmungsflächen sind mit den meinigen identisch (bei mir S. 103 und S. 109), nur daß er die letzteren in Determinantenform schreibt und sie <q>superficie distributrici</q> nennt, während auch in der italienischen Literatur hierfür schon ein Name <q>rigate medie</q> vorhanden ist (vgl. meinen Bericht in den <pubtitle>Jahresb. d. Deutschen Math.-Vereinigung</pubtitle> 15).
+    </p>
+
+    <p>
+        Ich will gerne anerkennen, daß Herr Sannia die Differentialgeometrie der Strahlenkongruenzen auf der angedeuteten Grundlage in seinen Arbeiten weiter geführt hat, als es in meiner Liniengeometrie geschah. Was aber diese Grundlage selbst anlangt und namentlich was den Ersatz der zweiten Kummerschen Differentialform durch eine geeignetere betrifft (worauf er selbst großes Gewicht legt), muß ich die Priorität beanspruchen.
+    </p>
+
+    <!-- The editors' addendum is printed as a centred heading in spaced type, without a number. -->
+    <paragraphs xml:id="zindler-1910-zusatz">
+        <title>Zusatz der Redaktion zu den vorstehenden <q>Bemerkungen</q> Herrn Zindlers</title>
+        <p>
+            <ol marker="1)">
+                <li>
+                    <p>
+                        Herr Zindler hat die quadratische Differentialform <m>\mu</m> für das Moment zweier benachbarten Geraden der Kongruenz in seinem Buche nur implizit eingeführt, indem auch auf Seite 103 nur die Bedeutung des Verschwindens von <m>\mu</m> angegeben wird.
+                    </p>
+                </li>
+                <li>
+                    <!-- page 448 (PDF 452) -->
+                    <p>
+                        In seinem Bericht <q>Die Entwicklung und der gegenwärtige Stand der differentiellen Liniengeometrie</q> (<pubtitle>Jahresbericht der D. M.-V.</pubtitle> Bd. 15 (1906)), wo sonst der gleichzeitig erschienene 2. Band seines Buches häufig zitiert wird, hat Herr Zindler selbst mit keinem Wort auf jene Differentialform oder auf die Ausdrücke, in welchen ihre Koeffizienten erscheinen, hingewiesen.
+                    </p>
+                </li>
+            </ol>
+        </p>
+        <p>
+            Mit diesen Bemerkungen, die den Herren Zindler und Sannia zur Einsicht vorgelegen haben, schließen wir die Diskussion.
+        </p>
+    </paragraphs>
 </chapter>
