@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Mathematische Annalen, Band 69, Leipzig, B. G. Teubner, 1910. -->
+<!-- Catalog record: books/mathematische-annalen-1910-v69.yml.  Scan: internet-archive sim_mathematische-annalen_1910_69. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-mathematische-annalen-1910-v69">
+        <title>Mathematische Annalen, Band 69</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Inhalt des neunundsechzigsten Bandes, printed pages III-IV -->
+            <xi:include href="entries/contents.ptx"/>
+        </frontmatter>
+
+        <!-- Original: Über die Uniformisierung der algebraischen Kurven. II., printed pages 1-81 -->
+        <xi:include href="entries/koebe-1910.ptx"/>
+        <!-- Original: Berichtigung, printed pages 81 -->
+        <xi:include href="entries/koebe-1910-2.ptx"/>
+        <!-- Original: Sur la généralisation du problème de Dirichlet. (Deuxième partie.), printed pages 82-136 -->
+        <xi:include href="entries/bernstein-1910.ptx"/>
+        <!-- Original: Über die Topologie des dreidimensionalen Raumes., printed pages 137-168 -->
+        <xi:include href="entries/dehn-1910.ptx"/>
+        <!-- Original: Beweis des Jordanschen Kurvensatzes., printed pages 169-175 -->
+        <xi:include href="entries/brouwer-1910.ptx"/>
+        <!-- Original: Über eineindeutige, stetige Transformationen von Flächen in sich., printed pages 176-180 -->
+        <xi:include href="entries/brouwer-1910-2.ptx"/>
+        <!-- Original: Berichtigung zu dem Aufsatze von L. E. J. Brouwer: „Die Theorie der endlichen kontinuierlichen Gruppen, unabhängig von den Axiomen von Lie (Erste Mitteilung)“. Math. Ann. Bd. 67, S. 246-287., printed pages 180 -->
+        <xi:include href="entries/brouwer-1910-3.ptx"/>
+        <!-- Original: Die Theorie der endlichen kontinuierlichen Gruppen, unabhängig von den Axiomen von Lie. (Zweite Mitteilung.), printed pages 181-203 -->
+        <xi:include href="entries/brouwer-1910-4.ptx"/>
+        <!-- Original: Über einige unendliche Gruppen von orientierten Berührungstransformationen in der Ebene., printed pages 204-217 -->
+        <xi:include href="entries/blaschke-1910.ptx"/>
+        <!-- Original: On the Circuits of a plane Curve, II., printed pages 218-222 -->
+        <xi:include href="entries/field-1910.ptx"/>
+        <!-- Original: Über das dritte Hilbertsche Axiom der Verknüpfung., printed pages 223-226 -->
+        <xi:include href="entries/rosenthal-1910.ptx"/>
+        <!-- Original: Theorie der Elementarteiler linearer Integralgleichungen., printed pages 227-265 -->
+        <xi:include href="entries/landsberg-1910.ptx"/>
+        <!-- Original: Sur un théorème de M. Hilbert., printed pages 266-283 -->
+        <xi:include href="entries/koch-1910.ptx"/>
+        <!-- Original: Nichtfortsetzbare Dirichletsche Reihen., printed pages 284-288 -->
+        <xi:include href="entries/knopp-1910.ptx"/>
+        <!-- Original: Grundlagen für eine Theorie der unendlichen Matrizen., printed pages 289-330 -->
+        <xi:include href="entries/hellinger-1910.ptx"/>
+        <!-- Original: Zur Theorie der orthogonalen Funktionensysteme. (Erste Mitteilung.), printed pages 331-371 -->
+        <xi:include href="entries/haar-1910.ptx"/>
+        <!-- Original: Über stetige Funktionen. (Zweite Abhandlung.), printed pages 372-443 -->
+        <xi:include href="entries/faber-1910.ptx"/>
+        <!-- Original: Bericht über den Stand der Herausgabe von Gauß’ Werken. Achter Bericht., printed pages 444-445 -->
+        <xi:include href="entries/klein-1910.ptx"/>
+        <!-- Original: Bemerkungen zum Berichte des Herrn Sannia über seine Arbeiten zur differentiellen Liniengeometrie., printed pages 446-448 -->
+        <xi:include href="entries/zindler-1910.ptx"/>
+        <!-- Original: Untersuchungen über Systeme integrierbarer Funktionen., printed pages 449-497 -->
+        <xi:include href="entries/riesz-1910.ptx"/>
+        <!-- Original: Das Dirichletsche Prinzip und die Theorie der linearen Integralgleichungen., printed pages 498-513 -->
+        <xi:include href="entries/holmgren-1910.ptx"/>
+        <!-- Original: Über das Verschwinden der ersten Variation bei zweidimensionalen Variationsproblemen., printed pages 514-516 -->
+        <xi:include href="entries/lichtenstein-1910.ptx"/>
+        <!-- Original: Studien über einige Probleme der Potentialtheorie., printed pages 517-537 -->
+        <xi:include href="entries/hafen-1910.ptx"/>
+        <!-- Original: Über den Weierstraßschen Vorbereitungssatz., printed pages 538-549 -->
+        <xi:include href="entries/brill-1910.ptx"/>
+        <!-- Original: Über die Kongruenz der Hauptachsen eines Komplexbündels., printed pages 550-559 -->
+        <xi:include href="entries/reye-1910.ptx"/>
+        <!-- Original: Beiträge zur Kenntnis der Bertrandschen Kurven., printed pages 560-579 -->
+        <xi:include href="entries/salkowski-1910.ptx"/>
+        <!-- Original: On the Genesis of the Middle Product in Grassmann’s Extensive Algebra., printed pages 580-585 -->
+        <xi:include href="entries/schweitzer-1910.ptx"/>
+        <!-- Original: Die Bewegungsgleichungen konservativer Systeme mit linearen Bewegungsintegralen., printed pages 586-591 -->
+        <xi:include href="entries/bilimowitsch-1910.ptx"/>
+        <!-- Original: Berichtigung zu dem Aufsatz von L. E. J. Brouwer: „Über eineindeutige, stetige Transformationen von Flächen in sich“, S. 176-180 dieses Bandes, printed pages 592 -->
+        <xi:include href="entries/brouwer-1910-5.ptx"/>
+
+    </book>
+</pretext>
