@@ -2,7 +2,1338 @@
 <chapter xml:id="landsberg-1910" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Theorie der Elementarteiler linearer Integralgleichungen.</title>
     <author>Georg Landsberg</author>
-    <p>
-        Not yet transcribed (printed pages 227-265).
-    </p>
+    <!-- Byline as printed: "Von Georg Landsberg in Kiel." (name in small capitals) -->
+
+    <!-- page 227 (PDF 231) -->
+    <introduction xml:id="landsberg-1910-intro">
+        <!-- The printed table of contents ("Inhaltsverzeichnis.", bold, centred), with its page numbers ("Seite") as printed; its heading is a paragraph of its own. -->
+        <p>Inhaltsverzeichnis.</p>
+        <!-- "Seite" is printed at the right, beside the heading, above the column of page numbers -->
+        <p>
+            Seite
+            <ul marker="">
+                <li><p><xref ref="landsberg-1910-einleitung" text="custom">Einleitung</xref> <ellipsis/> 227</p></li>
+                <li><p><xref ref="landsberg-1910-sec-1" text="custom">§ 1.</xref> Reziproke Funktionensysteme <ellipsis/> 229</p></li>
+                <li><p><xref ref="landsberg-1910-sec-2" text="custom">§ 2.</xref> Das Multiplikationstheorem für Integraldeterminanten <ellipsis/> 231</p></li>
+                <li><p><xref ref="landsberg-1910-sec-3" text="custom">§ 3.</xref> Die Fredholmsche Funktion und die adjungierten Formen eines Kernes <ellipsis/> 232</p></li>
+                <li><p><xref ref="landsberg-1910-sec-4" text="custom">§ 4.</xref> Lineare Integralgleichungen <ellipsis/> 236</p></li>
+                <li><p><xref ref="landsberg-1910-sec-5" text="custom">§ 5.</xref> Lösung der linearen Integralkongruenz und Bestimmung der Eigenfunktionen im Falle eines einfachen Elementarteilers <ellipsis/> 238</p></li>
+                <li><p><xref ref="landsberg-1910-sec-6" text="custom">§ 6.</xref> Lösung der Integralkongruenzen für den Fall mehrerer Elementarteiler <ellipsis/> 246</p></li>
+                <li><p><xref ref="landsberg-1910-sec-7" text="custom">§ 7.</xref> Reduktion der Kernfunktion <ellipsis/> 258</p></li>
+                <li><p><xref ref="landsberg-1910-sec-8" text="custom">§ 8.</xref> Kernkörper <ellipsis/> 261</p></li>
+            </ul>
+        </p>
+
+        <!-- Original: unnumbered Einleitung (bold, centred heading).  Kept in the introduction, so that the eight §§ stay the only sections; an introduction holds no titled division, so the heading is a paragraph of its own, as the Inhaltsverzeichnis's is. -->
+        <p xml:id="landsberg-1910-einleitung">Einleitung.</p>
+        <p>
+            Die von Herrn Fredholm<!-- Original: footnote *) (PDF 231) --><fn xml:id="landsberg-1910-fn-1">Fredholm, Sur une nouvelle méthode pour la résolution du problème de Dirichlet. <pubtitle>Öfversigt af Kongl. Vet.-Ak.-Förh.</pubtitle> Bd. 57 (1900), S. 39<ndash/>46. Sur une classe d'équations fonctionnelles, <pubtitle>Acta Math.</pubtitle> Bd. 27 (1903), S. 365<ndash/>390.</fn> begründete Theorie der linearen Integralgleichungen ist bisher vorzugsweise im Falle einer <em>symmetrischen</em> Kernfunktion fortgebildet worden. In der ersten Mitteilung seiner <q>Grundzüge einer allgemeinen Theorie der linearen Integralgleichungen</q> hat Herr Hilbert<!-- Original: footnote **) (PDF 231) --><fn xml:id="landsberg-1910-fn-2">Hilbert, <pubtitle>Göttinger Nachrichten</pubtitle> 1904, erste Mitteilung S. 49<ndash/>91; zweite Mitteilung S. 213<ndash/>259.</fn> überdies zunächst noch die vereinfachende Voraussetzung eingeführt, daß die Eigenwerte einfache Nullstellen der Fredholmschen ganzen transzendenten Funktion seien; während diese Voraussetzung in Hilberts Abhandlung durch Stetigkeitsbetrachtungen nachträglich wieder beseitigt
+            <!-- page 228 (PDF 232) -->
+            wird, hat Herr Erhard Schmidt<!-- Original: footnote *) (PDF 232) --><fn xml:id="landsberg-1910-fn-3">E. Schmidt, Inauguraldissertation, Göttingen 1905; auch <pubtitle>Math. Annalen</pubtitle> Bd. 63, S. 433<ndash/>476.</fn> in seiner Inauguraldissertation auf direktem Wege gezeigt, daß die gewonnenen Ergebnisse auch im Falle mehrfacher Eigenwerte bestehen bleiben. Dieser Erweiterung entspricht in der Theorie der Funktionen einer endlichen Anzahl von Variabeln die wohlbekannte Tatsache, daß eine reelle quadratische Form <em>stets</em> durch orthogonale Transformation in ein Aggregat von Quadraten übergeführt werden kann, weil die Elementarteiler unter allen Umständen <em>linear</em> sind.
+        </p>
+        <p>
+            Hingegen liegen ganz andere Verhältnisse vor, wenn man die Voraussetzung der Symmetrie oder der Realität der Kernfunktion aufgibt. Zu einem vollen Einblick in das System der zu den Eigenwerten gehörigen Eigenfunktionen erweist es sich alsdann als notwendig, die Weierstraßsche Theorie der Elementarteiler auf bilineare Formen mit unendlich vielen Variabeln zu übertragen, eine Aufgabe, welche in der vorliegenden Arbeit für Integralgleichungen gestellt und gelöst wird.
+        </p>
+        <p>
+            Die dabei angewendete Methode ist in der Hauptsache dieselbe, die ich in einer früheren Arbeit<!-- Original: footnote **) (PDF 232) --><fn xml:id="landsberg-1910-fn-4"><pubtitle>Crelles Journal</pubtitle> Bd. 116, S. 331<ndash/>349 (1896).</fn> zur Behandlung des analogen algebraischen Problems dargelegt habe. Sie besteht darin, daß nicht bloß lineare Integral<em>gleichungen</em>, sondern auch lineare Integral<em>kongruenzen</em> für einen beliebigen, auch zusammengesetzten Modul untersucht werden und das volle System ihrer Lösungen aufgestellt wird. In der Tat ist für eine derartige Integralkongruenz nicht mehr der Rang, sondern das System der Elementarteiler maßgebend, und das volle System der Eigenfunktionen wird durch diejenigen Kongruenzen geliefert, für welche sich <em>primitive</em> Lösungen einstellen. Bei dieser Methode entfallen die Konvergenz-Schwierigkeiten, die sich bei dem Versuche einer Übertragung des Weierstraßschen Verfahrens der Partialbruchzerlegung durch den Übergang von rationalen zu transzendenten ganzen Funktionen mit Notwendigkeit einstellen müssen.
+        </p>
+        <p>
+            Mit dem bezeichneten Problem steht ein anderes in innigem Zusammenhange, das am Schlusse der Arbeit in Angriff genommen wird und späterhin noch weiter fortgeführt werden soll. Bei allen bisherigen Untersuchungen ist die Wahrnehmung gemacht worden, daß das System der Eigenfunktionen, dessen Bestimmung eine der wichtigsten Aufgaben der Theorie ist, in Wahrheit nicht bloß zu einer einzigen Kernfunktion, sondern zu einer ganzen <em>Klasse</em> solcher Funktionen gehört. So benutzt z. B. Herr Kneser in seiner Abhandlung über die Reihenentwicklungen der durch lineare Differentialgleichungen gegebenen Funktionen<!-- Original: footnote ***) (PDF 232) --><fn xml:id="landsberg-1910-fn-5">A. Kneser, Die Theorie der Integralgleichungen und die Darstellung willkürlicher Funktionen in der mathematischen Physik, <pubtitle>Math. Annalen</pubtitle> Bd. 63 (1907), S. 477<ndash/>524.</fn> für
+            <!-- page 229 (PDF 233) -->
+            den Fall der Kugelfunktionen eine andere Kernfunktion als Herr Hilbert in seiner zweiten Mitteilung<!-- Original: footnote *) (PDF 233) --><fn xml:id="landsberg-1910-fn-6">l. c. S. 231.</fn>; aber das System der Eigenfunktionen, (das sind in diesem Falle die Legendreschen Polynome), ist natürlich bei beiden Annahmen dasselbe. Ebenso basiert die Methode des Herrn Schmidt geradezu auf dem Umstande, daß von vornherein neben der gegebenen Kernfunktion auch das System ihrer symbolischen Potenzen in Betracht gezogen und so durch ein der Gräffeschen Methode der Gleichungsauflösung nachgebildetes Verfahren die Existenz der Eigenwerte auch ohne Benutzung der Fredholmschen Funktion sicher gestellt werden kann.
+        </p>
+        <p>
+            Von diesen Überlegungen ausgehend, betrachte ich hier den ganzen Körper von Kernfunktionen, der aus einer von ihnen durch Iteration, Multiplikation mit Konstanten und Addition erhalten werden kann, und zeige, daß beim Übergange von einer Kernfunktion zu einer anderen das System der Eigenfunktionen <mdash/> von einem Ausnahmefalle abgesehen <mdash/> unverändert bleibt, während die Eigenwerte eine ganz analoge Tschirnhausen-Transformation wie die Kerne erleiden. In einer nachfolgenden Arbeit werde ich darlegen, daß auf diesem Wege auch die hier noch bei Seite gelassene Frage nach der Konvergenz der auftretenden Reihenentwicklungen in einfacher Weise entschieden werden kann.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. (centred, heading below it in bold) -->
+    <section xml:id="landsberg-1910-sec-1">
+        <title>Reziproke Funktionensysteme</title>
+        <p>
+            Zwei Systeme von je <m>n</m> im Intervalle <m>a</m> bis <m>b</m> stetigen Funktionen
+            <!-- Original: (1), the label printed between the two lines -->
+            <md>
+                <mrow xml:id="landsberg-1910-s1-eq-1">\amp \varphi_1(x),\ \varphi_2(x), \cdots, \varphi_n(x), \tag{1}</mrow>
+                <mrow>\amp \psi_1(x),\ \psi_2(x), \cdots, \psi_n(x),</mrow>
+            </md>
+            die durch die Indizesbezeichnung einander paarweise zugeordnet sind, mögen <em>in dem von <m>a</m> bis <m>b</m> reichenden Intervalle <m>J</m> zueinander reziprok</em> heißen, wenn die <m>n^2</m> Gleichungen bestehen:
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s1-eq-2">\int_a^b \varphi_i(x)\, \psi_k(x)\, dx = e_{ik} \qquad (i, k = 1, 2, \cdots, n), \tag{2}</mrow>
+            </md>
+            in denen <m>(e_{ik})</m> das Einheitssystem bedeutet. Sind alsdann die aus Konstanten gebildeten quadratischen Systeme
+            <md>
+                <mrow>(a_{ik}) \quad \text{und} \quad (b_{ik}) \qquad (i, k = 1, 2, \cdots, n)</mrow>
+            </md>
+            zueinander im Sinne der Determinantentheorie reziprok und bildet man die <m>n</m> Funktionenpaare:
+            <!-- page 230 (PDF 234) -->
+            <md>
+                <mrow>\Phi_i(x) = \sum_{\alpha=1}^{n} a_{i\alpha}\, \varphi_\alpha(x), \quad \Psi_i(x) = \sum_{\alpha=1}^{n} b_{\alpha i}\, \psi_\alpha(x),</mrow>
+            </md>
+            so sind auch diese zueinander im selben Intervalle reziprok. Denn es ist:
+            <md>
+                <mrow>\int_a^b \Phi_i(x)\, \Psi_k(x)\, dx = \int_a^b dx \sum_{\alpha\beta} a_{i\alpha}\, b_{\beta k}\, \varphi_\alpha(x)\, \psi_\beta(x) = \sum_{\alpha} a_{i\alpha}\, b_{\alpha k} = e_{ik}.</mrow>
+            </md>
+            Ist ein System von <m>n</m> Funktionen <m>\varphi_1(x), \cdots, \varphi_n(x)</m> zu sich selbst reziprok, so ist es im Intervalle <m>J</m> orthogonal, d. h. es ist
+            <md>
+                <mrow>\int_a^b \varphi_\alpha(x)\, \varphi_\beta(x)\, dx = e_{\alpha\beta}.</mrow>
+            </md>
+        </p>
+        <p>
+            Sind zwei Systeme von je <m>n</m> Funktionen zueinander im Intervalle <m>J</m> reziprok, so besteht jedes von ihnen aus <m>n</m> <em>linear unabhängigen</em> Funktionen, auch dann wenn dieselben komplexe Funktionen der reellen Variabeln <m>x</m> sein sollten. Denn bestünde eine Gleichung der Form
+            <md>
+                <mrow>c_1\, \varphi_1(x) + c_2\, \varphi_2(x) + \cdots + c_n\, \varphi_n(x) = 0,</mrow>
+            </md>
+            so bilde man mit den zu den Konstanten <m>c</m> konjugierten Größen <m>\bar{c}_1, \bar{c}_2, \cdots, \bar{c}_n</m> die Funktion
+            <md>
+                <mrow>\Psi(x) = \bar{c}_1\, \psi_1(x) + \bar{c}_2\, \psi_2(x) + \cdots + \bar{c}_n\, \psi_n(x),</mrow>
+            </md>
+            dann wäre, da <m>\Phi(x) = \sum\limits_{\alpha} c_\alpha\, \varphi_\alpha(x)</m> identisch verschwindet, auch
+            <md>
+                <mrow>\int_a^b \Phi(x)\, \Psi(x)\, dx = \int_a^b \sum_{\alpha\beta} c_\alpha\, \bar{c}_\beta\, \varphi_\alpha(x)\, \psi_\beta(x)\, dx = \sum_{\alpha} c_\alpha\, \bar{c}_\alpha</mrow>
+            </md>
+            gleich Null, und das ist unmöglich, weil <m>\sum\limits_{\alpha} c_\alpha\, \bar{c}_\alpha</m> eine Summe von lauter reellen Quadraten ist. Analog ergibt sich die lineare Unabhängigkeit der <m>n</m> Funktionen <m>\psi_\alpha(x)</m>.
+        </p>
+        <p>
+            Nimmt man von den beiden Systemen <xref ref="landsberg-1910-s1-eq-1" text="custom">(1)</xref> bloß an, daß die aus den <m>n^2</m> Integralen
+            <md>
+                <mrow>\int_a^b \varphi_i(x)\, \psi_k(x)\, dx = g_{ik}</mrow>
+            </md>
+            gebildete Determinante
+            <md>
+                <mrow>|g_{ik}| \qquad (i, k = 1, 2, \cdots, n)</mrow>
+            </md>
+            von Null verschieden ist, so besteht jedes der beiden Systeme aus linear unabhängigen Elementen und man kann das erste oder das zweite so
+            <!-- page 231 (PDF 235) -->
+            linear transformieren, daß ein Paar reziproker Systeme entsteht. In der Tat, setzt man:
+            <md>
+                <mrow>\psi_k'(x) = \sum_{\alpha} h_{\alpha k}\, \psi_\alpha(x)</mrow>
+            </md>
+            und nimmt das System <m>(h_{ik})</m> reziprok zu <m>(g_{ik})</m> an, so ist
+            <md>
+                <mrow>\int_a^b \varphi_i(x)\, \psi_k'(x)\, dx = \sum_{\alpha} \int_a^b \varphi_i(x)\, h_{\alpha k}\, \psi_\alpha(x)\, dx = \sum_{\alpha} h_{\alpha k}\, g_{i\alpha} = e_{ik}.</mrow>
+            </md>
+            Statt dessen könnte man auch das zweite System beibehalten und das erste durch
+            <md>
+                <mrow>\varphi_k'(x) = \sum_{\alpha} h_{k\alpha}\, \varphi_\alpha(x)</mrow>
+            </md>
+            ersetzen.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="landsberg-1910-sec-2">
+        <title>Das Multiplikationstheorem für Integraldeterminanten</title>
+        <p>
+            Die im Vorstehenden auftretende <m>n</m>-gliedrige Determinante
+            <md>
+                <mrow>\Delta = |g_{ik}| \qquad (i, k = 1, 2, \cdots, n),</mrow>
+            </md>
+            deren Elemente Integrale sind, kann in ein <m>n</m>-faches Integral umgeformt werden vermöge eines Satzes, der im folgenden zur Anwendung kommt und eine direkte Erweiterung des Multiplikationstheorems der Determinanten ist. Dieser Satz, der bisher nicht formuliert zu sein scheint, lautet:
+        </p>
+        <!-- Original: unnumbered statement in italics, no heading (PDF 235) -->
+        <theorem xml:id="landsberg-1910-thm-multiplikation">
+            <statement>
+                <p>
+                    Sind <m>\varphi_1(x), \cdots, \varphi_n(x),\ \psi_1(x), \cdots, \psi_n(x)</m> <m>2n</m> im Intervalle <m>J</m> integrabele Funktionen, so gilt die Identität:
+                    <md>
+                        <mrow>\amp \begin{vmatrix} \displaystyle\int_a^b \varphi_1(x)\, \psi_1(x)\, dx \amp \displaystyle\int_a^b \varphi_1(x)\, \psi_2(x)\, dx \amp \cdots \amp \displaystyle\int_a^b \varphi_1(x)\, \psi_n(x)\, dx \\ \displaystyle\int_a^b \varphi_2(x)\, \psi_1(x)\, dx \amp \displaystyle\int_a^b \varphi_2(x)\, \psi_2(x)\, dx \amp \cdots \amp \displaystyle\int_a^b \varphi_2(x)\, \psi_n(x)\, dx \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ \displaystyle\int_a^b \varphi_n(x)\, \psi_1(x)\, dx \amp \displaystyle\int_a^b \varphi_n(x)\, \psi_2(x)\, dx \amp \cdots \amp \displaystyle\int_a^b \varphi_n(x)\, \psi_n(x)\, dx \end{vmatrix}</mrow>
+                        <mrow>\amp = \frac{1}{n!} \int_a^b dx_1 \cdots dx_n \begin{vmatrix} \varphi_1(x_1) \amp \varphi_1(x_2) \cdots \amp \varphi_1(x_n) \\ \varphi_2(x_1) \amp \varphi_2(x_2) \cdots \amp \varphi_2(x_n) \\ \cdot \amp \cdot \amp \cdot \\ \varphi_n(x_1) \amp \varphi_n(x_2) \cdots \amp \varphi_n(x_n) \end{vmatrix} \cdot \begin{vmatrix} \psi_1(x_1) \amp \psi_1(x_2) \cdots \amp \psi_1(x_n) \\ \psi_2(x_1) \amp \psi_2(x_2) \cdots \amp \psi_2(x_n) \\ \cdot \amp \cdot \amp \cdot \\ \psi_n(x_1) \amp \psi_n(x_2) \cdots \amp \psi_n(x_n) \end{vmatrix},</mrow>
+                    </md>
+                    <!-- The mark after the second determinant is faint; read as a comma. -->
+                    worin das <m>n</m>-fache Integral auf der rechten Seite über alle <m>n</m> Variabeln von <m>a</m> bis <m>b</m> zu erstrecken ist.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 232 (PDF 236) -->
+        <p>
+            In der Tat entwickelt man die auf der linken Seite der Gleichung stehende Determinante <m>\Delta</m>, so wird deren allgemeines Glied gleich dem <m>n</m>-fachen Integral:
+            <md>
+                <mrow>\pm \int_a^b dx_1 \cdots dx_n\, \varphi_1(x_1)\, \psi_\alpha(x_1)\, \varphi_2(x_2)\, \psi_\beta(x_2) \cdots \varphi_n(x_n)\, \varphi_\nu(x_n),</mrow>
+            </md>
+            <!-- As printed: the last factor is \varphi_\nu(x_n), not \psi_\nu(x_n) (confirmed at 600 dpi). -->
+            worin <m>\alpha, \beta, \cdots, \nu</m> eine Permutation der Indizes <m>1, 2, \cdots, n</m> und <m>\pm</m> das zugehörige Vorzeichen bedeutet. Daher ist:
+            <md>
+                <mrow>\Delta = \int_a^b dx_1 \cdots dx_n\, \varphi_1(x_1)\, \varphi_2(x_2) \cdots \varphi_n(x_n) \begin{vmatrix} \psi_1(x_1) \amp \psi_1(x_2) \amp \cdots \psi_1(x_n) \\ \psi_2(x_1) \amp \psi_2(x_2) \amp \cdots \psi_2(x_n) \\ \cdot \amp \cdot \amp \cdot \\ \psi_n(x_1) \amp \psi_n(x_2) \amp \cdots \psi_n(x_n) \end{vmatrix},</mrow>
+            </md>
+            und wenn man hier die Integrationsvariabeln <m>x_1, x_2, \cdots, x_n</m> allen möglichen Permutationen unterwirft und die entstehenden <m>n!</m> Gleichungen addiert, so ergibt sich die Behauptung.
+        </p>
+        <p>
+            Hieraus folgt z. B. in dem Falle, daß <m>\psi_\alpha(x)</m> die zu <m>\varphi_\alpha(x)</m> gehörige konjugierte Funktion <m>\bar{\varphi}_\alpha(x)</m> ist, daß die Determinante <m>\Delta</m> dann und nur dann verschwindet, wenn die <m>n</m> Funktionen <m>\varphi_1(x), \varphi_2(x), \cdots, \varphi_n(x)</m> ein linear abhängiges System bilden<!-- Original: footnote *) (PDF 236) --><fn xml:id="landsberg-1910-fn-7">Dieses spezielle Theorem findet sich (für den Fall reeller Funktionen) bei G. Kowalewski, <pubtitle>Einführung in die Determinantentheorie einschließlich der unendlichen und der Fredholmschen Determinanten</pubtitle>, Leipzig 1909, S. 321. Die Determinante <m>\Delta</m> wird daselbst alsdann als Gramsche Determinante bezeichnet. Ebenso ist die obige Determinantenrelation für diesen besonderen Fall bereits von Herrn E. Fischer ausgesprochen worden: <q>Über den Hadamardschen Determinantensatz</q>, <pubtitle>Archiv der Math. u. Phys.</pubtitle> 3. Reihe, Bd. 13 (1908), S. 32<ndash/>40.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="landsberg-1910-sec-3">
+        <title>Die Fredholmsche Funktion und die adjungierten Formen eines Kernes</title>
+        <p>
+            Die beiden reellen Variabeln <m>s</m> und <m>t</m> mögen sich im Intervalle von 0 bis 1 bewegen; von der Kernfunktion <m>K(s, t)</m> werde, ebenso wie bei Herrn Fredholm, vorausgesetzt, daß sie endlich und in jedem Teile des Bereiches <m>0 \leqq \left\{ \begin{smallmatrix} s \\ t \end{smallmatrix} \right\} \leqq 1</m> integrabel sei.<!-- Original: footnote **) (PDF 236) --><fn xml:id="landsberg-1910-fn-8">Diese Voraussetzung ist bei <em>allen</em> im folgenden auftretenden Funktionen festgehalten, auch wo sie nicht mehr besonders angegeben wird.</fn> Die Funktion braucht nicht reell zu sein, sondern kann auch komplexe Werte annehmen.
+        </p>
+        <!-- page 233 (PDF 237) -->
+        <p>
+            Teilt man nun jedes der beiden Intervalle <m>0 \leqq s \leqq 1</m>, <m>0 \leqq t \leqq 1</m> in <m>n</m> gleiche Teile und bildet die Teilwerte
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s3-eq-1">K\left(\frac{g}{n}, \frac{h}{n}\right) = k_{gh} \qquad (g, h = 1, 2, \cdots, n) \tag{1}</mrow>
+            </md>
+            und die charakteristische Determinante
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s3-eq-2">f_n(\zeta) = \begin{vmatrix} 1 - \zeta k_{11} \amp - \zeta k_{12} \amp \cdots \amp - \zeta k_{1n} \\ - \zeta k_{21} \amp 1 - \zeta k_{22} \amp \cdots \amp - \zeta k_{2n} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ - \zeta k_{n1} \amp - \zeta k_{n2} \amp \cdots \amp 1 - \zeta k_{nn} \end{vmatrix} = |e_{gh} - \zeta k_{gh}|, \tag{2}</mrow>
+            </md>
+            so konvergiert auf Grund eines vielbenutzten Determinantensatzes von Hadamard<!-- Original: footnote *) (PDF 237) --><fn xml:id="landsberg-1910-fn-9">Hadamard, Résolution d'une question relative aux déterminants. <pubtitle>Bulletin des sciences math.</pubtitle> 2. sér. t. 17, S. 240<ndash/>246 (1893). Vgl. auch E. Fischer l. c. und Wirtinger, <pubtitle>Monatshefte f. Math. u. Phys.</pubtitle> (1907).</fn> die Reihe der Funktionen <m>f_n\left(\frac{z}{n}\right)</m> für unendlich große <m>n</m> gleichmäßig gegen eine ganze (im allgemeinen transzendente) Funktion von <m>z</m>, die <em>Fredholmsche Funktion</em>
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s3-eq-3">F(z) = \lim_{n=\infty} f_n\left(\frac{z}{n}\right), \tag{3}</mrow>
+            </md>
+            wobei
+            <!-- Original: (3a) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s3-eq-3a">F(z) = 1 + \sum_{h=1}^{n} \frac{(-z)^h}{h!} \int_0^1 ds_1 \cdots ds_h\, |K(s_\alpha, s_\beta)| \qquad (\alpha, \beta = 1, 2, \cdots, h) \tag{3a}</mrow>
+            </md>
+            <!-- As printed: the upper limit of the sum is n (not \infty as in (6a), (8a)). -->
+            ist.
+        </p>
+        <p>
+            Ebenso wie aus der charakteristischen Determinante <xref ref="landsberg-1910-s3-eq-2" text="custom">(2)</xref> durch Ränderung mit unbestimmten Variabeln die sogenannten adjungierten bilinearen Formen hervorgehen, ebenso entstehen aus der Fredholmschen Funktion durch Hinzunahme einer geeigneten Anzahl willkürlicher Funktionen neue Bildungen, welche passend die <em>zum Kerne <m>K</m> gehörigen adjungierten Integralformen</em> genannt werden können. Aus der ersten Adjungierten:
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s3-eq-4">f_n\left(\zeta, \stk{x}{y}\right) = \begin{vmatrix} 0 \amp x_1, \amp x_2 \amp \cdots \amp x_n \\ y_1 \amp 1 - \zeta k_{11} \amp - \zeta k_{12} \amp \cdots \amp - \zeta k_{1n} \\ y_2 \amp - \zeta k_{21} \amp 1 - \zeta k_{22} \amp \cdots \amp - \zeta k_{2n} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ y_n \amp - \zeta k_{n1} \amp - \zeta k_{n2} \amp \cdots \amp 1 - \zeta k_{nn} \end{vmatrix} = \begin{vmatrix} 0 \amp x_h \\ y_g \amp e_{gh} - \zeta k_{gh} \end{vmatrix} \tag{4}</mrow>
+            </md>
+            entsteht zunächst, wenn <m>x(s)</m> und <m>y(t)</m> zwei in unserem Intervalle endliche und integrable Funktionen bedeuten und
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s3-eq-5">x_h = x\left(\frac{h}{n}\right), \qquad y_h = y\left(\frac{h}{n}\right) \tag{5}</mrow>
+            </md>
+            <!-- page 234 (PDF 238) -->
+            angenommen wird, durch Grenzübergang die erste adjungierte Integralform:
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s3-eq-6">F\left(z, \stk{x}{y}\right) = \lim_{n=\infty} \frac{1}{n} f_n\left(\frac{z}{n}, \stk{x}{y}\right), \tag{6}</mrow>
+            </md>
+            oder
+            <!-- Original: (6a) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s3-eq-6a">F\left(z, \stk{x}{y}\right) = \sum_{h=1}^{\infty} \frac{(-z)^{h-1}}{h!} \int_0^1 ds_1 \cdots ds_h \begin{vmatrix} 0 \amp x(s_\beta) \\ y(s_\alpha) \amp K(s_\alpha, s_\beta) \end{vmatrix} \qquad (\alpha, \beta = 1, 2, \cdots, h) \tag{6a}</mrow>
+            </md>
+            welche ebenfalls eine ganze transzendente Funktion ist, deren Koeffizienten aber erst nach Auswahl der Funktionen <m>x</m> und <m>y</m> bestimmt sind. Außer dieser sind aber für unsere Untersuchung auch die höheren adjungierten Integralformen erforderlich, die durch mehrfache Ränderung entstehen. Wir bilden, wenn
+            <md>
+                <mrow>x_1^{(\varrho)}, x_2^{(\varrho)}, \cdots, x_n^{(\varrho)} \quad \text{und} \quad y_1^{(\varrho)}, y_2^{(\varrho)}, \cdots, y_n^{(\varrho)}</mrow>
+            </md>
+            für <m>\varrho = 1, 2, \cdots, r</m> <m>2r</m> Reihen von Unbestimmten bedeuten, die adjungierte Form <m>r^{\text{ter}}</m> Ordnung:
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s3-eq-7">f_n\left(\zeta, \stk{x^{(1)}, x^{(2)}, \cdots, x^{(r)}}{y^{(1)}, y^{(2)}, \cdots, y^{(r)}}\right) = \begin{vmatrix} 0 \amp \cdots \amp 0 \amp x_1^{(1)} \amp x_2^{(1)} \amp \cdots \amp x_n^{(1)} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ 0 \amp \cdots \amp 0 \amp x_1^{(r)} \amp x_2^{(r)} \amp \cdots \amp x_n^{(r)} \\ y_1^{(1)} \amp \cdots \amp y_1^{(r)} \amp 1 - \zeta k_{11} \amp - \zeta k_{12} \amp \cdots \amp - \zeta k_{1n} \\ y_2^{(1)} \amp \cdots \amp y_2^{(r)} \amp - \zeta k_{21} \amp 1 - \zeta k_{22} \amp \cdots \amp - \zeta k_{2n} \\ \vdots \amp \amp \vdots \amp \vdots \amp \vdots \amp \amp \vdots \\ y_n^{(1)} \amp \cdots \amp y_n^{(r)} \amp - \zeta k_{n1} \amp - \zeta k_{n2} \amp \cdots \amp 1 - \zeta k_{nn} \end{vmatrix} \tag{7}</mrow>
+            </md>
+            oder
+            <!-- Original: (7a) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s3-eq-7a">f_n\left(\zeta, \stk{x^{(1)}, x^{(2)}, \cdots, x^{(r)}}{y^{(1)}, y^{(2)}, \cdots, y^{(r)}}\right) = \begin{vmatrix} 0 \amp x_h^{(\varrho)} \\ y_g^{(\varrho)} \amp e_{gh} - \zeta k_{gh} \end{vmatrix} \tag{7a}</mrow>
+                <mrow>(\varrho = 1, 2, \cdots, r;\ g, h = 1, 2, \cdots, n).</mrow>
+            </md>
+            Sind nun
+            <md>
+                <mrow>x^{(1)}(s), x^{(2)}(s), \cdots, x^{(r)}(s) \quad \text{und} \quad y^{(1)}(t), y^{(2)}(t), \cdots, y^{(r)}(t)</mrow>
+            </md>
+            <m>2r</m> willkürliche endliche und integrable Funktionen und setzt man
+            <md>
+                <mrow>x_h^{(\varrho)} = x^{(\varrho)}\left(\frac{h}{n}\right), \qquad y_g^{(\varrho)} = y^{(\varrho)}\left(\frac{g}{n}\right),</mrow>
+            </md>
+            so wird die <m>r^{\text{te}}</m> adjungierte Integralform:
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s3-eq-8">F\left(z, \stk{x^{(1)}, x^{(2)}, \cdots, x^{(r)}}{y^{(1)}, y^{(2)}, \cdots, y^{(r)}}\right) = \lim_{n=\infty} \frac{1}{n^r} f_n\left(\frac{z}{n}, \stk{x^{(1)}, x^{(2)}, \cdots, x^{(r)}}{y^{(1)}, y^{(2)}, \cdots, y^{(r)}}\right) \tag{8}</mrow>
+            </md>
+            oder
+            <!-- Original: (8a) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s3-eq-8a">F\left(z, \stk{x^{(1)}, x^{(2)}, \cdots, x^{(r)}}{y^{(1)}, y^{(2)}, \cdots, y^{(r)}}\right) = \sum_{h=r}^{\infty} \frac{(-z)^{h-r}}{h!} \int_0^1 ds_1 \cdots ds_h \begin{vmatrix} 0, \amp x^{(\varrho)}(s_\beta) \\ y^{(\varrho)}(s_\alpha), \amp K(s_\alpha, s_\beta) \end{vmatrix} \tag{8a}</mrow>
+                <mrow>\begin{pmatrix} \alpha, \beta = 1, 2, \cdots, h \\ \varrho = 1, 2, \cdots, r \end{pmatrix}.</mrow>
+            </md>
+        </p>
+        <!-- page 235 (PDF 239) -->
+        <p>
+            Die erste adjungierte Integralform ist an Stelle einer etwas spezielleren Fredholmschen Bildung<!-- Original: footnote *) (PDF 239) --><fn xml:id="landsberg-1910-fn-10">Vgl. hierzu den folgenden Paragraphen.</fn> von Herrn Hilbert in seiner ersten Mitteilung über lineare Integralgleichungen eingeführt worden, und daselbst ist auch (S. 58<ndash/>60) der Beweis geführt, daß der Grenzprozeß in den Gleichungen <xref ref="landsberg-1910-s3-eq-3" text="custom">(3)</xref> und <xref ref="landsberg-1910-s3-eq-4" text="custom">(4)</xref> gleichmäßig konvergiert und eine beständig konvergente Potenzreihe liefert, wobei die dort zugrunde gelegte Beschränkung auf <em>stetige</em> und <em>symmetrische</em> Kerne für <em>diesen</em> Teil der Untersuchung ganz unerheblich ist. Der Nachweis, daß das gleiche auch für die höheren Integralformen zutrifft, kann nach dem gleichen Schema erfolgen und darf daher hier übergangen werden.
+        </p>
+        <p>
+            Ersetzt man in der ersten Adjungierten <m>f_n\left(\zeta, \stk{x}{y}\right)</m> die Variabeln <m>x_h</m> durch <m>\sum\limits_{g} k_{gh} x_g</m>, resp. <m>y_g</m> durch <m>\sum\limits_{h} k_{gh} y_h</m>, so erhält man die Identitäten:
+            <!-- Original: (9), one label for the braced pair -->
+            <md>
+                <mrow xml:id="landsberg-1910-s3-eq-9">\left\{ \begin{aligned} \amp \zeta f_n\left(\zeta, \stk{\sum_g k_{gh} x_g}{y}\right) = f(\zeta) \sum_g x_g y_g + f_n\left(\zeta, \stk{x}{y}\right), \\ \amp \zeta f_n\left(\zeta, \stk{x}{\sum_h k_{gh} y_h}\right) = f(\zeta) \sum_g x_g y_g + f_n\left(\zeta, \stk{x}{y}\right). \end{aligned} \right. \tag{9}</mrow>
+            </md>
+            <!-- As printed: f(\zeta) without the index n on both lines. -->
+            Aus diesen ergeben sich durch Grenzübergang die identischen Integralrelationen:<!-- Original: footnote **) (PDF 239) --><fn xml:id="landsberg-1910-fn-11">In den Formeln sind oftmals solche Variabeln, welche nur formale Bedeutung haben, aber im Endresultat nicht mehr auftreten, zur Erleichterung der Übersicht bloß durch Punkte bezeichnet.</fn>
+            <!-- Original: (10), one label for the braced pair -->
+            <md>
+                <mrow xml:id="landsberg-1910-s3-eq-10">\left\{ \begin{aligned} \amp z F\left(z, \stk{\int_0^1 K(s, \cdot)\, x(s)\, ds}{y}\right) = F(z) \int_0^1 x(s)\, y(s)\, ds + F\left(z, \stk{x}{y}\right), \\ \amp z F\left(z, \stk{x}{\int_0^1 K(\cdot, t)\, y(t)\, dt}\right) = F(z) \int_0^1 x(s)\, y(s)\, ds + F\left(z, \stk{x}{y}\right). \end{aligned} \right. \tag{10}</mrow>
+            </md>
+        </p>
+        <p>
+            In ähnlicher Weise ergeben sich für die höheren adjungierten Formen die Identitäten:
+            <!-- Original: (11¹) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s3-eq-11-1">\amp z F\left(z, \stk{x^{(1)}, \cdots, x^{(r-1)},}{y^{(1)}, \cdots, y^{(r-1)},}\ \stk{\int_0^1 K(s, \cdot)\, x^{(r)}(s)\, ds}{y^{(r)}}\right) = F\left(z, \stk{x^{(1)}, \cdots, x^{(r)}}{y^{(1)}, \cdots, y^{(r)}}\right)</mrow>
+                <mrow>\amp \quad + \sum_{\varrho=1}^{r} (-1)^{r-\varrho} F\left(z, \stk{x^{(1)}, \cdots\cdots\cdots, x^{(r-1)}}{y^{(1)}, \cdots, [y^{(\varrho)}], \cdots, y^{(r)}}\right) \cdot \int_0^1 x^{(r)}(s)\, y^{(\varrho)}(s)\, ds, \tag{$11^1$}</mrow>
+            </md>
+            <!-- page 236 (PDF 240) -->
+            <!-- Original: (11²) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s3-eq-11-2">\amp z F\left(z, \stk{x^{(1)}, \cdots, x^{(r-1)},}{y^{(1)}, \cdots, y^{(r-1)},}\ \stk{x^{(r)}}{\int_0^1 K(\cdot, t)\, y^{(r)}(t)\, dt}\right) = F\left(z, \stk{x^{(1)}, \cdots, x^{(r)}}{y^{(1)}, \cdots, y^{(r)}}\right)</mrow>
+                <mrow>\amp \quad + \sum_{\varrho=1}^{r} (-1)^{r-\varrho} F\left(z, \stk{x^{(1)}, \cdots, [x^{(\varrho)}], \cdots, x^{(r)}}{y^{(1)}, \cdots\cdots\cdots, y^{(r-1)}}\right) \cdot \int_0^1 y^{(r)}(s)\, x^{(\varrho)}(s)\, ds. \tag{$11^2$}</mrow>
+            </md>
+            Hierin bedeutet bei den auf den rechten Seiten obiger Gleichungen auftretenden Summen das Zeichen der eckigen Klammer, daß z. B. in der Zeile
+            <md>
+                <mrow>x^{(1)}, \cdots, [x^{(\varrho)}], \cdots, x^{(r)},</mrow>
+            </md>
+            <m>x^{(\varrho)}</m> aus der Reihe der übrigen Funktionen weggelassen werden soll.
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="landsberg-1910-sec-4">
+        <title>Lineare Integralgleichungen</title>
+        <p>
+            Es sei nun <m>z</m> eine Stelle der komplexen Zahlenebene, für welche die Funktion <m>F(z)</m> von Null verschieden ist, dann besitzt, wie Herr Fredholm bewiesen hat, die lineare Integralgleichung:
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s4-eq-1">\varphi(s) - z \int_0^1 K(s, t)\, \varphi(t)\, dt = g(s) \tag{1}</mrow>
+            </md>
+            eine und nur eine Lösung, wie auch im übrigen die integrable Funktion <m>g(s)</m> gewählt werden möge.
+        </p>
+        <p>
+            Ist nämlich <m>\varphi(s)</m> eine Lösung und <m>x(s)</m> eine völlig beliebige Funktion, so folgt aus der zweiten Gleichung <xref ref="landsberg-1910-s3-eq-10" text="custom">(10)</xref> des vorigen Paragraphen, wenn man <m>y</m> durch <m>\varphi</m> ersetzt:
+            <md>
+                <mrow>F\left(z, \stk{x}{\varphi - g}\right) = F(z) \int_0^1 x(s)\, \varphi(s)\, ds + F\left(z, \stk{x}{\varphi}\right),</mrow>
+            </md>
+            und es ist also für eine <em>unbestimmt</em> bleibende Funktion <m>x(t)</m>
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s4-eq-2">F(z) \cdot \int_0^1 x(t)\, \varphi(t)\, dt = - F\left(z, \stk{x}{g}\right). \tag{2}</mrow>
+            </md>
+            Die Funktion <m>\varphi(s)</m> selbst kann man aus dieser Gleichung, indem man die willkürliche Funktion <m>x(t) = K(s, t)</m> setzt, in der Form erhalten:
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s4-eq-3">\varphi(s) = g(s) - z\, \frac{F\left(z, \stk{K(s, \cdot)}{g}\right)}{F(z)}. \tag{3}</mrow>
+            </md>
+            Die mit unbestimmtem <m>x(t)</m> gebildete Gleichung <xref ref="landsberg-1910-s4-eq-2" text="custom">(2)</xref> bleibt aber stets die wesentliche für die Auflösung; man kann dann eben, wenn erforderlich,
+            <!-- page 237 (PDF 241); "erforder-lich" is divided across the page break -->
+            aus ihr die Funktion <m>\varphi(t)</m> selbst durch die angegebene Spezialisierung ableiten.
+        </p>
+        <p>
+            Daß umgekehrt die so bestimmte Funktion <m>\varphi(s)</m> wirklich die Gleichung <xref ref="landsberg-1910-s4-eq-1" text="custom">(1)</xref> befriedigt, ergibt sich jetzt aus der ersten Identität <xref ref="landsberg-1910-s3-eq-10" text="custom">(10)</xref> des vorigen Paragraphen. Auf Grund derselben erhält man nämlich, wenn man die Gleichung <xref ref="landsberg-1910-s4-eq-3" text="custom">(3)</xref> mit der willkürlichen Funktion <m>x(s)</m> multipliziert und sodann integriert,
+            <md>
+                <mrow>\int_0^1 x(s)\, \varphi(s)\, ds = - \frac{F\left(z, \stk{x}{g}\right)}{F(z)},</mrow>
+            </md>
+            d. h. die Gleichung <xref ref="landsberg-1910-s4-eq-2" text="custom">(2)</xref> folgt umgekehrt aus <xref ref="landsberg-1910-s4-eq-3" text="custom">(3)</xref>, und wenn man nunmehr wieder <m>x(t) = K(s, t)</m> setzt und die beiden Gleichungen <xref ref="landsberg-1910-s4-eq-2" text="custom">(2)</xref> und <xref ref="landsberg-1910-s4-eq-3" text="custom">(3)</xref> subtrahiert, so gelangt man zur Gleichung <xref ref="landsberg-1910-s4-eq-1" text="custom">(1)</xref>.
+        </p>
+        <p>
+            In ganz analoger Weise verfährt man bei der Auflösung der Integralgleichung
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s4-eq-4">\psi(t) - z \int_0^1 K(s, t)\, \psi(s)\, ds = h(t). \tag{4}</mrow>
+            </md>
+        </p>
+        <p>
+            Man erhält zunächst aus der ersten Identität <xref ref="landsberg-1910-s3-eq-10" text="custom">(10)</xref> des vorigen Paragraphen für eine willkürliche Funktion <m>y(t)</m>:
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s4-eq-5">F(z) \cdot \int_0^1 \psi(t)\, y(t)\, dt = - F\left(z, \stk{h}{y}\right). \tag{5}</mrow>
+            </md>
+            Also ergibt sich für <m>\psi(t)</m> selbst die Darstellung:
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s4-eq-6">\psi(t) = h(t) - z\, \frac{F\left(z, \stk{h}{K(\cdot, t)}\right)}{F(z)}. \tag{6}</mrow>
+            </md>
+        </p>
+        <p>
+            Die in den Gleichungen <xref ref="landsberg-1910-s4-eq-3" text="custom">(3)</xref> resp. <xref ref="landsberg-1910-s4-eq-6" text="custom">(6)</xref> vorkommenden adjungierten Formen lassen sich als Integralformen darstellen, wodurch die Auflösungsgleichungen dieselbe Gestalt erhalten, wie die Ausgangsgleichungen. Es ist nämlich, wie eine leichte Rechnung zeigt:
+            <!-- Original: (7), one label for the braced pair.  The resolvent \mathsf{K} is printed in a sans-serif K throughout, distinct from the kernel's italic K. -->
+            <md>
+                <mrow xml:id="landsberg-1910-s4-eq-7">\left\{ \begin{aligned} \amp - F\left(z, \stk{K(s, \cdot)}{g}\right) = \int_0^1 g(t)\, dt\, \mathsf{K}(z, s, t), \\ \amp - F\left(z, \stk{h}{K(\cdot, t)}\right) = \int_0^1 h(s)\, ds\, \mathsf{K}(z, s, t), \end{aligned} \right. \tag{7}</mrow>
+            </md>
+            worin
+            <!-- page 238 (PDF 242) -->
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s4-eq-8">\mathsf{K}(z, s, t) = \sum_{0}^{\infty} \frac{(-z)^h}{h!} \int_0^1 ds_1 \cdots ds_h \begin{vmatrix} K(s, t), \amp K(s, s_\beta) \\ K(s_\alpha, t), \amp K(s_\alpha, s_\beta) \end{vmatrix} \qquad (\alpha, \beta = 1, 2, \cdots, h) \tag{8}</mrow>
+            </md><!-- Original: footnote *) printed inside the display, after its closing bracket (PDF 242); a display holds no footnote, so it is hung after it --><fn xml:id="landsberg-1910-fn-12">In dieser Summe ist das als erstes Glied auftretende nullfache Integral durch <m>K(s, t)</m> zu ersetzen.</fn>
+            oder
+            <!-- Original: (8a) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s4-eq-8a">\mathsf{K}(z, s, t) = K(s, t) \cdot F(z) - z F\left(z, \stk{K(s, \cdot)}{K(\cdot, t)}\right). \tag{8a}</mrow>
+            </md>
+            ist. Diese Funktion ist es, welche Herr Fredholm den ersten Minor der <q>Determinante</q> <m>F(z)</m>, Herr Hilbert (nach Division durch <m>F(z)</m>) die lösende Funktion des Kernes <m>K(s, t)</m> nennt; sie ist also nur ein besonderer Fall der ersten adjungierten Integralform. Umgekehrt aber läßt sich leicht zeigen, daß die erste adjungierte Integralform durch den ersten Minor dargestellt werden kann; beide Bildungen sind daher nicht wesentlich verschieden. Mit Einführung der Funktion <m>\mathsf{K}(z, s, t)</m> erhält man noch für die Ableitung der Fredholmschen Funktion die später zu benutzende Gleichung:
+            <!-- Original: (9) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s4-eq-9">- F'(z) = \int_0^1 \mathsf{K}(z, s, s)\, ds. \tag{9}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="landsberg-1910-sec-5">
+        <title>Lösung der linearen Integralkongruenz und Bestimmung der Eigenfunktionen im Falle eines einfachen Elementarteilers</title>
+        <p>
+            Es sei jetzt <m>z = \lambda</m> ein <m>p</m>-facher Eigenwert des Kernes <m>K(s, t)</m>, d. h. eine <m>p</m>-fache Nullstelle der Fredholmschen Funktion <m>F(z)</m>. Es werde ferner zunächst angenommen, daß <m>z = \lambda</m> keine Nullstelle der ersten adjungierten Funktion <m>F\left(z, \stk{x}{y}\right)</m> ist, so daß die Integralform
+            <md>
+                <mrow>F\left(\lambda, \stk{x}{y}\right) \neq 0</mrow>
+            </md>
+            ist, wenn die Funktionen <m>x</m> und <m>y</m> entweder unbestimmt bleiben oder in geeigneter Weise ausgewählt werden. Wenn diese Bedingung erfüllt ist, so werde <m>K(s, t)</m> als <em>elementare Kernfunktion in Beziehung auf den Eigenwert <m>\lambda</m></em> oder als <em>Kernfunktion mit dem einfachen Elementarteiler <m>(z - \lambda)^p</m></em> bezeichnet.
+        </p>
+        <p>
+            Alsdann behaupte ich, daß <em>jede der beiden Kongruenzen</em>
+            <!-- Original: (1), the label printed between the two lines -->
+            <md>
+                <mrow xml:id="landsberg-1910-s5-eq-1">\amp \varphi_z(s) - z \int_0^1 K(s, t)\, \varphi_z(t)\, dt \equiv 0 \qquad (\text{mod. } (z - \lambda)^p) \tag{1}</mrow>
+                <mrow>\amp \psi_z(t) - z \int_0^1 K(s, t)\, \psi_z(s)\, ds \equiv 0 \qquad (\text{mod. } (z - \lambda)^p)</mrow>
+            </md>
+            <!-- page 239 (PDF 243) -->
+            <em>eine einzige primitive Lösung besitzt</em>. Eine derartige Integralkongruenz fordert nämlich die Aufsuchung einer Funktion <m>\varphi_z(s)</m>, resp. <m>\psi_z(t)</m>, welche außer von der Variabeln noch von einem Parameter <m>z</m> abhängt; in Beziehung auf diesen aber soll die Funktion analytisch und bei <m>z = \lambda</m> holomorph, also nach <em>ganzen</em> Potenzen von <m>(z - \lambda)</m> entwickelbar sein. Nach Einsetzung einer derartigen Funktion soll die linke Seite der obigen Kongruenzen durch <m>(z - \lambda)^p</m> teilbar werden. Zwei Lösungen <m>\varphi_z(s)</m> und <m>\bar{\varphi}_z(s)</m> gelten als nicht voneinander verschieden, wenn sie mod. <m>(z - \lambda)^p</m> proportional sind, d. h. wenn sie auseinander durch Multiplikation mit einer zwar von <m>z</m> abhängigen, aber <em>von <m>s</m> unabhängigen</em> Funktion hervorgehen. Eine Lösung heißt primitiv, wenn sie nicht durch <m>z - \lambda</m> teilbar ist.
+        </p>
+        <p>
+            Zufolge der obigen Bemerkungen kann jede der Kongruenzen auch in ein <em>System von Integralgleichungen</em> aufgelöst werden. Wir können nämlich die Funktionen <m>\varphi_z(s)</m> und <m>\psi_z(s)</m> in eine Potenzreihe entwickeln und bis auf höhere Potenzen von <m>z - \lambda</m>
+            <!-- Original: (2), the label printed between the two lines -->
+            <md>
+                <mrow xml:id="landsberg-1910-s5-eq-2">\amp \varphi_z(s) = \varphi_0(s) + \varphi_1(s)\, \frac{z - \lambda}{z} + \varphi_2(s) \left(\frac{z - \lambda}{z}\right)^2 + \cdots + \varphi_{p-1}(s) \left(\frac{z - \lambda}{z}\right)^{p-1} \tag{2}</mrow>
+                <mrow>\amp \psi_z(s) = \psi_0(s) + \psi_1(s)\, \frac{z - \lambda}{z} + \psi_2(s) \left(\frac{z - \lambda}{z}\right)^2 + \cdots + \psi_{p-1}(s) \left(\frac{z - \lambda}{z}\right)^{p-1}</mrow>
+            </md>
+            setzen, wo die Koeffizienten <m>\varphi_0(s) \cdots \psi_{p-1}(s)</m> nicht mehr von <m>z</m> abhängen; hierbei dient es zur Vereinfachung der nachfolgenden Rechnungen, wenn die Taylorsche Entwickelung nicht nach Potenzen von <m>z - \lambda</m>, sondern von <m>\frac{z - \lambda}{z}</m> fortschreitet, was offenbar ebenfalls zulässig ist. Dann wird die erste der beiden Kongruenzen durch Koeffizientenvergleichung völlig äquivalent dem folgenden System von <m>p</m> Integralgleichungen:
+            <!-- Original: (3), one label for the braced system -->
+            <md>
+                <mrow xml:id="landsberg-1910-s5-eq-3">\left\{ \begin{aligned} \amp \varphi_0(s) \amp \amp - \lambda \int_0^1 K(s, t)\, \varphi_0(t)\, dt = 0 \\ \amp \varphi_1(s) \amp \amp - \lambda \int_0^1 K(s, t)\, \varphi_1(t)\, dt = \varphi_0(s) \\ \amp \varphi_2(s) \amp \amp - \lambda \int_0^1 K(s, t)\, \varphi_2(t)\, dt = \varphi_1(s) \\ \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\ \amp \varphi_{p-1}(s) \amp \amp - \lambda \int_0^1 K(s, t)\, \varphi_{p-1}(t)\, dt = \varphi_{p-2}(s). \end{aligned} \right. \tag{3}</mrow>
+            </md>
+            Ebenso kann die zweite Kongruenz durch das System von <m>p</m> Integralgleichungen ersetzt werden:
+            <!-- page 240 (PDF 244) -->
+            <!-- Original: (4), one label for the braced system -->
+            <md>
+                <mrow xml:id="landsberg-1910-s5-eq-4">\left\{ \begin{aligned} \amp \psi_0(t) \amp \amp - \lambda \int_0^1 K(s, t)\, \psi_0(s)\, ds = 0 \\ \amp \psi_1(t) \amp \amp - \lambda \int_0^1 K(s, t)\, \psi_1(s)\, ds = \psi_0(t) \\ \amp \psi_2(t) \amp \amp - \lambda \int_0^1 K(s, t)\, \psi_2(s)\, ds = \psi_1(t) \\ \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\ \amp \psi_{p-1}(t) \amp \amp - \lambda \int_0^1 K(s, t)\, \psi_{p-1}(s)\, ds = \psi_{p-2}(t). \end{aligned} \right. \tag{4}</mrow>
+            </md>
+        </p>
+        <p>
+            In Erweiterung einer bekannten Terminologie Hilberts mag ein derartiges System von <m>2p</m> Funktionen
+            <md>
+                <mrow>\amp \varphi_0(s), \varphi_1(s), \cdots, \varphi_{p-1}(s)</mrow>
+                <mrow>\amp \psi_0(s), \psi_1(s), \cdots, \psi_{p-1}(s)</mrow>
+            </md>
+            ein System von adjungierten Eigenfunktionen genannt werden<!-- Original: footnote *) (PDF 244) --><fn xml:id="landsberg-1910-fn-13">Eine etwas allgemeinere Formulierung des hier zugrunde gelegten Begriffs der Eigenfunktionen erfolgt später in <xref ref="landsberg-1910-sec-8" text="custom">§ 8</xref> auf <xref ref="landsberg-1910-s8-allgemein" text="custom">S. 262</xref>.</fn>, falls sie alle von Null verschieden sind.
+        </p>
+        <p>
+            Eine Integralkongruenz ist hiernach weiter nichts, als eine Zusammenfassung eines Gleichungssystemes zu einer einzigen Relation; diese Umformung erleichtert aber die Übersicht und erweist sich für die Bestimmung der Eigenfunktion <m>\varphi_h(s)</m>, resp. <m>\psi_h(t)</m><!-- The tiny subscript is the same glyph as in \psi_h(t) on PDF 247; read as h (a generic index), though at 600 dpi it could also be \lambda; listed for the reviewer. --> als zweckmäßig.
+        </p>
+        <p>
+            Um nun die obige Behauptung zu beweisen, ersetzen wir die erste der beiden Kongruenzen durch die Gleichung:
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s5-eq-5">\varphi_z(z) - z \int_0^1 K(s, t)\, \varphi_z(t)\, dt = (z - \lambda)^p\, v(s), \tag{5}</mrow>
+            </md>
+            <!-- As printed: \varphi_z(z) on the left (the argument is the italic z, not s; confirmed at 600 dpi). -->
+            worin <m>v(s)</m> eine ganz willkürliche Funktion sein soll, die auch den Parameter <m>z</m> enthalten kann, aber in Beziehung auf diesen analytisch und bei <m>z = \lambda</m> regulär sein muß; es ist zu zeigen, daß alsdann die hierdurch eindeutig bestimmte Funktion <m>\varphi_z(s)</m> die gleiche Eigenschaft hat. Dann ergibt sich für diese bei unbestimmt bleibendem <m>z</m> zufolge des vorigen Paragraphen eine einzige Lösung und man erhält, wenn <m>x(s)</m> eine beliebige Funktion ist, aus der Gleichung <xref ref="landsberg-1910-s4-eq-2" text="custom">(2)</xref>
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s5-eq-6">\int_0^1 \varphi_z(t)\, x(t)\, dt = - \frac{(z - \lambda)^p\, F\left(z, \stk{x}{v}\right)}{F(z)}. \tag{6}</mrow>
+            </md>
+            <!-- page 241 (PDF 245) -->
+            Die rechte Seite der Gleichung hat aber zufolge unserer Voraussetzung bei <m>z = \lambda</m> keinen Pol, sie kann daher in eine nur <em>positive</em> Potenzen von <m>z - \lambda</m> enthaltende Potenzreihe entwickelt werden und der Komplex der ersten <m>p</m> Glieder ergibt alsdann eine Lösung unserer Kongruenz, wenn wieder <m>x(t) = K(s, t)</m> gesetzt wird. In ganz gleicher Weise findet man für die zweite Kongruenz die Lösung:
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s5-eq-7">\int_0^1 \psi_z(t)\, y(t)\, dt = - \frac{(z - \lambda)^p\, F\left(z, \stk{w}{y}\right)}{F(z)}, \tag{7}</mrow>
+            </md>
+            wo <m>w</m> und <m>y</m> ebenfalls willkürliche Funktionen sind.
+        </p>
+        <p>
+            Es bleibt noch zu zeigen, daß die Lösung <xref ref="landsberg-1910-s5-eq-6" text="custom">(6)</xref>, resp. <xref ref="landsberg-1910-s5-eq-7" text="custom">(7)</xref> von der willkürlichen Funktion <m>v</m>, resp. <m>w</m> unabhängig ist, daß also zwei Lösungen, die mit verschiedenen Funktionen <m>v</m> und <m>\bar{v}</m> gebildet sind, sich mod <m>(z - \lambda)^p</m> nur durch einen von <m>s</m> unabhängigen Faktor unterscheiden. Zu diesem Zwecke betrachten wir die adjungierte Form zweiter Ordnung:
+            <!-- The elements of this determinant are printed with \varkappa (ϰ) where (2), (4), (7) of § 3 have k. -->
+            <md>
+                <mrow>f_n\left(\zeta, \stk{x, \xi}{y, \eta}\right) = \begin{vmatrix} 0 \amp 0 \amp x_1 \amp x_2 \amp \cdots \amp x_n \\ 0 \amp 0 \amp \xi_1 \amp \xi_2 \amp \cdots \amp \xi_n \\ y_1 \amp \eta_1 \amp 1 - \zeta \varkappa_{11} \amp - \zeta \varkappa_{12} \amp \cdots \amp - \zeta \varkappa_{1n} \\ y_2 \amp \eta_2 \amp - \zeta \varkappa_{21} \amp 1 - \zeta \varkappa_{22} \amp \cdots \amp - \zeta \varkappa_{2n} \\ \vdots \amp \vdots \amp \amp \vdots \amp \amp \\ y_n \amp \eta_n \amp - \zeta \varkappa_{n1} \amp - \zeta \varkappa_{n2} \amp \cdots \amp 1 - \zeta \varkappa_{nn} \end{vmatrix}</mrow>
+            </md>
+            und bilden für diese die bekannte Minorenrelation:
+            <md>
+                <mrow>f_n(\zeta)\, f_n\left(\zeta, \stk{x, \xi}{y, \eta}\right) = f_n\left(\zeta, \stk{x}{y}\right) f_n\left(\zeta, \stk{\xi}{\eta}\right) - f_n\left(\zeta, \stk{x}{\eta}\right) f_n\left(\zeta, \stk{\xi}{y}\right).</mrow>
+            </md>
+            Aus dieser ergibt sich durch Grenzübergang die wichtige Relation:
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s5-eq-8">F(z)\, F\left(z, \stk{x, \xi}{y, \eta}\right) = F\left(z, \stk{x}{y}\right) F\left(z, \stk{\xi}{\eta}\right) - F\left(z, \stk{x}{\eta}\right) F\left(z, \stk{\xi}{y}\right), \tag{8}</mrow>
+            </md>
+            in welcher <m>x, y, \xi, \eta</m> vier willkürliche Funktionen bedeuten. Zufolge dieser Relation ist, wenn die Funktion <m>\xi</m> willkürlich aber fest gewählt wird,
+            <md>
+                <mrow>\frac{(z - \lambda)^p\, F\left(z, \stk{x}{v}\right)}{F(z)}\, F\left(z, \stk{\xi}{\bar{v}}\right) - \frac{(z - \lambda)^p\, F\left(z, \stk{x}{\bar{v}}\right)}{F(z)}\, F\left(z, \stk{\xi}{v}\right)</mrow>
+            </md>
+            durch <m>(z - \lambda)^p</m> teilbar und es verhält sich also mod. <m>(z - \lambda)^p</m>:
+            <md>
+                <mrow>\frac{(z - \lambda)^p\, F\left(z, \stk{x}{v}\right)}{F(z)} : \frac{(z - \lambda)^p\, F\left(z, \stk{x}{\bar{v}}\right)}{F(z)} \equiv F\left(z, \stk{\xi}{v}\right) : F\left(z, \stk{\xi}{\bar{v}}\right),</mrow>
+            </md>
+            <!-- page 242 (PDF 246) -->
+            d. h. die beiden Integrale <m>\int_0^1 \varphi_z(t)\, x(t)\, dt</m> und <m>\int_0^1 \bar{\varphi}_z(t)\, x(t)\, dt</m>, die zu verschiedenen Lösungen <m>\varphi_z(t)</m> und <m>\bar{\varphi}_z(t)</m> gehören, sind mod. <m>(z - \lambda)^p</m> proportional und der Quotient ist von der willkürlichen Funktion <m>x(t)</m> ganz unabhängig. Ersetzt man sodann <m>x(t)</m> durch <m>K(s, t)</m>, um <m>\varphi_z(s)</m> selbst darzustellen, so bleibt der Quotient der beiden Lösungen von dem Parameter <m>s</m> unabhängig, die beiden Lösungen sind also nicht wesentlich voneinander verschieden.
+        </p>
+        <p>
+            Aus der Identität <xref ref="landsberg-1910-s5-eq-8" text="custom">(8)</xref> läßt sich noch ein weiterer wesentlicher Schluß ziehen. Da nämlich <m>F(z)</m> durch <m>(z - \lambda)^p</m> teilbar ist, so folgt identisch:
+            <md>
+                <mrow>F\left(z, \stk{x}{y}\right) F\left(z, \stk{\xi}{\eta}\right) \equiv F\left(z, \stk{x}{\eta}\right) F\left(z, \stk{\xi}{y}\right) \qquad (\text{mod. } (z - \lambda)^p).</mrow>
+            </md>
+            Nimmt man daher, was zulässig ist, die willkürlichen Funktionen <m>v</m> und <m>w</m> in den Gleichungen <xref ref="landsberg-1910-s5-eq-6" text="custom">(6)</xref> und <xref ref="landsberg-1910-s5-eq-7" text="custom">(7)</xref> so an, daß <m>F\left(\lambda, \stk{w}{v}\right)</m> von Null verschieden ist, so ergibt sich durch Multiplikation beider Gleichungen die Relation:
+            <!-- Original: (9) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s5-eq-9">F\left(z, \stk{x}{y}\right) \equiv E(z) \cdot \int_0^1 \varphi_z(s)\, x(s)\, ds \cdot \int_0^1 \psi_z(t)\, y(t)\, dt \qquad (\text{mod. } (z - \lambda)^p) \tag{9}</mrow>
+            </md>
+            worin <m>E(z)</m> und
+            <md>
+                <mrow>\frac{1}{E(z)} = F\left(z, \stk{w}{v}\right) \cdot \left(\frac{F(z)}{(z - \lambda)^p}\right)^2</mrow>
+            </md>
+            <em>Einheitsfunktionen</em>, d. h. bei <m>z = \lambda</m> regulär und von Null verschieden sind. Es kann daher <m>E(z)</m> mod. <m>(z - \lambda)^p</m> reduziert und in geeigneter Weise auf die beiden Faktoren auf der rechten Seite der Kongruenz verteilt werden, und es gilt der Satz:
+        </p>
+        <!-- Original: unnumbered statement in italics, introduced by "es gilt der Satz:" (PDF 246) -->
+        <theorem xml:id="landsberg-1910-thm-produkt">
+            <statement>
+                <p>
+                    Ist <m>K(s, t)</m> ein Kern mit dem einfachen Elementarteiler <m>(z - \lambda)^p</m>, so kann die zugehörige adjungierte bilineare Form <m>F\left(z, \stk{x}{y}\right)</m> mod. <m>(z - \lambda)^p</m> als Produkt zweier Linearformen dargestellt werden.
+                </p>
+            </statement>
+        </theorem>
+        <p xml:id="landsberg-1910-s5-unabhaengig">
+            Es soll jetzt noch bewiesen werden, daß jedes der beiden Systeme
+            <md>
+                <mrow>\amp \varphi_0(s),\ \varphi_1(s), \cdots, \varphi_{p-1}(s)</mrow>
+                <mrow>\text{und} \qquad \amp \psi_0(t),\ \psi_1(t), \cdots, \psi_{p-1}(t)</mrow>
+            </md>
+            aus <m>p</m> <em>linear unabhängigen</em> Funktionen besteht, worin auch der Nachweis enthalten ist, daß <m>\varphi_z(s)</m> und <m>\psi_z(t)</m> <em>primitive</em> Lösungen der vorgelegten Kongruenzen sind. Da nämlich <m>F\left(\lambda, \stk{w}{v}\right)</m> von Null verschieden ist, so ist
+            <!-- page 243 (PDF 247) -->
+            in der Gleichung <xref ref="landsberg-1910-s5-eq-6" text="custom">(6)</xref> die mit unbestimmtem <m>x</m> gebildete Funktion <m>F\left(z, \stk{x}{v}\right)</m> nicht durch <m>z - \lambda</m> teilbar. Es ist also auch in der Kongruenz:
+            <md>
+                <mrow>\varphi_z(s) \equiv - z\, \frac{F\left(z, \stk{K(s, \cdot)}{v}\right) (z - \lambda)^p}{F(z)} \qquad (\text{mod. } (z - \lambda)^p)</mrow>
+            </md>
+            die Funktion <m>F\left(z, \stk{K(s, \cdot)}{v}\right)</m> nicht durch <m>(z - \lambda)</m> teilbar; denn wäre das der Fall, so wäre zufolge der Identität <xref ref="landsberg-1910-s3-eq-10" text="custom">(10)</xref> auf <xref ref="landsberg-1910-s3-eq-10" text="custom">S. 235</xref> auch
+            <md>
+                <mrow>z F\left(z, \stk{\int_0^1 K(s, \cdot)\, x(s)\, ds}{v}\right) \equiv F\left(z, \stk{x}{v}\right) \qquad (\text{mod. } (z - \lambda)^p)</mrow>
+            </md>
+            durch <m>z - \lambda</m> teilbar, was nicht angeht. Hieraus folgt zunächst, daß <m>\varphi_z(s)</m> wirklich eine primitive Lösung, also <m>\varphi_0(s)</m> von Null verschieden ist. Es kann aber auch keine identische Relation der Form:
+            <md>
+                <mrow>\alpha_0 \varphi_0(s) + \alpha_1 \varphi_1(s) + \cdots + \alpha_{p-1} \varphi_{p-1}(s) = 0</mrow>
+            </md>
+            mit konstanten Koeffizienten bestehen. Denn wäre das der Fall und <m>\alpha_r</m> der letzte von Null verschiedene Koeffizient in obiger Gleichung, so müßte zunächst zufolge des vorher Bewiesenen <m>r > 0</m> sein und dann würde, wenn man in dem Systeme <xref ref="landsberg-1910-s5-eq-3" text="custom">(3)</xref> die ersten <m>r + 1</m> Gleichungen mit <m>\alpha_0, \alpha_1, \cdots, \alpha_r</m> multipliziert und addiert, aus der angenommenen Relation
+            <md>
+                <mrow>\alpha_0 \varphi_0(s) + \cdots + \alpha_{r-1} \varphi_{r-1}(s) + \alpha_r \varphi_r(s) = 0</mrow>
+            </md>
+            die weitere
+            <md>
+                <mrow>\alpha_1 \varphi_0(s) + \cdots + \alpha_r \varphi_{r-1}(s) \qquad\qquad = 0</mrow>
+            </md>
+            folgen. Es bestünde also auch schon zwischen <m>\varphi_0(s), \cdots, \varphi_{r-1}(s)</m> eine lineare Identität, und so fortschließend würde man schließlich zu <m>\varphi_0(s) = 0</m> gelangen, was eben unmöglich ist. In der gleichen Weise folgt für das zweite System der Funktionen <m>\psi_h(t)</m>, daß eine lineare Dependenz unmöglich ist.
+        </p>
+        <p>
+            Wir schreiten jetzt zum Beweise des Hauptsatzes, daß <em>die beiden Funktionensysteme <m>\varphi_i(s)</m> und <m>\psi_i(t)</m></em> bei geeigneter Ordnung und bei passender Verfügung über die vorher noch unbestimmt gebliebenen Faktoren <em>reziproke Systeme</em> sind. Zu diesem Zwecke setzen wir die Integrale
+            <md>
+                <mrow>\int_0^1 \psi_i(s)\, \varphi_k(s)\, ds = \alpha_{ik}</mrow>
+            </md>
+            und
+            <md>
+                <mrow>\int_0^1 K(s, t)\, \psi_i(s)\, \varphi_k(t)\, ds\, dt = \beta_{ik} \qquad (i, k = 0, 1, \cdots, p - 1).</mrow>
+            </md>
+            <!-- page 244 (PDF 248) -->
+            Dann erhalten wir aus den Gleichungen <xref ref="landsberg-1910-s5-eq-3" text="custom">(3)</xref> durch Multiplikation mit <m>\psi_i(s)</m> und Integration die <m>p^2</m> Relationen:
+            <md>
+                <mrow>\alpha_{ik} - \lambda \beta_{ik} = \alpha_{i, k-1} \qquad (i, k = 0, 1, \cdots, p - 1),</mrow>
+            </md>
+            in denen für <m>k = 0</m> die Größen mit einem negativen Index gleich Null zu setzen sind, und ebenso ergibt sich aus den Gleichungen <xref ref="landsberg-1910-s5-eq-4" text="custom">(4)</xref>:
+            <md>
+                <mrow>\alpha_{ik} - \lambda \beta_{ik} = \alpha_{i-1, k},</mrow>
+            </md>
+            wo gleichfalls für <m>i = 0</m> das <m>\alpha</m> der rechten Seite gleich Null ist. Daher erhält man:
+            <md>
+                <mrow>\alpha_{i, k-1} = \alpha_{i-1, k} \qquad (i, k = 0, 1, \cdots, p - 1).</mrow>
+            </md>
+            Vermöge dieser Gleichungen lassen sich die <m>p^2</m> Größen <m>\alpha_{ik}</m> durch bloß <m>p</m> Größen ausdrücken. Um nämlich die Bedeutung dieser Gleichungen einfach zu übersehen, rändern wir (siehe die nebenstehende <xref ref="landsberg-1910-figure-1" text="custom">Figur</xref> für <m>p = 4</m>) das quadratische System <m>(\alpha_{ik})</m> mit lauter Nullen. Dann besagen die obigen Gleichungen, daß alle diejenigen Größen einander gleich sind, welche in der Figur durch eine Querlinie verbunden sind.
+        </p>
+        <!-- Original: unnumbered, uncaptioned figure set at the left of the paragraph (PDF 248) -->
+        <figure xml:id="landsberg-1910-figure-1">
+            <caption/>
+            <image source="landsberg-1910-figure-1" width="30%">
+                <description><p>A square standing for the 4 by 4 system of the quantities alpha i k, with a dot at each of its sixteen places, bordered above and at the left by a row and a column of small circles standing for the zeros.  Parallel lines rising from lower left to upper right join the places of equal value: each diagonal on which i plus k is constant.  The four upper-left diagonals run out of the square to the circles of the border; the three lower-right diagonals stay inside the square, and the lowest right corner is a single dot.</p></description>
+            </image>
+        </figure>
+        <p>
+            Es ist also
+            <md>
+                <mrow>\alpha_{ik} = 0, \quad \text{sobald} \quad i + k \lt p - 1,</mrow>
+            </md>
+            hingegen ist
+            <md>
+                <mrow>\alpha_{ik} = c_{i+k-p+1}, \quad \text{sobald} \quad 2(p - 1) \geqq i + k \geqq p - 1.</mrow>
+            </md>
+            Somit ergibt sich die Determinante:
+            <md>
+                <mrow>|\alpha_{ik}| = \pm c_0^p,</mrow>
+            </md>
+            und hier ist, wie sogleich nachträglich gezeigt werden soll, <m>c_0</m> von Null verschieden und kann daher gleich Eins angenommen werden. Nun kann aber <m>\varphi_z(s)</m> mit einer beliebigen Einheitsfunktion
+            <md>
+                <mrow>E(z) = 1 + \gamma_1\, \frac{z - \lambda}{z} + \gamma_2 \left(\frac{z - \lambda}{z}\right)^2 + \gamma_3 \left(\frac{z - \lambda}{z}\right)^3 + \cdots</mrow>
+            </md>
+            multipliziert, also
+            <md>
+                <mrow>\varphi_0(s),\ \varphi_1(s), \cdots, \varphi_{p-1}(s)</mrow>
+            </md>
+            durch
+            <md>
+                <mrow>\bar{\varphi}_0(s) \amp = \varphi_0(s)</mrow>
+                <mrow>\bar{\varphi}_1(s) \amp = \varphi_1(s) + \gamma_1 \varphi_0(s)</mrow>
+                <mrow>\bar{\varphi}_2(s) \amp = \varphi_2(s) + \gamma_1 \varphi_1(s) + \gamma_2 \varphi_0(s)</mrow>
+                <mrow>\amp\ \ \vdots</mrow>
+                <mrow>\bar{\varphi}_{p-1}(s) \amp = \varphi_{p-1}(s) + \gamma_1 \varphi_{p-2}(s) + \cdots + \gamma_{p-1} \varphi_0(s)</mrow>
+            </md>
+            ersetzt werden. Tut man dies, so treten an die Stelle der Konstanten <m>c</m> die Konstanten:
+            <!-- page 245 (PDF 249) -->
+            <md>
+                <mrow>\bar{c}_1 \amp = c_1 + \gamma_1 c_0</mrow>
+                <mrow>\bar{c}_2 \amp = c_2 + \gamma_1 c_1 + \gamma_2 c_0</mrow>
+                <mrow>\amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                <mrow>\bar{c}_{p-1} \amp = c_{p-1} + \gamma_1 c_{p-2} + \gamma_2 c_{p-3} + \cdots + \gamma_{p-1} c_0,</mrow>
+            </md>
+            und da <m>c_0</m> von Null verschieden ist, so können diese Rekursionsformeln dazu dienen, um <m>\bar{c}_1, \bar{c}_2, \cdots, \bar{c}_{p-1}</m> durch passende Bestimmung von <m>\gamma_1, \cdots, \gamma_{p-1}</m> zu Null zu machen. Hierdurch wird erreicht, daß die Integrale
+            <md>
+                <mrow>\int_0^1 \psi_i(s)\, \varphi_k(s)\, ds \qquad (i, k = 0, 1, \cdots, p - 1)</mrow>
+            </md>
+            stets gleich Null, außer wenn <m>i + k = p - 1</m> ist, in diesem Falle aber gleich 1 sind. <em>Es sind also die Funktionen</em>
+            <md>
+                <mrow>\amp \varphi_0(s), \amp \amp \varphi_1(s), \amp \amp \cdots, \varphi_{p-2}(s), \amp \amp \varphi_{p-1}(s)</mrow>
+                <mrow>\amp \psi_{p-1}(s), \amp \amp \psi_{p-2}(s), \amp \amp \cdots, \psi_1(s), \amp \amp \psi_0(s)</mrow>
+            </md>
+            <em>in dieser Anordnung zueinander im Intervalle <m>a</m> bis <m>b</m> reziprok.</em>
+        </p>
+        <p>
+            Um den noch ausstehenden Nachweis zu erbringen, daß <m>c_0</m> von Null verschieden ist, bilden wir das Integral
+            <md>
+                <mrow>J = \int_0^1 \psi_z(s)\, \varphi_z(s)\, ds,</mrow>
+            </md>
+            das aber nur mod. <m>(z - \lambda)^p</m> für uns in Betracht kommt. Entwickeln wir nämlich nach Potenzen von <m>\frac{z - \lambda}{z}</m>, so fallen die ersten <m>p - 1</m> Glieder fort, weil sie sich nur aus solchen Integralen <m>\alpha_{ik}</m> linear zusammensetzen, für welche <m>i + k \lt p - 1</m> ist; für diese ist aber am Anfang gezeigt worden, daß sie verschwinden. Der Koeffizient von <m>\left(\frac{z - \lambda}{z}\right)^{p-1}</m> wird aber
+            <md>
+                <mrow>\int_0^1 \psi_0(s)\, \varphi_{p-1}(s)\, ds + \int_0^1 \psi_1(s)\, \varphi_{p-2}(s)\, ds + \cdots + \int_0^1 \psi_{p-1}(s)\, \varphi_0(s)\, ds = p c_0</mrow>
+            </md>
+            und die Behauptung, daß <m>c_0</m> von Null verschieden ist, somit völlig äquivalent der anderen, daß <m>J</m> durch <m>(z - \lambda)^{p-1}</m>, aber nicht durch <m>(z - \lambda)^p</m> teilbar ist. Setzt man aber in der oben bewiesenen Kongruenz <xref ref="landsberg-1910-s5-eq-9" text="custom">(9)</xref>
+            <md>
+                <mrow>E(z) \cdot \int_0^1 \varphi_z(t)\, x(t)\, dt \cdot \int_0^1 \psi_z(s)\, y(s)\, ds \equiv F\left(z, \stk{x}{y}\right) \quad (\text{mod. } (z - \lambda)^p),</mrow>
+            </md>
+            in der <m>E(z)</m> eine Einheitsfunktion mod. <m>(z - \lambda)</m> bedeutet:
+            <md>
+                <mrow>x(t) = K(s, t) \quad \text{und} \quad y(s) = K(s, t),</mrow>
+            </md>
+            <!-- page 246 (PDF 250) -->
+            so erhält man:
+            <md>
+                <mrow>E(z)\, \varphi_z(s)\, \psi_z(t) \equiv z^2 F\left(z, \stk{K(s, \cdot)}{K(\cdot, t)}\right) \qquad (\text{mod. } (z - \lambda)^p).</mrow>
+            </md>
+            Zufolge der Gleichung <xref ref="landsberg-1910-s4-eq-8a" text="custom">(8a)</xref> des <xref ref="landsberg-1910-sec-4" text="custom">§ 4</xref> kann diese Relation auch die Gestalt erhalten:
+            <md>
+                <mrow>E(z)\, \varphi_z(s)\, \psi_z(t) \equiv - z\, \mathsf{K}(z, s, t) \qquad (\text{mod. } (z - \lambda)^p),</mrow>
+            </md>
+            worin <m>\mathsf{K}(z, s, t)</m> die lösende Funktion des Kernes <m>K(s, t)</m> bedeutet. Setzt man hier <m>s = t</m> und integriert über <m>s</m>, so erhält man unter Benutzung der Gleichung <xref ref="landsberg-1910-s4-eq-9" text="custom">(9)</xref> desselben Paragraphen, da <m>E(z)</m> von <m>s</m> und <m>t</m> unabhängig ist, nur
+            <!-- Original: (10) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s5-eq-10">E(z) \int_0^1 \varphi_z(s)\, \psi_z(s)\, ds \equiv - z \int_0^1 \mathsf{K}(z, s, s)\, ds \equiv z F'(z) \quad (\text{mod. } (z - \lambda)^p) \tag{10}</mrow>
+            </md>
+            Nun sind <m>E(z)</m> und <m>z</m> Einheitsfunktionen mod. <m>(z - \lambda)</m>, <m>F'(z)</m> aber ist durch <m>(z - \lambda)^{p-1}</m>, aber nicht durch <m>(z - \lambda)^p</m> teilbar und das Integral <m>J</m> hat somit die gleiche Eigenschaft. Das aber war der Inhalt der Behauptung, daß <m>c_0</m> von Null verschieden ist.
+        </p>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="landsberg-1910-sec-6">
+        <title>Lösung der Integralkongruenzen für den Fall mehrerer Elementarteiler</title>
+        <p>
+            Wir gehen jetzt zur allgemeinen Lösung der obigen Kongruenzen für völlig beliebige Moduln und unter Aufhebung jeder einschränkenden Voraussetzung über die den adjungierten Formen zukommenden Teiler über. Die aufeinanderfolgenden adjungierten Formen:
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-1">F(z),\ F\left(z, \stk{x^{(1)}}{y^{(1)}}\right),\ F\left(z, \stk{x^{(1)}, x^{(2)}}{y^{(1)}, y^{(2)}}\right), \cdots, F\left(z, \stk{x^{(1)}, \cdots, x^{(r)}}{y^{(1)}, \cdots, y^{(r)}}\right), \cdots \tag{1}</mrow>
+            </md>
+            mögen in bezug auf den Primteiler <m>z - \lambda</m> der Reihe nach die Potenzen
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-2">(z - \lambda)^p,\ (z - \lambda)^{p_1},\ (z - \lambda)^{p_2}, \cdots, (z - \lambda)^{p_r}, \cdots \tag{2}</mrow>
+            </md>
+            enthalten. Dann gilt zuvörderst der Satz, daß die Exponenten eine <em>absteigende</em> Reihe bilden, so lange sie noch von Null verschieden sind; ist also <m>p_r</m> die erste verschwindende Zahl, so ist
+            <md>
+                <mrow>p > p_1 > p_2 \cdots > p_{r-1} > p_r = 0.</mrow>
+            </md>
+            Daß zunächst <m>p_1</m>, falls es positiv ist, kleiner als <m>p</m> ist, folgt aus den Gleichungen <xref ref="landsberg-1910-s4-eq-8a" text="custom">(8a)</xref> und <xref ref="landsberg-1910-s4-eq-9" text="custom">(9)</xref> des <xref ref="landsberg-1910-sec-4" text="custom">§ 4</xref>. Denn wäre <m>p_1 \geqq p</m>, so wäre auch
+            <md>
+                <mrow>F\left(z, \stk{K(s, \cdot)}{K(\cdot, t)}\right),</mrow>
+            </md>
+            <!-- page 247 (PDF 251) -->
+            also zufolge der Gleichung <xref ref="landsberg-1910-s4-eq-8a" text="custom">(8a)</xref> auch <m>\mathsf{K}(z, s, t)</m> durch <m>(z - \lambda)^p</m> teilbar und folglich hätte nach <xref ref="landsberg-1910-s4-eq-9" text="custom">(9)</xref> auch <m>F'(z)</m> diesen Teiler, während es doch bloß durch <m>(z - \lambda)^{p-1}</m> teilbar ist. In analoger Weise kann man fortschließen, indem man die Ableitungen der adjungierten Formen nach <m>z</m> bildet. Setzt man nämlich, die vorher benutzten Gleichungen verallgemeinernd:
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-3">\amp \mathsf{K}\left(z, s, t\, \middle|\, \stk{x^{(1)}, \cdots, x^{(\varkappa)}}{y^{(1)}, \cdots, y^{(\varkappa)}}\right) = \sum_{h=\varkappa}^{\infty} \frac{(-z)^{h-\varkappa}}{h!} \int_0^1 ds_1 \cdots ds_h \begin{vmatrix} 0 \amp x^{(\varrho)}(s) \amp x^{(\varrho)}(s_\beta) \\ y^{(\varrho)}(t) \amp K(s, t) \amp K(s, s_\beta) \\ y^{(\varrho)}(s_\alpha) \amp K(s_\alpha, t) \amp K(s_\alpha, s_\beta) \end{vmatrix} \tag{3}</mrow>
+                <mrow>\amp \qquad\qquad (\varrho = 1, 2, \cdots, \varkappa;\quad \alpha, \beta = 1, \cdots, h),</mrow>
+            </md>
+            so ist, wie durch direkte Ausrechnung ohne Schwierigkeit erwiesen wird:
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-4">\amp - z F\left(z, \stk{x^{(1)}, \cdots, x^{(\varkappa)},\ K(s, \cdot)}{y^{(1)}, \cdots, y^{(\varkappa)},\ K(\cdot, t)}\right) = \mathsf{K}\left(z, s, t, \middle|\, \stk{x^{(1)}, \cdots, x^{(\varkappa)}}{y^{(1)}, \cdots, y^{(\varkappa)}}\right)</mrow>
+                <mrow>\amp - K(s, t)\, F\left(z, \stk{x^{(1)}, \cdots, x^{(\varkappa)}}{y^{(1)}, \cdots, y^{(\varkappa)}}\right) + \frac{1}{z} \sum_{\varrho, \sigma = 1, \cdots, \varkappa} x^{(\varrho)}(s)\, y^{(\sigma)}(t)\, F\left(z, \stk{x^{(1)}, \cdots, [x^{(\varrho)}], \cdots, x^{(\varkappa)}}{y^{(1)}, \cdots, [y^{(\sigma)}], \cdots, y^{(\varkappa)}}\right)</mrow>
+                <mrow>\amp - \sum_{\varrho=1}^{\varkappa} x^{(\varrho)}(s)\, F\left(z, \stk{x^{(1)}, \cdots, x^{(\varrho-1)},}{y^{(1)}, \cdots, y^{(\varrho-1)},}\ \stk{x^{(\varrho)} \mid K(s, \cdot),}{y^{(\varrho)},}\ \stk{x^{(\varrho+1)}, \cdots, x^{(\varkappa)}}{y^{(\varrho+1)}, \cdots, y^{(\varkappa)}}\right)</mrow>
+                <mrow>\amp - \sum_{\varrho=1}^{\varkappa} y^{(\varrho)}(t)\, F\left(z, \stk{x^{(1)}, \cdots, x^{(\varrho-1)},}{y^{(1)}, \cdots, y^{(\varrho-1)},}\ \stk{x^{(\varrho)},}{y^{(\varrho)} \mid K(\cdot, t),}\ \stk{x^{(\varrho+1)}, \cdots, x^{(\varkappa)}}{y^{(\varrho+1)}, \cdots, y^{(\varkappa)}}\right). \tag{4}</mrow>
+            </md>
+            <!-- As printed: a comma after t before the bar in the first line of (4), none in (3). The label (4) is printed beside the third line. --><!-- Original: footnote *) printed at the end of (4) (PDF 251); a display holds no footnote, so it is hung after it --><fn xml:id="landsberg-1910-fn-14">In dieser Formel bedeutet das Zeichen <m>x^{(\varrho)} \mid K(s, \cdot)</m>, daß die Funktion <m>x^{(\varrho)}(t)</m> durch <m>K(s, t)</m> ersetzt werden soll. Die Bestimmung der Vorzeichen ist in der Formel nicht direkt zum Ausdruck gebracht, weil es hierauf nicht weiter ankommt.</fn>
+            Wenn also die Relation <m>p > p_1 > \cdots > p_\varkappa</m> bereits bewiesen ist, so würde aus <m>p_{\varkappa+1} \geqq p_k</m><!-- As printed: the second subscript is a Latin k (with ascender), a misprint for \varkappa. --> folgen, daß auch
+            <md>
+                <mrow>\mathsf{K}\left(z, s, t\, \middle|\, \stk{x^{(1)}, \cdots, x^{(\varkappa)}}{y^{(1)}, \cdots, y^{(\varkappa)}}\right)</mrow>
+            </md>
+            durch <m>(z - \lambda)^{p_\varkappa}</m> teilbar ist, und denselben Teiler hätte somit auch
+            <!-- Original: (5), the label printed between the two lines -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-5">\amp - z F'\left(z, \stk{x^{(1)}, \cdots, x^{(\varkappa)}}{y^{(1)}, \cdots, y^{(\varkappa)}}\right) = z \cdot \int_0^1 ds\, \mathsf{K}\left(z, s, s\, \middle|\, \stk{x^{(1)}, \cdots, x^{(\varkappa)}}{y^{(1)}, \cdots, y^{(\varkappa)}}\right) \tag{5}</mrow>
+                <mrow>\amp \qquad\qquad + \varkappa F\left(z, \stk{x^{(1)}, \cdots, x^{(\varkappa)}}{y^{(1)}, \cdots, y^{(\varkappa)}}\right).</mrow>
+            </md>
+            Die Ableitungsfunktion ist aber in Wahrheit bloß durch <m>(z - \lambda)^{p_\varkappa - 1}</m> teilbar, und folglich ist <m>p_\varkappa > p_{\varkappa+1}</m>, q. e. d.
+        </p>
+        <p>
+            Bilden wir also die Differenzen:
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-6">e_1 = p - p_1,\ \ e_2 = p_1 - p_2, \cdots, e_{r-1} = p_{r-2} - p_{r-1},\ \ e_r = p_{r-1}, \tag{6}</mrow>
+            </md>
+            <!-- page 248 (PDF 252) -->
+            so sind dieselben <em>positive</em> Zahlen und es ist überdies, ebenso wie bei endlichen Bilinearformen:
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-7">e_1 \geqq e_2 \geqq e_3 \geqq \cdots \geqq e_{r-1} \geqq e_r > 0. \tag{7}</mrow>
+            </md>
+        </p>
+        <p>
+            In der Tat hat man in Verallgemeinerung der Gleichung <xref ref="landsberg-1910-s5-eq-8" text="custom">(8)</xref> des <xref ref="landsberg-1910-sec-5" text="custom">§ 5</xref> die identische Relation:
+            <!-- Original: (8), the label printed beside the second line -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-8">\amp F\left(z, \stk{x^{(1)}, \cdots, x^{(\varkappa-1)}}{y^{(1)}, \cdots, y^{(\varkappa-1)}}\right) F\left(z, \stk{x^{(1)}, \cdots, x^{(\varkappa+1)}}{y^{(1)}, \cdots, y^{(\varkappa+1)}}\right)</mrow>
+                <mrow>\amp = F\left(z, \stk{x^{(1)}, \cdots, x^{(\varkappa-1)}, x^{(\varkappa)}}{y^{(1)}, \cdots, y^{(\varkappa-1)}, y^{(\varkappa)}}\right) F\left(z, \stk{x^{(1)}, \cdots, x^{(\varkappa-1)}, x^{(\varkappa+1)}}{y^{(1)}, \cdots, y^{(\varkappa-1)}, y^{(\varkappa+1)}}\right)</mrow>
+                <mrow>\amp - F\left(z, \stk{x^{(1)}, \cdots, x^{(\varkappa-1)}, x^{(\varkappa)}}{y^{(1)}, \cdots, y^{(\varkappa-1)}, y^{(\varkappa+1)}}\right) F\left(z, \stk{x^{(1)}, \cdots, x^{(\varkappa-1)}, x^{(\varkappa+1)}}{y^{(1)}, \cdots, y^{(\varkappa-1)}, y^{(\varkappa)}}\right), \tag{8}</mrow>
+            </md>
+            und da hier die rechte Seite der Gleichung durch <m>(z - \lambda)^{2 p_\varkappa}</m> teilbar ist, während die linke Seite genau den Faktor <m>(z - \lambda)^{p_{\varkappa-1} + p_{\varkappa+1}}</m> enthält, so ist
+            <md>
+                <mrow>2 p_\varkappa \leqq p_{\varkappa-1} + p_{\varkappa+1}</mrow>
+            </md>
+            oder
+            <md>
+                <mrow>p_{\varkappa-1} - p_\varkappa \geqq p_\varkappa - p_{\varkappa+1}, \quad \text{d. h. } e_\varkappa \geqq e_{\varkappa+1} \text{ q. e. d.}</mrow>
+            </md><!-- Original: footnote *) printed inside the display, after "q. e. d." (PDF 252); hung after it --><fn xml:id="landsberg-1910-fn-15">Bei gewöhnlichen Bilinearformen genügt diese Betrachtung, um auch die Ungleichung <m>p_{\varkappa+1} > p_\varkappa</m> abzuleiten, weil das Abbrechen der Reihe der Elementarteiler von vornherein gesichert ist. Hier mußte die Überlegung am Anfang des Paragraphen noch hinzutreten, weil es sonst z. B. möglich wäre, daß <em>alle</em> adjungierten Formen <em>dieselbe</em> Potenz <m>(z - \lambda)^p</m> als Faktor haben.</fn>
+        </p>
+        <p>
+            Die so bestimmten Potenzen
+            <!-- Original: (9) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-9">(z - \lambda)^{e_1},\ (z - \lambda)^{e_2}, \cdots, (z - \lambda)^{e_r}, \tag{9}</mrow>
+            </md>
+            deren Exponenten nach dem Vorangehenden eine niemals wachsende Zahlenreihe bilden, mögen in dieser Reihenfolge <em>die Elementarteiler des Kernes <m>K(s, t)</m> in bezug auf den Primteiler <m>(z - \lambda)</m> oder in bezug auf den Eigenwert <m>\lambda</m></em> heißen.
+        </p>
+        <p>
+            Wir gehen jetzt zur Bestimmung der vollständigen Lösungen der Kongruenzen:
+            <!-- Original: (10), one label for the braced pair -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-10">\left\{ \begin{aligned} \amp \varphi_z(s) - z \int_0^1 K(s, t)\, \varphi_z(t)\, dt \equiv 0 \\ \amp \psi_z(t) - z \int_0^1 K(s, t)\, \psi_z(s)\, ds \equiv 0 \end{aligned} \right. \qquad (\text{mod. } (z - \lambda)^n) \tag{10}</mrow>
+            </md>
+            für Moduln mit beliebig hohen Exponenten <m>n</m> über. Setzt man in der Identität <xref ref="landsberg-1910-s3-eq-11-2" text="custom">(11²)</xref> des <xref ref="landsberg-1910-sec-3" text="custom">§ 3</xref>:
+            <!-- page 249 (PDF 253) -->
+            <md>
+                <mrow>\amp z F\left(z, \stk{x^{(1)}, \cdots, x^{(r)}}{y^{(1)}, \cdots, y^{(r)}}\ \stk{x^{(r+1)}}{\int_0^1 K(\cdot, t)\, y^{(r+1)}(t)\, dt}\right) = F\left(z, \stk{x^{(1)}, \cdots, x^{(r+1)}}{y^{(1)}, \cdots, y^{(r+1)}}\right)</mrow>
+                <mrow>\amp \quad + \sum_{\varrho=1}^{r+1} F\left(z, \stk{x^{(1)}, \cdots [x^{(\varrho)}] \cdots, x^{(r+1)}}{y^{(1)}, \cdots\cdots, y^{(r)}, [y^{(r+1)}]}\right) \int_0^1 y^{(r+1)}(s)\, x^{(\varrho)}(s)\, ds</mrow>
+            </md><!-- Original: footnote *) printed inside the display, after "ds" (PDF 253); hung after it --><fn xml:id="landsberg-1910-fn-16">Hierbei ist die in der Summe auftretende adjungierte Form <m>r^{\text{ter}}</m> Ordnung wie bei Determinantenentwicklungen, mit dem richtigen Vorzeichen zu nehmen, was hier und in den folgenden Formeln nicht besonders angezeigt wird.</fn>
+            für <m>y^{(r+1)}</m> eine Lösung <m>\varphi_z</m> der ersten Kongruenz <xref ref="landsberg-1910-s6-eq-10" text="custom">(10)</xref>, so wird die linke Seite der Identität kongruent dem ersten Gliede der rechten. Nimmt man also für <m>\stk{x^{(1)}, \cdots, x^{(r)}}{y^{(1)}, \cdots, y^{(r)}}</m> <m>2r</m> Funktionen <m>u^{(\varrho)}</m> und <m>v^{(\varrho)}</m> willkürlich, aber bestimmt so an, daß
+            <md>
+                <mrow>N = F\left(z, \stk{u^{(1)}, \cdots, u^{(r)}}{v^{(1)}, \cdots, v^{(r)}}\right)</mrow>
+            </md>
+            nicht durch <m>(z - \lambda)</m> teilbar ist, und läßt <m>x^{(r+1)} = x</m> unbestimmt, so ergibt sich:
+            <!-- Original: (11) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-11">\amp N \int_0^1 \varphi_z(s)\, x(s)\, ds \equiv \sum_{\varrho=1}^{r} F\left(z, \stk{u^{(1)}, \cdots, u^{(\varrho)} \mid x, \cdots, u^{(r)}}{y^{(1)}, \cdots\cdots\cdots\cdots, y^{(r)}}\right) \cdot \int_0^1 u^{(\varrho)}(s)\, \varphi_z(s)\, ds \tag{11}</mrow>
+                <mrow>\amp \qquad\qquad\qquad (\text{mod. } (z - \lambda)^n);</mrow>
+            </md>
+            <!-- As printed: the lower row of the form in (11) is y^{(1)}, ..., y^{(r)}, not v^{(1)}, ..., v^{(r)}. -->
+            in dieser Formel bedeutet, wie in der Gleichung <xref ref="landsberg-1910-s6-eq-4" text="custom">(4)</xref>, das Zeichen <m>u^{(\varrho)} \mid x</m>, daß <m>u^{(\varrho)}</m> durch <m>x</m> ersetzt werden soll. Setzt man jetzt nachträglich <m>x = K(s, \cdot)</m>, so ergibt sich:
+        </p>
+        <!-- Original: unnumbered statement in italics (PDF 253), displays (12) and (13) inside it -->
+        <theorem xml:id="landsberg-1910-thm-loesungen-erste">
+            <statement>
+                <p>
+                    Jede Lösung der ersten Kongruenz <xref ref="landsberg-1910-s6-eq-10" text="custom">(10)</xref> läßt sich in die Form setzen:
+                    <!-- Original: (12) -->
+                    <md>
+                        <mrow xml:id="landsberg-1910-s6-eq-12">\varphi_z(s) \equiv A_1 \varphi_z^{(1)}(s) + A_2 \varphi_z^{(2)}(s) + \cdots + A_r \varphi_z^{(r)}(s) \quad (\text{mod. } (z - \lambda)^n), \tag{12}</mrow>
+                    </md>
+                    worin
+                    <!-- Original: (13), the label printed between the two lines -->
+                    <md>
+                        <mrow xml:id="landsberg-1910-s6-eq-13">\amp \varphi_z^{(1)}(s) = \frac{1}{N} F\left(z, \stk{K(s, \cdot),}{v^{(1)},}\ \stk{u^{(2)}, \cdots, u^{(r)}}{v^{(2)}, \cdots, v^{(r)}}\right) \tag{13}</mrow>
+                        <mrow>\amp \varphi_z^{(2)}(s) = \frac{1}{N} F\left(z, \stk{u^{(1)},}{v^{(1)},}\ \stk{K(s, \cdot),}{v^{(2)},}\ \stk{u^{(3)}, \cdots, u^{(r)}}{v^{(3)}, \cdots, v^{(r)}}\right)</mrow>
+                        <mrow>\amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                    </md>
+                    usf. ist, und <m>A_1, A_2, \cdots, A_r</m> Konstanten, d. h. von <m>s</m> unabhängig sind.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In analoger Weise findet man für die zweite Kongruenz <xref ref="landsberg-1910-s6-eq-10" text="custom">(10)</xref> bei unbestimmtem <m>y</m> die Relation
+            <!-- Original: (14) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-14">\amp N \int_0^1 \psi_z(t)\, y(t)\, dt \equiv \sum_{\varrho=1}^{r} F\left(z, \stk{x^{(1)}, \cdots\cdots\cdots, x^{(r)}}{y^{(1)}, \cdots, y^{(\varrho)} \mid y, \cdots, y^{(r)}}\right) \cdot \int_0^1 y^{(\varrho)}(t)\, \psi_z(t)\, dt \tag{14}</mrow>
+                <mrow>\amp \qquad\qquad\qquad (\text{mod. } (z - \lambda)^n)</mrow>
+            </md>
+            <!-- page 250 (PDF 254) -->
+            <!-- The statement on the second congruence is set in italics from "jede Lösung" to "Konstanten sind", but inside the sentence "und hieraus ergibt sich, daß ..."; kept in the paragraph with its italic words as em (a judgment, see notes). -->
+            und hieraus ergibt sich, daß <em>jede Lösung der zweiten Kongruenz</em> <xref ref="landsberg-1910-s6-eq-10" text="custom">(10)</xref> <em>die Form annimmt</em>
+            <!-- Original: (15) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-15">\psi_z(t) \equiv B_1\, \psi_z^{(1)}(t) + B_2\, \psi_z^{(2)}(t) + \cdots + B_r\, \psi_z^{(r)}(t) \qquad (\text{mod. } (z - \lambda)^n) \tag{15}</mrow>
+            </md>
+            <em>worin</em>
+            <!-- Original: (16) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-16">\psi_z^{(\varrho)}(t) = \frac{1}{N} F\left(z, \stk{u^{(1)}, u^{(2)}, \cdots\cdots\cdots\cdots, u^{(r)}}{v^{(1)}, \cdots, v^{(\varrho)} \mid K(\cdot, t), \cdots, v^{(r)}}\right) \tag{16}</mrow>
+            </md>
+            <em>und <m>B_1, \cdots, B_r</m> Konstanten sind.</em>
+        </p>
+        <p>
+            Umgekehrt aber ist nicht etwa jede Funktion der Form <xref ref="landsberg-1910-s6-eq-12" text="custom">(12)</xref>, resp. <xref ref="landsberg-1910-s6-eq-15" text="custom">(15)</xref> eine Lösung der ersten, resp. zweiten Kongruenz <xref ref="landsberg-1910-s6-eq-10" text="custom">(10)</xref>, sondern es müssen alsdann den Konstanten <m>A_\varrho</m>, resp. <m>B_\varrho</m> noch weitere Bedingungen auferlegt werden, und gerade dieser Umstand ist es, der das vorliegende Problem von dem analogen der Theorie der Integral<em>gleichungen</em> wesentlich unterscheidet und sorgfältige weitere Untersuchungen erfordert.<!-- Original: footnote *) (PDF 254) --><fn xml:id="landsberg-1910-fn-17">Der Beweis dafür, daß im Falle der Integral<em>gleichungen</em> die Konstanten <m>A_\varrho</m>, resp. <m>B_\varrho</m> <em>beliebig</em> sind, ergibt sich ebenfalls aus den nachfolgenden Betrachtungen; vgl. Fredholm, l. c. § 2, 9.</fn>
+        </p>
+        <p>
+            Bildet man nämlich mit unbestimmtem <m>x</m> und <m>y</m> die Integrale:
+            <md>
+                <mrow>z \int_0^1 \varphi_z^{(\varrho)}(s)\, x(s)\, ds \quad \text{und} \quad z \int_0^1 \psi_z^{(\varrho)}(t)\, y(t)\, dt,</mrow>
+            </md>
+            so erhält man, wiederum unter Benutzung der Identitäten <xref ref="landsberg-1910-s3-eq-11-1" text="custom">(11)</xref> des <xref ref="landsberg-1910-sec-3" text="custom">§ 3</xref>:
+            <!-- Original: (17), the label printed between the two lines -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-17">\amp z \int_0^1 \varphi_z^{(\varrho)}(s)\, x(s)\, ds = \frac{1}{N} F\left(z, \stk{u^{(1)}, \cdots, u^{(\varrho)} \mid x, \cdots, u^{(r)}}{v^{(1)}, \cdots\cdots\cdots\cdots, v^{(r)}}\right) + \sum_{\sigma=1}^{r} F_{\varrho\sigma}(z)\, \alpha_\sigma, \tag{17}</mrow>
+                <mrow>\amp z \int_0^1 \psi_z^{(\sigma)}(t)\, y(t)\, dt = \frac{1}{N} F\left(z, \stk{u^{(1)}, \cdots\cdots\cdots\cdots, u^{(r)}}{v^{(1)}, \cdots, v^{(\sigma)} \mid y, \cdots, v^{(r)}}\right) + \sum_{\varrho=1}^{r} F_{\varrho\sigma}(z)\, \beta_\varrho,</mrow>
+            </md>
+            worin die Funktionen
+            <!-- Original: (18) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-18">F_{\varrho\sigma}(z) = \frac{1}{N} F\left(z, \stk{u^{(1)}, \cdots, [u^{(\varrho)}], \cdots, u^{(r)}}{v^{(1)}, \cdots, [v^{(\sigma)}], \cdots, v^{(r)}}\right) \tag{18}</mrow>
+            </md>
+            und die Konstanten
+            <!-- Original: (19) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-19">\alpha_\sigma = \int_0^1 x(s)\, ds\, v^{(\sigma)}(s), \quad \beta_\varrho = \int_0^1 y(t)\, dt\, u^{(\varrho)}(t) \tag{19}</mrow>
+            </md>
+            sind. Setzt man aber in den Gleichungen <xref ref="landsberg-1910-s6-eq-17" text="custom">(17)</xref> <m>x = K(s, \cdot)</m>, resp. <m>y = K(\cdot, t)</m>, so wird der erste Summand auf der rechten Seite der Gleichung in der Tat gleich <m>\varphi_z^{(\varrho)}(s)</m>, resp. <m>\psi_z^{(\sigma)}(t)</m>, aber die restierenden Summen erhalten ebenso wie die Funktionen <m>F_{gh}(z)</m><!-- As printed: F_{gh} (here and on PDF 255), where (18) defines F_{\varrho\sigma}. --> nur die letzten Elementarteiler <m>(z - \lambda)^{e_r}</m> als Faktor. Die Funktionen <xref ref="landsberg-1910-s6-eq-12" text="custom">(12)</xref> resp. <xref ref="landsberg-1910-s6-eq-15" text="custom">(15)</xref> sind also ohne weitere Annahme
+            <!-- page 251 (PDF 255) -->
+            über die in ihnen auftretenden Konstanten nur dann Lösungen der Kongruenzen <xref ref="landsberg-1910-s6-eq-10" text="custom">(10)</xref>, wenn <em>der Modul <m>(z - \lambda)^n</m> im letzten Elementarteiler enthalten ist.</em>
+        </p>
+        <p>
+            Um die im allgemeinen Falle noch erforderliche Untersuchung durchzuführen, ist es zweckdienlich, vorerst die Gleichungen <xref ref="landsberg-1910-s6-eq-14" text="custom">(14)</xref> durch Transformation auf eine einfachere und durchsichtigere Gestalt zu bringen.
+        </p>
+        <p>
+            Wir machen hierbei von der Bemerkung Gebrauch, daß wir die Funktionen <m>u^{(1)}, u^{(2)}, \cdots, u^{(r)}</m>, die in der Form
+            <md>
+                <mrow>N = F\left(z, \stk{u^{(1)}, u^{(2)}, \cdots, u^{(r)}}{v^{(1)}, v^{(2)}, \cdots, v^{(r)}}\right)</mrow>
+            </md>
+            auftreten, durch ein transformiertes Funktionensystem
+            <md>
+                <mrow>\overline{u^{(\varrho)}} = \sum_{\sigma=1}^{r} c_{\varrho\sigma}\, u^{(\sigma)} \qquad (\varrho = 1, 2, \cdots, r)</mrow>
+            </md>
+            ersetzen können, wobei die Koeffizienten <m>c_{\varrho\sigma}</m> irgend welche von <m>s</m> unabhängige, in der Umgebung von <m>z = \lambda</m> holomorphe Funktionen von <m>z</m> mit von Null verschiedener Determinante <m>C = |c_{\varrho\sigma}|</m> sein können. Bilden wir nämlich die entsprechende Form <m>\bar{N}</m> mit den transformierten Größen <m>\bar{u}</m>, so ist, wie leicht ersichtlich,
+            <md>
+                <mrow>\bar{N} = C \cdot N</mrow>
+            </md>
+            und die Eigenschaft <m>N \neq 0</m>, die allein bei unserer Untersuchung vorausgesetzt zu werden brauchte, bleibt also bei der Transformation bestehen. Einer analogen Substitution können natürlich auch die Größen <m>v</m> unterworfen werden.
+        </p>
+        <p xml:id="landsberg-1910-s6-kronecker">
+            Bilden wir nun aber die Determinante <m>r^{\text{ten}}</m> Grades
+            <md>
+                <mrow>|F_{\varrho\sigma}(z)| \qquad (\varrho, \sigma = 1, 2, \cdots, r),</mrow>
+            </md>
+            so sind ihre Elemente, abgesehen von Zahlenfaktoren, nichts anderes als die Grenzwerte der Größen, die man aus der Determinante <xref ref="landsberg-1910-s3-eq-7" text="custom">(7)</xref> in <xref ref="landsberg-1910-sec-3" text="custom">§ 3</xref> bei Bildung des reziproken Systemes als Adjunkten der daselbst auftretenden Nullen erhält. Nach dem Jacobischen Subdeterminantensatze ergibt sich daher ohne Schwierigkeit:
+            <md>
+                <mrow>|F_{\varrho\sigma}(z)| = \frac{F(z)}{F\left(z, \stk{u^{(1)}, \cdots, u^{(r)}}{v^{(1)}, \cdots, v^{(r)}}\right)},</mrow>
+            </md>
+            es enthält also die Determinante, ebenso wie <m>F(z)</m>, das Produkt aller Elementarteiler als Faktor. Allgemeiner aber ergibt sich für irgend eine aus den <m>F_{gh}</m> gebildete Determinante <m>\varkappa^{\text{ter}}</m> Ordnung:
+            <!-- page 252 (PDF 256) -->
+            <md>
+                <mrow>\begin{vmatrix} F_{\alpha_1\beta_1}(z) \amp F_{\alpha_1\beta_2}(z) \amp \cdots \amp F_{\alpha_1\beta_\varkappa}(z) \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ F_{\alpha_\varkappa\beta_1}(z) \amp F_{\alpha_\varkappa\beta_2}(z) \amp \cdots \amp F_{\alpha_\varkappa\beta_\varkappa}(z) \end{vmatrix} = \frac{F\left(z, \stk{[u^{(\alpha_1)}], \cdots, [u^{(\alpha_\varkappa)}]}{[v^{(\beta_1)}], \cdots, [v^{(\beta_\varkappa)}]}\right)}{F\left(z, \stk{u^{(1)}, \cdots, u^{(r)}}{v^{(1)}, \cdots, v^{(r)}}\right)},</mrow>
+            </md>
+            worin der Zähler des letzten Bruches diejenige adjungierte Form <m>(n - \varkappa)^{\text{ter}}</m> Ordnung bedeutet, die aus dem Nenner <m>N</m> durch Entfernung von <m>u^{(\alpha_1)}, \cdots, u^{(\alpha_\varkappa)}</m> und <m>v^{(\beta_1)}, \cdots, v^{(\beta_\varkappa)}</m> entsteht. Der größte gemeinsame Teiler der sämtlichen Determinanten <m>\varkappa^{\text{ter}}</m> Ordnung ist somit <m>(z - \lambda)^{p_{r-\varkappa}}</m>, und die Elementarteiler des quadratischen Systemes von <m>r^2</m> Elementen
+            <md>
+                <mrow>(F_{\varrho\sigma}(z))</mrow>
+            </md>
+            sind daher, in aufsteigender Folge der Exponenten geordnet,
+            <md>
+                <mrow>(z - \lambda)^{e_r},\ (z - \lambda)^{e_{r-1}},\ (z - \lambda)^{e_{r-2}}, \cdots, (z - \lambda)^{e_1}.</mrow>
+            </md>
+            Nun kann man nach Kronecker durch bloße Verbindungen oder Vertauschungen von Zeilen oder von Spalten das System so transformieren, daß bloß noch die Diagonalelemente auftreten und diese die Elementarteiler werden, und den hierzu erforderlichen elementaren Transformationen des Systems <m>(F_{\varrho\sigma}(z))</m> entsprechen elementare Transformationen der Funktionen <m>u^{(\varrho)}</m> oder und <m>v^{(\sigma)}</m>. Führt man also diese Reduktion aus, so wird einfach
+            <md>
+                <mrow>F_{\varrho\sigma}(z) = e_{\varrho\sigma} (z - \lambda)^{e_\varrho},</mrow>
+            </md>
+            und die Gleichungen <xref ref="landsberg-1910-s6-eq-17" text="custom">(17)</xref> erhalten nunmehr die einfache Form:
+            <!-- Original: (17a), the label printed between the two lines -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-17a">\amp z \int_0^1 \varphi_z^{(\varrho)}(s)\, x(s)\, ds = \frac{1}{N} F\left(z, \stk{u^{(1)}, \cdots, u^{(\varrho)} \mid x, \cdots, u^{(r)}}{v^{(1)}, \cdots\cdots\cdots\cdots, v^{(r)}}\right) + \alpha_\varrho (z - \lambda)^{e_\varrho}, \tag{17a}</mrow>
+                <mrow>\amp z \int_0^1 \psi_z^{(\sigma)}(t)\, y(t)\, dt = \frac{1}{N} F\left(z, \stk{u^{(1)}, \cdots\cdots\cdots\cdots, u^{(r)}}{v^{(1)}, \cdots, v^{(\sigma)} \mid y, \cdots, v^{(r)}}\right) + \beta_\sigma (z - \lambda)^{e_\sigma}.</mrow>
+            </md>
+        </p>
+        <p>
+            In diesen wichtigen Gleichungen, die wir bei geeigneter Auswahl der Hilfsfunktionen <m>u^{(\varrho)}</m> und <m>v^{(\sigma)}</m> der weiteren Untersuchung zugrunde legen können, sind die Größen
+            <md>
+                <mrow>\alpha_\varrho = \int_0^1 x(s)\, ds\, v^{(\varrho)}(s) \quad \text{und} \quad \beta_\sigma = \int_0^1 y(t)\, dt\, u^{(\sigma)}(t)</mrow>
+            </md>
+            nicht durch <m>(z - \lambda)</m> teilbar, solange <m>x</m>, resp. <m>y</m> unbestimmt bleibt oder, wie nachher geschieht, <m>x = K(s, \cdot)</m>, <m>y = K(\cdot, t)</m> gesetzt wird. In der Tat, wäre das Integral
+            <md>
+                <mrow>\alpha_\varrho = \int_0^1 K(s, t)\, v^{(\varrho)}(t)\, dt</mrow>
+            </md>
+            <!-- page 253 (PDF 257) -->
+            durch <m>(z - \lambda)</m> teilbar, so würde zufolge der Gleichung <xref ref="landsberg-1910-s3-eq-11-2" text="custom">(11²)</xref> des <xref ref="landsberg-1910-sec-3" text="custom">§ 3</xref> das gleiche auch von
+            <md>
+                <mrow>\amp z F\left(z, \stk{u^{(1)}, \cdots\cdots, u^{(\varrho-1)},}{v^{(1)}, \cdots, v^{(\varrho-1)}}\ \stk{u^{(\varrho)},}{\int_0^1 K(s, t)\, v^{(\varrho)}(t)\, dt,}\ \stk{u^{(\varrho+1)}, \cdots\cdots, u^{(r)}}{\cdots, v^{(r)}}\right) \equiv F\left(z, \stk{u^{(1)}, \cdots, u^{(r)}}{v^{(1)}, \cdots, v^{(r)}}\right)</mrow>
+                <mrow>\amp \qquad\qquad\qquad (\text{mod. } z - \lambda)</mrow>
+            </md>
+            gelten, und das ist unmöglich.
+        </p>
+        <p>
+            Setzt man in den Gleichungen <xref ref="landsberg-1910-s6-eq-17a" text="custom">(17a)</xref> <m>x = K(s, \cdot)</m>, <m>y = K(\cdot, t)</m>, so erhält man nach <xref ref="landsberg-1910-s6-eq-13" text="custom">(13)</xref> und <xref ref="landsberg-1910-s6-eq-16" text="custom">(16)</xref>
+            <!-- Original: (17b), one label for the braced pair -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-17b">\left\{ \begin{aligned} \amp \varphi_z^{(\varrho)}(s) - z \int_0^1 K(s, t)\, \varphi_z^{(\varrho)}(t)\, dt = - \bar{\alpha}_\varrho (z - \lambda)^{e_\varrho}, \\ \amp \psi_z^{(\varrho)}(t) - z \int_0^1 K(s, t)\, \psi_z^{(\varrho)}(s)\, ds = - \bar{\beta}_\varrho (z - \lambda)^{e_\varrho}, \end{aligned} \right. \tag{17b}</mrow>
+            </md>
+            und wenn also
+            <md>
+                <mrow>\varphi_z(s) \amp = A_1\, \varphi_z^{(1)}(s) + A_2\, \varphi_z^{(2)}(s) + \cdots + A_r\, \varphi_z^{(r)}(s),</mrow>
+                <mrow>\psi_z(t) \amp = B_1\, \psi_z^{(1)}(t) + B_2\, \psi_z^{(2)}(t) + \cdots + A_r\, \psi_z^{(r)}(t)</mrow>
+            </md>
+            <!-- As printed: the last coefficient of the second line is A_r, not B_r. -->
+            ist, so ist stets
+            <!-- Original: (20), one label for the braced pair -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-20">\left\{ \begin{aligned} \amp \varphi_z(s) - z \int_0^1 K(s, t)\, \varphi_z(t)\, dt = - \sum_{\varrho=1}^{r} \bar{\alpha}_\varrho A_\varrho (z - \lambda)^{e_\varrho}, \\ \amp \psi_z(t) - z \int_0^1 K(s, t)\, \psi_z(t)\, dt = - \sum_{\varrho=1}^{r} \bar{\beta}_\varrho B_\varrho (z - \lambda)^{e_\varrho}. \end{aligned} \right. \tag{20}</mrow>
+            </md>
+            <!-- As printed: \psi_z(t)\, dt inside the second integral (where (10) has \psi_z(s)\, ds). -->
+            Soll also die linke Seite der ersten oder zweiten Gleichung durch <m>(z - \lambda)^n</m> teilbar werden, so ist es notwendig und hinreichend, daß <m>A_\varrho</m>, resp. <m>B_\varrho</m> durch <m>(z - \lambda)^{n - e_\varrho}</m> teilbar wird.
+        </p>
+        <p>
+            Es hat sich also jetzt folgendes Hauptresultat ergeben:
+        </p>
+        <!-- Original: unnumbered statement in italics, introduced as "Hauptresultat" (PDF 257-258), displays (10a), (21), (10b), (22) inside it -->
+        <theorem xml:id="landsberg-1910-thm-hauptresultat">
+            <statement>
+                <p>
+                    Bei geeigneter Bestimmung der Hilfsfunktionen <m>\stk{u^{(1)}, \cdots, u^{(r)}}{v^{(1)}, \cdots, v^{(r)}}</m> lassen sich alle Lösungen der Kongruenz:
+                    <!-- Original: (10a) -->
+                    <md>
+                        <mrow xml:id="landsberg-1910-s6-eq-10a">\varphi_z(s) \equiv z \int_0^1 K(s, t)\, \varphi_z(t)\, dt \qquad (\text{mod. } (z - \lambda)^n) \tag{10a}</mrow>
+                    </md>
+                    aus den folgenden <m>r</m> Fundamentallösungen linear zusammensetzen:
+                    <!-- Original: (21) -->
+                    <md>
+                        <mrow xml:id="landsberg-1910-s6-eq-21">(z - \lambda)^{n - e_1} \varphi_z^{(1)}(s),\ (z - \lambda)^{n - e_2} \varphi_z^{(2)}(s), \cdots, (z - \lambda)^{n - e_r} \varphi_z^{(r)}(s), \tag{21}</mrow>
+                    </md>
+                    worin <m>\varphi_z^{(1)}, \cdots, \varphi_z^{(r)}</m> durch die Gleichungen <xref ref="landsberg-1910-s6-eq-13" text="custom">(13)</xref> bestimmt sind. Ebenso setzen sich die Lösungen der Kongruenz
+                    <!-- page 254 (PDF 258) -->
+                    <!-- Original: (10b) -->
+                    <md>
+                        <mrow xml:id="landsberg-1910-s6-eq-10b">\psi_z(t) \equiv z \int_0^1 K(s, t)\, \psi_z(s)\, ds \qquad (\text{mod. } (z - \lambda)^n) \tag{10b}</mrow>
+                    </md>
+                    linear aus den Fundamentallösungen zusammen:
+                    <!-- Original: (22) -->
+                    <md>
+                        <mrow xml:id="landsberg-1910-s6-eq-22">(z - \lambda)^{n - e_1} \psi_z^{(1)}(t),\ (z - \lambda)^{n - e_2} \psi_z^{(2)}(t), \cdots, (z - \lambda)^{n - e_r} \psi_z^{(r)}(t), \tag{22}</mrow>
+                    </md>
+                    worin <m>\psi_z^{(1)}, \cdots, \psi_z^{(r)}</m> durch die Gleichungen <xref ref="landsberg-1910-s6-eq-16" text="custom">(16)</xref> gegeben sind.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Nachdem so das Problem der vollständigen Auflösung der linearen Integralkongruenzen erledigt ist, gehen wir nunmehr dazu über, auf Grund der gewonnenen Ergebnisse das zum Eigenwerte <m>\lambda</m> gehörige System reziproker Eigenfunktionen zu konstruieren, und stellen zunächst noch die folgenden Tatsachen fest:
+        </p>
+        <p>
+            I. Zwischen den <m>r</m> Fundamentallösungen <xref ref="landsberg-1910-s6-eq-19" text="custom">(19)</xref><!-- As printed: (19); the fundamental solutions are (21). --> der linearen Kongruenz <xref ref="landsberg-1910-s6-eq-10a" text="custom">(10a)</xref> kann modulo <m>(z - \lambda)^n</m> nur in der Weise eine lineare Relation mit konstanten, d. h. von <m>s</m> unabhängigen Koeffizienten:
+            <!-- Original: (23) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-23">\amp C_1 (z - \lambda)^{n - e_1} \varphi_z^{(1)}(s) + C_2 (z - \lambda)^{n - e_2} \varphi_z^{(2)}(s) + \cdots + C_r (z - \lambda)^{n - e_r} \varphi_z^{(r)}(s) \equiv 0 \tag{23}</mrow>
+                <mrow>\amp \qquad\qquad\qquad (\text{mod. } (z - \lambda)^n)</mrow>
+            </md>
+            bestehen, daß jedes einzelne Glied der Summe durch <m>(z - \lambda)^n</m>, also <m>C_1</m> durch <m>(z - \lambda)^{e_1}</m>, <m>C_2</m> durch <m>(z - \lambda)^{e_2}</m>, <m>\cdots</m>, <m>C_r</m> durch <m>(z - \lambda)^{e_r}</m> teilbar ist. Ein ganz analoger Satz gilt für die Fundamentallösungen der Kongruenz <xref ref="landsberg-1910-s6-eq-10b" text="custom">(10b)</xref>.
+        </p>
+        <p>
+            In der Tat, setzt man in den Gleichungen <xref ref="landsberg-1910-s6-eq-17a" text="custom">(17a)</xref> die unbestimmten Funktionen <m>x(s) = u^{(\sigma)}(s)</m> und <m>y(t) = v^{(\varrho)}(t)</m>, so ergibt sich
+            <md>
+                <mrow>\amp z \int_0^1 \varphi_z^{(\varrho)}(s)\, u^{(\sigma)}(s)\, ds \equiv e_{\varrho\sigma} \qquad (\text{mod } (z - \lambda)^{e_\varrho}),</mrow>
+                <mrow>\amp z \int_0^1 \psi_z^{(\sigma)}(t)\, v^{(\varrho)}(t)\, dt \equiv e_{\varrho\sigma} \qquad (\text{mod } (z - \lambda)^{e_\sigma})\ (\varrho, \sigma = 1, 2, \cdots, r).</mrow>
+            </md>
+            Besteht nun eine Relation der Form <xref ref="landsberg-1910-s6-eq-23" text="custom">(23)</xref>, so ist auch das Integral
+            <md>
+                <mrow>J = z \int_0^1 u^{(\sigma)}(s)\, ds \sum_{\varrho=1}^{r} C_\varrho (z - \lambda)^{n - e_\varrho}\, \varphi_z^{(\varrho)}(s)</mrow>
+            </md>
+            durch <m>(z - \lambda)^n</m> teilbar; zufolge der obigen Relationen ist aber:
+            <md>
+                <mrow>J \equiv \sum_{\varrho=1}^{r} C_\varrho (z - \lambda)^{n - e_\varrho}\, e_{\varrho\sigma} \equiv C_\sigma (z - \lambda)^{n - e_\sigma} \quad (\text{mod. } (z - \lambda)^n),</mrow>
+            </md>
+            und es muß also wirklich <m>C_\sigma</m> durch <m>(z - \lambda)^{e_\sigma}</m> teilbar sein.
+        </p>
+        <p>
+            II. Aus dem letzten Satze folgt unter anderem auch, daß keine der <m>r</m> Funktionen
+            <md>
+                <mrow>\amp \varphi_z^{(1)}(s),\ \varphi_z^{(2)}(s), \cdots, \varphi_z^{(r)}(s),</mrow>
+                <mrow>\text{resp.} \qquad \amp \psi_z^{(1)}(t),\ \psi_z^{(2)}(t), \cdots, \psi_z^{(r)}(t)</mrow>
+            </md>
+            <!-- page 255 (PDF 259) -->
+            durch <m>(z - \lambda)</m> teilbar sein kann, weil sonst immer eine Relation der Form <xref ref="landsberg-1910-s6-eq-23" text="custom">(23)</xref> entstehen würde. Entwickeln wir nun diese Funktionen nach Potenzen von <m>\frac{z - \lambda}{z}</m>, indem wir für <m>\varrho = 1, 2, \cdots, r</m>
+            <!-- Original: (24), one label for the braced pair -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-24">\left\{ \begin{aligned} \amp \varphi_z^{(\varrho)}(s) \equiv \varphi_0^{(\varrho)}(s) + \varphi_1^{(\varrho)}(s)\, \frac{z - \lambda}{z} + \cdots + \varphi_{e_\varrho - 1}^{(\varrho)}(s) \left(\frac{z - \lambda}{z}\right)^{e_\varrho - 1} \\ \amp \hspace{18em} (\text{mod. } (z - \lambda)^{e_\varrho}), \\ \amp \psi_z^{(\varrho)}(t) \equiv \psi_0^{(\varrho)}(t) + \psi_1^{(\varrho)}(t)\, \frac{z - \lambda}{z} + \cdots + \psi_{e_\varrho - 1}^{(\varrho)}(s) \left(\frac{z - \lambda}{z}\right)^{e_\varrho - 1} \end{aligned} \right. \tag{24}</mrow>
+            </md>
+            <!-- As printed: \psi_{e_\varrho - 1}^{(\varrho)}(s), with argument s, in the second line. -->
+            setzen, so erhalten wir zwei Reihen von je <m>p = e_1 + e_2 + \cdots + e_r</m> Funktionen
+            <!-- Original: (25), one label for the braced pair -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-25">\left\{ \begin{aligned} \amp \varphi_0^{(\varrho)}(s),\ \varphi_1^{(\varrho)}(s), \cdots, \varphi_{e_\varrho - 1}^{(\varrho)}(s) \qquad (\varrho = 1, 2, \cdots, r), \\ \amp \psi_0^{(\varrho)}(t),\ \psi_1^{(\varrho)}(t), \cdots, \psi_{e_\varrho - 1}^{(\varrho)}(t) \end{aligned} \right. \tag{25}</mrow>
+            </md>
+            welche als die <em>zum Eigenwerte <m>\lambda</m> gehörigen Eigenfunktionen</em> bezeichnet werden sollen.
+        </p>
+        <p>
+            Jede dieser Partialreihen ist alsdann eine Lösung eines Systemes von Integralgleichungen, was genau wie auf <xref ref="landsberg-1910-s5-eq-3" text="custom">S. 239</xref> erwiesen wird. Nämlich die erste Reihe in <xref ref="landsberg-1910-s6-eq-25" text="custom">(25)</xref> genügt dem Gleichungssystem:
+            <!-- Original: (26), one label for the braced system -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-26">\left\{ \begin{aligned} \amp \varphi_0^{(\varrho)}(s) \amp \amp - \lambda \int_0^1 K(s, t)\, \varphi_0^{(\varrho)}(t)\, dt = 0, \\ \amp \varphi_1^{(\varrho)}(s) \amp \amp - \lambda \int_0^1 K(s, t)\, \varphi_1^{(\varrho)}(t)\, dt = \varphi_0^{(\varrho)}(s), \\ \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\ \amp \varphi_{e_\varrho - 1}^{(\varrho)}(s) \amp \amp - \lambda \int_0^1 K(s, t)\, \varphi_{e_\varrho - 1}^{(\varrho)}(t)\, dt = \varphi_{e_\varrho - 2}^{(\varrho)}(s) \end{aligned} \right. \tag{26}</mrow>
+            </md>
+            und die zweite den Gleichungen:
+            <!-- Original: (27), one label for the braced system -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-27">\left\{ \begin{aligned} \amp \psi_0^{(\varrho)}(t) \amp \amp - \lambda \int_0^1 K(s, t)\, \psi_0^{(\varrho)}(s)\, ds = 0, \\ \amp \psi_1^{(\varrho)}(t) \amp \amp - \lambda \int_0^1 K(s, t)\, \psi_1^{(\varrho)}(s)\, ds = \psi_0^{(\varrho)}(t), \\ \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\ \amp \psi_{e_\varrho - 1}^{(\varrho)}(t) \amp \amp - \lambda \int_0^1 K(s, t)\, \psi_{e_\varrho - 1}^{(\varrho)}(s)\, ds = \psi_{e_\varrho - 2}^{(\varrho)}(t). \end{aligned} \right. \tag{27}</mrow>
+            </md>
+        </p>
+        <p>
+            Es folgt dann, ganz ähnlich wie auf <xref ref="landsberg-1910-s5-unabhaengig" text="custom">S. 243</xref>, daß nicht bloß die Funktionen <m>\varphi_0^{(\varrho)}(s)</m> und <m>\varphi_0^{(\varrho)}(t)</m><!-- As printed: \varphi_0^{(\varrho)}(t), not \psi_0^{(\varrho)}(t). -->, sondern auch jede der folgenden Funktionen
+            <!-- page 256 (PDF 260) -->
+            von Null verschieden ist und daß überhaupt eine lineare Relation der Form:
+            <md>
+                <mrow>\sum_{\varrho=1}^{r} \left\{ \alpha_0^{(\varrho)} \varphi_0^{(\varrho)}(s) + \cdots + \alpha_{e_\varrho - 1}^{(\varrho)} \varphi_{e_\varrho - 1}^{(\varrho)}(s) \right\} = 0</mrow>
+            </md>
+            oder
+            <md>
+                <mrow>\sum_{\varrho=1}^{r} \left\{ \beta_0^{(\varrho)} \psi_0^{(\varrho)}(t) + \cdots + \beta_{e_\varrho - 1}^{(\varrho)} \psi_{e_\varrho - 1}^{(\varrho)}(t) \right\} = 0</mrow>
+            </md>
+            nicht bestehen kann. Es gilt also der Satz:
+        </p>
+        <!-- Original: unnumbered statement in italics, introduced by "Es gilt also der Satz:" (PDF 260) -->
+        <theorem xml:id="landsberg-1910-thm-unabhaengig">
+            <statement>
+                <p>
+                    Jede der beiden aus <m>p</m> Funktionen bestehenden Reihen in <xref ref="landsberg-1910-s6-eq-25" text="custom">(25)</xref> bildet ein linear unabhängiges System.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: III., the assertion set in italics; kept as a paragraph with em, like the facts I, II and IV, which are roman (a judgment, see notes). -->
+        <p>
+            III. <em>Die beiden so erhaltenen Funktionenreihen sind zueinander im Intervalle 0 bis 1 reziprok, vorausgesetzt daß über die Konstanten, die in der vollständigen Lösung der erzeugenden Integralkongruenzen</em> <xref ref="landsberg-1910-s6-eq-10" text="custom">(10)</xref> <em>auftreten, in angemessener Weise verfügt wird.</em>
+        </p>
+        <p>
+            Bildet man nämlich das Produkt <m>\varphi_z^{(\varrho)}(s)\, \psi_z^{(\varrho)}(t)</m>, so ergibt sich aus <xref ref="landsberg-1910-s6-eq-13" text="custom">(13)</xref> und <xref ref="landsberg-1910-s6-eq-16" text="custom">(16)</xref>
+            <md>
+                <mrow>\amp N^2 \varphi_z^{(\varrho)}(s)\, \psi_z^{(\varrho)}(t)</mrow>
+                <mrow>\amp = F\left(z, \stk{u^{(1)}, \cdots, u^{(\varrho)} \mid K(s, \cdot), \cdots, u^{(r)}}{v^{(1)}, \cdots\cdots\cdots\cdots, v^{(r)}}\right) F\left(z, \stk{u^{(1)}, \cdots\cdots\cdots\cdots, u^{(r)}}{v^{(1)}, \cdots, v^{(\varrho)} \mid K(\cdot, t), \cdots, v^{(r)}}\right)</mrow>
+            </md>
+            und hier ist die rechte Seite der Gleichung auf Grund einer schon oft benutzten Subdeterminantenidentität gleich
+            <md>
+                <mrow>N F\left(z, \stk{u^{(1)}, \cdots, u^{(\varrho)} \mid K(s, \cdot), \cdots, u^{(r)}}{v^{(1)}, \cdots, v^{(\varrho)} \mid K(\cdot, t), \cdots, v^{(r)}}\right) + F\left(z, \stk{u^{(1)}, \cdots, u^{(r)}, K(s, \cdot)}{v^{(1)}, \cdots, v^{(r)}, K(\cdot, t)}\right) \cdot N F_{\varrho\varrho}(z),</mrow>
+            </md>
+            worin <m>F_{\varrho\varrho}(z)</m> durch Gleichung <xref ref="landsberg-1910-s6-eq-18" text="custom">(18)</xref> definiert und zufolge der nachher ausgeführten Transformation auf <xref ref="landsberg-1910-s6-kronecker" text="custom">S. 252</xref> gleich <m>(z - \lambda)^{e_\varrho}</m> geworden ist. Es ist also
+            <md>
+                <mrow>N \varphi_z^{(\varrho)}(s)\, \psi_z^{(\varrho)}(t) \equiv F\left(z, \stk{u^{(1)}, \cdots, u^{(\varrho)} \mid K(s, \cdot), \cdots, u^{(r)}}{v^{(1)}, \cdots, v^{(\varrho)} \mid K(\cdot, t), \cdots, v^{(r)}}\right) \quad (\text{mod. } (z - \lambda)^{e_\varrho}).</mrow>
+            </md>
+            Zufolge der Gleichung <xref ref="landsberg-1910-s6-eq-4" text="custom">(4)</xref> ist aber
+            <md>
+                <mrow>\amp - z F\left(z, \stk{u^{(1)}, \cdots, u^{(\varrho)} \mid K(s, \cdot), \cdots, u^{(r)}}{v^{(1)}, \cdots, v^{(\varrho)} \mid K(\cdot, t), \cdots, v^{(r)}}\right) \equiv \mathsf{K}\left(z, s, t, \stk{u^{(1)}, \cdots, [u^{(\varrho)}], \cdots, u^{(r)}}{v^{(1)}, \cdots, [v^{(\varrho)}], \cdots, v^{(r)}}\right)</mrow>
+                <mrow>\amp \qquad\qquad\qquad (\text{mod. } (z - \lambda)^{e_\varrho}).</mrow>
+            </md>
+            <!-- As printed: no bar before the stacked arguments of \mathsf{K} here and in the next display (contrast (3), (4) of § 6). -->
+            Setzt man also <m>s = t</m> und integriert über <m>s</m> von 0 bis 1, so erhält man:
+            <md>
+                <mrow>- z N \int_0^1 \varphi_z^{(\varrho)}(s)\, \psi_z^{(\varrho)}(s)\, ds \equiv \int_0^1 \mathsf{K}\left(z, s, s, \stk{u^{(1)}, \cdots, [u^{(\varrho)}], \cdots, u^{(r)}}{v^{(1)}, \cdots, [v^{(\varrho)}], \cdots, v^{(r)}}\right) ds \quad (\text{mod. } (z - \lambda)^{e_\varrho})</mrow>
+            </md>
+            <!-- page 257 (PDF 261) -->
+            und hier kann die rechte Seite zufolge der Gleichung <xref ref="landsberg-1910-s6-eq-5" text="custom">(5)</xref> mod. <m>(z - \lambda)^{e_\varrho}</m> ersetzt werden durch:
+            <md>
+                <mrow>- F'\left(z, \stk{u^{(1)}, \cdots, [u^{(\varrho)}], \cdots, u^{(r)}}{v^{(1)}, \cdots, [v^{(\varrho)}], \cdots, v^{(r)}}\right) = N F_{\varrho\varrho}'(\sigma),</mrow>
+            </md>
+            <!-- As printed: the argument of F_{\varrho\varrho}' is \sigma (confirmed at 600 dpi), not z. -->
+            welche genau durch <m>(z - \lambda)^{e_\varrho - 1}</m>, aber nicht durch <m>(z - \lambda)^{e_\varrho}</m> teilbar ist, und es ergibt sich somit die Integralrelation
+            <!-- Original: (28) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s6-eq-28">z \int_0^1 \varphi_z^{(\varrho)}(s)\, \psi_z^{(\varrho)}(s)\, ds \equiv e_\varrho (z - \lambda)^{e_\varrho - 1} \qquad (\text{mod. } (z - \lambda)^{e_\varrho}). \tag{28}</mrow>
+            </md>
+            Diese Gleichung ist offenbar die Verallgemeinerung der Gleichung <xref ref="landsberg-1910-s5-eq-10" text="custom">(10)</xref> des <xref ref="landsberg-1910-sec-5" text="custom">§ 5</xref>, deren Geltung für die Reziprozität der beiden damals auftretenden Systeme von Eigenfunktionen maßgebend war. Nachdem dieselbe erwiesen ist, kann man die dort angewendete Methode Schritt für Schritt auf den hier vorliegenden Fall übertragen und erhält so den oben ausgesprochenen Satz.
+        </p>
+        <p>
+            IV. Es sei schließlich <m>\mu</m> ein zweiter von <m>\lambda</m> verschiedener Eigenwert und seine Ordnung sei gleich <m>q</m>. Dann können wir zu diesem, analog wie vorher, ein zweites System von Eigenfunktionen konstruieren, das, etwas abweichend von der früheren Art, mit
+            <md>
+                <mrow>\amp \Phi_1(s),\ \Phi_2(s), \cdots, \Phi_q(s),</mrow>
+                <mrow>\amp \Psi_1(t),\ \Psi_2(t), \cdots, \Psi_q(t)</mrow>
+            </md>
+            bezeichnet sein mag. Ebenso sollen für den Augenblick die zu <m>\lambda</m> gehörigen Systeme <xref ref="landsberg-1910-s6-eq-25" text="custom">(25)</xref> kürzer durch
+            <md>
+                <mrow>\amp \varphi_1(s),\ \varphi_2(s), \cdots, \varphi_p(s)</mrow>
+                <mrow>\amp \psi_1(t),\ \psi_2(t), \cdots, \psi_p(t)</mrow>
+            </md>
+            bezeichnet sein. <em>Dann ist jede Funktion <m>\varphi_\alpha(s)</m> orthogonal zu jeder Funktion <m>\Psi_\beta(s)</m>, ebenso ist <m>\psi_\alpha(s)</m> orthogonal zu <m>\Phi_\beta(s)</m>.</em> Es bestehen also die Gleichungen:
+            <md>
+                <mrow>\int_0^1 \varphi_\alpha(s)\, \Psi_\beta(s)\, ds = 0,\ \ \int_0^1 \psi_\alpha(s)\, \Phi_\beta(s)\, ds = 0,</mrow>
+            </md>
+            worin <m>\alpha = 1, 2, \cdots, p</m>, <m>\beta = 1, 2, \cdots, q</m> sein darf.
+        </p>
+        <p>
+            Der Beweis wird ganz analog wie bei symmetrischen Kernfunktionen durch direkte Bildung der Integrale geführt; z. B. ist für die ersten Funktionen <m>\varphi_1(s)</m> und <m>\Psi_1(t)</m>:
+            <md>
+                <mrow>\varphi_1(s) = \lambda \int_0^1 K(s, t)\, \varphi_1(t)\, dt,\ \ \Psi_1(t) = \mu \int_0^1 K(s, t)\, \Psi_1(s)\, ds,</mrow>
+            </md>
+            <!-- page 258 (PDF 262) -->
+            also ist
+            <md>
+                <mrow>\int_0^1 \varphi_1(s)\, \Psi_1(s)\, ds \amp = \lambda \int_0^1 K(s, t)\, \varphi_1(t)\, \Psi_1(s)\, ds\, dt</mrow>
+                <mrow>\amp = \mu \int_0^1 K(s, t)\, \varphi_1(t)\, \Psi_1(s)\, ds\, dt = 0, \text{ u. s. f.}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="landsberg-1910-sec-7">
+        <title>Reduktion der Kernfunktion</title>
+        <p>
+            Nachdem zu den sämtlichen Eigenwerten des gegebenen Kernes <m>K(s, t)</m> das System der zugehörigen Eigenfunktionen nach der Methode des vorigen Paragraphen berechnet worden ist, können wir nunmehr umgekehrt aus einem derartigen System elementare Kernfunktionen bilden, die nur einen einzigen Eigenwert <m>\lambda</m> und für diesen die gleichen Elementarteiler und die gleichen Eigenfunktionen besitzen. Es gilt nämlich folgendes
+        </p>
+        <!-- Original: run-in head "Theorem:" (letter-spaced), statement in italics (PDF 262) -->
+        <theorem xml:id="landsberg-1910-thm-reduktion">
+            <statement>
+                <p>
+                    Es sei <m>\lambda</m> ein Eigenwert der Kernfunktion <m>K(s, t)</m> mit den <m>r</m> Elementarteilern
+                    <md>
+                        <mrow>(z - \lambda)^{e_1},\ (z - \lambda)^{e_2}, \cdots, (z - \lambda)^{e_r} \qquad (e_1 \geqq e_2 \geqq \cdots \geqq e_r > 0)</mrow>
+                    </md>
+                    und von der Ordnung <m>p = e_1 + e_2 + \cdots + e_r</m> und es seien die zu ihm gehörigen Systeme von Eigenfunktionen gefunden, die durch die Gleichungen <xref ref="landsberg-1910-s6-eq-25" text="custom">(25)</xref> des vorigen Paragraphen angegeben werden, dann besitzt die Funktion
+                    <md>
+                        <mrow>L(s, t) = \amp \frac{1}{\lambda} \sum_{\varrho=1}^{r} \left( \varphi_0^{(\varrho)}(s)\, \psi_{e_\varrho - 1}^{(\varrho)}(t) + \varphi_1^{(\varrho)}(s)\, \psi_{e_\varrho - 2}^{(\varrho)}(t) + \cdots + \varphi_{e_\varrho - 1}^{(\varrho)}(s)\, \psi_0^{(\varrho)}(t) \right)</mrow>
+                        <mrow>\amp - \frac{1}{\lambda} \sum_{\varrho=1}^{r} \left( \varphi_0^{(\varrho)}(s)\, \psi_{e_\varrho - 2}^{(\varrho)}(t) + \cdots + \varphi_{e_\varrho - 2}^{(\varrho)}(s)\, \psi_0^{(\varrho)}(t) \right)</mrow>
+                    </md>
+                    den einzigen Eigenwert <m>\lambda</m> und für diesen dieselben Elementarteiler und dasselbe System von Eigenfunktionen wie <m>K(s, t)</m>. Bildet man ferner die Differenz
+                    <md>
+                        <mrow>K(s, t) - L(s, t) = M(s, t),</mrow>
+                    </md>
+                    so hat diese den Eigenwert <m>\lambda</m> verloren, während die übrigen Eigenwerte, Elementarteiler und Eigenfunktionen völlig unverändert geblieben sind.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Den Beweis dieses Satzes führen wir in vier aufeinanderfolgenden Schritten.
+        </p>
+        <p>
+            I. Bilden wir zunächst die Fredholmsche Funktion der Funktion <m>L(s, t)</m>:
+            <md>
+                <mrow>G(z) = 1 - l_1 z + l_2 z^2 - l_3 z^3 + \cdots,</mrow>
+            </md>
+            <!-- page 259 (PDF 263) -->
+            so haben wir zu berücksichtigen, daß <m>\lambda L(s, t)</m> durch Zusammensetzung der aus <m>r</m> Teilsystemen der Form
+            <md>
+                <mrow>\varphi_0^{(\varrho)}(s),\ \varphi_1^{(\varrho)}(s), \cdots, \varphi_{e_\varrho - 1}^{(\varrho)}(s) \qquad (\varrho = 1, 2, \cdots, r)</mrow>
+            </md>
+            bestehenden Zeile mit der Zeile
+            <md>
+                <mrow>\psi_{e_\varrho - 1}(t) - \psi_{e_\varrho - 2}(t),\ \psi_{e_\varrho - 2}(t) - \psi_{e_\varrho - 3}(t), \cdots, \psi_0(t) \qquad (\varrho = 1, 2, \cdots, r)</mrow>
+            </md>
+            hervorgeht. Da jede der beiden Zeilen <m>p</m> Elemente enthält, so verschwinden alle Koeffizienten
+            <md>
+                <mrow>l_h = \frac{1}{h!} \int_0^1 ds_1 \cdots ds_h\, |L(s_\alpha, s_\beta)| \qquad (\alpha, \beta = 1, 2, \cdots, h)</mrow>
+            </md>
+            für welche <m>h > p</m> ist, und die ganze Funktion <m>G(z)</m> ist also rational und von der <m>p^{\text{ten}}</m> Ordnung. Ist aber <m>h \leqq p</m>, so setzt sich die in <m>l_h</m> unter dem Integralzeichen auftretende Determinante nach dem Multiplikationstheorem aus <m>\binom{p}{h}</m> Produkten zusammen, deren Faktoren man erhält, wenn man eine Determinante <m>h^{\text{ter}}</m> Ordnung der Matrix von <m>h</m> Zeilen und <m>p</m> Kolonnen:
+            <md>
+                <mrow>\left\| \varphi_0^{(\varrho)}(s_\alpha)\ \ \varphi_1^{(\varrho)}(s_\alpha) \cdots \varphi_{e_\varrho - 1}^{(\varrho)}(s_\alpha) \right\| \qquad (\alpha = 1, 2, \cdots, h;\ \varrho = 1, 2, \cdots, r)</mrow>
+            </md>
+            mit der entsprechenden Determinante der Matrix
+            <md>
+                <mrow>\left\| \psi_{e_\varrho - 1}(s_\beta) - \psi_{e_\varrho - 2}(s_\beta) \quad \psi_{e_\varrho - 2}(s_\beta) - \psi_{e_\varrho - 3}(s_\beta) \cdots \psi_0(s_\beta) \right\|</mrow>
+                <mrow>(\beta = 1, 2, \cdots, h;\ \varrho = 1, 2, \cdots, r)</mrow>
+            </md>
+            verbindet. Der Koeffizient <m>l_h</m> zerfällt also in <m>\binom{p}{h}</m> Integrale, und jedes einzelne von diesen läßt sich unter Berücksichtigung der zwischen den Systemen <m>\varphi</m> und <m>\psi</m> bestehenden Reziprozität nach dem Satze des <xref ref="landsberg-1910-sec-2" text="custom">§ 2</xref>, wenn man jetzt die Kolonnen komponiert, als eine Determinante darstellen, die in der Diagonale lauter Einsen und oberhalb der Diagonalen lauter Nullen enthält. Daher ist:
+            <md>
+                <mrow>l_h = \binom{p}{h} \frac{1}{\lambda^h},</mrow>
+            </md>
+            also ist die Fredholmsche Funktion
+            <md>
+                <mrow>G(z) = \left(1 - \frac{z}{\lambda}\right)^p,</mrow>
+            </md>
+            <m>\lambda</m> also in der Tat der einzige Eigenwert der Funktion <m>L(s, t)</m>.
+        </p>
+        <p>
+            II. Setzt man <m>L(s, t)</m> in die Form:
+            <md>
+                <mrow>\lambda L(s, t) = \sum_{\sigma=1}^{r} \Big\{ \amp \psi_{e_\sigma - 1}^{(\sigma)}(t)\, \varphi_0^{(\sigma)}(s) + \psi_{e_\sigma - 2}^{(\sigma)}(t) \left(\varphi_1^{(\sigma)}(s) - \varphi_0^{(\sigma)}(s)\right)</mrow>
+                <mrow>\amp + \psi_{e_\sigma - 3}^{(\sigma)}(t) \left(\varphi_2^{(\sigma)}(s) - \varphi_1^{(\sigma)}(s)\right) + \cdots \Big\}</mrow>
+            </md>
+            <!-- page 260 (PDF 264) -->
+            und bildet man die Integrale:
+            <md>
+                <mrow>\lambda \int_0^1 L(s, t)\, \varphi_\alpha^{(\varrho)}(t)\, dt \qquad (\alpha = 0, 1, \cdots, e_\varrho - 1),</mrow>
+            </md>
+            so ergibt sich, wiederum unter Berücksichtigung der zwischen den <m>\varphi</m> und <m>\psi</m> bestehenden Reziprozitätsbeziehungen:
+            <md>
+                <mrow>\lambda \int_0^1 L(s, t)\, \varphi_\alpha^{(\varrho)}(t)\, dt = \varphi_\alpha^{(\varrho)}(s) - \varphi_{\alpha-1}^{(\varrho)}(s),</mrow>
+            </md>
+            wobei für <m>\alpha = 0</m> der Subtrahend auf der rechten Seite in Fortfall kommt. Ersetzt man also in den Gleichungen <xref ref="landsberg-1910-s6-eq-26" text="custom">(26)</xref> des vorigen Paragraphen den Kern <m>K(s, t)</m> durch <m>L(s, t)</m>, so bleiben die Gleichungen vollkommen bestehen, und ganz dasselbe gilt für das System der Gleichungen <xref ref="landsberg-1910-s6-eq-27" text="custom">(27)</xref>. Die beiden Kerne <m>K(s, t)</m> und <m>L(s, t)</m> besitzen also für den Eigenwert <m>\lambda</m> genau die gleichen Systeme von Eigenfunktionen.
+        </p>
+        <p>
+            III. Wir bilden jetzt die Fredholmsche Funktion, die zu dem restierenden Kerne <m>M(s, t) = K(s, t) - L(s, t)</m> gehört. Ist diese gleich <m>H(z)</m>, so gehört nach dem von Fredholm bewiesenen Multiplikationstheorem das Produkt <m>G(z)\, H(z)</m> zu dem Kerne:
+            <md>
+                <mrow>L(s, t) + M(s, t) + z \int_0^1 L(s, r)\, M(r, t)\, dr.</mrow>
+            </md>
+            Das hier auftretende Integral verschwindet aber; denn es setzt sich additiv aus Bestandteilen der Form
+            <md>
+                <mrow>\int_0^1 \psi_\alpha^{(\varrho)}(r)\, M(r, t)\, dr \qquad (\alpha = 0, 1, \cdots, e_\varrho = 1)</mrow>
+            </md>
+            <!-- As printed: "e_\varrho = 1" (an equals sign, confirmed at 600 dpi), where the same range on PDF 264 above reads e_\varrho - 1. -->
+            zusammen; ein solches Integral ist aber gleich:
+            <md>
+                <mrow>\int_0^1 \psi_\alpha^{(\varrho)}(r)\, K(r, t)\, dr - \int_0^1 \psi_\alpha^{(\varrho)}(r)\, L(r, t)\, dr = 0,</mrow>
+            </md>
+            weil eben <m>K</m> und <m>L</m> dasselbe System von Gleichungen der Form <xref ref="landsberg-1910-s6-eq-27" text="custom">(27)</xref> besitzt. Daher ist das Produkt <m>G(z)\, H(z)</m> die Fredholmsche Funktion des Kerne <m>K(s, t)</m>, also gleich <m>F(z)</m> und folglich ist
+            <md>
+                <mrow>H(z) = \frac{F(z)}{\left(1 - \frac{z}{\lambda}\right)^p},</mrow>
+            </md>
+            d. h. die Restfunktion <m>L(s, t)</m> hat den Eigenwert <m>\lambda</m> verloren, die übrigen Eigenwerte mit der ihnen zukommenden Multiplizität aber ungeändert behalten.
+        </p>
+        <!-- page 261 (PDF 265) -->
+        <p>
+            IV. Ist <m>\mu \neq \lambda</m> ein Eigenwert von <m>M(s, t)</m>, also auch von <m>K(s, t)</m>, und bilden wir zu diesem das für die Eigenfunktionen maßgebende System von Integralgleichungen:
+            <md>
+                <mrow>\amp \chi_0(s) - \mu \int_0^1 K(s, t)\, \chi_0(t)\, dt = 0</mrow>
+                <mrow>\amp \chi_1(s) - \mu \int_0^1 K(s, t)\, \chi_1(t)\, dt = \chi_0(s)</mrow>
+                <mrow>\amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+            </md>
+            so bleibt dieses bestehen, wenn man <m>K(s, t)</m> durch <m>M(s, t)</m> ersetzt. Um dieses zu beweisen, ist es nur nötig zu zeigen, daß die Integrale
+            <md>
+                <mrow>\int_0^1 L(s, t)\, \chi_0(t)\, dt, \quad \int_0^1 L(s, t)\, \chi_1(t)\, dt, \cdots</mrow>
+            </md>
+            sämtlich verschwinden. Diese aber setzen sich additiv aus Integralen der Form:
+            <md>
+                <mrow>\int_0^1 \psi_\alpha^{(\varrho)}(t)\, \chi_0(t)\, dt, \quad \int_0^1 \psi_\alpha^{(\varrho)}(t)\, \chi_1(t)\, dt, \cdots</mrow>
+            </md>
+            zusammen, und daß diese sämtlich Null sind, wurde am Schlusse des vorigen Paragraphen gezeigt. Damit ist der obige Satz in allen seinen Teilen erwiesen.
+        </p>
+    </section>
+
+    <!-- Original: § 8. -->
+    <section xml:id="landsberg-1910-sec-8">
+        <title>Kernkörper</title>
+        <p>
+            Die voranstehenden Ausführungen gewinnen dadurch eine weiterreichende Bedeutung, daß das erhaltene System von Eigenfunktionen sich in Wahrheit nicht bloß auf den Kern <m>K(s, t)</m>, sondern auf eine ganze Klasse von Kernfunktionen bezieht, die aus der gegebenen abgeleitet werden können. Bilden wir nämlich zunächst die iterierten Kernfunktionen:
+            <!-- Original: (1), one label for the braced system -->
+            <md>
+                <mrow xml:id="landsberg-1910-s8-eq-1">\left\{ \begin{aligned} \amp K^2(s, t) = \int_0^1 K(s, r)\, K(r, t)\, dr \\ \amp K^3(s, t) = \int_0^1 K(s, r)\, K^2(r, t)\, dr \\ \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \end{aligned} \right. \tag{1}</mrow>
+            </md>
+            so folgt aus einem System von Integralgleichungen der Form:
+            <!-- page 262 (PDF 266) -->
+            <!-- Original: (2), one label for the braced system -->
+            <md>
+                <mrow xml:id="landsberg-1910-s8-eq-2">\left\{ \begin{aligned} \amp \varphi_0(s) \amp \amp - \lambda \int_0^1 K(s, t)\, \varphi_0(t)\ \ dt = 0 \\ \amp \varphi_1(s) \amp \amp - \lambda \int_0^1 K(s, t)\, \varphi_1(t)\ \ dt = \varphi_0(s) \\ \amp \varphi_2(s) \amp \amp - \lambda \int_0^1 K(s, t)\, \varphi_2(t)\ \ dt = \varphi_1(s) \\ \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\ \amp \varphi_{r-1}(s) \amp \amp - \lambda \int_0^1 K(s, t)\, \varphi_{r-1}(t)\, dt = \varphi_{r-2}(s), \end{aligned} \right. \tag{2}</mrow>
+            </md>
+            daß ein analoges auch für jede symbolische Potenz von <m>K</m> besteht, nämlich:
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s8-eq-3">\amp \lambda^\nu \int_0^1 K^\nu(s, t)\, \varphi_h(t)\, dt = \varphi_h(s) - \binom{\nu}{1} \varphi_{h-1}(s) + \binom{\nu}{2} \varphi_{h-2}(s) - \cdots \pm \varphi_{h-\nu}(s) \tag{3}</mrow>
+                <mrow>\amp \qquad\qquad\qquad (h = 0, 1, 2, \cdots, r - 1),</mrow>
+            </md>
+            wobei auf der rechten Seite der Gleichungen diejenigen Funktionen <m>\varphi</m>, welche negative Indizes erhalten, gleich Null zu setzen sind.
+        </p>
+        <p xml:id="landsberg-1910-s8-allgemein">
+            Man überzeugt sich leicht davon, daß das System der Gleichungen <xref ref="landsberg-1910-s8-eq-3" text="custom">(3)</xref> durch eine lineare Transformation:
+            <md>
+                <mrow>\bar{\varphi}_h(s) = \sum_{i=0}^{r-1} c_{hi}\, \varphi_i(s) \qquad (h = 0, 1, \cdots, r - 1)</mrow>
+            </md>
+            auf die speziellere Form, die wir zunächst zugrunde gelegt haben,
+            <md>
+                <mrow>\lambda^\nu \int_0^1 K^\nu(s, t)\, \bar{\varphi}_h(t)\, dt = \bar{\varphi}_h(s) - \bar{\varphi}_{h-1}(s)</mrow>
+            </md>
+            gebracht werden kann. Man kann aber auch in Verallgemeinerung des Begriffs der Eigenfunktionen bei dem System <xref ref="landsberg-1910-s8-eq-3" text="custom">(3)</xref> stehen bleiben und überhaupt <m>r</m> linear unabhängige Funktionen <m>\varphi_0(s), \varphi_1(s), \cdots, \varphi_{r-1}(s)</m> als ein System zum Kerne <m>L(s, t)</m> und zum Eigenwerte <m>\mu</m> gehöriger Eigenfunktionen bezeichnen, wenn die <m>r</m> Gleichungen:
+            <md>
+                <mrow>\mu \int_0^1 L(s, t)\, \varphi_h(t)\, dt = \sum_{i=0}^{h} c_{hi}\, \varphi_i(s) \qquad (h = 0, 1, \cdots, r - 1)</mrow>
+            </md>
+            mit konstanten Koeffizienten <m>c_{hi}</m> bestehen. Ein solches System wird alsdann überdies irreduktibel genannt werden müssen, wenn es sich nicht in Teilsysteme zerlegen läßt.
+        </p>
+        <p>
+            Man kann nun aber aus den aufeinanderfolgenden Potenzen von <m>K</m> durch Multiplikation mit Konstanten und Addition neue Funktionen zusammensetzen,
+            <!-- page 263 (PDF 267); "zu-sammensetzen" is divided across the page break -->
+            für welche ebenfalls <m>\varphi_0(s), \cdots, \varphi_{r-1}(s)</m> ein System von Eigenfunktionen bilden und der zugehörige Eigenwert unmittelbar angebbar ist. Es sei nämlich, wenn <m>G</m> die obere Grenze für die absoluten Beträge der Kernfunktion <m>K(s, t)</m> im Intervalle <m>0 \leqq \stk{t}{s} \leqq 1</m> bedeutet,
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s8-eq-4">\Theta(z) = c_1 z + c_2 z^2 + c_3 z^3 + c_4 z^4 + \cdots \tag{4}</mrow>
+            </md>
+            eine für <m>z = 0</m> verschwindende Potenzreihe, deren Konvergenzradius größer als <m>G</m> sein möge; die Reihe
+            <md>
+                <mrow>\sum_{\nu=1}^{\infty} |c_\nu|\, G^\nu</mrow>
+            </md>
+            ist also zufolge dieser Voraussetzung konvergent. Bilden wir also die Reihe:
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s8-eq-5">\Theta K(s, t) = c_1 K + c_2 K^2 + c_3 K^3 + c_4 K^4 + \cdots, \tag{5}</mrow>
+            </md>
+            so konvergiert dieselbe ebenfalls absolut und gleichmäßig für das ganze in Betracht kommende Wertgebiet der Variabeln <m>s</m> und <m>t</m> und stellt eine Funktion dieser Variabeln dar, welche dieselbe Eigenschaft besitzt wie <m>K</m> selbst. Aus den Gleichungen <xref ref="landsberg-1910-s8-eq-3" text="custom">(3)</xref> folgt nunmehr durch Komposition:
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s8-eq-6">\int_0^1 \Theta K(s, t)\, \varphi_h(t)\, dt = \Theta\left(\frac{1}{\lambda}\right) \varphi_h(s) - \Theta_1\left(\frac{1}{\lambda}\right) \varphi_{h-1}(s) + \Theta_2\left(\frac{1}{\lambda}\right) \varphi_{h-2}(s) - \cdots \tag{6}</mrow>
+            </md>
+            wobei
+            <!-- Original: (7), one label for the braced system -->
+            <md>
+                <mrow xml:id="landsberg-1910-s8-eq-7">\left\{ \begin{aligned} \amp \Theta\left(\frac{1}{\lambda}\right) = \frac{c_1}{\lambda} + \frac{c_2}{\lambda^2} + \frac{c_3}{\lambda^3} + \frac{c_4}{\lambda^4} + \cdots \\ \amp \Theta_1\left(\frac{1}{\lambda}\right) = \frac{c_1}{\lambda} + \frac{2 c_2}{\lambda^2} + \frac{3 c_3}{\lambda^2} + \frac{4 c_4}{\lambda^4} + \cdots = \frac{1}{\lambda}\, \Theta'\left(\frac{1}{\lambda}\right) \\ \amp \Theta_2\left(\frac{1}{\lambda}\right) = \phantom{\frac{c_1}{\lambda} + {}} \frac{c_2}{\lambda^2} + \frac{3 c_3}{\lambda^3} + \frac{6 c_4}{\lambda^4} + \cdots = \frac{1}{2!\, \lambda^2}\, \Theta''\left(\frac{1}{\lambda}\right) \\ \amp \Theta_3\left(\frac{1}{\lambda}\right) = \phantom{\frac{c_1}{\lambda} + \frac{c_2}{\lambda^2} + {}} \frac{c_3}{\lambda^3} + \frac{4 c_4}{\lambda^4} + \cdots = \frac{1}{3!\, \lambda^3}\, \Theta'''\left(\frac{1}{\lambda}\right) \\ \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \end{aligned} \right. \tag{7}</mrow>
+            </md>
+            <!-- As printed: \frac{3 c_3}{\lambda^2} in the second line (confirmed at 600 dpi), where the pattern gives \lambda^3. -->
+            ist.
+        </p>
+        <p>
+            Da nun die Reihe <m>\Theta K(s, t)</m> absolut konvergiert, so folgt, daß die Reihen <m>\Theta\left(\frac{1}{\lambda}\right), \Theta_1\left(\frac{1}{\lambda}\right), \cdots</m>, die gleiche Eigenschaft haben, und es ist somit <m>\left|\frac{1}{\lambda}\right|</m> höchstens gleich dem Konvergenzradius <m>R</m> der Reihe <xref ref="landsberg-1910-s8-eq-4" text="custom">(4)</xref>. Da man nun den Konvergenzradius <m>R\, (\geqq G)</m> auch geradezu <m>= G</m> machen kann, indem man z. B.
+            <md>
+                <mrow>\Theta K(s, t) = \frac{K}{G - K} = \frac{K}{G} + \frac{K^2}{G^2} + \frac{K^3}{G^3} + \cdots</mrow>
+            </md>
+            <!-- page 264 (PDF 268) -->
+            annimmt, so folgt auch
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="landsberg-1910-s8-eq-8">\left|\frac{1}{\lambda}\right| \leqq G, \quad |\lambda| \geqq \frac{1}{G}, \tag{8}</mrow>
+            </md>
+            d. h. es ergibt sich für die absoluten Eigenwerte eine untere Schranke, welche allein von der oberen Grenze der Kernfunktion abhängt.<!-- Original: footnote *) (PDF 268) --><fn xml:id="landsberg-1910-fn-18">Diese (und einige weitergehende) Ungleichungen sind kürzlich auf ganz anderem Wege von Herrn I. Schur (<pubtitle>Math. Ann.</pubtitle> Bd. 66, S. 488<ndash/>510), allerdings unter Beschränkung auf die zugehörige endliche Bilinearform, erwiesen worden. Der entsprechende Satz für Integralgleichungen ergibt sich aber aus den dortigen Ungleichungen unmittelbar durch Grenzübergang.</fn>
+        </p>
+        <p>
+            Unterwirft man jetzt noch die Funktionen <m>\varphi_0(s), \varphi_1(s), \cdots, \varphi_{r-1}(s)</m> einer linearen Transformationen, indem man
+            <md>
+                <mrow>\varphi_h(s) = \sum_{i=0}^{r-1} c_{hi}\, \bar{\varphi}_i(s)</mrow>
+            </md>
+            setzt, so erleidet die Matrix der Gleichungen <xref ref="landsberg-1910-s8-eq-6" text="custom">(6)</xref> eine entsprechende Veränderung durch kontragrediente Variabeln und es bleiben also die Elementarteiler der Matrix
+            <md>
+                <mrow>\begin{pmatrix} \Theta\left(\frac{1}{\lambda}\right) - u \amp 0 \amp 0 \amp \cdots 0 \\ - \Theta_1\left(\frac{1}{\lambda}\right) \amp \Theta\left(\frac{1}{\lambda}\right) - u \amp 0 \amp \cdots 0 \\ \Theta_2\left(\frac{1}{\lambda}\right) \amp - \Theta_1\left(\frac{1}{\lambda}\right) \amp \Theta\left(\frac{1}{\lambda}\right) - u \amp \cdots 0 \\ - \Theta_3\left(\frac{1}{\lambda}\right) \amp \Theta_2\left(\frac{1}{\lambda}\right) \amp - \Theta_1\left(\frac{1}{\lambda}\right) \amp \cdots \end{pmatrix}</mrow>
+            </md>
+            hierbei völlig ungeändert. Die Determinante dieser Matrix ist
+            <md>
+                <mrow>\left(\Theta\left(\frac{1}{\lambda}\right) - u\right)^r</mrow>
+            </md>
+            und falls <m>\Theta_1\left(\frac{1}{\lambda}\right)</m> von Null verschieden ist, so besitzen die ersten Minoren keinen gemeinsamen Teiler, weil die Adjunkte des letzten Elementes der ersten Zeile
+            <md>
+                <mrow>\equiv \left(\Theta_1\left(\frac{1}{\lambda}\right)\right)^{r-1} \qquad \left(\text{mod. } u - \Theta\left(\frac{1}{\lambda}\right)\right)</mrow>
+            </md>
+            ist. Fügt man also noch die Annahme hinzu, daß <m>\Theta(z)</m> und <m>\Theta'(z)</m> nicht für <m>z = \frac{1}{\lambda}</m> verschwinden, so kann man auch durch lineare Transformation der Funktionen <m>\varphi_h</m> die frühere Normalform der Gleichungen für die Eigenfunktionen:
+            <!-- page 265 (PDF 269) -->
+            <md>
+                <mrow>\amp \bar{\varphi}_0(s) - \mu \int_0^1 \Theta K(s, t)\, \bar{\varphi}_0(t)\, dt = 0</mrow>
+                <mrow>\amp \bar{\varphi}_1(s) - \mu \int_0^1 \Theta K(s, t)\, \bar{\varphi}_1(t)\, dt = \bar{\varphi}_0(s)</mrow>
+                <mrow>\amp \bar{\varphi}_2(s) - \mu \int_0^1 \Theta K(s, t)\, \bar{\varphi}_2(t)\, dt = \bar{\varphi}_1(s)</mrow>
+                <mrow>\amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+            </md>
+            <!-- UNREADABLE: PDF page 269, the subscript of \bar{\varphi} on the right of the second line is broken in the print (a small blot); supplied as 0, which the system forces. -->
+            wiederherstellen, und der Eigenwert <m>\mu</m> genügt der Gleichung
+            <md>
+                <mrow>\frac{1}{\mu} = \Theta\left(\frac{1}{\lambda}\right).</mrow>
+            </md>
+            An die Stelle der ursprünglichen Kernfunktion kann somit auch die transformierte Kernfunktion <m>\Theta K(s, t)</m> treten, wobei der Typus der Elementarteiler ungeändert bleibt und an die Stelle der Eigenwerte <m>\lambda</m> die transformierten Eigenwerte <m>\mu</m> treten. Die Modifikationen, welche in dem bisher ausgeschlossenen Falle eintreten, daß eine der Gleichungen
+            <md>
+                <mrow>\Theta\left(\frac{1}{\lambda}\right) = 0 \quad \text{oder} \quad \Theta'\left(\frac{1}{\lambda}\right) = 0</mrow>
+            </md>
+            besteht, sind leicht zu erörtern; die erste Annahme führt auf Kerne, die nicht <em>abgeschlossen</em> sind, die zweite auf solche mit einem veränderten Typus der Elementarteiler.
+        </p>
+        <!-- Original: place and date, letter-spaced, at the left below the text (PDF 269) -->
+        <p>
+            Kiel, August 1909.
+        </p>
+    </section>
 </chapter>

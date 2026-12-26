@@ -1,0 +1,61 @@
+entry: landsberg-1910
+decisions:
+  - pdf_page: 231
+    where: "byline beneath the title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "PreTeXt's author element holds the name. The full printed byline 'Von Georg Landsberg in Kiel.' is kept in the comment beside it, as in the rest of the book."
+  - pdf_page: 235
+    where: "§ 2, theorem determinant, second row, first column"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed: the subscript has a 2's curved top and its foot, with a little extra ink, and is not a crossed x. It is the row index 2, as the row and the mathematics require."
+  - pdf_page: 240
+    pdf_pages: [240, 241]
+    where: "§ 4, end of page: 'erforder- / lich'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "The word divided across the page break is now joined as 'erforderlich,' before the page comment."
+  - pdf_page: 251
+    where: "§ 6, after (4): 'aus p_{ϰ+1} ≧ p_k folgen'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints a Latin k with an ascender as the second subscript, a misprint for ϰ. It is now kept as printed, p_k, with an 'as printed' comment."
+  - pdf_page: 266
+    where: "§ 8, 'gebracht werden kann. Man kann aber auch ...'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "The page runs on with no break. The two paragraphs are joined, and the xml:id landsberg-1910-s8-allgemein moves to the joined paragraph, which is still on printed page 262."
+  - pdf_page: 266
+    where: "§ 8, 'überdies irreduktibel genannt'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "'irreduktibel' is set upright on the page, so the em is removed."
+  - pdf_page: 266
+    pdf_pages: [266, 267]
+    where: "§ 8, end of page: 'zu- / sammensetzen'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "The word divided across the page break is now joined as 'zusammensetzen,' before the page comment."
+  - pdf_page: 268
+    where: "§ 8, displayed matrix, third row, third column"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    cause: already-right
+    note: "The file already has '\\Theta\\left(\\frac{1}{\\lambda}\\right) - u \\amp \\cdots 0' in that entry. The reviewer quoted it wrongly."
+summary: "Five findings fixed: two words divided across page breaks, the misprint p_k on PDF 251 now kept as printed, a paragraph break that is not on the page, and added italics on PDF 266. Three were rejected: the byline is kept in a comment, the PDF 235 subscript is a 2, and the PDF 268 matrix entry already has − u."
