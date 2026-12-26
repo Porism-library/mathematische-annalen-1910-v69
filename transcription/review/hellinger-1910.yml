@@ -1,0 +1,51 @@
+entry: hellinger-1910
+decisions:
+  - pdf_page: 293
+    where: "Inhaltsübersicht, entry for § 12"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints 'jsomorphen' (a j with a descender, at 300 dpi). It is now kept as printed, with a comment; the § 12 heading prints 'isomorphen'."
+  - pdf_page: 293
+    where: "Einleitung, first paragraph, '(zweites Kapitel)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "A reference to a chapter of this same entry. It is now an xref to hellinger-1910-kap-2, in the same way as the § references beside it."
+  - pdf_page: 294
+    where: "Einleitung, second paragraph, '(erstes Kapitel)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "A reference to a chapter of this same entry. It is now an xref to hellinger-1910-kap-1."
+  - pdf_page: 320
+    where: "Paragraph after the Satz von der Invarianz des Spektrums, 'des letzteren. wird'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "At 300 dpi the mark sits at mid-height, not on the baseline, so it is a stray speck and not a full stop (and 'wird' is lower case). The full stop is removed, and a comment records what the page shows."
+  - pdf_page: 321
+    where: "Footnote *, 'Ähnlichkeitsproblemes (IIa)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The printed '(IIa)' is a misprint for IIIa, and a comment already says so. Linking it to Problem IIa would point to the wrong problem, and linking it to IIIa would mend the misprint, so it stays as unlinked printed text."
+  - pdf_page: 328
+    where: "§ 10, paragraph after the double Schwarz inequality, 'nur die ersten m' Koordinaten ...'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: dropped
+    note: "At 300 dpi the page prints y'_1, ⋯, y'_m: both y carry primes and the last subscript is a plain m. Now transcribed as y_1', \\cdots, y_m', with an as-printed comment. The plain m matches the same misprint in (8') and in the earlier 'y_1, ⋯, y_m'."
+  - pdf_page: 329
+    where: "§ 10, display (9')"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "The page shows an opening brace on the left of the two inequalities as well as the closing one, so \\left. is now \\left\\{."
+summary: "Six of the seven findings were real and are fixed: primes dropped on PDF 328, a missing left brace in (9′), the 'jsomorphen' misprint in the table of contents, a speck that had been read as a full stop on PDF 320, and two chapter references that now link with xref. The (IIa) footnote reference stays unlinked because the printed label is itself a misprint."
