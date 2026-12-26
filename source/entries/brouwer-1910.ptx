@@ -1,8 +1,522 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="brouwer-1910" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Beweis des Jordanschen Kurvensatzes.</title>
+    <!-- Byline as printed: "Von L. E. J. Brouwer in Amsterdam." -->
     <author>L. E. J. Brouwer</author>
-    <p>
-        Not yet transcribed (printed pages 169-175).
-    </p>
+
+    <introduction>
+        <!-- page 169 (PDF 173) -->
+        <p>
+            Der Beweis, den Herr Jordan von seinem grundlegenden Kurvensatze gibt,<!-- Original: footnote *) (PDF 173) --><fn xml:id="brouwer-1910-fn-1"><pubtitle>Cours d'Analyse</pubtitle>, I, 2me éd., S. 91<ndash/>99.<!-- "me" is printed as a superscript ("2^me"); PreTeXt has no superscript in text. --></fn>
+            operiert mit gegen die Kurve konvergierenden Polygonfolgen, und in allen mir
+            bekannten seitdem veröffentlichten Beweisen ist, insoweit sie sich nicht auf
+            besondere Fälle beschränken oder unrichtig sind, diese Methode beibehalten.
+        </p>
+        <p>
+            Erst von Veblen<!-- Original: footnote **) (PDF 173) --><fn xml:id="brouwer-1910-fn-2"><pubtitle>Transactions of the Amer. Math. Soc.</pubtitle>, vol. 6, S. 83.</fn>
+            wurde ein Beweis gegeben, der die Kurve, statt sie als Limes von Polygonen
+            aufzufassen, gleich selbst in Betracht zieht, und mittels ihrer inneren
+            Eigenschaften zum Resultate gelangt.
+        </p>
+        <p>
+            In dieser direkteren Weise werden auch wir im folgenden verfahren, aber auf einem
+            völlig anderen und, wie ich glaube, erheblich kürzeren Wege das Ziel erreichen.
+        </p>
+        <p>
+            Der Satz läßt sich in folgender Form aussprechen: <em>Das eineindeutige stetige
+            Bild eines Kreises bestimmt in der Ebene zwei Gebiete, und ist mit der Grenze
+            jedes dieser Gebiete identisch; es ist m. a. W. in der Schoenfliesschen
+            Terminologie eine geschlossene Kurve.</em>
+        </p>
+        <p>
+            Um die Aussage des Satzes und seinen Beweis völlig elementar verständlich zu
+            machen, erinnere ich in den §§ <xref ref="brouwer-1910-sec-1" text="custom">1</xref>
+            und <xref ref="brouwer-1910-sec-2" text="custom">2</xref> an einige einfache, längst
+            bekannte mengentheoretische Definitionen und Theoreme;
+            <xref ref="brouwer-1910-sec-3" text="custom">§ 3</xref> bringt einen Hilfssatz, und
+            die §§ <xref ref="brouwer-1910-sec-4" text="custom">4</xref>,
+            <xref ref="brouwer-1910-sec-5" text="custom">5</xref> und
+            <xref ref="brouwer-1910-sec-6" text="custom">6</xref> je einen der drei
+            Bestandteile, in welche ich den Jordanschen Satz zergliedere.
+            <!-- A speck after "den" (read by the OCR as an apostrophe) is not a character. -->
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="brouwer-1910-sec-1">
+        <title/>
+        <p>
+            Unter einem <em>Weg</em> wird verstanden ein aus einer endlichen Zahl von
+            geradlinigen Strecken gebildeter, sich selbst nicht kreuzender Streckenzug.
+        </p>
+        <p>
+            Unter einem <em>Gebiete</em> wird verstanden eine ebene Menge mit den beiden
+            folgenden Eigenschaften: 1. um jeden seiner Punkte läßt sich ein
+            <!-- page 170 (PDF 174) -->
+            Kreis schlagen, dessen Inneres ebenfalls zum Gebiete gehört; 2. je zwei seiner
+            Punkte sind durch einen ganz zum Gebiete gehörigen Weg verbindbar.
+        </p>
+        <p>
+            Diejenigen Grenzpunkte eines Gebietes, welche nicht zum Gebiete gehören, bilden
+            eine abgeschlossene, nirgends dichte Menge, welche die <em>Grenze</em> des Gebietes
+            heißt.
+        </p>
+        <p>
+            Die Restmenge einer abgeschlossenen ebenen Menge <m>T</m> zerfällt in eine endliche
+            oder abzählbare Menge von Gebieten, welche wir als <em>von der Menge <m>T</m>
+            bestimmt</em> bezeichnen.
+        </p>
+        <p>
+            Eine Menge heißt nach Schoenflies <em>geschränkt</em>, wenn sie ganz im Endlichen
+            liegt.
+        </p>
+        <p>
+            Eine abgeschlossene Menge heißt <em>zusammenhängend</em>, wenn sie sich nicht in
+            zwei abgeschlossene Teilmengen zerlegen läßt. Der Kürze halber nennen wir im
+            folgenden eine zusammenhängende abgeschlossene Menge ein <em>Kontinuum</em>. Von
+            einem Kontinuum gilt dann folgende Eigenschaft:
+        </p>
+
+        <!-- Original: Theorem 1. -->
+        <theorem xml:id="brouwer-1910-thm-1">
+            <statement>
+                <p>
+                    Wenn ein Gebiet und seine Restmenge beide Punkte eines Kontinuums <m>Z</m>
+                    besitzen, so besitzt auch die Grenze des Gebietes wenigstens einen Punkt
+                    von <m>Z</m>; und insbesondere: wenn sowohl das Innere wie das Äußere eines
+                    Polygons Punkte eines Kontinuums <m>Z</m> besitzen, so besitzt auch das
+                    Polygon selbst wenigstens einen Punkt von <m>Z</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Im entgegengesetzten Falle würden nämlich die im Gebiete und die in der Restmenge
+            enthaltenen Punkte von <m>Z</m> zwei abgeschlossene Teilmengen von <m>Z</m>
+            ausmachen.
+        </p>
+
+        <!-- Original: Theorem 2. -->
+        <theorem xml:id="brouwer-1910-thm-2">
+            <statement>
+                <p>
+                    Zu einer willkürlichen geschränkten, abgeschlossenen, nicht
+                    zusammenhängenden Punktmenge <m>K</m> kann man ein <m>K</m> nicht
+                    treffendes Polygon bestimmen, das einen Teil von <m>K</m> in seinem
+                    Inneren, einen anderen Teil von <m>K</m> in seinem Äußeren enthält.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Seien <m>K_1</m> und <m>K_2</m> zwei abgeschlossene Teilmengen von
+                    <m>K</m>. Sie haben voneinander einen endlichen Abstand <m>a</m>. Sei
+                    <m>P_1</m> ein Punkt von <m>K_1</m>, <m>P_2</m> ein Punkt von <m>K_2</m>.
+                    Wir wählen nun <m>e \lt \frac{1}{2}a</m>, konstruieren eine quadratische
+                    Teilung der Ebene mit der Quadratseite <m>e</m>, heben diejenigen Quadrate
+                    <m>q</m> heraus, welche nebst ihrem Umfange von <m>K_1</m> frei sind, und
+                    nehmen die Quadratseiten, welche zwei Quadrate <m>q</m> trennen, hinzu. Wir
+                    erhalten dann eine Menge von Gebieten <m>\gamma</m>, in denen <m>K_2</m>
+                    enthalten ist, während <m>K_1</m> weder in ihnen selbst noch auf ihrer
+                    Grenze einen Punkt besitzen kann. Sei nun <m>G</m> dasjenige unter den
+                    Gebieten <m>\gamma</m>, das <m>P_2</m> enthält, so gibt es ein
+                    Grenzpolygon von <m>G</m>, das <m>P_1</m> von <m>P_2</m> trennt; dieses
+                    Polygon besitzt also die verlangte Eigenschaft.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Theorem 3. -->
+        <theorem xml:id="brouwer-1910-thm-3">
+            <statement>
+                <p>
+                    Die Grenze <m>Z</m> eines von einem geschränkten Kontinuum <m>Z'</m>
+                    bestimmten Gebietes <m>\mathfrak{G}</m> ist wieder ein Kontinuum.
+                </p>
+            </statement>
+            <proof>
+                <!-- page 171 (PDF 175) -->
+                <p>
+                    Falls sie kein Kontinuum wäre, könnten wir nach
+                    <xref ref="brouwer-1910-thm-2" text="custom">Theorem 2</xref> ein <m>Z</m>
+                    nicht treffendes Polygon <m>\pi</m> bestimmen, das sowohl in seinem
+                    Inneren, wie in seinem Äußeren Punkte von <m>Z</m>, also auch von
+                    <m>\mathfrak{G}</m> enthielte. Verbinden wir sodann einen innerhalb
+                    <m>\pi</m> und einen außerhalb <m>\pi</m> liegenden Punkt von
+                    <m>\mathfrak{G}</m> durch einen zu <m>\mathfrak{G}</m> gehörigen Weg
+                    <m>w</m>, so sehen wir, daß <m>\pi</m> wenigstens einen Punkt von
+                    <m>\mathfrak{G}</m> besitzt, also, da <m>\pi</m> die Grenze von
+                    <m>\mathfrak{G}</m> nicht trifft, daß <m>\pi</m> ganz zu
+                    <m>\mathfrak{G}</m> gehören müßte, also auch <m>Z'</m> nicht treffen
+                    könnte. Dies ist aber nach
+                    <xref ref="brouwer-1910-thm-1" text="custom">Theorem 1</xref> ein
+                    Widerspruch.
+                </p>
+            </proof>
+        </theorem>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="brouwer-1910-sec-2">
+        <title/>
+        <p>
+            Es seien <m>K_1</m> und <m>K_2</m> zwei geschränkte Kontinua ohne gemeinschaftliche
+            Punkte. Nach <xref ref="brouwer-1910-thm-2" text="custom">Theorem 2</xref> kann man
+            sie trennen durch ein Polygon <m>\pi</m>, das weder <m>K_1</m> noch <m>K_2</m>
+            trifft, und eines von beiden in seinem Inneren, das andere in seinem Äußeren
+            enthält. Dasjenige von <m>K_1</m> und <m>K_2</m> bestimmte Gebiet <m>g</m>, das
+            <m>\pi</m> enthält und, wie man unmittelbar einsieht, von der Wahl von <m>\pi</m>
+            unabhängig ist, nennen wir das <em>Zwischengebiet</em> von <m>K_1</m> und
+            <m>K_2</m>.
+        </p>
+        <p>
+            Sei <m>w</m> ein Weg, der, während von seinen Endpunkten der eine auf <m>K_1</m>,
+            der andere auf <m>K_2</m> liegt, ganz in <m>g</m> verläuft, kurz, der <m>K_1</m>
+            <em>und <m>K_2</m> innerhalb <m>g</m> verbindet</em>. Dieser Weg besitzt zwei
+            Seiten, welche wir seine <em>rechte</em> und <em>linke Seite</em> nennen. Wir
+            wollen untersuchen, wieviel Teilgebiete <m>w</m> in <m>g</m> bestimmt.
+        </p>
+        <p>
+            Aus jedem Punkte <m>P</m> von <m>g</m> läßt sich ein Weg nach <m>w</m> ziehen,
+            welcher entweder auf die rechte oder auf die linke Seite von <m>w</m> mündet.
+            Jedenfalls gehören nun alle diejenigen Punkte <m>P</m>, für welche diese Mündung
+            auf derselben Seite von <m>w</m> stattfindet, zum selben von <m>K_1</m>,
+            <m>K_2</m> und <m>w</m> bestimmten Gebiete <m>{}_r\gamma</m> resp.
+            <m>{}_l\gamma</m>.
+        </p>
+
+        <!-- Original: Fig. 1 (beside the text, PDF 175) -->
+        <figure xml:id="brouwer-1910-fig-1">
+            <caption/>
+            <image source="brouwer-1910-figure-1" width="42%">
+                <description>
+                    <p>On the left, an oval labelled <m>K_1</m> inside a quadrilateral labelled <m>\pi</m>. A broken line labelled <m>w</m> runs from <m>K_1</m> out through a side of the quadrilateral to an oval labelled <m>K_2</m> on the right. The label <m>{}_l\gamma</m> stands above the broken line and <m>{}_r\gamma</m> below it; the letter <m>g</m> stands at the lower left, below the quadrilateral.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Weil nun aber von den Endpunkten von <m>w</m> der eine innerhalb <m>\pi</m>, der
+            andere außerhalb <m>\pi</m> liegt, muß <m>\pi</m> wenigstens einen <m>w</m> nicht
+            treffenden Teilstreckenzug besitzen, der die beiden Seiten von <m>w</m> verbindet.
+            Da nun die Punkte dieses Streckenzugs sowohl zu <m>{}_r\gamma</m> wie zu
+            <m>{}_l\gamma</m> gehören müssen, sind <m>{}_r\gamma</m> und <m>{}_l\gamma</m>
+            identisch. Mithin gilt:
+        </p>
+
+        <!-- Original: Theorem 4. -->
+        <theorem xml:id="brouwer-1910-thm-4">
+            <statement>
+                <p>
+                    Im Zwischengebiete zweier Kontinua wird von einem sie verbindenden Wege nur
+                    ein Gebiet bestimmt.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Wir setzen weiter voraus, daß <m>K_1</m> und <m>K_2</m> innerhalb <m>g</m> durch
+            <em>zwei</em> einander nicht treffende Wege <m>w_1</m> und <m>w_2</m> verbunden
+            sind.
+            <!-- A speck stands above w_1 here (PDF 175); not a mark of the mathematics. -->
+        </p>
+        <p>
+            Aus jedem Punkte <m>P</m> von <m>g</m> läßt sich nach
+            <xref ref="brouwer-1910-thm-4" text="custom">Theorem 4</xref> ein <m>w_1</m> nicht
+            treffender Weg nach <m>w_2</m> ziehen, welcher entweder auf die rechte oder auf
+            <!-- page 172 (PDF 176) -->
+            die linke Seite von <m>w_2</m> mündet, und alle Punkte <m>P</m>, für welche die
+            Mündung auf derselben Seite von <m>w_2</m> stattfindet, gehören zum selben von
+            <m>K_1</m>, <m>K_2</m>, <m>w_1</m> und <m>w_2</m> bestimmten Gebiete
+            <m>{}_r\gamma_2</m> resp. <m>{}_l\gamma_2</m>.
+        </p>
+        <p>
+            Wären nun diese beiden Gebiete identisch, so könnten wir die beiden Seiten von
+            <m>w_2</m> durch einen Weg <m>\mathfrak{F}</m> verbinden, der in seinem Verlaufe
+            weder <m>w_1</m> noch <m>w_2</m> träfe und mit einem Teilstreckenzuge <m>\tau</m>
+            von <m>w_2</m> ein Polygon <m>p</m> bilden würde, welches von den Endpunkten von
+            <m>w_2</m> den einen in seinem Inneren, den anderen in seinem Äußeren enthielte.
+            Von dem aus <m>K_1</m>, <m>K_2</m> und <m>w_1</m> gebildeten Kontinuum <m>\mu</m>
+            würden also sowohl in dem Inneren, wie in dem Äußeren von <m>p</m>, aber nicht auf
+            <m>p</m> selbst Punkte liegen, was nach
+            <xref ref="brouwer-1910-thm-1" text="custom">Theorem 1</xref> ein Widerspruch ist.
+            Wir haben also bewiesen:
+        </p>
+
+        <!-- Original: Fig. 2 (beside the text, PDF 176) -->
+        <figure xml:id="brouwer-1910-fig-2">
+            <caption/>
+            <image source="brouwer-1910-figure-2" width="42%">
+                <description>
+                    <p>An oval <m>K_1</m> on the left and an oval <m>K_2</m> on the right, joined by two broken lines: <m>w_1</m> above and <m>w_2</m> below. The label <m>{}_l\gamma_2</m> stands between the two lines, and <m>{}_r\gamma_2</m> below <m>w_2</m>, with <m>g</m> at the lower left. A pentagon around <m>K_2</m>, labelled <m>\mathfrak{F}</m> at its top, crosses both lines; a straight piece of it inside the pentagon joins the two sides of <m>w_2</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Theorem 5. -->
+        <theorem xml:id="brouwer-1910-thm-5">
+            <statement>
+                <p>
+                    Im Zwischengebiete zweier Kontinua werden von zwei sie verbindenden und
+                    einander nicht treffenden Wegen zwei Teilgebiete bestimmt.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Denken wir nunmehr <m>K_1</m> und <m>K_2</m> noch durch einen <em>dritten</em>,
+            <m>w_1</m> und <m>w_2</m> nicht treffenden Weg <m>w_3</m> verbunden, so liegt dieser
+            in einem der beiden von <m>w_1</m> und <m>w_2</m> in <m>g</m> bestimmten
+            Teilgebiete. Aus jedem Punkte <m>P</m> dieses Teilgebietes läßt sich ein weder
+            <m>w_1</m> noch <m>w_2</m> treffender Weg nach <m>w_3</m> ziehen, welcher entweder
+            auf seine rechte oder auf seine linke Seite mündet, und alle Punkte <m>P</m>, für
+            welche die Mündung auf derselben Seite von <m>w_3</m> stattfindet, gehören zum
+            selben von <m>K_1</m>, <m>K_2</m>, <m>w_1</m>, <m>w_2</m> und <m>w_3</m> bestimmten
+            Gebiete <m>{}_r\gamma_3</m> resp. <m>{}_l\gamma_3</m>; daß diese beiden Gebiete
+            nicht identisch sein können, zeigt sich genau so wie beim
+            <xref ref="brouwer-1910-thm-5" text="custom">Theorem 5</xref>, sodaß in <m>g</m> von
+            <m>w_1</m>, <m>w_2</m> und <m>w_3</m> drei Gebiete bestimmt werden. Und da man
+            dieselben Überlegungen für jeden neu hinzugefügten Weg <m>w_n</m> anstellen kann,
+            gilt allgemein:
+        </p>
+
+        <!-- Original: Theorem 6. -->
+        <theorem xml:id="brouwer-1910-thm-6">
+            <statement>
+                <p>
+                    Im Zwischengebiete zweier Kontinua werden von <m>n</m> sie verbindenden und
+                    einander nicht treffenden Wegen <m>n</m> Teilgebiete bestimmt.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="brouwer-1910-sec-3">
+        <title/>
+        <p>
+            Es sei nun <m>C</m> ein Kreis, <m>C'</m> sein eineindeutiges stetiges Bild,
+            <m>c</m> ein Teilbogen von <m>C</m> mit den Endpunkten <m>A</m> und <m>B</m>;
+            <m>c'</m>, <m>A'</m> und <m>B'</m> die entsprechenden Bilder. Wir wollen auch
+            <m>c'</m> kurz als Teilbogen von <m>C'</m> bezeichnen.
+        </p>
+        <p>
+            Sei <m>G</m> ein Gebiet, dessen Grenze eine <m>c'</m> enthaltende Teilmenge von
+            <m>C'</m> ist, und <m>H</m> ein nicht mit <m>A'</m> oder <m>B'</m>
+            zusammenfallender Punkt von <m>c'</m>.
+            <!-- page 173 (PDF 177) -->
+            Dieser Punkt <m>H</m> hat sodann einen endlichen Abstand <m>a</m> von der Menge
+            <m>C' - c'</m>, und man kann in <m>G</m> einen Punkt <m>L</m> bestimmen, dessen
+            Abstand von <m>H \lt \frac{1}{2}a</m>, dessen Abstand von <m>C' - c'</m> also
+            <m>\gt \frac{1}{2}a</m> ist. Die Strecke <m>LH</m> kann dann nicht von
+            <m>C' - c'</m> getroffen werden. Sei <m>N</m> der erste Punkt, in dem diese
+            Strecke <m>c'</m> trifft, so wird die Strecke <m>LN</m> weder von <m>c'</m> noch
+            von <m>C' - c'</m>, also von <m>C'</m> überhaupt nicht getroffen. Mithin ist
+            bewiesen:
+        </p>
+
+        <!-- Original: Fig. 3 (beside the text, PDF 177) -->
+        <figure xml:id="brouwer-1910-fig-3">
+            <caption/>
+            <image source="brouwer-1910-figure-3" width="28%">
+                <description>
+                    <p>A curve running from <m>A'</m> at the lower left to <m>B'</m> at the upper right, with a small loop near the point <m>H</m>; the part from about <m>N</m> towards <m>B'</m> is labelled <m>c'</m>. A short straight segment rises from <m>H</m> through <m>N</m>, where it meets the curve, to the point <m>L</m>; the letter <m>G</m> stands above <m>L</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Hilfssatz. (unnumbered) -->
+        <lemma xml:id="brouwer-1910-hilfssatz">
+            <title>Hilfssatz</title>
+            <statement>
+                <p>
+                    Wird die Grenze eines Gebietes von einer Jordanschen Kurve oder einer
+                    Teilmenge einer solchen gebildet, so kann man aus ihm nach jedem Teilbogen
+                    seiner Grenze einen Weg legen.
+                </p>
+            </statement>
+        </lemma>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="brouwer-1910-sec-4">
+        <title/>
+        <p>
+            Bestimmt <m>C'</m> nur ein einziges, in der ganzen Ebene überall dicht liegendes
+            Gebiet <m>G</m>, so ist die Grenze von <m>G</m> sicher mit <m>C'</m> identisch.
+        </p>
+        <p>
+            Sei aber <m>G_1</m> ein von <m>C'</m> bestimmtes, in der Ebene nicht überall dicht
+            liegendes Gebiet, und <m>G_2</m> ein weiteres von der Grenze von <m>G_1</m>
+            bestimmtes Gebiet.
+        </p>
+        <p>
+            Nach <xref ref="brouwer-1910-thm-3" text="custom">Theorem 3</xref> ist dann die
+            Grenze von <m>G_2</m> ein Kontinuum <m>C'_a</m>, von dem wir beweisen wollen, daß es
+            mit <m>C'</m> identisch ist, indem wir zeigen, daß die entgegengesetzte Annahme auf
+            einen Widerspruch führt.
+        </p>
+        <p>
+            Entspricht nämlich <m>C'_a</m> auf dem Kreise ein Teilbogen <m>C_a</m>, so können
+            wir diesen mittels zweier Punkte <m>D</m> und <m>E</m> wieder in drei Teilbogen
+            <m>c_1</m>, <m>c_2</m> und <m>c_3</m> zerlegen. Die entsprechenden Bilder seien
+            <m>D'</m>, <m>E'</m>, <m>c_1'</m>, <m>c_2'</m> und <m>c_3'</m>. Auf Grund des
+            <xref ref="brouwer-1910-hilfssatz" text="custom">Hilfssatzes</xref> von
+            <xref ref="brouwer-1910-sec-3" text="custom">§ 3</xref> können wir <m>c_1'</m> und
+            <m>c_3'</m> sowohl innerhalb <m>G_1</m> wie innerhalb <m>G_2</m> durch einen Weg
+            verbinden. Diese beiden Wege <m>v_1</m> und <m>v_2</m> verlaufen notwendig im
+            Zwischengebiete von <m>c_1'</m> und <m>c_3'</m>, und bestimmen in ihm nach
+            <xref ref="brouwer-1910-thm-5" text="custom">Theorem 5</xref> zwei Teilgebiete,
+            <m>\gamma_1</m> und <m>\gamma_2</m>. Innerhalb jedes dieser Gebiete können wir
+            <m>v_1</m> und <m>v_2</m> durch Wege <m>u_1</m> resp. <m>u_2</m> verbinden, welche
+            sowohl zu <m>G_2</m>, wie zur Restmenge von <m>G_2</m> gehörige Punkte besitzen,
+            also nach <xref ref="brouwer-1910-thm-1" text="custom">Theorem 1</xref> beide
+            notwendig die Grenze von <m>G_2</m>, d. h. <m>C'_a</m> treffen müssen; <m>c_1'</m>
+            und <m>c_3'</m> treffen sie aber sicher nicht, sie treffen also <m>c_2'</m>.
+            <em>Mithin liegen sowohl in <m>\gamma_1</m> wie in <m>\gamma_2</m> Punkte von
+            <m>c_2'</m>.</em>
+        </p>
+
+        <!-- Original: Fig. 4 (beside the text, PDF 177) -->
+        <figure xml:id="brouwer-1910-fig-4">
+            <caption/>
+            <image source="brouwer-1910-figure-4" width="47%">
+                <description>
+                    <p>Two short arcs: <m>c_1'</m> at the left and <m>c_3'</m> in the middle. They are joined by two broken lines, <m>v_1 (\text{in } G_1)</m> above and <m>v_2 (\text{in } G_2)</m> below, enclosing the region <m>\gamma_1</m>, in which a point <m>P'</m> is marked. A broken line <m>u_1</m> crosses <m>\gamma_1</m> from <m>v_1</m> to <m>v_2</m> to the left of <m>c_3'</m>. On the right a larger broken line <m>u_2</m> runs from <m>v_1</m> round the outside to <m>v_2</m>, across the region <m>\gamma_2</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Sei nun <m>P'</m> ein in <m>\gamma_1</m> liegender Punkt von <m>c_2'</m>, dem im
+            Kreise der Punkt <m>P</m> entspricht. Sei <m>c_4</m> ein willkürlicher Teilbogen
+            von <m>c_2</m>, der <m>P</m>
+            <!-- page 174 (PDF 178) -->
+            enthält, aber <m>D</m> und <m>E</m> nicht enthält. Weil sodann <m>c_4'</m> keinen
+            Punkt der Grenze von <m>\gamma_1</m> enthält, muß nach
+            <xref ref="brouwer-1910-thm-1" text="custom">Theorem 1</xref> <m>c_4'</m> gänzlich
+            zu <m>\gamma_1</m> gehören. Dies gilt unabhängig von der Wahl des <m>c_4</m>, sodaß
+            mit Ausnahme der Punkte <m>D'</m> und <m>E'</m> das ganze Kontinuum <m>c_2'</m> in
+            <m>\gamma_1</m> liegt, <em>und <m>\gamma_2</m> keinen Punkt von <m>c_2'</m>
+            enthalten kann</em>, was ein Widerspruch ist.
+        </p>
+        <p>
+            Es gilt also auf jeden Fall:
+        </p>
+
+        <!-- Original: Satz 1. (a run of its own, after Theorem 1-6 and the Hilfssatz; PreTeXt numbers it in the one run of blocks) -->
+        <theorem xml:id="brouwer-1910-satz-1">
+            <title>Satz 1</title>
+            <statement>
+                <p>
+                    Die Grenze eines von einer Jordanschen Kurve bestimmten Gebietes ist mit der
+                    ganzen Kurve identisch.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In der Aussage dieses Satzes ist enthalten:
+        </p>
+
+        <!-- Original: Satz 1a. -->
+        <theorem xml:id="brouwer-1910-satz-1a">
+            <title>Satz 1a</title>
+            <statement>
+                <p>
+                    Eine Jordansche Kurve ist eine nirgends dichte Punktmenge.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="brouwer-1910-sec-5">
+        <title/>
+        <p>
+            Wir nehmen nun an, daß <m>C'</m> <m>n(\gt 2)</m> Gebiete bestimmt. Dann zerlegen
+            wir <m>C</m> in vier Teilbogen <m>c_1</m>, <m>c_2</m>, <m>c_3</m> und <m>c_4</m>,
+            welche sich in der angegebenen Reihenfolge aneinander schließen. Seien
+            <m>c_1'</m>, <m>c_2'</m>, <m>c_3'</m> und <m>c_4'</m> ihre Bilder. Innerhalb jedes
+            der <m>n</m> durch <m>C'</m> bestimmten Gebiete verbinden wir sodann <m>c_1'</m>
+            und <m>c_3'</m> durch einen Weg, was nach dem
+            <xref ref="brouwer-1910-hilfssatz" text="custom">Hilfssatze</xref> und
+            <xref ref="brouwer-1910-satz-1" text="custom">Satz 1</xref> möglich ist. Diese Wege
+            bestimmen im Zwischengebiete von <m>c_1'</m> und <m>c_3'</m> <m>n</m> Teilgebiete.
+            Genau nach der Methode des <xref ref="brouwer-1910-sec-4" text="custom">§ 4</xref>
+            zeigt sich, daß einerseits jedes dieser Teilgebiete Punkte von <m>c_2'</m> oder
+            <m>c_4'</m> enthalten muß, und andererseits sowohl <m>c_2'</m> wie <m>c_4'</m> nur
+            in je eines der Teilgebiete eindringen kann. Aus diesem Widerspruche folgern wir:
+        </p>
+
+        <!-- Original: Satz 2. -->
+        <theorem xml:id="brouwer-1910-satz-2">
+            <title>Satz 2</title>
+            <statement>
+                <p>
+                    Eine Jordansche Kurve kann nicht mehr als zwei Gebiete bestimmen.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="brouwer-1910-sec-6">
+        <title/>
+        <p>
+            Schließlich nehmen wir an, daß <m>C'</m> nur <em>ein</em> Gebiet <m>G</m> bestimmt.
+        </p>
+        <p>
+            Dann legen wir aus einem Punkte <m>M</m> von <m>G</m> zwei einander nicht treffende
+            Wege <m>u_1</m> und <m>u_2</m> nach <m>C'</m>, welche in den Punkten <m>P_1</m> und
+            <m>P_2</m> von <m>C'</m> münden. Nach
+            <xref ref="brouwer-1910-thm-5" text="custom">Theorem 5</xref> bestimmt die von
+            <m>C'</m>, <m>u_1</m> und <m>u_2</m> gebildete Menge <m>\tau</m> in <m>G</m> zwei
+            Gebiete <m>g_1</m> und <m>g_2</m>.
+        </p>
+
+        <!-- Original: Fig. 5 (beside the text, PDF 178) -->
+        <figure xml:id="brouwer-1910-fig-5">
+            <caption/>
+            <image source="brouwer-1910-figure-5" width="29%">
+                <description>
+                    <p>A gently curved arc <m>C'</m> across the top, with the points <m>P_1</m> and <m>P_2</m> on it. From a point <m>M</m> at the bottom two broken lines rise to them: <m>u_1</m> to <m>P_1</m> and <m>u_2</m> to <m>P_2</m>. The region between the two lines below the arc is labelled <m>g_1</m>; the label <m>g_2</m> stands outside, to the right of <m>u_2</m>.</p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Seien <m>z'</m> und <m>z''</m> die beiden <m>P_1</m> und <m>P_2</m> verbindenden
+            Teilbogen von <m>C'</m>, und <m>\tau'</m> und <m>\tau''</m> die von <m>z'</m>,
+            <m>u_1</m> und <m>u_2</m> resp. <m>z''</m>, <m>u_1</m> und <m>u_2</m> gebildeten
+            Jordanschen Kurven. Nach
+            <xref ref="brouwer-1910-thm-5" text="custom">Theorem 5</xref> bestimmt
+            <m>\tau'</m> zwei Gebiete <m>g_1'</m> und <m>g_2'</m>. Ein Weg, der einen Punkt
+            von <m>g_1'</m> mit einem Punkte von <m>g_2'</m> verbindet, trifft notwendig
+            <m>\tau'</m>, also <m>\tau</m>; die beiden Punkte können also weder beide in
+            <m>g_1</m>, noch beide in <m>g_2</m> liegen. Mithin ist beispielsweise <m>g_1</m>
+            in <m>g_1'</m> und <m>g_2</m> in <m>g_2'</m> enthalten.
+        </p>
+        <!-- page 175 (PDF 179) -->
+        <p>
+            Nach <xref ref="brouwer-1910-satz-1a" text="custom">Satz 1a</xref> liegt dann
+            <m>g_1</m> in <m>g_1'</m> und <m>g_2</m> in <m>g_2'</m> überall dicht. Nach
+            <xref ref="brouwer-1910-satz-1" text="custom">Satz 1</xref> ist weiter jeder Punkt
+            von <m>\tau'</m> gemeinsamer Grenzpunkt von <m>g_1'</m> und <m>g_2'</m>, also auch
+            von <m>g_1</m> und <m>g_2</m>.
+        </p>
+        <p>
+            Sei <m>Q</m> ein Punkt von <m>z''</m>, so liegt er entweder in <m>g_1'</m> oder in
+            <m>g_2'</m>; wir nehmen an, daß er in <m>g_1'</m> liegt. Dann gehört er aber weder
+            zu <m>g_2'</m> noch zu seiner Grenze, also auch weder zu <m>g_2</m> noch zu dessen
+            Grenze. Andererseits muß aber jeder Punkt von <m>\tau''</m>, ebenso wie jeder Punkt
+            von <m>\tau'</m>, zur Grenze von <m>g_2</m> gehören. Wir werden somit auf einen
+            Widerspruch geführt und sprechen aus:
+        </p>
+
+        <!-- Original: Satz 3. -->
+        <theorem xml:id="brouwer-1910-satz-3">
+            <title>Satz 3</title>
+            <statement>
+                <p>
+                    Eine Jordansche Kurve muß wenigstens zwei Gebiete bestimmen.
+                </p>
+            </statement>
+        </theorem>
+    </section>
 </chapter>
