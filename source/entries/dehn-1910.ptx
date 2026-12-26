@@ -8,7 +8,9 @@
     <introduction xml:id="dehn-1910-inhalt">
         <!-- The printed table of contents, with its page numbers ("Seite") as printed; its centred bold heading is a paragraph of its own. -->
         <p>Inhalt.</p>
+        <!-- "Seite" is printed at the right, on the line of "Inhalt.", above the column of page numbers -->
         <p>
+            Seite
             <ul marker="">
                 <li><p><xref ref="dehn-1910-einleitung" text="custom">Einleitung</xref> <ellipsis/> 137</p></li>
                 <li>
@@ -377,18 +379,16 @@
                     </description>
                 </image>
             </figure>
-            <!-- Original: "Zusatz." letter-spaced run-in heading, then the statement in italics (PDF 156) -->
-            <corollary xml:id="dehn-1910-zusatz">
+            <!-- Original: "Zusatz." letter-spaced run-in heading, then an upright lead-in sentence; only the next paragraph, the statement, is in italics (PDF 156) -->
+            <paragraphs xml:id="dehn-1910-zusatz">
                 <title>Zusatz</title>
-                <statement>
-                    <p>
-                        Wir werden das Lemma noch in folgender Form gebrauchen:
-                    </p>
-                    <p>
-                        Auch dann wird unter sonst gleichen Voraussetzungen <m>K</m> ein singularitätenfreies Elementarflächenstück begrenzen, wenn im ursprünglich gegebenen <m>E_2'</m> zwar Singularitäten auf <m>K</m> liegen, aber <m>K</m> nicht das Innere von <m>E_2'</m> schneidet (d. i. von der einen Seite von <m>E_2'</m> zu der anderen durchdringt).
-                    </p>
-                </statement>
-            </corollary>
+                <p>
+                    Wir werden das Lemma noch in folgender Form gebrauchen:
+                </p>
+                <p>
+                    <em>Auch dann wird unter sonst gleichen Voraussetzungen <m>K</m> ein singularitätenfreies Elementarflächenstück begrenzen, wenn im ursprünglich gegebenen <m>E_2'</m> zwar Singularitäten auf <m>K</m> liegen, aber <m>K</m> nicht das Innere von <m>E_2'</m> schneidet (d. i. von der einen Seite von <m>E_2'</m> zu der anderen durchdringt).</em>
+                </p>
+            </paragraphs>
             <!-- page 153 (PDF 157) -->
             <p>
                 In der Tat genügt diese Voraussetzung, um, was allein zum Beweis nötig ist (s. <xref ref="dehn-1910-singulaere-strecken" text="custom">S. 148</xref>), die Unmöglichkeit singulärer Strecken, die im Innern von <m>E_2^0</m> aufhören, ohne daß sich eine zweite singuläre Strecke anschließt, herbeizuführen.
@@ -548,6 +548,7 @@
             </p>
             <!-- Original: Satz 1. (letter-spaced heading, statement in italics; PDF 162) -->
             <theorem xml:id="dehn-1910-satz-1">
+                <title>Satz 1</title>
                 <statement>
                     <p>
                         Damit die Raumkurve <m>K</m> unverknotet ist, ist notwendig und hinreichend, daß in der zu <m>K</m> gehörenden Gruppe <m>G_K</m> eine bestimmte Substitution <m>S_{\mathfrak{A}} = 1</m> ist.
@@ -567,6 +568,7 @@
             </p>
             <!-- Original: Satz 2. (letter-spaced heading, statement in italics; PDF 162) -->
             <theorem xml:id="dehn-1910-satz-2">
+                <title>Satz 2</title>
                 <statement>
                     <p>
                         Dann und nur dann ist <m>K</m> unverknotet, wenn die Fundamentalgruppe von <m>K</m> abelsch ist.
@@ -612,7 +614,7 @@
                 </md>
                 Das <em>Gruppenbild</em> (s. <xref ref="dehn-1910-kap-1-art-1" text="custom">Kap. I, § 1</xref>) setzen wir zusammen aus Parallelstreifen (<xref ref="dehn-1910-fig-11" text="custom">Fig. 11</xref>), die begrenzt sind von Linien, die aus Strecken <m>C_4</m> bestehen. Wir zeichnen nun zwei gleichlaufende Ketten von Strecken <m>C_4</m>, die wir durch einen Streckenzug <m>C_1 C_2 C_3 C_1 C_2 C_3</m> etc. so verbinden, daß die Ecken dieses Streckenzuges abwechselnd auf den beiden <m>C_4</m>-Ketten liegen. Wir erhalten auf diese Weise drei verschiedene Arten von Ecken
                 <!-- page 160 (PDF 164) -->
-                bei den Streifen: solche, von denen <m>C_1</m> und <m>C_2^{-1}</m>, solche, von denen <m>C_2</m> und <m>C_3^{-1}</m>, endlich solche, von denen <m>C_3</m> und <m>C_1^{-1}</m> ausgehen. Wir nehmen nun einen Streifen und heften an seinen einen Rand zwei weitere Streifen, mit ihren Rändern gleichlaufend, so an, daß an jedem der Eckpunkte des gemeinsamen Randes jetzt alle drei Arten von Ecken zusammenstoßen. Wir brauchen nur dafür zu sorgen, daß dies an einem einzigen Eckpunkt der Fall ist, dann wird von selbst die Forderung für alle Eckpunkte erfüllt sein. An den drei freien Rändern dieses Streifentripels heften wir wieder in derselben Weise je zwei weitere Streifen an und fahren so for<!-- As printed: "for" (PDF 164) -->. Wir erkennen leicht, daß der so entstehende unendliche Streckenkomplex tatsächlich das Bild der vorgegebenen Gruppe ist. Denn von jedem Punkte gehen die acht Strecken
+                bei den Streifen: solche, von denen <m>C_1</m> und <m>C_2^{-1}</m>, solche, von denen <m>C_2</m> und <m>C_3^{-1}</m>, endlich solche, von denen <m>C_3</m> und <m>C_1^{-1}</m> ausgehen. Wir nehmen nun einen Streifen und heften an seinen einen Rand zwei weitere Streifen, mit ihren Rändern gleichlaufend, so an, daß an jedem der Eckpunkte des gemeinsamen Randes jetzt alle drei Arten von Ecken zusammenstoßen. Wir brauchen nur dafür zu sorgen, daß dies an einem einzigen Eckpunkt der Fall ist, dann wird von selbst die Forderung für alle Eckpunkte erfüllt sein. An den drei freien Rändern dieses Streifentripels heften wir wieder in derselben Weise je zwei weitere Streifen an und fahren so fort. Wir erkennen leicht, daß der so entstehende unendliche Streckenkomplex tatsächlich das Bild der vorgegebenen Gruppe ist. Denn von jedem Punkte gehen die acht Strecken
                 <md>
                     <mrow>C_1 C_2 C_3 C_4 C_1^{-1} C_2^{-1} C_3^{-1} C_4^{-1}</mrow>
                 </md>

@@ -1,0 +1,65 @@
+entry: dehn-1910
+decisions:
+  - pdf_page: 141
+    where: "Byline below the title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The book's entries all keep only the name in <author> and the printed byline with its place ('in Münster i/W.') in the comment beside it, as here; changing one entry would break that book-wide practice."
+  - pdf_page: 141
+    where: "Inhalt, heading of the page-number column"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "The page prints 'Seite' at the right above the page numbers; it was only mentioned in a comment. Added as the first words of the contents paragraph, with a comment on its printed place."
+  - pdf_page: 149
+    where: "Fig. 7 and Figs. 1-6 (PDF 149, 153, 155, 156)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "PreTeXt cannot give a figure a hand-set number; the printed numbers are kept in the comments and in the custom text of every reference to the figures."
+  - pdf_page: 156
+    where: "Kap. I § 3, the Zusatz"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: structure
+    note: "The page sets the lead-in 'Wir werden das Lemma noch in folgender Form gebrauchen:' upright after the heading 'Zusatz.', and only the next sentence is in italics. The corollary (which italicises everything) became a titled paragraphs block, same xml:id, with the lead-in upright and the statement in em."
+  - pdf_page: 158
+    where: "Kap. II § 2, last sentence: 'im nächsten Paragraphen'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The printed words are kept unchanged. The link goes to § 4, because that is where the text actually takes the point up again. § 3 constructs the group and does not return to it, while § 4 opens with exactly this argument (the curve 𝔄 bounding in A, then the Lemma). Linking to § 3 would send the reader to the wrong place."
+  - pdf_page: 158
+    where: "every \\sim in the entry (PDF 158, 162)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed at 300 dpi: the homology sign in 'C ∼ n𝔍', 'C − n𝔍 ∼ 0', '𝔄 ∼ 0' is a plain tilde, and the text calls it 'homolog'. \\sim is the obvious reading, and no other sign in the book could be confused with it, so no rule is needed."
+  - pdf_page: 162
+    where: "Kap. II § 4, Satz 1 and Satz 2"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: numbering
+    note: "The page prints the run-in heads 'Satz 1.' and 'Satz 2.', and the text refers to them by these names. PreTeXt would number them by position, so the printed labels are now kept as titles, the skill's rule for theorem labels PreTeXt cannot reproduce."
+  - pdf_page: 164
+    where: "Kap. II § 5, 'und fahren so fort.'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: ocr
+    note: "Zoomed at 300 dpi, the page clearly prints 'fort.'. The OCR's 'for' had been kept with a wrong 'As printed' comment. Corrected, and the comment removed."
+  - pdf_page: 165
+    where: "Kap. II § 5, relations 5)-7) (PDF 165) and 8), 9) (PDF 167)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The labels stand before each formula on the page, just like 1)-4) inside the G_Φ array, which cannot be tagged. The text refers to all nine of them alike as plain '4)', '6)'. Neither conventions.md nor the skill asks for \\tag here, so the inline labels faithfully keep one consistent form."
+summary: "Four real faults are fixed: the TOC's 'Seite', the Zusatz's upright lead-in, the printed labels Satz 1/Satz 2, and 'fort' wrongly marked as a printed 'for'. Five findings are rejected: the byline, figure numbering, the § 2 link target, the ∼ signs and the inline relation labels. No questions remain."
