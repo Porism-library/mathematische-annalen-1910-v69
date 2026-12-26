@@ -2,7 +2,769 @@
 <chapter xml:id="hafen-1910" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Studien über einige Probleme der Potentialtheorie.</title>
     <author>Maximilian Hafen</author>
-    <p>
-        Not yet transcribed (printed pages 517-537).
-    </p>
+    <!-- Byline as printed: "Von Maximilian Hafen in Wien." (name in small capitals) -->
+    <!-- The article numbers its displays afresh in each §, so every printed label is written by hand with \tag. -->
+    <!-- Radicals are printed short (the sign without an overline) almost everywhere; each is written over the extent the mathematics requires (the whole radicand), as the places printed with an overline show. -->
+
+    <!-- page 517 (PDF 521) -->
+    <!-- Original: § 1. -->
+    <section xml:id="hafen-1910-s1">
+        <title>Vorbereitung</title>
+        <p>
+            In den Lösungen der Probleme, die in den nachstehenden Paragraphen behandelt sind, spielen die beiden bestimmten Integrale
+            <md>
+                <mrow>\int_a^x \frac{(x - \xi)^{\alpha - 1}}{\Gamma(\alpha)} f(\xi)\, d\xi</mrow>
+            </md>
+            und
+            <md>
+                <mrow>\int_x^a \frac{(\xi - x)^{\alpha - 1}}{\Gamma(\alpha)} f(\xi)\, d\xi,</mrow>
+            </md>
+            wo <m>\Gamma(\alpha) = \int_0^{\infty} e^{-\lambda} \lambda^{\alpha - 1}\, d\lambda</m> die Eulersche <m>\Gamma</m>-Funktion ist, eine wichtige Rolle. Es handelt sich hauptsächlich darum, die Funktion <m>f(\xi)</m> zu bestimmen, wenn die Werte der Integrale als Funktionen von <m>x</m> gegeben sind.
+        </p>
+        <sidebyside widths="45% 45%" margins="auto">
+            <!-- Original: Fig. 1. -->
+            <figure xml:id="hafen-1910-fig-1">
+                <caption></caption>
+                <image source="hafen-1910-figure-1">
+                    <description>
+                        <p>
+                            Axes <m>\xi</m> (horizontal) and <m>\eta</m> (vertical). A line through the origin at the angle <m>\frac{\pi}{4}</m> to the <m>\xi</m>-axis rises to the upper right. The horizontal line at height <m>x</m> (marked <m>x</m> on the <m>\eta</m>-axis) meets the vertical line through <m>a</m> at <m>C</m> and the diagonal at <m>B</m>, where the diagonal is also marked <m>x</m>; the vertical line through <m>C</m> meets the diagonal at <m>A</m>, so that the region of integration is the triangle <m>ABC</m>. A thin vertical strip at <m>\xi</m> of width <m>d\xi</m> and a thin horizontal strip at height <m>\eta</m> of width <m>d\eta</m> cross inside it; the strip at <m>\xi</m> meets the diagonal at the point marked <m>\xi</m>.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+            <!-- Original: Fig. 2. -->
+            <figure xml:id="hafen-1910-fig-2">
+                <caption></caption>
+                <image source="hafen-1910-figure-2">
+                    <description>
+                        <p>
+                            Axes <m>\xi</m> (horizontal) and <m>\eta</m> (vertical). A line through the origin at the angle <m>\frac{\pi}{4}</m> rises to the upper right. The horizontal line at height <m>x</m> meets the diagonal at <m>A</m> (above the point <m>x</m> of the <m>\xi</m>-axis) and the vertical line through <m>a</m> at <m>C</m>; that vertical line meets the diagonal at <m>B</m>, also marked <m>a</m>, so that the region of integration is the triangle <m>ABC</m>. A thin horizontal strip at height <m>\eta</m> of width <m>d\eta</m> meets the diagonal at the point marked <m>\eta</m>, and a thin vertical strip at <m>\xi</m> of width <m>d\xi</m> crosses it.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </sidebyside>
+        <p>
+            Ist <m>\Phi(\xi, \eta)</m> eine Funktion von <m>\xi</m> und <m>\eta</m>, so ist gemäß der <xref ref="hafen-1910-fig-1" text="custom">Figur 1</xref>:
+            <md>
+                <mrow xml:id="hafen-1910-s1-eq-1">\int_a^x d\eta \int_a^{\eta} \Phi(\xi, \eta)\, d\xi = \int_a^x d\xi \int_{\xi}^x \Phi(\xi, \eta)\, d\eta. \tag{1}</mrow>
+            </md>
+            Ebenso ergibt sich aus obenstehender <xref ref="hafen-1910-fig-2" text="custom">Figur 2</xref>:
+            <!-- page 518 (PDF 522) -->
+            <md>
+                <mrow xml:id="hafen-1910-s1-eq-2">\int_x^a d\eta \int_{\eta}^a \Phi(\xi, \eta)\, d\xi = \int_x^a d\xi \int_x^{\xi} \Phi(\xi, \eta)\, d\eta. \tag{2}</mrow>
+            </md>
+        </p>
+        <p>
+            Setzt man in Gleichung <xref ref="hafen-1910-s1-eq-1" text="custom">(1)</xref>
+            <md>
+                <mrow>\Phi(\xi, \eta) = \frac{(x - \eta)^{\beta - 1}}{\Gamma(\beta)} \cdot \frac{(\eta - \xi)^{\alpha - 1}}{\Gamma(\alpha)} f(\xi),</mrow>
+            </md>
+            so erhält man:
+            <md>
+                <mrow>\int_a^x \frac{(x - \eta)^{\beta - 1}}{\Gamma(\beta)}\, d\eta \int_a^{\eta} \frac{(\eta - \xi)^{\alpha - 1}}{\Gamma(\alpha)} f(\xi)\, d\xi = \int_a^x f(\xi)\, d\xi \int_{\xi}^x \frac{(x - \eta)^{\beta - 1}}{\Gamma(\beta)} \cdot \frac{(\eta - \xi)^{\alpha - 1}}{\Gamma(\alpha)}\, d\eta.</mrow>
+            </md>
+            Setzt man im letzten Integral
+            <md>
+                <mrow>\eta = (x - \xi) \lambda + \xi,</mrow>
+            </md>
+            so ist
+            <md>
+                <mrow>\int_{\xi}^x \frac{(x - \eta)^{\beta - 1}}{\Gamma(\beta)}\, \frac{(\eta - \xi)^{\alpha - 1}}{\Gamma(\alpha)}\, d\eta \amp = \frac{(x - \xi)^{\alpha + \beta - 1}}{\Gamma(\alpha) \Gamma(\beta)} \int_0^1 (1 - \lambda)^{\beta - 1} \lambda^{\alpha - 1}\, d\lambda</mrow>
+                <mrow>\amp = \frac{(x - \xi)^{\alpha + \beta - 1}}{\Gamma(\alpha) \Gamma(\beta)} B(\alpha, \beta) = \frac{(x - \xi)^{\alpha + \beta - 1}}{\Gamma(\alpha + \beta)},</mrow>
+            </md>
+            wo <m>B(\alpha, \beta)</m> die Eulersche <m>B</m>-Funktion bedeutet. Mithin ist
+            <md>
+                <mrow xml:id="hafen-1910-s1-eq-3">\int_a^x \frac{(x - \eta)^{\beta - 1}}{\Gamma(\beta)}\, d\eta \int_a^{\eta} \frac{(\eta - \xi)^{\alpha - 1}}{\Gamma(\alpha)} f(\xi)\, d\xi = \int_a^x \frac{(x - \xi)^{\alpha + \beta - 1}}{\Gamma(\alpha + \beta)} f(\xi)\, d\xi. \tag{3}</mrow>
+            </md>
+            Ist <m>\beta = 1</m>, so folgt:
+            <md>
+                <mrow>\int_a^x d\eta \int_a^{\eta} \frac{(\eta - \xi)^{\alpha - 1}}{\Gamma(\alpha)} f(\xi)\, d\xi = \int_a^x \frac{(x - \xi)^{\alpha}}{\Gamma(\alpha + 1)} f(\xi)\, d\xi.</mrow>
+            </md>
+        </p>
+        <p>
+            Auf ähnliche Weise finden wir, wenn in Gleichung <xref ref="hafen-1910-s1-eq-2" text="custom">(2)</xref>
+            <md>
+                <mrow>\Phi(\xi, \eta) = \frac{(\eta - x)^{\beta - 1}}{\Gamma(\beta)}\, \frac{(\xi - \eta)^{\alpha - 1}}{\Gamma(\alpha)} f(\xi)</mrow>
+            </md>
+            gesetzt wird:
+            <md>
+                <mrow>\int_x^a \frac{(\eta - x)^{\beta - 1}}{\Gamma(\beta)}\, d\eta \int_{\eta}^a \frac{(\xi - \eta)^{\alpha - 1}}{\Gamma(\alpha)} f(\xi)\, d\xi \amp = \int_x^a f(\xi)\, d\xi \int_x^{\xi} \frac{(\eta - x)^{\beta - 1}}{\Gamma(\beta)}\, \frac{(\xi - \eta)^{\alpha - 1}}{\Gamma(\alpha)}\, d\eta</mrow>
+                <mrow xml:id="hafen-1910-s1-eq-4">\int_x^a \frac{(\eta - x)^{\beta - 1}}{\Gamma(\beta)}\, d\eta \int_{\eta}^a \frac{(\xi - \eta)^{\alpha - 1}}{\Gamma(\alpha)} f(\xi)\, d\xi \amp = \int_x^a \frac{(\xi - x)^{\alpha + \beta - 1}}{\Gamma(\alpha + \beta)} f(\xi)\, d\xi. \tag{4}</mrow>
+            </md>
+        </p>
+        <!-- page 519 (PDF 523) -->
+        <p>
+            <em>Beispiele</em>: Setzt man in Gleichung <xref ref="hafen-1910-s1-eq-3" text="custom">(3)</xref> und <xref ref="hafen-1910-s1-eq-4" text="custom">(4)</xref>
+            <md>
+                <mrow>\alpha = \tfrac{1}{2}, \quad \beta = \tfrac{1}{2} \quad \text{und} \quad f(\xi) = F'(\xi),</mrow>
+            </md>
+            so folgt, da bekanntlich <m>\Gamma\bigl(\frac{1}{2}\bigr) = \sqrt{\pi}</m> ist:
+            <md>
+                <mrow xml:id="hafen-1910-s1-eq-5">\int_a^x \frac{d\eta}{\sqrt{x - \eta}} \int_a^{\eta} \frac{F'(\xi)\, d\xi}{\sqrt{\eta - \xi}} \amp = \pi [F(x) - F(a)], \tag{5}</mrow>
+                <mrow xml:id="hafen-1910-s1-eq-6">\int_x^a \frac{d\eta}{\sqrt{\eta - x}} \int_{\eta}^a \frac{F'(\xi)\, d\xi}{\sqrt{\xi - \eta}} \amp = \pi [F(a) - F(x)], \tag{6}</mrow>
+            </md>
+            und wenn man <m>\dfrac{f(\xi) - f(0)}{\xi}</m> statt <m>f(\xi)</m> setzt,
+            <md>
+                <mrow xml:id="hafen-1910-s1-eq-7">\int_a^x \frac{d\eta}{\sqrt{x - \eta}} \int_a^{\eta} \frac{f(\xi) - f(0)}{\xi \sqrt{\eta - \xi}}\, d\xi = \pi \int_a^x \frac{f(x) - f(0)}{x}\, dx. \tag{7}</mrow>
+            </md>
+            Ersetzt man in Gleichung <xref ref="hafen-1910-s1-eq-3" text="custom">(3)</xref> und <xref ref="hafen-1910-s1-eq-4" text="custom">(4)</xref>
+            <md>
+                <mrow>x \amp \text{ durch } x^2,</mrow>
+                <mrow>\xi \amp \text{ durch } \xi^2,</mrow>
+                <mrow>\eta \amp \text{ durch } \eta^2,</mrow>
+                <mrow>\xi f(\xi^2) \amp \text{ durch } f(\xi)</mrow>
+            </md>
+            und setzt man <m>\alpha = \beta = \frac{1}{2}</m>, so ergibt sich:
+            <md>
+                <mrow xml:id="hafen-1910-s1-eq-8">\int_a^x \frac{\eta\, d\eta}{\sqrt{x^2 - \eta^2}} \int_a^{\eta} \frac{f(\xi)\, d\xi}{\sqrt{\eta^2 - \xi^2}} \amp = \frac{\pi}{2} \int_a^x f(x)\, dx, \tag{8}</mrow>
+                <mrow xml:id="hafen-1910-s1-eq-9">\int_x^a \frac{\eta\, d\eta}{\sqrt{\eta^2 - x^2}} \int_{\eta}^a \frac{f(\xi)\, d\xi}{\sqrt{\xi^2 - \eta^2}} \amp = \frac{\pi}{2} \int_x^a f(x)\, dx. \tag{9}</mrow>
+            </md>
+            Die beiden letzten Gleichungen können direkt aus Gleichung <xref ref="hafen-1910-s1-eq-1" text="custom">(1)</xref> und <xref ref="hafen-1910-s1-eq-2" text="custom">(2)</xref> abgeleitet werden, wenn man setzt:
+            <md>
+                <mrow>\Phi(\xi, \eta) = \frac{\eta}{\sqrt{x^2 - \eta^2}} \cdot \frac{f(\xi)}{\sqrt{\eta^2 - \xi^2}}</mrow>
+            </md>
+            resp.
+            <md>
+                <mrow>\Phi(\xi, \eta) = \frac{\eta}{\sqrt{\eta^2 - x^2}} \cdot \frac{f(\xi)}{\sqrt{\xi^2 - \eta^2}}.</mrow>
+            </md>
+        </p>
+        <!-- page 520 (PDF 524) -->
+        <p>
+            Setzt man in Formel <xref ref="hafen-1910-s1-eq-8" text="custom">(8)</xref>
+            <md>
+                <mrow>f(\xi) = \cos(\lambda \xi)</mrow>
+            </md>
+            und
+            <md>
+                <mrow>a = 0,</mrow>
+            </md>
+            so ergibt sich:
+            <md>
+                <mrow>\int_0^x \frac{\eta\, d\eta}{\sqrt{x^2 - \eta^2}} \int_0^{\eta} \frac{\cos(\lambda \xi)}{\sqrt{\eta^2 - \xi^2}}\, d\xi = \frac{\pi}{2} \int_0^x \cos(\lambda \xi)\, d\xi.</mrow>
+            </md>
+            Nun ist
+            <!-- PDF 524: a speck after the lambda in cos(λη ξ_1) looks like a prime; read as a blemish -->
+            <md>
+                <mrow>\int_0^{\eta} \frac{\cos(\lambda \xi)}{\sqrt{\eta^2 - \xi^2}}\, d\xi \amp = \int_0^1 \frac{\cos(\lambda \eta \xi_1)}{\sqrt{1 - \xi_1{}^2}}\, d\xi_1</mrow>
+                <mrow>\amp = \frac{\pi}{2} J(\lambda \eta),</mrow>
+            </md>
+            wo <m>J(x)</m> die Besselsche Funktion mit dem Index 0 bedeutet; folglich ist
+            <md>
+                <mrow xml:id="hafen-1910-s1-eq-10">\int_0^x J(\lambda \eta) \frac{\eta\, d\eta}{\sqrt{x^2 - \eta^2}} = \frac{\sin(\lambda x)}{\lambda}. \tag{10}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="hafen-1910-s2">
+        <title>Konzentrische Verteilung auf der Kreisscheibe</title>
+        <p>
+            Es sei eine stetige Funktion <m>\varphi</m> von <m>r</m> und <m>z</m> so zu bestimmen, daß sie den folgenden Bedingungen genügt:
+            <ol marker="I.">
+                <li xml:id="hafen-1910-s2-cond-1"><m>\Delta \varphi = \dfrac{\partial^2 \varphi}{\partial r^2} + \dfrac{1}{r} \dfrac{\partial \varphi}{\partial r} + \dfrac{\partial^2 \varphi}{\partial z^2} = 0</m>.</li>
+                <li xml:id="hafen-1910-s2-cond-2"><m>\dfrac{\partial \varphi}{\partial z}</m> stetig mit Ausnahme, wenn <m>z = 0</m>, <m>r^2 \lt a^2</m>.</li>
+                <li xml:id="hafen-1910-s2-cond-3">Im Unendlichen soll <m>\varphi</m> verschwinden wie <m>\dfrac{m}{\sqrt{r^2 + z^2}}</m>.</li>
+                <li xml:id="hafen-1910-s2-cond-4"><m>\varphi = F(r)</m>, wenn <m>z = 0</m> und <m>r^2 \lt a^2</m>, unter <m>F(r)</m> eine im Intervall 0 bis <m>a</m> gegebene Funktion verstanden.</li>
+            </ol>
+        </p>
+        <p>
+            Die Funktion<!-- Original: footnote *) (PDF 524) --><fn xml:id="hafen-1910-fn-1">Vergl. Riemann-Weber, <pubtitle>Die partiellen Differentialgleichungen der mathematischen Physik</pubtitle>, 4. Aufl., Bd. 1, § 134, S. 329.</fn>
+            <md>
+                <mrow xml:id="hafen-1910-s2-eq-1">\Psi(\xi) \amp = \arcsin \frac{2\xi}{\sqrt{z^2 + (r + \xi)^2} + \sqrt{z^2 + (r - \xi)^2}} \tag{1}</mrow>
+                <mrow xml:id="hafen-1910-s2-eq-2">\amp = \int_0^{\infty} e^{-z\lambda} J(r\lambda) \frac{\sin(\xi\lambda)}{\lambda}\, d\lambda \tag{2}</mrow>
+            </md>
+            <!-- page 521 (PDF 525) -->
+            genügt den Bedingungen <xref ref="hafen-1910-s2-cond-1" text="custom">I</xref> bis <xref ref="hafen-1910-s2-cond-3" text="custom">III</xref>, wenn <m>\xi^2 \gtrless a^2</m> ist; es genügt mithin
+            <md>
+                <mrow xml:id="hafen-1910-s2-eq-3">C \Psi(a) - \frac{2}{\pi} \cdot \int_0^a \Psi(\xi) f'(\xi)\, d\xi \tag{3}</mrow>
+            </md>
+            ebenfalls den Bedingungen <xref ref="hafen-1910-s2-cond-1" text="custom">I</xref> bis <xref ref="hafen-1910-s2-cond-3" text="custom">III</xref>, wenn <m>f'(\xi)</m> eine Funktion ist, für welche das Integral konvergiert. Wenn es nun gelingt, <m>f'(\xi)</m> so zu bestimmen, daß der Ausdruck <xref ref="hafen-1910-s2-eq-3" text="custom">(3)</xref> für <m>z = 0</m> und <m>r^2 \lt a^2</m> gleich <m>F(r)</m> wird, so ist die gesuchte Funktion <m>\varphi</m> durch den Ausdruck <xref ref="hafen-1910-s2-eq-3" text="custom">(3)</xref> bestimmt, mithin
+            <md>
+                <mrow xml:id="hafen-1910-s2-eq-4">\varphi = C \Psi(a) - \frac{2}{\pi} \int_0^a \Psi(\xi) f'(\xi)\, d\xi. \tag{4}</mrow>
+            </md>
+            Unterwirft man das Integral in <xref ref="hafen-1910-s2-eq-4" text="custom">(4)</xref> der partiellen Integration, so erhält man:
+            <md>
+                <mrow xml:id="hafen-1910-s2-eq-5">\varphi = \Bigl[C - \frac{2}{\pi} f(a)\Bigr] \Psi(a) + \frac{2}{\pi} \int_0^a \Psi'(\xi) f(\xi)\, d\xi. \tag{5}</mrow>
+            </md>
+            Für <m>z = 0</m> ist nun
+            <md>
+                <mrow>\Psi(\xi) = \begin{cases} \arcsin \dfrac{\xi}{r}, \amp \text{wenn} \quad r^2 \gt \xi^2 \\ \quad \dfrac{\pi}{2}\quad, \amp \quad\text{„}\qquad r^2 \lt \xi^2, \end{cases}</mrow>
+            </md>
+            folglich
+            <md>
+                <mrow>\Psi'(\xi) = \begin{cases} \dfrac{1}{\sqrt{r^2 - \xi^2}}, \amp \quad\text{„}\qquad r^2 \gt \xi^2 \\ \quad 0 \quad, \amp \quad\text{„}\qquad r^2 \lt \xi^2. \end{cases}</mrow>
+            </md>
+            Diese Werte in <xref ref="hafen-1910-s2-eq-5" text="custom">(5)</xref> eingesetzt ergeben die folgende Bedingungsgleichung für <m>f(\xi)</m>:
+            <md>
+                <mrow>F(r) = \frac{\pi}{2} C - f(a) + \frac{2}{\pi} \int_0^r \frac{f(\xi)\, d\xi}{\sqrt{r^2 - \xi^2}}.</mrow>
+            </md>
+        </p>
+        <p>
+            Aus dieser Gleichung bestimmen wir <m>f(\xi)</m> auf folgende Art:
+        </p>
+        <p>
+            Man setzt <m>\eta</m> statt <m>r</m>, multipliziert mit <m>\dfrac{\eta\, d\eta}{\sqrt{r^2 - \eta^2}}</m> und integriert zwischen den Grenzen 0 und <m>r</m>:
+            <md>
+                <mrow>\int_0^r \frac{\eta}{\sqrt{r^2 - \eta^2}} F(\eta)\, d\eta = \Bigl[\frac{\pi}{2} C - f(a)\Bigr] r + \frac{2}{\pi} \int_0^r \frac{\eta\, d\eta}{\sqrt{r^2 - \eta^2}} \int_0^{\eta} \frac{f(\xi)\, d\xi}{\sqrt{\eta^2 - \xi^2}}.</mrow>
+            </md>
+            Das Doppelintegral läßt sich aber mittels der Formel <xref ref="hafen-1910-s1-eq-8" text="custom">§ 1 (8)</xref> ausführen:
+            <md>
+                <mrow>\int_0^r \frac{\eta}{\sqrt{r^2 - \eta^2}} F(\eta)\, d\eta = \Bigl[\frac{\pi}{2} C - f(a)\Bigr] r + \int_0^r f(r)\, dr,</mrow>
+            </md>
+            <!-- page 522 (PDF 526) -->
+            daraus folgt durch Differentiation nach <m>r</m>:
+            <md>
+                <mrow xml:id="hafen-1910-s2-eq-6">f(r) = f(a) - \frac{\pi}{2} C + \frac{d \displaystyle\int_0^r \frac{\eta}{\sqrt{r^2 - \eta^2}} F(\eta)\, d\eta}{dr}. \tag{6}</mrow>
+            </md>
+            Der Wert <xref ref="hafen-1910-s2-eq-6" text="custom">(6)</xref>, in <xref ref="hafen-1910-s2-eq-5" text="custom">(5)</xref> eingesetzt, ergibt:
+            <md>
+                <mrow>\varphi \amp = \Bigl[C - \frac{2}{\pi} f(a)\Bigr] \Psi(a) + \frac{2}{\pi} \int_0^a \Psi'(\xi) \left[ f(a) - \frac{\pi}{2} C + \frac{d \displaystyle\int_0^{\xi} \frac{\eta}{\sqrt{\xi^2 - \eta^2}} F(\eta)\, d\eta}{d\xi} \right] d\xi,</mrow>
+                <mrow xml:id="hafen-1910-s2-eq-7">\varphi \amp = \frac{2}{\pi} \int_0^a \Psi'(\xi) \frac{d \displaystyle\int_0^{\xi} \frac{\eta}{\sqrt{\xi^2 - \eta^2}} F(\eta)\, d\eta}{d\xi}\, d\xi. \tag{7}</mrow>
+            </md>
+            Mit Benutzung der Gleichung <xref ref="hafen-1910-s2-eq-2" text="custom">(2)</xref> kann man auch schreiben
+            <md>
+                <mrow xml:id="hafen-1910-s2-eq-8">\varphi = \frac{2}{\pi} \int_0^{\infty} e^{-(z\lambda)} J(r\lambda)\, d\lambda \int_0^a \cos(\xi\lambda) \frac{d \displaystyle\int_0^{\xi} \frac{\eta}{\sqrt{\xi^2 - \eta^2}} F(\eta)\, d\eta}{d\xi}\, d\xi. \tag{8}</mrow>
+            </md>
+            Da die Konstante <m>C</m> in den Gleichungen <xref ref="hafen-1910-s2-eq-7" text="custom">(7)</xref> und <xref ref="hafen-1910-s2-eq-8" text="custom">(8)</xref> nicht mehr vorkommt, können wir einen beliebigen Wert dafür annehmen und setzen
+            <md>
+                <mrow>C = \frac{2}{\pi} f(a),</mrow>
+            </md>
+            mithin
+            <md>
+                <mrow xml:id="hafen-1910-s2-eq-9">f(\xi) = \frac{d \displaystyle\int_0^{\xi} \frac{\eta}{\sqrt{\xi^2 - \eta^2}} F(\eta)\, d\eta}{d\xi}, \tag{9}</mrow>
+            </md>
+            während die Gleichung <xref ref="hafen-1910-s2-eq-5" text="custom">(5)</xref> übergeht in:
+            <md>
+                <mrow xml:id="hafen-1910-s2-eq-10">\varphi = \frac{2}{\pi} \int_0^a \Psi'(\xi) f(\xi)\, d\xi. \tag{10}</mrow>
+            </md>
+        </p>
+        <p>
+            Berechnet man nun <m>\xi</m> aus der Gleichung <xref ref="hafen-1910-s2-eq-1" text="custom">(1)</xref>:
+            <md>
+                <mrow xml:id="hafen-1910-s2-eq-11">\xi = \sqrt{z^2 + r^2 \cos^2 \Psi}\, \operatorname{tang} \Psi \tag{11}</mrow>
+            </md>
+            und substituiert diesen Wert in Gleichung <xref ref="hafen-1910-s2-eq-10" text="custom">(10)</xref>, so erhält man:
+            <md>
+                <mrow xml:id="hafen-1910-s2-eq-12">\left\{ \begin{aligned} \amp \varphi = \frac{2}{\pi} \int_0^{\Psi(a)} f\bigl(\sqrt{z^2 + r^2 \cos^2 \Psi}\, \operatorname{tang} \Psi\bigr)\, d\Psi \\ \amp \Psi(a) = \arcsin \frac{2a}{\sqrt{z^2 + (r + a)^2} + \sqrt{z^2 + (r - a)^2}}. \end{aligned} \right. \tag{12}</mrow>
+            </md>
+        </p>
+        <!-- page 523 (PDF 527) -->
+        <p>
+            Die Bedingungen <xref ref="hafen-1910-s2-cond-1" text="custom">I</xref> bis <xref ref="hafen-1910-s2-cond-4" text="custom">IV</xref>, die die dargestellte Funktion <m>\varphi</m> erfüllt, gestatten es, die letztere als <em>Potentialfunktion einer konzentrischen Massenverteilung auf einer Kreisscheibe vom Radius <m>a</m></em> aufzufassen. Es entsteht demgemäß die Frage nach der Dichte dieser Verteilung. Die Dichte <m>\sigma</m> hängt mit dem Potential <m>\varphi</m> zusammen durch die Formel:
+            <md>
+                <mrow>\sigma = -\frac{1}{2\pi} \Bigl(\frac{\partial \varphi}{\partial z}\Bigr)_{z = 0} \qquad\qquad r^2 \lt a^2.</mrow>
+            </md>
+            Aus Gleichung <xref ref="hafen-1910-s2-eq-1" text="custom">(1)</xref> folgt:
+            <md>
+                <mrow>\Bigl(\frac{\partial \Psi}{\partial z}\Bigr)_{z = 0} = \begin{cases} -\dfrac{1}{\sqrt{\xi^2 - r^2}}, \amp \text{wenn} \quad \xi^2 \gt r^2 \\ \qquad 0 \quad, \amp \quad\text{„}\qquad \xi^2 \lt r^2. \end{cases}</mrow>
+            </md>
+            Durch partielle Integration erhält man aus Gleichung <xref ref="hafen-1910-s2-eq-10" text="custom">(10)</xref>:
+            <md>
+                <mrow>\varphi = \frac{2}{\pi} f(a) \Psi(a) - \frac{2}{\pi} \int_0^a \Psi(\xi) f'(\xi)\, d\xi,</mrow>
+            </md>
+            folglich
+            <md>
+                <mrow xml:id="hafen-1910-s2-eq-13">\sigma(r) = \frac{1}{\pi^2} \frac{f(a)}{\sqrt{a^2 - r^2}} - \frac{1}{\pi^2} \int_r^a f'(\xi) \frac{d\xi}{\sqrt{\xi^2 - r^2}}. \tag{13}</mrow>
+            </md>
+            Man kann mittels dieser Gleichung <m>f(r)</m> durch die Dichte <m>\sigma</m> ausdrücken. Schreibt man <m>\eta</m> statt <m>r</m>, multipliziert mit <m>\dfrac{\eta\, d\eta}{\sqrt{\eta^2 - r^2}}</m> und integriert zwischen den Grenzen <m>r</m> und <m>a</m>, so ergibt sich:
+            <md>
+                <mrow>\int_r^a \sigma(\eta) \frac{\eta\, d\eta}{\sqrt{\eta^2 - r^2}} = \frac{1}{\pi^2} f(a) \int_r^a \frac{\eta\, d\eta}{\sqrt{a^2 - \eta^2} \sqrt{\eta^2 - r^2}} - \frac{1}{\pi^2} \int_r^a \frac{\eta\, d\eta}{\sqrt{\eta^2 - r^2}} \int_{\eta}^a \frac{f'(\xi)\, d\xi}{\sqrt{\xi^2 - \eta^2}}.</mrow>
+            </md>
+            Das Doppelintegral ist nach <xref ref="hafen-1910-s1-eq-9" text="custom">§ 1 (9)</xref> ausführbar, demgemäß erhält man:
+            <md>
+                <mrow>\int_r^a \sigma(\eta) \frac{\eta\, d\eta}{\sqrt{\eta^2 - r^2}} \amp = \frac{1}{2\pi} f(a) - \frac{1}{2\pi} \int_r^a f'(\xi)\, d\xi</mrow>
+                <mrow>\amp = \frac{1}{2\pi} f(r),</mrow>
+            </md>
+            folglich:
+            <md>
+                <mrow xml:id="hafen-1910-s2-eq-14">f(\xi) = 2\pi \int_{\xi}^a \sigma(\eta) \frac{\eta\, d\eta}{\sqrt{\eta^2 - \xi^2}}. \tag{14}</mrow>
+            </md>
+            Setzt man diesen Wert in Gleichung <xref ref="hafen-1910-s2-eq-10" text="custom">(10)</xref> ein, so ergibt sich:
+            <md>
+                <mrow xml:id="hafen-1910-s2-eq-15">\varphi = 4 \int_0^a \Psi'(\xi)\, d\xi \int_{\xi}^a \sigma(\eta) \frac{\eta\, d\eta}{\sqrt{\eta^2 - \xi^2}}. \tag{15}</mrow>
+            </md>
+        </p>
+        <!-- page 524 (PDF 528) -->
+        <p>
+            Was das Verhalten der Funktion <m>\varphi</m> im Unendlichen anbetrifft, so verschwindet <m>\Psi(\xi)</m> im Unendlichen wie <m>\dfrac{\xi}{\sqrt{r^2 + z^2}}</m>, und <m>\varphi</m> wie
+            <md>
+                <mrow>\frac{2}{\pi} \frac{1}{\sqrt{r^2 + z^2}} \int_0^a \frac{d \displaystyle\int_0^{\xi} F(\eta) \frac{\eta\, d\eta}{\sqrt{\xi^2 - \eta^2}}}{d\xi}\, d\xi</mrow>
+            </md>
+            oder wie
+            <md>
+                <mrow>\frac{2}{\pi} \frac{1}{\sqrt{r^2 + z^2}} \int_0^a F(\eta) \frac{\eta\, d\eta}{\sqrt{a^2 - \eta^2}},</mrow>
+            </md>
+            entsprechend der unter <xref ref="hafen-1910-s2-cond-3" text="custom">III</xref> gestellten Forderung.
+        </p>
+        <p>
+            Es ist mithin die gesamte vorhandene Masse
+            <md>
+                <mrow>m = \frac{2}{\pi} \int_0^a F(\eta) \frac{\eta\, d\eta}{\sqrt{a^2 - \eta^2}},</mrow>
+            </md>
+            oder wenn man die Gleichung <xref ref="hafen-1910-s2-eq-9" text="custom">(9)</xref> berücksichtigt:
+            <md>
+                <mrow xml:id="hafen-1910-s2-eq-16">m = \frac{2}{\pi} \int_0^a f(\xi)\, d\xi. \tag{16}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>Beispiel</em>: Es sei
+            <md>
+                <mrow>F(r) = \frac{1}{\sqrt{r^2 + h^2}},</mrow>
+            </md>
+            dann ist:
+            <md>
+                <mrow>\int_0^{\xi} \frac{\eta}{\sqrt{\xi^2 - \eta^2}} F(\eta)\, d\eta \amp = \int_0^{\xi} \frac{\eta\, d\eta}{\sqrt{\xi^2 - \eta^2} \sqrt{\eta^2 + h^2}} = \frac{1}{2} \Bigl[\arcsin \frac{2\eta^2 - \xi^2 + h^2}{\xi^2 + h^2}\Bigr]_{\eta = 0}^{\eta = \xi}</mrow>
+                <mrow>\amp = \frac{\pi}{4} + \frac{1}{2} \arcsin \frac{\xi^2 - h^2}{\xi^2 + h^2},</mrow>
+            </md>
+            also
+            <md>
+                <mrow>f(\xi) = \frac{d \displaystyle\int_0^{\xi} \frac{\eta}{\sqrt{\xi^2 - \eta^2}} F(\eta)\, d\eta}{d\xi} = \frac{h}{\xi^2 + h^2}</mrow>
+            </md>
+            und
+            <md>
+                <mrow>\varphi = \frac{2}{\pi} \int_0^a \frac{h}{\xi^2 + h^2} \Psi'(\xi)\, d\xi.</mrow>
+            </md>
+            <!-- page 525 (PDF 529) -->
+            Macht man die Substitution <xref ref="hafen-1910-s2-eq-11" text="custom">(11)</xref>, so wird:
+            <md>
+                <mrow>\varphi \amp = \frac{2}{\pi} \int_0^{\Psi(a)} \frac{h\, d\Psi}{(z^2 + r^2 \cos^2 \Psi) \operatorname{tang}^2 \Psi + h^2}</mrow>
+                <mrow>\amp = \frac{8}{\pi} \frac{z^2 h}{\sqrt{r^2 + (z + h)^2} \sqrt{r^2 + (z - h)^2}} \int_0^{\Psi(a)} \Biggl\{ \frac{1}{4 z^2 \operatorname{tang}^2 \Psi + \bigl[\sqrt{r^2 + (z + h)^2} - \sqrt{r^2 + (z - h)^2}\bigr]^2}</mrow>
+                <mrow>\amp \qquad - \frac{1}{4 z^2 \operatorname{tang}^2 \Psi + \bigl[\sqrt{r^2 + (z + h)^2} + \sqrt{r^2 + (z - h)^2}\bigr]^2} \Biggr\} d(\operatorname{tang} \Psi).</mrow>
+            </md>
+            Setzt man der Kürze halber:
+            <!-- As printed (PDF 529): both radicals are set equal to \varrho_1; the second is evidently meant as \varrho_2 -->
+            <md>
+                <mrow>\sqrt{r^2 + (z - h)^2} \amp = \varrho_1,</mrow>
+                <mrow>\sqrt{r^2 + (z + h)^2} \amp = \varrho_1,</mrow>
+                <mrow>\operatorname{tang} \Psi \amp = u,</mrow>
+            </md>
+            so ist
+            <md>
+                <mrow>\varphi \amp = \frac{8}{\pi} \cdot \frac{z^2 h}{\varrho_1 \varrho_2} \int_0^{\operatorname{tang} \Psi(a)} \Bigl[\frac{1}{4 z^2 u^2 + (\varrho_1 - \varrho_2)^2} - \frac{1}{4 z^2 u^2 + (\varrho_1 + \varrho_2)^2}\Bigr] du</mrow>
+                <mrow>\amp = \frac{4}{\pi}\, \frac{zh}{\varrho_1 \varrho_2} \Bigl\{\frac{1}{\varrho_2 - \varrho_1} \operatorname{arctang} \frac{2z \operatorname{tang} \Psi(a)}{\varrho_2 - \varrho_1} - \frac{1}{\varrho_1 + \varrho_2} \operatorname{arctang} \frac{2z \operatorname{tang} \Psi(a)}{\varrho_1 + \varrho_2}\Bigr\}.</mrow>
+            </md>
+            Schließlich ergibt sich also:
+            <md>
+                <mrow>\varphi \amp = \frac{1}{\pi} \Bigl(\frac{1}{\varrho_1} + \frac{1}{\varrho_2}\Bigr) \operatorname{arctang} \Bigl[(\varrho_1 + \varrho_2) \frac{\operatorname{tang} \Psi(a)}{2h}\Bigr]</mrow>
+                <mrow>\amp \quad + \frac{1}{\pi} \Bigl(\frac{1}{\varrho_1} - \frac{1}{\varrho_2}\Bigr) \operatorname{arctang} \Bigl[(\varrho_1 - \varrho_2) \frac{\operatorname{tang} \Psi(a)}{2h}\Bigr].</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="hafen-1910-s3">
+        <title>Das Kondensatorproblem</title>
+        <!-- In this section the prescribed boundary values are printed with an upright sans-serif F (here \mathsf{F}_1, \mathsf{F}_2), distinct from the italic F_1, F_2 of the text; the two are different functions (equations (4), (5)). -->
+        <p>
+            Es sei eine stetige Funktion <m>\varphi</m> von <m>r</m> und <m>z</m> so zu bestimmen, daß sie den folgenden Bedingungen genügt:
+            <ol marker="I.">
+                <li xml:id="hafen-1910-s3-cond-1"><m>\Delta \varphi = \dfrac{\partial^2 \varphi}{\partial r^2} + \dfrac{1}{r} \dfrac{\partial \varphi}{\partial r} + \dfrac{\partial^2 \varphi}{\partial z^2} = 0</m>.</li>
+                <!-- PDF 529: a blank space stands before the h of "z = h", where the line below has "z = - h"; no sign is printed -->
+                <li xml:id="hafen-1910-s3-cond-2"><m>\dfrac{\partial \varphi}{\partial z}</m> sei stetig mit Ausnahme wenn <m>z = h</m>, <m>r^2 \lt a^2</m> und <m>z = -h</m>, <m>r^2 \lt b^2</m>.</li>
+                <li xml:id="hafen-1910-s3-cond-3">Im Unendlichen soll <m>\varphi</m> verschwinden wie <m>\dfrac{m}{\sqrt{r^2 + z^2}}</m>.</li>
+                <li xml:id="hafen-1910-s3-cond-4">a) <m>\varphi = \mathsf{F}_1(r)</m>, wenn <m>z = +h</m> und <m>r^2 \lt a^2</m>, b) <m>\varphi = \mathsf{F}_2(r)</m>, wenn <m>z = -h</m> und <m>r^2 \lt b^2</m>.</li>
+            </ol>
+        </p>
+        <!-- page 526 (PDF 530) -->
+        <p>
+            Der Kürze halber sei gesetzt:<!-- Original: footnote *) (PDF 530) --><fn xml:id="hafen-1910-fn-2">Vergl. Riemann-Weber, <pubtitle>Die partiellen Differentialgleichungen der mathematischen Physik</pubtitle>, 4. Aufl., Bd. 1, § 134, S. 329.</fn>
+            <md>
+                <mrow>\Psi[(z - h), \xi] \amp = \arcsin \frac{2\xi}{\sqrt{(z - h)^2 + (r + \xi)^2} + \sqrt{(z - h)^2 + (r - \xi)^2}}</mrow>
+                <mrow xml:id="hafen-1910-s3-eq-1">\amp = \int_0^{\infty} e^{-|z - h|\lambda} J(r\lambda) \sin(\xi\lambda) \frac{d\lambda}{\lambda}, \tag{1}</mrow>
+                <mrow>\Psi[(z + h), \xi] \amp = \arcsin \frac{2\xi}{\sqrt{(z + h)^2 + (r + \xi)^2} + \sqrt{(z + h)^2 + (r - \xi)^2}}</mrow>
+                <mrow xml:id="hafen-1910-s3-eq-2">\amp = \int_0^{\infty} e^{-|z + h|\lambda} J(r\lambda) \sin(\xi\lambda) \frac{d\lambda}{\lambda}. \tag{2}</mrow>
+            </md>
+            Gemäß <xref ref="hafen-1910-s2" text="custom">§ 2</xref> [Gleichung <xref ref="hafen-1910-s2-eq-8" text="custom">(8)</xref> und <xref ref="hafen-1910-s2-eq-9" text="custom">(9)</xref>] nimmt die Funktion
+            <md>
+                <mrow>\frac{2}{\pi} \int_0^{\infty} e^{-|z - h|\lambda} J(r\lambda)\, d\lambda \int_0^a \cos(\xi\lambda) f_1(\xi)\, d\xi,</mrow>
+            </md>
+            worin
+            <md>
+                <mrow>f_1(\xi) = \frac{d \displaystyle\int_0^{\xi} \frac{\eta}{\sqrt{\xi^2 - \eta^2}} F_1(\eta)\, d\eta}{d\xi}</mrow>
+            </md>
+            gesetzt ist, den Wert <m>F_1(r)</m> an, wenn <m>z = h</m> und <m>r^2 \lt a^2</m> ist; ebenso nimmt die Funktion
+            <md>
+                <mrow>\frac{2}{\pi} \int_0^{\infty} e^{-|z + h|\lambda} J(r\lambda)\, d\lambda \int_0^b \cos(\xi\lambda) f_2(\xi)\, d\xi,</mrow>
+            </md>
+            worin
+            <md>
+                <mrow>f_2(\xi) = \frac{d \displaystyle\int_0^{\xi} \frac{\eta}{\sqrt{\xi^2 - \eta^2}} F_2(\eta)\, d\eta}{d\xi}</mrow>
+            </md>
+            gesetzt ist, den Wert <m>F_2(r)</m> an, wenn <m>z = -h</m> und <m>r^2 \lt b^2</m> ist.
+        </p>
+        <p>
+            Setzt man daher
+            <md>
+                <mrow>\varphi \amp = \frac{2}{\pi} \int_0^{\infty} e^{-|z - h|\lambda} J(r\lambda)\, d\lambda \int_0^a \cos(\xi\lambda) f_1(\xi)\, d\xi</mrow>
+                <mrow xml:id="hafen-1910-s3-eq-3">\amp \quad + \frac{2}{\pi} \int_0^{\infty} e^{-|z + h|\lambda} J(r\lambda)\, d\lambda \int_0^b \cos(\xi\lambda) f_2(\xi)\, d\xi, \tag{3}</mrow>
+            </md>
+            <!-- page 527 (PDF 531) -->
+            so entspricht <m>\varphi</m> den Bedingungen <xref ref="hafen-1910-s3-cond-1" text="custom">I</xref> bis <xref ref="hafen-1910-s3-cond-3" text="custom">III</xref>. Damit <m>\varphi</m> auch der Bedingung <xref ref="hafen-1910-s3-cond-4" text="custom">IV</xref> genüge, müssen folgende zwei Gleichungen erfüllt sein:
+            <md>
+                <mrow xml:id="hafen-1910-s3-eq-4">\mathsf{F}_1(r) \amp = F_1(r) + \frac{2}{\pi} \int_0^{\infty} e^{-2h\lambda} J(r\lambda)\, d\lambda \int_0^b \cos(\xi\lambda) f_2(\xi)\, d\xi, \tag{4}</mrow>
+                <mrow>\amp \qquad\qquad \text{wenn } z = +h,\ r^2 \lt a^2,</mrow>
+                <mrow xml:id="hafen-1910-s3-eq-5">\mathsf{F}_2(r) \amp = F_2(r) + \frac{2}{\pi} \int_0^{\infty} e^{-2h\lambda} J(r\lambda)\, d\lambda \int_0^a \cos(\xi\lambda) f_1(\xi)\, d\xi, \tag{5}</mrow>
+                <mrow>\amp \qquad\qquad \text{wenn } z = -h,\ r^2 \lt b^2.</mrow>
+            </md>
+            Diese beiden Gleichungen dienen zur Bestimmung der Funktionen <m>f_1(\xi)</m> und <m>f_2(\xi)</m>.
+        </p>
+        <p>
+            Setzt man <m>\eta</m> statt <m>r</m>, multipliziert mit <m>\dfrac{\eta\, d\eta}{\sqrt{\xi^2 - \eta^2}}</m> und integriert zwischen den Grenzen 0 und <m>\xi</m>, wobei man zu beachten hat, daß nach <xref ref="hafen-1910-s1-eq-10" text="custom">§ 1 (10)</xref>
+            <md>
+                <mrow>\int_0^{\xi} J(\eta\lambda) \frac{\eta\, d\eta}{\sqrt{\xi^2 - \eta^2}} = \frac{\sin(\lambda\xi)}{\lambda}</mrow>
+            </md>
+            ist, so ergibt sich:
+            <md>
+                <mrow>\int_0^{\xi} \mathsf{F}_1(\eta) \frac{\eta\, d\eta}{\sqrt{\xi^2 - \eta^2}} \amp = \int_0^{\xi} F_1(\eta) \frac{\eta\, d\eta}{\sqrt{\xi^2 - \eta^2}}</mrow>
+                <mrow>\amp \qquad + \frac{2}{\pi} \int_0^{\infty} e^{-2h\lambda} \sin(\xi\lambda) \frac{d\lambda}{\lambda} \int_0^b \cos(\lambda\xi_1) f_2(\xi_1)\, d\xi_1,</mrow>
+                <mrow>\int_0^{\xi} \mathsf{F}_2(\eta) \frac{\eta\, d\eta}{\sqrt{\xi^2 - \eta^2}} \amp = \int_0^{\xi} F_2(\eta) \frac{\eta\, d\eta}{\sqrt{\xi^2 - \eta^2}}</mrow>
+                <mrow>\amp \qquad + \frac{2}{\pi} \int_0^{\infty} e^{-2h\lambda} \sin(\xi\lambda) \frac{d\lambda}{\lambda} \int_0^a \cos(\lambda\xi_1) f_1(\xi_1)\, d\xi_1.</mrow>
+            </md>
+            Differenziert man diese beiden Gleichungen nach <m>\xi</m>, so erhält man:
+            <md>
+                <mrow>\frac{d \displaystyle\int_0^{\xi} \mathsf{F}_1(\eta) \frac{\eta\, d\eta}{\sqrt{\xi^2 - \eta^2}}}{d\xi} \amp = f_1(\xi) + \frac{2}{\pi} \int_0^{\infty} e^{-2h\lambda} \cos(\xi\lambda)\, d\lambda \int_0^b \cos(\lambda\xi_1) f_2(\xi_1)\, d\xi_1,</mrow>
+                <mrow>\frac{d \displaystyle\int_0^{\xi} \mathsf{F}_2(\eta) \frac{\eta\, d\eta}{\sqrt{\xi^2 - \eta^2}}}{d\xi} \amp = f_2(\xi) + \frac{2}{\pi} \int_0^{\infty} e^{-2h\lambda} \cos(\xi\lambda)\, d\lambda \int_0^a \cos(\lambda\xi_1) f_1(\xi_1)\, d\xi_1.</mrow>
+            </md>
+            <!-- page 528 (PDF 532) -->
+            Vertauscht man nun die Integrationsfolge in den beiden Doppelintegralen und beachtet, daß
+            <md>
+                <mrow>\int_0^{\infty} e^{-2h\lambda} \cos(\xi\lambda) \cos(\xi_1\lambda)\, d\lambda = \frac{h}{(\xi + \xi_1)^2 + 4h^2} + \frac{h}{(\xi - \xi_1)^2 + 4h^2}</mrow>
+            </md>
+            ist, so folgt:
+            <md>
+                <mrow xml:id="hafen-1910-s3-eq-6">f_1(\xi) \amp = \frac{d \displaystyle\int_0^{\xi} \mathsf{F}_1(\eta) \frac{\eta\, d\eta}{\sqrt{\xi^2 - \eta^2}}}{d\xi} - \frac{2h}{\pi} \int_0^b \Bigl[\frac{1}{(\xi + \xi_1)^2 + 4h^2} + \frac{1}{(\xi - \xi_1)^2 + 4h^2}\Bigr] f_2(\xi_1)\, d\xi_1, \tag{6}</mrow>
+                <mrow xml:id="hafen-1910-s3-eq-7">f_2(\xi) \amp = \frac{d \displaystyle\int_0^{\xi} \mathsf{F}_2(\eta) \frac{\eta\, d\eta}{\sqrt{\xi^2 - \eta^2}}}{d\xi} - \frac{2h}{\pi} \int_0^a \Bigl[\frac{1}{(\xi + \xi_1)^2 + 4h^2} + \frac{1}{(\xi - \xi_1)^2 + 4h^2}\Bigr] f_1(\xi_1)\, d\xi_1. \tag{7}</mrow>
+            </md>
+            Die Funktionen <m>f_1(\xi_1)</m> und <m>f_2(\xi_1)</m> kommen nur im Intervall <m>0, a</m> respektive <m>0, b</m> in Betracht; setzt man aber:
+            <md>
+                <mrow>f_1(-\xi_1) = f_1(+\xi_1)</mrow>
+            </md>
+            und
+            <md>
+                <mrow>f_2(-\xi_1) = f_2(+\xi_1),</mrow>
+            </md>
+            so kann man die beiden Gleichungen <xref ref="hafen-1910-s3-eq-6" text="custom">(6)</xref> und <xref ref="hafen-1910-s3-eq-7" text="custom">(7)</xref> auch wie folgt schreiben:
+            <md>
+                <mrow xml:id="hafen-1910-s3-eq-8">f_1(\xi) \amp = \frac{d \displaystyle\int_0^{\xi} \mathsf{F}_1(\eta) \frac{\eta\, d\eta}{\sqrt{\xi^2 - \eta^2}}}{d\xi} - \frac{2h}{\pi} \int_{-b}^{+b} \frac{1}{(\xi \pm \xi_1)^2 + 4h^2} f_2(\xi_1)\, d\xi_1, \tag{8}</mrow>
+                <mrow xml:id="hafen-1910-s3-eq-9">f_2(\xi) \amp = \frac{d \displaystyle\int_0^{\xi} \mathsf{F}_2(\eta) \frac{\eta\, d\eta}{\sqrt{\xi^2 - \eta^2}}}{d\xi} - \frac{2h}{\pi} \int_{-a}^{+a} \frac{1}{(\xi \pm \xi_1)^2 + 4h^2} f_1(\xi_1)\, d\xi_1. \tag{9}</mrow>
+            </md>
+            Durch diese beiden Integralgleichungen sind die beiden Funktionen <m>f_1(\xi)</m> und <m>f_2(\xi)</m> vollständig bestimmt, es ist mithin auch die Funktion <m>\varphi</m> durch Gleichung <xref ref="hafen-1910-s3-eq-3" text="custom">(3)</xref> bestimmt.
+        </p>
+        <p>
+            Setzen wir in den obigen Formeln:
+            <md>
+                <mrow>\mathsf{F}_1(\eta) \amp = +1,</mrow>
+                <mrow>\mathsf{F}_2(\eta) \amp = \pm 1,</mrow>
+                <mrow>b \amp = a \quad,</mrow>
+            </md>
+            so stellt <m>\varphi</m> <em>die Potentialfunktion eines elektrischen Kondensators, bestehend aus zwei kreisförmigen, unendlich dünnen Scheiben vom Radius <m>a</m>, dar</em>. Die eine der beiden Scheiben ist auf das Potential <m>+1</m>, die andere auf das Potential <m>\pm 1</m> geladen gedacht.
+            <!-- page 529 (PDF 533) -->
+            Es ist dann
+            <!-- PDF 533: a blank space stands before the 1 of the first line, where the second line has "± 1"; no sign is printed -->
+            <md>
+                <mrow>f_1(\xi) \amp = 1 - \frac{2h}{\pi} \int_{-a}^{+a} \frac{1}{(\xi - \xi_1)^2 + 4h^2} f_2(\xi_1)\, d\xi_1</mrow>
+                <mrow>f_2(\xi) \amp = \pm 1 - \frac{2h}{\pi} \int_{-a}^{+a} \frac{1}{(\xi - \xi_1)^2 + 4h^2} f_1(\xi_1)\, d\xi_1.</mrow>
+            </md>
+            Es muß aber in diesem Falle aus Symmetriegründen
+            <md>
+                <mrow>f_2(\xi) = \pm f_1(\xi)</mrow>
+            </md>
+            sein, folglich ergibt sich:
+            <md>
+                <mrow xml:id="hafen-1910-s3-eq-10">f(\xi) = 1 \mp \frac{2h}{\pi} \int_{-a}^{+a} \frac{1}{(\xi - \xi_1)^2 + 4h^2} f(\xi_1)\, d\xi_1, \tag{10}</mrow>
+            </md>
+            woraus nach der Neumannschen Lösungsmethode sich ergibt:
+            <md>
+                <mrow>f(\xi) \amp = 1 \mp \frac{2h}{\pi} \int_{-a}^{+a} \frac{d\xi_1}{(\xi - \xi_1)^2 + 4h^2}</mrow>
+                <mrow xml:id="hafen-1910-s3-eq-11">\amp \quad + \Bigl(\frac{2h}{\pi}\Bigr)^2 \int_{-a}^{+a} \frac{d\xi_1}{(\xi - \xi_1)^2 + 4h^2} \int_{-a}^{+a} \frac{d\xi_2}{(\xi - \xi_2)^2 + 4h^2} \mp \cdots \tag{11}</mrow>
+            </md>
+            Aus <m>f(\xi)</m> berechnet sich <m>\varphi</m> nach der Gleichung:
+            <md>
+                <mrow xml:id="hafen-1910-s3-eq-12">\varphi = \frac{2}{\pi} \int_0^{\infty} [e^{-|z - h|\lambda} \pm e^{-|z + h|\lambda}] J(r\lambda)\, d\lambda \int_0^a \cos(\lambda\xi) f(\xi)\, d\xi. \tag{12}</mrow>
+            </md>
+            <!-- Original: footnote *) (PDF 533), its mark printed at the end of display (12); a fn cannot stand in a display, so it hangs here, after the display -->
+            <fn xml:id="hafen-1910-fn-3">Es ergibt sich die Aufgabe, diese exakte Lösung des Kondensatorproblems mit der bekannten Näherungslösung von Kirchhoff (<pubtitle>Vorlesungen über mathematische Physik</pubtitle>, Bd. 3 (1891), § 9) zu vergleichen. Infolge der schlechten Konvergenz der Reihe <xref ref="hafen-1910-s3-eq-11" text="custom">(11)</xref> für kleine <m>h</m> ist dies jedoch bisher noch nicht in befriedigender Weise gelungen.</fn>
+            Verwendet man die durch die Gleichung <xref ref="hafen-1910-s3-eq-1" text="custom">(1)</xref> und <xref ref="hafen-1910-s3-eq-2" text="custom">(2)</xref> dargestellten Funktionen, so kann man auch schreiben
+            <md>
+                <mrow xml:id="hafen-1910-s3-eq-13">\varphi = \frac{2}{\pi} \int_0^a \Bigl\{\frac{\partial \Psi[(z - h), \xi]}{\partial \xi} \pm \frac{\partial \Psi[(z + h), \xi]}{\partial \xi}\Bigr\} f(\xi)\, d\xi. \tag{13}</mrow>
+            </md>
+            Die Dichte ergibt sich aus der Formel <xref ref="hafen-1910-s2-eq-13" text="custom">(13)</xref> in <xref ref="hafen-1910-s2" text="custom">§ 2</xref>:
+            <!-- PDF 533: the prime of f'(ξ) is faint; read as in § 2 (13) -->
+            <md>
+                <mrow>\sigma(r) = \frac{1}{\pi^2} \frac{f(a)}{\sqrt{a^2 - r^2}} - \frac{1}{\pi^2} \int_r^a f'(\xi) \frac{d\xi}{\sqrt{\xi^2 - r^2}}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 530 (PDF 534) -->
+    <!-- Original: § 4. -->
+    <section xml:id="hafen-1910-s4">
+        <title>Logarithmisches Potential einer geradlinigen Verteilung</title>
+        <p>
+            Setzt man
+            <md>
+                <mrow>s = \sqrt{x^2 + y^2} + \sqrt{(x - \xi)^2 + y^2}</mrow>
+            </md>
+            und
+            <md>
+                <mrow>\Psi(\xi) = \log \frac{\sqrt{s + \xi} + \sqrt{s - \xi}}{\sqrt{2\xi}},</mrow>
+            </md>
+            so genügt <m>\Psi(\xi)</m> den folgenden Bedingungen:
+            <md>
+                <mrow>\Delta \Psi(\xi) = \frac{\partial^2 \Psi(\xi)}{\partial x^2} + \frac{\partial^2 \Psi(\xi)}{\partial y^2} = 0,</mrow>
+            </md>
+            <m>\dfrac{\partial \Psi(\xi)}{\partial y}</m> ist stetig mit Ausnahme, wenn <m>y = 0</m> und <m>0 \lt x \lt \xi</m>, <m>\Psi(\xi)</m> wird im Unendlichen unendlich wie <m>\log \dfrac{2\sqrt[4]{x^2 + y^2}}{\sqrt{\xi}}</m>, <m>\Psi(\xi) = 0</m>, wenn <m>y = 0</m> und <m>0 \lt x \lt \xi</m>.
+        </p>
+        <!-- Original: Fig. 3. (set at the left of the conditions above) -->
+        <figure xml:id="hafen-1910-fig-3">
+            <caption></caption>
+            <image source="hafen-1910-figure-3" width="40%">
+                <description>
+                    <p>
+                        Axes <m>x</m> (horizontal) and <m>y</m> (vertical). From the origin a line runs up to the right to a point at height <m>y</m> above the point <m>x</m> of the <m>x</m>-axis, and is labelled <m>\sqrt{x^2 + y^2}</m>; a second line runs from the point <m>\xi</m> of the <m>x</m>-axis, between the origin and <m>x</m>, to the same point, and is labelled <m>\sqrt{(x - \xi)^2 + y^2}</m>. A dotted vertical line marked <m>y</m> drops from the point to <m>x</m>, and the segment of the <m>x</m>-axis from the origin to <m>\xi</m> is drawn heavy.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Gelingt es nun eine Funktion <m>f'(\xi)</m> so zu bestimmen, daß das Integral
+            <md>
+                <mrow>\frac{2}{\pi} \int_0^{2a} \Psi(\xi) f'(\xi)\, d\xi</mrow>
+            </md>
+            für <m>y = 0</m> und <m>0 \lt x \lt 2a</m> gleich <m>F(x) - A</m> wird, und setzt man
+            <md>
+                <mrow xml:id="hafen-1910-s4-eq-1">\varphi = A + C \Psi(2a) + \frac{2}{\pi} \int_0^{2a} \Psi(\xi) f'(\xi)\, d\xi, \tag{1}</mrow>
+            </md>
+            so genügt, wenn man die Konstante <m>C</m> entsprechend wählt, <m>\varphi</m> den folgenden Bedingungen:
+            <ol marker="I.">
+                <li xml:id="hafen-1910-s4-cond-1"><m>\Delta \varphi = \dfrac{\partial^2 \varphi}{\partial x^2} + \dfrac{\partial^2 \varphi}{\partial y^2} = 0</m>.</li>
+                <li xml:id="hafen-1910-s4-cond-2"><m>\dfrac{\partial \varphi}{\partial y}</m> stetig mit Ausnahme, wenn <m>y = 0</m> und <m>0 \lt x \lt 2a</m> ist.</li>
+                <li xml:id="hafen-1910-s4-cond-3"><m>\varphi</m> bleibt im Unendlichen endlich.</li>
+                <li xml:id="hafen-1910-s4-cond-4"><m>\varphi = F(x)</m>, wenn <m>y = 0</m> und <m>0 \lt x \lt 2a</m>.</li>
+            </ol>
+        </p>
+        <p>
+            Durch partielle Integration erhält man aus Gleichung <xref ref="hafen-1910-s4-eq-1" text="custom">(1)</xref>
+            <md>
+                <mrow xml:id="hafen-1910-s4-eq-2">\varphi = A + C \Psi(2a) + \frac{2}{\pi} [f(2a) - f(0)] \Psi(2a) - \frac{2}{\pi} \int_0^{2a} \Psi'(\xi) [f(\xi) - f(0)]\, d\xi. \tag{2}</mrow>
+            </md>
+            <!-- page 531 (PDF 535) -->
+            Nun ist für <m>y = 0</m>
+            <md>
+                <mrow>s \amp = \begin{cases} \phantom{-}2x - \xi, \amp \text{wenn} \quad x \gt \xi, \\ -2x + \xi, \amp \quad\text{„}\qquad x \lt 0, \\ \qquad \xi, \amp \quad\text{„}\qquad 0 \lt x \lt \xi, \end{cases}</mrow>
+                <mrow>\Psi(\xi) \amp = \begin{cases} \log \dfrac{\sqrt{x} + \sqrt{x - \xi}}{\sqrt{\xi}}, \amp \text{wenn} \quad x \gt \xi, \\ \log \dfrac{\sqrt{-x + \xi} + \sqrt{-x}}{\sqrt{\xi}}, \amp \quad\text{„}\qquad x \lt 0, \\ \qquad 0, \amp \quad\text{„}\qquad 0 \lt x \lt \xi, \end{cases}</mrow>
+                <mrow>\Psi'(\xi) \amp = \begin{cases} -\dfrac{\sqrt{x}}{2\xi \sqrt{x - \xi}}, \amp \text{wenn} \quad x \gt \xi, \\ -\dfrac{\sqrt{-x}}{2\xi \sqrt{-x + \xi}}, \amp \quad\text{„}\qquad x \lt 0, \\ \qquad 0, \amp \quad\text{„}\qquad 0 \lt x \lt \xi. \end{cases}</mrow>
+            </md>
+            Mithin lautet die Gleichung zur Bestimmung von <m>f(\xi)</m>:
+            <md>
+                <mrow xml:id="hafen-1910-s4-eq-3">F(x) = A + \frac{\sqrt{x}}{\pi} \int_0^x [f(\xi) - f(0)] \frac{d\xi}{\xi \sqrt{x - \xi}}. \tag{3}</mrow>
+            </md>
+            Schreibt man in dieser Gleichung <m>\eta</m> statt <m>x</m>, multipliziert mit <m>\dfrac{d\eta}{\sqrt{(x - \eta)\eta}}</m> und integriert zwischen den Grenzen 0 und <m>x</m>, so ergibt sich:
+            <md>
+                <mrow>\int_0^x F(\eta) \frac{d\eta}{\sqrt{(x - \eta)\eta}} = A \int_0^x \frac{d\eta}{\sqrt{(x - \eta)\eta}} + \frac{1}{\pi} \int_0^x \frac{d\eta}{\sqrt{x - \eta}} \int_0^{\eta} [f(\xi) - f(0)] \frac{d\xi}{\xi \sqrt{\eta - \xi}}.</mrow>
+            </md>
+            Das Doppel-Integral läßt sich nach <xref ref="hafen-1910-s1-eq-7" text="custom">§ 1 (7)</xref> ausführen:
+            <md>
+                <mrow>\int_0^x F(\eta) \frac{d\eta}{\sqrt{(x - \eta)\eta}} = \pi A + \int_0^x \frac{f(x) - f(0)}{x}\, dx.</mrow>
+            </md>
+            Daraus folgt:
+            <md>
+                <mrow>f(\xi) - f(0) = \xi \frac{d \displaystyle\int_0^{\xi} F(\eta) \frac{d\eta}{\sqrt{(\xi - \eta)\eta}}}{d\xi},</mrow>
+            </md>
+            oder wenn man <m>\xi\eta</m> statt <m>\eta</m> setzt,
+            <md>
+                <mrow xml:id="hafen-1910-s4-eq-4">f(\xi) - f(0) = \xi \int_0^1 \sqrt{\frac{\eta}{1 - \eta}}\, F'(\xi\eta)\, d\eta. \tag{4}</mrow>
+            </md>
+        </p>
+        <!-- page 532 (PDF 536) -->
+        <p>
+            Aus Gleichung <xref ref="hafen-1910-s4-eq-3" text="custom">(3)</xref> folgt <m>A = F(0)</m>. Wenn man diesen Wert und den Ausdruck für <m>f(\xi) - f(0)</m> aus Gleichung <xref ref="hafen-1910-s4-eq-4" text="custom">(4)</xref> in die Gleichung <xref ref="hafen-1910-s4-eq-2" text="custom">(2)</xref> einsetzt, so ergibt sich:
+            <!-- As printed (PDF 536): F'' in the second line, against F' in the first line and in (4), (5); checked at 1000 dpi -->
+            <md>
+                <mrow>\varphi \amp = F(0) + \Bigl[C + \frac{4a}{\pi} \int_0^1 \sqrt{\frac{\eta}{1 - \eta}}\, F'(2a\eta)\, d\eta\Bigr] \Psi(2a)</mrow>
+                <mrow>\amp \qquad - \frac{2}{\pi} \int_0^{2a} \Psi'(\xi)\, \xi\, d\xi \int_0^1 \sqrt{\frac{\eta}{1 - \eta}}\, F''(\xi\eta)\, d\eta.</mrow>
+            </md>
+        </p>
+        <p>
+            Da <m>\Psi(\xi)</m> im Unendlichen wie <m>\log \dfrac{2\sqrt[4]{x^2 + y^2}}{\sqrt{\xi}}</m> unendlich wird, so wird <m>\Psi'(\xi)</m> im Unendlichen gleich <m>-\dfrac{1}{2\xi}</m>.
+        </p>
+        <p>
+            Setzt man daher
+            <md>
+                <mrow>C + \frac{2}{\pi} [f(2a) - f(0)] = 0,</mrow>
+            </md>
+            so bleibt <m>\varphi</m> im Unendlichen endlich und es ist:
+            <md>
+                <mrow xml:id="hafen-1910-s4-eq-5">\varphi = F(0) - \frac{2}{\pi} \int_0^{2a} \Psi'(\xi)\, \xi\, d\xi \int_0^1 \sqrt{\frac{\eta}{1 - \eta}}\, F'(\xi\eta)\, d\eta. \tag{5}</mrow>
+            </md>
+            Berechnet man <m>\xi</m> aus der Funktion <m>\Psi(\xi)</m>, so kann man auch schreiben:
+            <md>
+                <mrow xml:id="hafen-1910-s4-eq-6">\left\{ \begin{aligned} \amp \xi = 4 \frac{(e^{2\Psi} + e^{-2\Psi}) \sqrt{x^2 + y^2} - 2x}{(e^{2\Psi} - e^{-2\Psi})^2}, \\ \amp \varphi = F(0) + \frac{2}{\pi} \int_{\Psi(2a)}^{\infty} \xi\, d\Psi \int_0^1 \sqrt{\frac{\eta}{1 - \eta}}\, F'(\xi\eta)\, d\eta. \end{aligned} \right. \tag{6}</mrow>
+            </md>
+        </p>
+        <p>
+            Da <m>\Psi(\xi)</m> der reelle Teil einer Funktion <m>\omega</m> des komplexen Arguments <m>z = x + iy</m> ist, nämlich
+            <md>
+                <mrow>\omega = \log \Bigl(\sqrt{\frac{z}{\xi}} + \sqrt{\frac{z}{\xi} - 1}\Bigr),</mrow>
+            </md>
+            so ist
+            <md>
+                <mrow>F(0) - \frac{2}{\pi} \int_0^{2a} \frac{\partial \omega}{\partial \xi}\, \xi\, d\xi \int_0^1 \sqrt{\frac{\eta}{1 - \eta}}\, F'(\xi\eta)\, d\eta</mrow>
+            </md>
+            eine Funktion des komplexen Arguments <m>z</m> und der reelle Teil dieser Funktion ist <m>\varphi</m>. Nun ist
+            <md>
+                <mrow>\frac{\partial \omega}{\partial \xi} = -\frac{\sqrt{z}}{2\xi \sqrt{z - \xi}},</mrow>
+            </md>
+            <!-- page 533 (PDF 537) -->
+            also ist
+            <md>
+                <mrow>\varphi + i\chi = F(0) + \frac{\sqrt{z}}{\pi} \int_0^{2a} \frac{d\xi}{\sqrt{z - \xi}} \int_0^1 \sqrt{\frac{\eta}{1 - \eta}}\, F'(\xi\eta)\, d\eta,</mrow>
+            </md>
+            oder wenn man <m>z\xi</m> statt <m>\xi</m> setzt:
+            <md>
+                <mrow xml:id="hafen-1910-s4-eq-7">\varphi + i\chi = F(0) + \frac{z}{\pi} \int_0^{\frac{2a}{z}} \frac{d\xi}{\sqrt{1 - \xi}} \int_0^1 \sqrt{\frac{\eta}{1 - \eta}}\, F'(z\xi\eta)\, d\eta. \tag{7}</mrow>
+            </md>
+            Aus der Formel <xref ref="hafen-1910-s1-eq-5" text="custom">§ 1 (5)</xref> folgt, wenn man <m>\xi\eta</m> statt <m>\xi</m> setzt:
+            <md>
+                <mrow>\int_0^x \frac{\sqrt{\eta}\, d\eta}{\sqrt{x - \eta}} \int_0^1 \frac{F'(\xi\eta)\, d\xi}{\sqrt{1 - \xi}} = \pi [F(x) - F(0)].</mrow>
+            </md>
+            Setzt man nun noch <m>x\eta</m> statt <m>\eta</m>, so kann man nach Vertauschung der Integrationsfolge schreiben:
+            <!-- As printed (PDF 537): "dx" in the first integral, read at 600 dpi -->
+            <md>
+                <mrow>F(x) = F(0) + \frac{x}{\pi} \int_0^1 \frac{dx}{\sqrt{1 - \xi}} \int_0^1 \sqrt{\frac{\eta}{1 - \eta}}\, F'(x\xi\eta)\, d\eta.</mrow>
+            </md>
+            Vergleicht man die Formel <xref ref="hafen-1910-s4-eq-7" text="custom">(7)</xref> hiermit, so sieht man sofort, daß für <m>y = 0</m> und <m>0 \lt x \lt 2a</m>, <m>\varphi</m> gleich <m>F(x)</m> wird.
+        </p>
+        <p>
+            Um die lineare Dichte <m>\sigma = -\dfrac{1}{2\pi} \Bigl(\dfrac{\partial \varphi}{\partial y}\Bigr)_{y = 0}</m> zu bestimmen, führen wir in Gleichung <xref ref="hafen-1910-s4-eq-5" text="custom">(5)</xref> die partielle Integration aus:
+            <md>
+                <mrow>\varphi = F(0) - \frac{2}{\pi} [f(2a) - f(0)] \Psi(2a) + \frac{2}{\pi} \int_0^{2a} \Psi(\xi) f'(\xi)\, d\xi.</mrow>
+            </md>
+            Nun ist
+            <md>
+                <mrow>\Bigl[\frac{\partial \Psi}{\partial y}\Bigr]_{y = 0} = \begin{cases} \dfrac{1}{2\sqrt{x(\xi - x)}}, \amp \text{wenn} \quad \xi \gt x, \\ \qquad 0 \quad, \amp \quad\text{„}\qquad \xi \lt x, \end{cases}</mrow>
+            </md>
+            folglich
+            <md>
+                <mrow>\Bigl(\frac{\partial \varphi}{\partial y}\Bigr)_{y = 0} = -\frac{1}{\pi} [f(2a) - f(0)] \frac{1}{\sqrt{x(2a - x)}} + \frac{1}{\pi} \int_x^{2a} f'(\xi) \frac{d\xi}{\sqrt{x(\xi - x)}}</mrow>
+            </md>
+            und
+            <md>
+                <mrow xml:id="hafen-1910-s4-eq-8">\sigma = \frac{1}{2\pi^2} \frac{f(2a) - f(0)}{\sqrt{x(2a - x)}} - \frac{1}{2\pi^2} \int_x^{2a} f'(\xi) \frac{d\xi}{\sqrt{x(\xi - x)}}. \tag{8}</mrow>
+            </md>
+        </p>
+        <!-- page 534 (PDF 538) -->
+        <p>
+            <!-- As printed (PDF 538): "multiplizert" -->
+            Schreibt man in dieser Formel <m>\eta</m> statt <m>x</m>, multiplizert mit <m>\sqrt{\dfrac{\eta}{\eta - x}}\, d\eta</m> und integriert zwischen den Grenzen <m>x</m> und <m>2a</m>, so kommt:
+            <md>
+                <mrow>\int_x^{2a} \sigma(\eta) \sqrt{\frac{\eta}{\eta - x}}\, d\eta \amp = \frac{1}{2\pi^2} [f(2a) - f(0)] \int_x^{2a} \frac{d\eta}{\sqrt{\eta - x} \sqrt{2a - \eta}}</mrow>
+                <mrow>\amp \qquad - \frac{1}{2\pi^2} \int_x^{2a} \frac{d\eta}{\sqrt{\eta - x}} \int_{\eta}^{2a} f'(\xi) \frac{d\xi}{\sqrt{\xi - \eta}}.</mrow>
+            </md>
+            Führt man die Doppelintegration nach <xref ref="hafen-1910-s1-eq-6" text="custom">§ 1 (6)</xref> aus:
+            <md>
+                <mrow>\int_x^{2a} \sigma(\eta) \sqrt{\frac{\eta}{\eta - x}}\, d\eta = \frac{1}{2\pi} [f(x) - f(0)],</mrow>
+            </md>
+            so wird
+            <md>
+                <mrow xml:id="hafen-1910-s4-eq-9">\left\{ \begin{aligned} \varphi \amp = F(0) - 4 \int_0^{2a} \Psi'(\xi)\, d\xi \int_{\xi}^{2a} \sigma(\eta) \sqrt{\frac{\eta}{\eta - \xi}}\, d\eta \\ \varphi + i\chi \amp = F(0) + 2\sqrt{z} \int_0^{2a} \frac{d\xi}{\xi \sqrt{z - \xi}} \int_{\xi}^{2a} \sigma(\eta) \sqrt{\frac{\eta}{\eta - \xi}}\, d\eta. \end{aligned} \right. \tag{9}</mrow>
+            </md>
+            Die Konvergenz des Integrals nach <m>\xi</m> in dieser Formel ist für die untere Grenze dadurch in Frage gestellt, daß <m>\xi</m> im Nenner in der ersten Potenz erscheint. Das Integral würde nach bekannter Regel<!-- Original: footnote *) (PDF 538) --><fn xml:id="hafen-1910-fn-4">Vergl. Riemann-Weber, <pubtitle>Die partiellen Differentialgleichungen der mathematischen Physik</pubtitle>, 4. Aufl., Bd. 1, § 4, S. 10, Regel II.</fn> divergent sein, wenn <m>\int_{\xi}^{2a} \sigma(\eta) \sqrt{\frac{\eta}{\eta - \xi}}\, d\eta</m> für <m>\xi = 0</m> von 0 verschieden wäre.
+        </p>
+        <p>
+            Es muß also <m>\int_0^{2a} \sigma(\eta)\, d\eta = 0</m> sein, dies ist aber nichts anderes, wie die Bedingung <xref ref="hafen-1910-s4-cond-3" text="custom">III</xref> in anderer Form.
+        </p>
+        <p>
+            <em>Beispiel</em>: Um zu zeigen, daß <m>F(x)</m> auch eine unstetige Funktion von <m>x</m> sein kann, wählen wir folgendes Beispiel:
+            <md>
+                <mrow>F(x) = \begin{cases} -1 \amp \text{wenn} \quad 0 \lt x \lt a \\ +1 \amp \quad\text{„}\qquad a \lt x \lt 2a. \end{cases}</mrow>
+            </md>
+            Es ist dann
+            <!-- page 535 (PDF 539) -->
+            <md>
+                <mrow>\int_0^1 F(\xi\eta) \frac{d\eta}{\sqrt{\eta} \sqrt{1 - \eta}} = \begin{cases} -\displaystyle\int_0^{\frac{a}{\xi}} \frac{d\eta}{\sqrt{\eta} \sqrt{1 - \eta}} + \int_{\frac{a}{\xi}}^1 \frac{d\eta}{\sqrt{\eta} \sqrt{1 - \eta}}, \amp \text{wenn} \quad \xi \gt a, \\ -\displaystyle\int_0^1 \frac{d\eta}{\sqrt{\eta} \sqrt{1 - \eta}} \qquad\qquad\qquad\quad, \amp \quad\text{„}\qquad \xi \lt a. \end{cases}</mrow>
+            </md>
+            Durch Differentiation nach <m>\xi</m> findet man:
+            <md>
+                <mrow>\int_0^1 F'(\xi\eta) \sqrt{\frac{\eta}{1 - \eta}}\, d\eta \amp = \begin{cases} \dfrac{2\sqrt{a}}{\xi \sqrt{\xi - a}}, \amp \text{wenn} \quad \xi \gt a, \\ \qquad 0 \quad, \amp \quad\text{„}\qquad \xi \lt a, \end{cases}</mrow>
+                <mrow>\varphi \amp = -1 - \frac{4\sqrt{a}}{\pi} \int_a^{2a} \Psi'(\xi) \frac{d\xi}{\sqrt{\xi - a}}.</mrow>
+            </md>
+            Setzt man aus der Gleichung <xref ref="hafen-1910-s4-eq-6" text="custom">(6)</xref> den Wert für <m>\xi</m> ein:
+            <!-- PDF 539: the radical of the denominator is printed short, before the 4; it is written over the whole denominator, as the next display requires -->
+            <md>
+                <mrow>\varphi = -1 - \frac{4\sqrt{a}}{\pi} \int_{\Psi(a)}^{\Psi(2a)} \frac{e^{2\Psi} - e^{-2\Psi}}{\sqrt{4(e^{2\Psi} + e^{-2\Psi}) \sqrt{x^2 + y^2} - 8x - a(e^{2\Psi} - e^{-2\Psi})}}\, d\Psi</mrow>
+            </md>
+            und setzt man
+            <md>
+                <mrow>e^{2\Psi} + e^{-2\Psi} = \frac{2u}{a},</mrow>
+            </md>
+            so wird
+            <md>
+                <mrow>\varphi = -1 - \frac{4}{\pi} \int_{u_1}^{u_2} \frac{du}{\sqrt{8u \sqrt{x^2 + y^2} - 8ax - a^2 \Bigl(4 \dfrac{u^2}{a^2} - 4\Bigr)}},</mrow>
+            </md>
+            worin
+            <md>
+                <mrow>u_1 \amp = s_a =\sqrt{x^2 + y^2} + \sqrt{(x - a)^2 + y^2},</mrow>
+                <mrow>u_2 \amp = \tfrac{1}{2} s_{2a} = \tfrac{1}{2} \bigl[\sqrt{x^2 + y^2} + \sqrt{(x - 2a)^2 + y^2}\bigr].</mrow>
+            </md>
+            Die Quadratur läßt sich ausführen und liefert:
+            <md>
+                <mrow>\varphi \amp = -1 - \frac{2}{\pi} \Bigl[\arcsin \frac{u - \sqrt{x^2 + y^2}}{\sqrt{(x - a)^2 + y^2}}\Bigr]_{u_1}^{u_2}</mrow>
+                <mrow>\amp = -\frac{2}{\pi} \arcsin \frac{\sqrt{(x - 2a)^2 + y^2} - \sqrt{x^2 + y^2}}{2\sqrt{(x - a)^2 + y^2}}.</mrow>
+            </md>
+            Verlegt man das Koordinatensystem in die Mitte der Strecke <m>2a</m>, so kommt:
+            <!-- page 536 (PDF 540) -->
+            <md>
+                <mrow>\varphi = \frac{2}{\pi} \arcsin \frac{\sqrt{(x + a)^2 + y^2} - \sqrt{(x - a)^2 + y^2}}{2\sqrt{x^2 + y^2}},</mrow>
+            </md>
+            oder
+            <md>
+                <mrow>\varphi + i\chi = \frac{2}{\pi} \arcsin \frac{a}{z}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="hafen-1910-s5">
+        <title>Die allgemeine Lösung einer Integralgleichung</title>
+        <!-- In this section the constant and the given function are printed with an upright sans-serif A and F (here \mathsf{A}, \mathsf{F}), as in § 3. -->
+        <p>
+            In den vorhergehenden Paragraphen hat sich die Aufgabe wiederholt, die Funktion <m>\Phi(\xi)</m> zu bestimmen, wenn die Funktion <m>\int_a^x f(x - \xi) \Phi(\xi)\, d\xi</m> gegeben war. Dieses Problem kann in einer noch allgemeineren Form gelöst werden.
+        </p>
+        <p>
+            Es sei die Funktion <m>\Phi(x)</m> zu bestimmen, die der Volterraschen Integralgleichung mit variabler Grenze
+            <md>
+                <mrow xml:id="hafen-1910-s5-eq-1">\mathsf{A} \Phi(x) = \mathsf{F}(x) + \int_a^x f(x - \xi) \Phi(\xi)\, d\xi \tag{1}</mrow>
+            </md>
+            genügt. <m>\mathsf{A}</m> sei eine beliebige Konstante, <m>\mathsf{F}(x)</m> und <m>f(x)</m> seien bekannte Funktionen. Wir nehmen an, daß <m>x \gt a</m> sei. Setzt man in der Bedingungsgleichung <xref ref="hafen-1910-s5-eq-1" text="custom">(1)</xref> <m>\eta</m> statt <m>x</m>, multipliziert mit <m>e^{-(p + iq)\eta}\, d\eta</m> und integriert nach <m>\eta</m> zwischen den Grenzen <m>a</m> und <m>\infty</m>, so erhält man:
+            <md>
+                <mrow>\mathsf{A} \int_a^{\infty} \Phi(\eta) e^{-(p + iq)\eta}\, d\eta = \int_a^{\infty} \mathsf{F}(\eta) e^{-(p + iq)\eta}\, d\eta + \int_a^{\infty} e^{-(p + iq)\eta}\, d\eta \int_a^{\eta} f(\eta - \xi) \Phi(\xi)\, d\xi.</mrow>
+            </md>
+            Das Doppelintegral in dieser Gleichung läßt sich mittels der Gleichung <xref ref="hafen-1910-s1-eq-1" text="custom">§ 1 (1)</xref> umwandeln:
+            <md>
+                <mrow>\mathsf{A} \int_a^{\infty} \Phi(\eta) e^{-(p + iq)\eta}\, d\eta = \int_a^{\infty} \mathsf{F}(\eta) e^{-(p + iq)\eta}\, d\eta + \int_a^{\infty} \Phi(\xi)\, d\xi \int_{\xi}^{\infty} f(\eta - \xi) e^{-(p + iq)\eta}\, d\eta.</mrow>
+            </md>
+            Setzt man im letzten Integral <m>\eta = \xi + \eta_1</m>, so folgt:
+            <md>
+                <mrow>\mathsf{A} \int_a^{\infty} \Phi(\eta) e^{-(p + iq)\eta}\, d\eta \amp = \int_a^{\infty} \mathsf{F}(\eta) e^{-(p + iq)\eta}\, d\eta</mrow>
+                <mrow>\amp \qquad + \int_a^{\infty} \Phi(\xi) e^{-(p + iq)\xi}\, d\xi \int_0^{\infty} f(\eta_1) e^{-(p + iq)\eta_1}\, d\eta_1.</mrow>
+            </md>
+            Durch diesen Vorgang ist das Doppelintegral in das Produkt zweier einfacher Integrale verwandelt worden und es läßt sich nun das Integral <m>\int_a^{\infty} \Phi(\eta) e^{-(p + iq)\eta}\, d\eta</m> berechnen:
+            <!-- page 537 (PDF 541) -->
+            <md>
+                <mrow>\int_a^{\infty} \Phi(\eta) e^{-(p + iq)\eta}\, d\eta = \frac{\displaystyle\int_a^{\infty} \mathsf{F}(\eta) e^{-(p + iq)\eta}\, d\eta}{\mathsf{A} - \displaystyle\int_0^{\infty} f(\eta) e^{-(p + iq)\eta}\, d\eta}.</mrow>
+            </md>
+            Multipliziert man nun mit <m>\dfrac{1}{2\pi} e^{iqx}\, dq</m> und integriert nach <m>q</m> zwischen den Grenzen <m>-\infty</m> und <m>+\infty</m>, so ergibt sich:
+            <md>
+                <mrow>\frac{1}{2\pi} \int_{-\infty}^{+\infty} dq \int_a^{\infty} \Phi(\eta) e^{-p\eta} e^{iq(x - \eta)}\, d\eta = \frac{1}{2\pi} \int_{-\infty}^{+\infty} \frac{\displaystyle\int_a^{\infty} \mathsf{F}(\eta) e^{-(p + iq)\eta}\, d\eta}{\mathsf{A} - \displaystyle\int_0^{\infty} f(\eta) e^{-(p + iq)\eta}\, d\eta}\, e^{iqx}\, dq.</mrow>
+            </md>
+            Da aber <m>x \gt a</m>, so ist das Doppelintegral linker Hand dem Fourierschen Satz gemäß gleich <m>\Phi(x) e^{-px}</m>, folglich ist
+            <md>
+                <mrow xml:id="hafen-1910-s5-eq-2">\Phi(x) = \frac{1}{2\pi} \int_{-\infty}^{+\infty} \frac{\displaystyle\int_a^{\infty} \mathsf{F}(\eta) e^{-(p + iq)\eta}\, d\eta}{\mathsf{A} - \displaystyle\int_0^{\infty} f(\eta) e^{-(p + iq)\eta}\, d\eta}\, e^{(p + iq)x}\, dq. \tag{2}</mrow>
+            </md>
+            <m>p</m> ist eine willkürliche positive Konstante, die dazu dienen kann, die Konvergenz der bestimmten Integrale zu sichern.
+        </p>
+    </section>
 </chapter>

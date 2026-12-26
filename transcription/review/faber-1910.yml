@@ -1,0 +1,24 @@
+entry: faber-1910
+decisions:
+  - pdf_page: 411
+    where: "§ 5, display (93''), last line, exponent on (1/(k_n + k))"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "On the page image the raised digit is shaped like a 2, the same as the 2 in the denominator of (93''') on PDF 412. The line before it, (x_{k+1} - x_k)/(sin x_k)^2 with x_k ~ (k_n + k), also gives a square, and (93''') sums 1/(k_n + k)^2. Kept as ^2. Checked on the 150 dpi page image only: ./scan zoom could not be run in this session because Bash was blocked."
+  - pdf_page: 432
+    where: "§ 8, display (160)"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints the label as \"160)\" with no opening parenthesis. It is now set as \\tag*{160)}, with an as-printed comment, like \"139)\" on PDF 425."
+  - pdf_page: 445
+    where: "§ 10, after display (186): \"aus den allgemeinen Sätzen des 7. Paragraphen\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The sentence already points to its exact place with a linked page reference, (s. insbesondere S. 422), right after these words. The file leaves the ordinal prose forms unlinked throughout (\"im 7. Paragraphen\" on PDF 447, \"Im siebenten Paragraphen\" in the footnote on PDF 440), so a link here alone would be inconsistent."
+summary: "Three findings: one fixed and two rejected. Label 160) is now kept as printed. The exponent in (93'') reads 2, which the page image, the derivation and (93''') all support. The ordinal reference to § 7 already carries a linked page reference. The page images were read directly; zooms were not possible because Bash was unavailable."

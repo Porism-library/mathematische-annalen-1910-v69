@@ -1,0 +1,10 @@
+entry: klein-1910
+decisions:
+  - pdf_page: 448
+    where: "Byline below Achter Bericht."
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page prints 'Von Felix Klein in Göttingen.' A chapter's author element holds the person's name only and has no place for a place of work, so 'Felix Klein' goes in author and the whole byline as printed is kept in the comment that follows it. Putting 'in Göttingen' inside author would make the place part of the name."
+summary: "Both pages match the scan, word for word and in the three footnotes. The one finding, that 'in Göttingen' is missing from the rendered byline, is rejected: a chapter author in PreTeXt holds only the name, and the full byline is kept in a source comment. The transcription is unchanged."
