@@ -1,8 +1,857 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="blaschke-1910" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über einige unendliche Gruppen von orientierten Berührungstransformationen in der Ebene.</title>
+    <!-- Byline as printed: "Von Wilhelm Blaschke in Bonn." -->
     <author>Wilhelm Blaschke</author>
+
+    <!-- page 204 (PDF 208) -->
     <p>
-        Not yet transcribed (printed pages 204-217).
+        Die folgenden Überlegungen beziehen sich auf reelle, eigentliche Elemente der ebenen
+        euklidischen Geometrie. Den Inbegriff eines Punktes und einer durch ihn
+        hindurchgehenden, orientierten, d. h. mit einem Durchlaufungssinn versehenen Geraden
+        nennt man ein orientiertes Linienelement. Zwei solche Elemente, die die Eigenschaft
+        haben, daß ihre Geraden parallel laufen und daß die Verbindungslinie ihrer Punkte auf
+        diesen Geraden senkrecht steht, sollen <q><em>syntaktisch</em></q>
+        (<xref ref="blaschke-1910-fig-1" text="custom">Fig. 1a</xref>) oder
+        <q><em>antitaktisch</em></q> (<xref ref="blaschke-1910-fig-1" text="custom">Fig. 1b</xref>)
+        genannt werden, je nachdem die orientierten Geraden der Elemente gleich- oder
+        gegensinnig parallel laufen.
+    </p>
+
+    <!-- Original: Fig. 1 (two parts, a) and b)), PDF 208, set beside the text -->
+    <figure xml:id="blaschke-1910-fig-1">
+        <caption></caption>
+        <image source="blaschke-1910-figure-1" width="16%">
+            <description>
+                <p>
+                    Two drawings one above the other. In the upper one, labelled a), two
+                    points are joined by a horizontal segment, and through each point runs a
+                    vertical line with its arrow pointing up: the two oriented lines are
+                    parallel in the same sense. In the lower one, labelled b), the same
+                    arrangement, but the arrow on the left line points up and the arrow on the
+                    right line points down: the lines are parallel in opposite senses.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Wir stellen nun die Aufgabe: Man soll alle orientierten Berührungstransformationen
+        ermitteln, die syntaktische Lage von Elementen nicht zerstören, oder, anders
+        ausgedrückt, die Berührungstransformationen, welche (gleichsinnig) parallele Vereine
+        orientierter Elemente wieder in solche überführen.
+    </p>
+    <p>
+        Es zeigt sich, daß diese Transformationen eine unendliche Gruppe bilden, die mit einer
+        anderen in nahem Zusammenhang steht, nämlich mit der unendlichen Gruppe aller
+        orientierten Berührungstransformationen, die die Umfänge geschlossener Vereine
+        ungeändert lassen. Man könnte derartige Abbildungen kurz <q><em>umfangstreue</em></q>
+        Berührungstransformationen nennen.<fn>Ich möchte hervorheben, daß man die
+        <em>Problemstellung</em>, die umfangstreuen Transformationen zu finden, Herrn E. Study
+        verdankt, der gelegentlich erwähnt, daß er dieses Problem vollständig gelöst habe
+        (vgl. die <pubtitle>Sitzungsber. der niederrhein. Ges. f. Natur- und
+        Heilkunde</pubtitle> 1904, Fußnote auf S. 57), doch ist die vorliegende
+        <em>Lösung</em> unabhängig von Herrn Study entstanden.</fn> Diese Gruppe geht wieder
+        durch eine einfache Transformation
+        <!-- page 205 (PDF 209) -->
+        aus einer Untergruppe der flächentreuen Abbildungen auf einem Drehzylinder hervor.
+    </p>
+    <p>
+        Zum Schlusse werden noch die Berührungstransformationen bestimmt, die
+        <q><em>Kurven konstanter Breite</em></q> wieder in solche überführen. Diese Gruppe
+        ergibt sich als Untergruppe der erstgenannten unendlichen Gruppe.
+    </p>
+
+    <!-- Extra vertical space before this paragraph in the original (no heading). -->
+    <p>
+        Zunächst wollen wir die Koordinaten angeben, die im folgenden zur Verwendung kommen.
+        Es sei
+        <md>
+            x \cos\varphi + y \sin\varphi = p,
+        </md>
+        die <q>Normalform</q> der Gleichung einer orientierten Geraden <m>G</m>. Die Normale
+        durch den Anfangspunkt <m>o</m>
+        <md>
+            - x \sin\varphi + y \cos\varphi = 0
+        </md>
+        auf unsere Gerade denken wir uns so orientiert, daß man <m>G</m> durch Drehung um einen
+        positiven rechten Winkel mit der Normalen zur Deckung bringen kann. <m>\varphi</m>
+        bedeutet den mod. <m>2\pi</m> bestimmten Winkel zwischen der Achse der negativen
+        <m>x</m> und der orientierten Normalen. <m>p</m> bedeutet den Abstand
+        <m>\overline{o'o}</m> unserer Geraden <m>G</m> vom Ursprung <m>o</m>, gemessen in der
+        positiven Richtung der Normalen. <m>p</m> fällt also positiv oder negativ aus, je
+        nachdem <m>G</m> im positiven Sinne (wie in der Figur
+        <xref ref="blaschke-1910-fig-2" text="custom">2</xref>) oder im negativen Sinne um
+        <m>o</m> dreht. Ein Linienelement <m>E</m> von <m>G</m>, dessen Punkt <m>m</m> heißen
+        möge, ist als Durchschnitt von <m>G</m> mit einer benachbarten orientierten Geraden
+        bestimmt, wenn wir außer <m>\varphi</m> und <m>p</m> noch
+        <m>q = \frac{dp}{d\varphi}</m> angeben. <m>q</m> ist gleich der Strecke
+        <m>\overline{o'm}</m>, gemessen im positiven Sinne von <m>G</m>, denn die
+        <q><em>(orientierte) Normale</em></q> <m>N</m> des Elementes <m>E</m> hat die
+        Gleichung
+        <md>
+            - x \sin\varphi + y \cos\varphi = q.
+        </md>
+        Syntaktische Elemente können jetzt auch als Linienelemente mit gemeinsamer
+        orientierter Normalen erklärt werden.
+    </p>
+
+    <!-- Original: Fig. 2, PDF 209, set beside the text -->
+    <figure xml:id="blaschke-1910-fig-2">
+        <caption></caption>
+        <image source="blaschke-1910-figure-2" width="32%">
+            <description>
+                <p>
+                    Coordinate axes through the origin <m>o</m>, labelled <m>+x</m> (to the
+                    right) and <m>+y</m> (upward). An oriented line <m>G</m> runs from the lower
+                    right to the upper left, its arrow at the upper left. A line through
+                    <m>o</m>, perpendicular to <m>G</m>, meets it at the point <m>o'</m>; the
+                    segment <m>o o'</m> is labelled <m>p</m>. On <m>G</m> lies the point
+                    <m>m</m>, with a short arrow along <m>G</m> marking the line element; the
+                    segment of <m>G</m> from <m>o'</m> to <m>m</m> is labelled <m>q</m>. The
+                    normal <m>N</m> through <m>m</m>, perpendicular to <m>G</m>, points down to
+                    the lower left. An arc at <m>o</m> marks the angle <m>\varphi</m> from the
+                    negative <m>x</m>-axis to the oriented normal through <m>o</m>, which
+                    points down to the lower left.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        <m>\varphi</m>, <m>p</m> und <m>q</m> können wir als Koordinaten des Elementes
+        <m>E</m> verwenden, <m>E = (\varphi, p, q)</m>. Die Bedingung der <q>vereinigten
+        Lage</q> von orientierten Elementen drückt sich in diesen Koordinaten folgendermaßen
+        aus
+        <md>
+            dp - q\,d\varphi = 0.
+        </md>
+        Gibt man <m>p</m> als (nicht-konstante) Funktion von <m>\varphi</m>
+        <m>\{\varphi_0 \leqq \varphi \leqq \varphi_1\}</m>, so ist dadurch ein (krummer)
+        Verein orientierter Elemente bestimmt. Von der
+        <!-- page 206 (PDF 210) -->
+        Funktion <m>p(\varphi)</m> wollen wir zweimalige Differenzierbarkeit voraussetzen,
+        dann vom zweiten Differentialquotienten <m>p''(\varphi)</m>, daß er beschränkt sei und
+        überdies stetig, bis auf eine endliche Zahl von Ausnahmestellen. Nach diesen
+        Voraussetzungen verläuft unser Verein überall im Endlichen und wir können, nach einer
+        willkürlichen Entscheidung über ein Vorzeichen, die Bogenlänge des gekrümmten Vereines
+        durch das Integral<fn>Vgl. die <pubtitle>Encykl. d. math. Wiss.</pubtitle> III D 1, 2
+        (v. Mangoldt) S. 26.</fn>
+        <!-- Original: (1) -->
+        <md number="yes" xml:id="blaschke-1910-eq-1">
+            s = \int_{\varphi_0}^{\varphi_1} \left(p + \frac{d^2 p}{d\varphi^2}\right) d\varphi,
+        </md>
+        das nach unseren Annahmen existiert, definieren. Dabei ist das Vorzeichen so gewählt,
+        daß die Bogenlänge positiv zu zählen ist, wenn die Integrationsrichtung mit der
+        Orientierung der durchlaufenen Elemente übereinstimmt, und negativ im anderen Falle.
+        Integrieren wir z. B. in der Figur
+        <xref ref="blaschke-1910-fig-3" text="custom">3a</xref> von <m>a</m> über <m>b</m>
+        und <m>c</m> nach <m>a</m> auf einem Verein, der sich aus drei orientierten
+        Kreisbogen zusammensetzt, so haben wir, wenn die Pfeile in der Figur die Orientierung
+        andeuten, den Bogen von <m>a</m> nach <m>b</m> positiv, von <m>b</m> nach <m>c</m>
+        negativ und von <m>c</m> nach <m>a</m> wieder positiv zu zählen. Ist
+        <m>\varphi_0 \equiv \varphi_1</m> (mod. <m>2\pi</m>) und
+        <m>p(\varphi_0) = p(\varphi_1)</m>, so nennen wir den Verein <em>geschlossen</em>. Der
+        Verein <m>abca</m> in <xref ref="blaschke-1910-fig-3" text="custom">Fig. 3a</xref> ist
+        nicht geschlossen, legen wir aber den Verein <m>defa</m> von
+        <xref ref="blaschke-1910-fig-3" text="custom">Fig. 3b</xref> auf den ersten hinauf, so
+        erhalten wir einen geschlossenen Verein <m>abcdefa</m> von dem Umfange Null.
+    </p>
+
+    <!-- Original: Fig. 3 (two parts, a) and b)), PDF 210, set beside the text -->
+    <figure xml:id="blaschke-1910-fig-3">
+        <caption></caption>
+        <image source="blaschke-1910-figure-3" width="40%">
+            <description>
+                <p>
+                    Two curvilinear triangles side by side, each made of three circular arcs
+                    curving inward and meeting in three cusps. In part a) the cusps are
+                    <m>a</m> (lower left), <m>b</m> (lower right) and <m>c</m> (top); arrows
+                    point along the bottom arc from <m>a</m> towards <m>b</m>, along the right
+                    arc from <m>c</m> down towards <m>b</m>, and along the left arc from
+                    <m>c</m> down towards <m>a</m>. In part b) the cusps are <m>d</m> (lower
+                    left), <m>e</m> (lower right) and <m>f</m> (top), and the arrows point the
+                    other way: along the bottom arc from <m>e</m> towards <m>d</m>, and up both
+                    side arcs towards <m>f</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Der Umfang eines geschlossenen Vereines ist durch das längs des Vereines genommene
+        Integral
+        <!-- Original: (2) -->
+        <md number="yes" xml:id="blaschke-1910-eq-2">
+            u = \int p\,d\varphi
+        </md>
+        gegeben. Wir wollen ferner das Integral
+        <!-- Original: (3) -->
+        <md number="yes" xml:id="blaschke-1910-eq-3">
+            \lambda = \frac{1}{2\pi} \int d\varphi
+        </md>
+        als die <q><em>Umlaufzahl</em></q> eines Vereines bezeichnen. Für einen geschlossenen
+        Verein ist <m>\lambda</m> eine ganze Zahl. Die Integrale <m>u</m> und <m>\lambda</m>
+        sind für einen vorgelegten Verein gleichzeitig nur abgesehen vom Vorzeichen bestimmt,
+        das von der Integrationsrichtung abhängt. <m>\lambda</m> ist abgesehen vom Faktor
+        <m>\frac{1}{2\pi}</m> die <q>Totalkrümmung</q> des Vereines.
+    </p>
+
+    <!-- page 207 (PDF 211) -->
+    <p>
+        Nehmen wir an, es sei uns eine Berührungstransformation <m>E \rightarrow E^*</m>
+        vorgelegt, bei der syntaktische Lage von Elementen erhalten bleibt. Beispiele für
+        solche Abbildungen bieten uns ja die Ähnlichkeiten und die
+        Dilatationen.<fn><q>Dilatation</q> nennt man eine orientierte Berührungstransformation
+        von der Form: <m>\varphi^* = \varphi</m>, <m>p^* = p + \text{const.}</m>,
+        <m>q^* = q</m>.</fn> Es werde das Element <m>E = (\varphi, p, q)</m> in das Element
+        <m>E^* = (\varphi^*, p^*, q^*)</m> übergeführt:
+        <md>
+            \begin{cases}
+            \varphi^* = \varphi^*(\varphi, p, q),\\
+            p^* = p^*(\varphi, p, q),\\
+            q^* = q^*(\varphi, p, q).
+            \end{cases}
+        </md>
+        Von den Funktionen <m>\varphi^*</m>, <m>p^*</m> und <m>q^*</m> werden wir
+        vorauszusetzen haben, daß sie und ihre partiellen Ableitungen erster und zweiter
+        Ordnung in einem gewissen Gebiete <m>\{E\}</m> endlich und stetig seien, und daß die
+        Funktionaldeterminante <m>\frac{d(\varphi^*, p^*, q^*)}{d(\varphi, p, q)}</m> im
+        Gebiete <m>\{E\}</m> nirgends verschwinde. Die Bereiche <m>\{E\}</m> und
+        <m>\{E^*\}</m> seien ferner so umgrenzt, daß sie ausnahmslos eineindeutig aufeinander
+        bezogen sind. Aus der vorausgesetzten Eigenschaft unserer Berührungstransformation
+        folgt sofort, daß <m>\varphi^*</m> und <m>q^*</m> von <m>p</m> unabhängig sein müssen,
+        und diese Tatsache ist für die Transformationen charakteristisch. Mit jeder derartigen
+        Abbildung <m>E \rightarrow E^*</m> steht in Verbindung eine Transformation
+        <m>N \rightarrow N^*</m> der orientierten Normalen der Linienelemente, die durch die
+        beiden Gleichungen
+        <!-- Original: (4) -->
+        <md number="yes" xml:id="blaschke-1910-eq-4">
+            \begin{cases}
+            \varphi^* = \varphi^*(\varphi, q);\\
+            q^* = q^*(\varphi, q)
+            \end{cases}
+        </md>
+        dargestellt wird.
+    </p>
+    <p>
+        Wir wollen nun von der Funktion <m>p^*</m> auf geometrischem Wege den Nachweis
+        erbringen, daß sie die Form
+        <md>
+            p^* = kp + P(\varphi, q)
+        </md>
+        haben muß, wobei <m>k</m> eine von Null verschiedene Konstante bedeutet. Wir nehmen im
+        Bereiche <m>\{E\}</m> zwei syntaktische Linienelemente <m>E</m> und
+        <m>\underline{E}</m> mit den Punkten <m>m</m> und <m>\underline{m}</m> und der
+        gemeinsamen Normalen <m>N</m> an (<xref ref="blaschke-1910-fig-4" text="custom">Fig. 4.</xref>).
+        <m>N'</m> sei eine zu <m>N</m> hinlänglich benachbarte orientierte Gerade. Durch
+        <m>E</m> und <m>\underline{E}</m> legen wir zwei parallele Vereine <m>V</m> und
+        <m>\underline{V}</m>, die auch <m>N'</m> in den Punkten <m>m'</m> und
+        <m>\underline{m}'</m> orthogonal durchsetzen. Ebenso seien die parallelen Vereine
+        <m>V_1</m> und <m>\underline{V}_1</m> so durch <m>E</m> und <m>\underline{E}</m>
+        gelegt, daß sie <m>N'</m> in dem Punktepaar <m>m_1' \underline{m}_1'</m>,
+        <!-- page 208 (PDF 212) -->
+        das von <m>m' \underline{m}'</m> verschieden sein möge, orthogonal treffen. Von den
+        Vereinen <m>V = \arc{m m'}</m>, <m>\underline{V} = \arc{\underline{m}\,\underline{m}'}</m>,
+        <m>V_1 = \arc{m m_1'}</m>, <m>\underline{V}_1 = \arc{\underline{m}\,\underline{m}_1'}</m>
+        setzen wir voraus, daß sie ganz im Innern des Bereiches <m>\{E\}</m> verlaufen. Dann
+        sind die (einschließlich des Vorzeichens bestimmten) Strecken
+        <m>\overline{m \underline{m}}</m>, <m>\overline{m' \underline{m}'}</m>,
+        <m>\overline{m_1' \underline{m}_1'}</m> einander gleich, also auch
+        <m>\overline{m' m_1'} = \overline{\underline{m}' \underline{m}_1'}</m>. Führt man im
+        Bereiche <m>\{E^*\}</m> die Konstruktion aus, die aus der eben ausgeführten durch die
+        Transformation <m>E \rightarrow E^*</m> hervorgeht, so erkennt man, daß die Punktreihe
+        <m>m' m_1' \underline{m}' \underline{m}_1'</m> auf <m>N'</m> und die analoge
+        <m>m'^* m_1'^* \underline{m}'^* \underline{m}_1'^*</m> auf <m>N'^*</m> so aufeinander
+        bezogen sind, daß gleichen Strecken
+        <!-- PDF 212: a faint underbar shows under the first m_1 of this equation; kept as printed (see notes). -->
+        <m>\overline{m' \underline{m}_1'} = \overline{\underline{m}' \underline{m}_1'}</m>
+        wieder gleiche
+        <m>\overline{m'^* m_1'^*} = \overline{\underline{m}'^* \underline{m}_1'^*}</m>
+        entsprechen. Die Beziehung zwischen den beiden Punktreihen muß also, da sie als
+        eineindeutig und stetig vorausgesetzt ist, eine Ähnlichkeit sein. Ferner muß, da
+        <m>\overline{m' \underline{m}'} : \overline{m'^* \underline{m}'^*} = \overline{m \underline{m}} : \overline{m^* \underline{m}^*}</m>
+        ist, das Vergrößerungsverhältnis <m>k</m> für alle Normalen <m>N</m> dasselbe sein.
+        Damit ist aber die angegebene Gestalt der Funktion <m>p^*</m> als richtig
+        nachgewiesen, so daß wir unsere Abbildung <m>E \rightarrow E^*</m> durch die Formeln
+        darstellen können:
+        <!-- Original: (5) -->
+        <md number="yes" xml:id="blaschke-1910-eq-5">
+            \begin{cases}
+            \varphi^* = \varphi^*(\varphi, q),\\
+            p^* = kp + P(\varphi, q),\\
+            q^* = q^*(\varphi, q).
+            \end{cases}
+            \qquad \{k \neq 0\}
+        </md>
+    </p>
+
+    <!-- Original: Fig. 4, PDF 211, set beside the text -->
+    <figure xml:id="blaschke-1910-fig-4">
+        <caption></caption>
+        <image source="blaschke-1910-figure-4" width="35%">
+            <description>
+                <p>
+                    An oriented line <m>N</m> runs from the upper right to the lower left, its
+                    arrow at the lower left. On it lie two points, <m>m</m> (lower) and
+                    <m>\underline{m}</m> (upper), each with a short arrow perpendicular to
+                    <m>N</m> marking the line elements <m>E</m> and <m>\underline{E}</m>. From
+                    <m>m</m> two arcs, <m>V_1</m> and <m>V</m>, and from <m>\underline{m}</m>
+                    two arcs, <m>\underline{V}_1</m> and <m>\underline{V}</m>, curve down to a
+                    horizontal oriented line <m>N'</m> (arrow to the left), which they meet at
+                    right angles, with upward arrows, in the points <m>m_1'</m>, <m>m'</m>,
+                    <m>\underline{m}_1'</m>, <m>\underline{m}'</m>, from left to right.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Bevor wir zu den partiellen Differentialgleichungen <xref ref="blaschke-1910-eq-6"/>
+        übergehen, welche die Funktionen <m>\varphi^*</m>, <m>P</m>, <m>q^*</m> erfüllen,
+        wollen wir eine charakteristische Eigenschaft der Transformation
+        <m>N \rightarrow N^*</m> der orientierten Normalen ableiten.
+    </p>
+    <p>
+        Zieht man in den Bereichen <m>\{E\}</m> und <m>\{E^*\}</m> zu allen Linienelementen
+        die orientierten Normalen, so erfüllen diese zwei Bereiche, die wir mit <m>\{N\}</m>
+        und <m>\{N^*\}</m> bezeichnen wollen.<fn>Die Bereiche <m>\{E\}</m> und
+        <m>\{E^*\}</m> können so weit fortgesetzt werden, daß sie <em>alle</em>
+        Linienelemente enthalten, deren orientierte Normalen den Bereichen <m>\{N\}</m> und
+        <m>\{N^*\}</m> angehören.</fn> Wir nehmen im Bereiche <m>\{E\}</m> einen Verein
+        <m>V</m> an, dessen Umlaufzahl <m>\lambda = 0</m> ist und dessen Anfangs- und
+        Endelemente <m>E_0</m> und <m>E_1</m> syntaktisch liegen (vgl. die
+        <xref ref="blaschke-1910-fig-5" text="custom">Fig. 5</xref>). Der Verein <m>V</m> hat
+        nach unseren Voraussetzungen die Eigenschaft, daß <m>\frac{d^2 p}{d\varphi^2}</m> und
+        damit der Krümmungsradius
+        <md>
+            \rho = p + \frac{d^2 p}{d\varphi^2}
+        </md>
+        <!-- page 209 (PDF 213) -->
+        dem absoluten Betrage nach unter einer endlichen Grenze verbleibt. Dann umhüllen die
+        orientierten Normalen von <m>V</m> einen geschlossenen Verein <m>W</m>, die
+        <q>Evolute</q> des ersten, der im Gebiete <m>\{N\}</m> liegt, die Umlaufzahl Null hat,
+        und dessen Umfang gleich der Strecke <m>\overline{m_1 m_0}</m> zwischen den Punkten der
+        Linienelemente <m>E_1</m> und <m>E_0</m> ist, gemessen in der positiven Richtung der
+        gemeinsamen Normalen von <m>E_0</m> und <m>E_1</m>. Betrachten wir nun in
+        <m>\{E^*\}</m> und <m>\{N^*\}</m> die entsprechenden Vereine <m>V^*</m> und
+        <m>W^*</m>. Der geschlossene Verein <m>W^*</m> hat ebenfalls die Umlaufzahl Null und
+        sein Umfang ist <m>\overline{m_1^* m_0^*} = k\,\overline{m_1 m_0}</m>. Wir haben also
+        gefunden:
+    </p>
+
+    <!-- Original: Fig. 5, PDF 212, set beside the text -->
+    <figure xml:id="blaschke-1910-fig-5">
+        <caption></caption>
+        <image source="blaschke-1910-figure-5" width="45%">
+            <description>
+                <p>
+                    A dashed horizontal line at the bottom carries, at its right, two points
+                    <m>m_1</m> and <m>m_0</m> with short upward arrows; a leftward arrow lies on
+                    the dashed line. From these two points two curves rise and arch over to the
+                    upper left, the outer one labelled <m>V</m>, both with arrows pointing
+                    along them towards the upper left, where they join in a cusp. From there a
+                    crescent-shaped curve <m>W</m>, made of two arcs with downward arrows, runs
+                    down to a cusp at the left end of the dashed line. Dashed straight lines
+                    (normals of <m>V</m>) run from points of <m>V</m> to touch <m>W</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Statement set in italic, as a paragraph of its own, without a heading. -->
+    <theorem xml:id="blaschke-1910-satz-1">
+        <statement>
+            <!-- As printed: "N -> N" (no star on the second N). -->
+            <p>
+                Die Transformation <m>N \rightarrow N</m> führt jeden geschlossenen Verein des
+                Bereiches <m>\{N\}</m> mit der Umlaufzahl Null und dem Umfange <m>u</m> in
+                einen geschlossenen Verein in <m>\{N^*\}</m> über, der die Umlaufzahl Null und
+                den Umfang <m>ku</m> hat.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Man kann sich nun auf geometrischem Wege leicht deutlich machen, daß die gefundene
+        Eigenschaft die Transformationen <m>N \rightarrow N^*</m> bereits charakterisiert. Es
+        gehören nämlich zu jeder derartigen Transformation orientierter gerader Linien
+        <m>\infty^1</m> Berührungstransformationen <m>E \rightarrow E^*</m>, die aus einer
+        unter ihnen dadurch entstehen, daß man vor oder nach ihr eine geeignete Dilatation
+        ausführt. Ordnet man einem Linienelement, das eine orientierte Gerade <m>N</m> als
+        Normale hat, ein beliebiges der Elemente, die <m>N^*</m> als Normale haben, zu, so ist
+        dadurch eine Abbildung <m>E \rightarrow E^*</m> festgelegt.
+    </p>
+    <p>
+        Wir bemerken nebenbei, daß unsere Berührungstransformationen <m>E \rightarrow E^*</m>
+        auch durch die Eigenschaft, mit der Gruppe der Dilatationen vertauschbar zu sein,
+        definiert sind. D. h. ist <m>\mathfrak{D}</m> eine Dilatation und <m>\mathfrak{B}</m>
+        eine Transformation <m>E \rightarrow E^*</m>, so gibt es eine Dilatation
+        <m>\mathfrak{D}'</m>, sodaß <m>\mathfrak{D}\mathfrak{B} = \mathfrak{B}\mathfrak{D}'</m>
+        ist; und umgekehrt, genügt eine Berührungstransformation <m>\mathfrak{B}</m> dieser
+        Gleichung, so ist sie eine Abbildung <m>E \rightarrow E^*</m> der gewünschten Art.
+    </p>
+    <p>
+        Wenn wir über die Bereiche <m>\{E\}</m> und <m>\{E^*\}</m> die weitergehende
+        Voraussetzung machen, daß sich in ihnen auch geschlossene Vereine mit Umlaufzahlen
+        <m>\lambda \geqq 1</m> ziehen lassen, so kann man daraus folgern, daß die zugehörige
+        Abbildung <m>N \rightarrow N^*</m> die Umfänge beliebiger geschlossener Kurven in den
+        Gebieten <m>\{N\}</m>, <m>\{N^*\}</m> im konstanten Verhältnis <m>k</m> verändert.
+        Klarer werden diese Verhältnissse noch werden, wenn wir die Transformation
+        <m>N \rightarrow N^*</m> aus einem anderen Gesichtspunkt betrachten.
+    </p>
+
+    <!-- Extra vertical space before this paragraph in the original (no heading). -->
+    <p>
+        Im folgenden machen wir die Annahme <m>k = 1</m>, eine unwesentliche Einschränkung,
+        die man durch eine nachfolgende Ähnlichkeitstransformation wieder beseitigen könnte.
+        Wir bilden nun die orientierten Geraden <m>N = (\varphi, q)</m> unserer Ebene ab auf
+        die Punkte eines Drehzylinders mit dem Radius Eins, dessen Achse im
+        Koordinatenanfangspunkt <m>o</m> <m>\{q = 0\}</m> auf unserer
+        <!-- page 210 (PDF 214) -->
+        Ebene senkrecht steht (vgl. die <xref ref="blaschke-1910-fig-6" text="custom">Fig. 6</xref>).
+        Zu jeder orientierten Geraden <m>N</m> legen wir nämlich durch den Ursprung <m>o</m> die
+        gleichsinnig parallele orientierte Gerade <m>N_0</m>, drehen dann <m>N</m> um
+        <m>N_0</m> durch einen <q>negativen</q> rechten Winkel und bestimmen den
+        <q>Austrittspunkt</q> <m>n</m> der so erhaltenen orientierten Geraden <m>N'</m> aus dem
+        Zylinder. <m>n</m> hat die Koordinaten
+        <md>
+            x = -\cos\varphi, \quad y = -\sin\varphi, \quad z = q.
+        </md>
+        Die Beziehung zwischen den Punkten <m>n</m> des Zylinders und den orientierten Geraden
+        <m>N</m> der Ebene ist ausnahmslos umkehrbar eindeutig.
+    </p>
+
+    <!-- Original: Fig. 6, PDF 214 -->
+    <figure xml:id="blaschke-1910-fig-6">
+        <caption></caption>
+        <image source="blaschke-1910-figure-6" width="56%">
+            <description>
+                <p>
+                    A vertical circular cylinder standing on a plane drawn in perspective. Its
+                    axis, the dotted vertical through the centre <m>o</m> of the base circle,
+                    carries an arrow labelled <m>z</m> above. Dotted lines from <m>o</m> in the
+                    plane mark the axes <m>x</m> and <m>y</m>, and an angle <m>\varphi</m> at
+                    <m>o</m>. In the plane an oriented line <m>N</m> runs towards the lower
+                    right, and through <m>o</m> the parallel oriented line <m>N_0</m>. A line
+                    <m>N'</m>, obtained by turning <m>N</m> about <m>N_0</m>, leaves the
+                    cylinder at the point <m>n</m> on its surface, marked on a vertical
+                    generator; a dotted arc with an arrowhead, rising from the plane to a point
+                    on the axis, shows the rotation, and a dotted line joins that point of the
+                    axis to <m>n</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Nehmen wir in der Ebene einen geschlossenen Verein mit der Umlaufzahl
+        <m>\lambda = 0</m> an. Ihm entspricht auf dem Zylinder eine geschlossene Kurve, die den
+        Zylinder nicht umschlingt, die sich also stetig auf dem Zylinder in einen Punkt
+        zusammenziehen läßt. <em>Der Umfang <m>u = \int q\,d\varphi</m> des Vereines in der
+        Ebene ist gleich dem Flächeninhalt der Kurve auf dem Zylinder.</em><fn>Dabei ist noch
+        eine geeignete Vereinbarung über das Vorzeichen dieses Flächeninhaltes zu
+        treffen.</fn> Daraus folgt nun unmittelbar:
+    </p>
+
+    <!-- Statement set in italic, as a paragraph of its own, without a heading. -->
+    <theorem xml:id="blaschke-1910-satz-2">
+        <statement>
+            <p>
+                Den (eigentlich-)flächentreuen Punkttransformationen auf dem Zylinder
+                entsprechen diejenigen Transformationen orientierter gerader Linien in der
+                Ebene, die die Umfänge geschlossener Vereine mit der Umlaufzahl Null invariant
+                lassen, und umgekehrt.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Einem geschlossenen Vereine in der Ebene mit der Umlaufzahl <m>\lambda = 1</m>
+        <!-- page 211 (PDF 215) -->
+        entspricht auf dem Zylinder eine geschlossene Kurve <m>K</m>, die den Zylinder einmal
+        (im positiven Sinne) umschlingt. Das längs der Kurve genommene Integral
+        <m>\int\limits_K q\,d\varphi</m> ist gleich dem (mit dem richtigen Vorzeichen
+        versehenen) Flächeninhalt, den sie zusammen mit dem Kreise <m>z = 0</m> einschließt.
+        Nehmen wir nun der Einfachheit halber an, der ganze Zylinder werde ausnahmslos
+        eineindeutig und flächentreu auf sich selbst abgebildet und der im positiven Sinne
+        umlaufene Kreis <m>z = 0</m> gehe bei dieser Transformation in eine Kurve über, die mit
+        <m>z = 0</m> den Flächeninhalt <m>u_0</m> abgrenzt. Dann ist
+        <md>
+            \int_{K^*} q\,d\varphi = \int_K q\,d\varphi + u_0.
+        </md>
+        Allgemeiner finden wir:
+    </p>
+
+    <!-- Statement set in italic, as a paragraph of its own, without a heading;
+         the paragraph goes on in upright type ("Diese Abbildungen ..."). -->
+    <theorem xml:id="blaschke-1910-satz-3">
+        <statement>
+            <p>
+                Es sei <m>n \rightarrow n^*</m> eine eineindeutige, flächentreue
+                Punkttransformation des gesamten Zylinders in sich. Ihr entspricht in der Ebene
+                eine eineindeutige Transformation der orientierten Geraden
+                <m>N \rightarrow N^*</m>, die folgende Eigenschaft hat: Jeder geschlossene
+                Verein mit dem Umfang <m>u</m> und der Umlaufzahl <m>\lambda</m> wird in einen
+                geschlossenen Verein mit derselben Umlaufzahl und mit dem Umfang
+                <m>u^* = u + \lambda u_0</m> übergeführt, wobei <m>u_0</m> für alle diese
+                Vereine denselben Wert hat.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Diese Abbildungen <m>N \rightarrow N^*</m> nennen wir <em>umfangstreu im weiteren
+        Sinne</em>.
+    </p>
+    <p>
+        Durch eine geeignete automorphe Verschiebung des Zylinders kann man erreichen, daß die
+        Fläche <m>u_0</m>, welche der Kreis <m>z = 0</m> mit der aus ihm durch die
+        Transformation <m>n \rightarrow n^*</m> hervorgehenden Kurve einschließt, gleich Null
+        wird. Analog kann man zu der Transformation <m>N \rightarrow N^*</m> eine solche
+        Dilatation hinzufügen, daß der Verein, welcher aus dem Punkte <m>q = 0</m> entsteht,
+        den Umfang Null erhält. <em>Damit ist die allgemeinste Transformation orientierter
+        gerader Linien gefunden, welche den Umfang beliebiger geschlossener Vereine ungeändert
+        läßt.</em> Wir nennen eine derartige Transformation <em>umfangstreu im engeren
+        Sinne</em>.<fn>Diese umfangstreuen Transformationen bilden keine unendliche Gruppe im
+        Sinne von S. Lie, da sie sich nicht bloß durch partielle Differentialgleichungen
+        definieren lassen.</fn>
+    </p>
+    <p>
+        Werfen wir noch einen Blick auf die zugehörigen Berührungstransformationen
+        <m>E \rightarrow E^*</m>. Ist <m>n \rightarrow n^*</m> eine eineindeutige flächentreue
+        Punkttransformation der gesamten Zylinder, für die <m>u_0 \neq 0</m> ist, so ist jede
+        der zugehörigen <m>\infty^1</m> Abbildungen <m>E \rightarrow E^*</m> in beiden
+        Richtungen unendlich vieldeutig: jedem Linienelement mit der Normalen <m>N</m>
+        entsprechen abzählbar unendlich viele Elemente, die <m>N^*</m> als gemeinsame Normale
+        haben, und deren Punkte auf <m>N^*</m> von einem unter ihnen die Abstände
+        <m>\kappa \cdot u_0</m> haben, wo <m>\kappa</m> die Reihe aller positiven und
+        negativen ganzen Zahlen durchläuft.<fn>Das einfachste Beispiel hierfür erhalten wir,
+        wenn wir <m>N \rightarrow N^*</m> als eine Dilatation annehmen:
+        <m>\varphi^* = \varphi, \; q^* = q + a \quad \{a \neq 0\}</m>.
+        Nehmen wir nun zu diesen Gleichungen noch die dritte hinzu
+        <m>p^* = p + a\varphi + b + \kappa a \cdot 2\pi, \qquad \{\kappa = \pm 1, \pm 2, \cdots\}</m>
+        worin <m>b</m> eine beliebige Konstante bedeutet, so ist dadurch die zugehörige
+        Berührungstransformation <m>E \rightarrow E^*</m> bestimmt
+        <m>\{u_0 = a \cdot 2\pi\}</m>. Sie führt jede orientierte Gerade in unendlich viele
+        gleichsinnig parallele Geraden über und jeden (orientierten) Kreis in eine
+        (orientierte) Kreisevolvente.</fn>
+        <!-- The two formulas of this footnote are set on lines of their own in the original
+             (PDF 216); a footnote cannot hold a display, so they are inline here. -->
+        <!-- page 212 (PDF 216) -->
+        Ist hingegen <m>u_0 = 0</m>, so werden auch die Abbildungen <m>E \rightarrow E^*</m>
+        in der ganzen Ebene ein-eindeutig.
+    </p>
+
+    <!-- Extra vertical space before this paragraph in the original (no heading). -->
+    <p>
+        Einige Bemerkungen über die analytische Darstellung werden es uns ermöglichen, die
+        zuvor gegebenen geometrischen Überlegungen rechnerisch zu bestätigen. Dafür, daß die
+        Formeln <xref ref="blaschke-1910-eq-5"/> eine Berührungstransformation darstellen, ist
+        notwendig und hinreichend das identische Bestehen der Gleichungen<fn>Man vgl. etwa
+        Lie-Scheffers: <pubtitle>Geom. d. Berührungstransformationen</pubtitle> (Leipzig
+        1896), Kap. 3, § 1, S. 68. An Stelle der bei Lie verwendeten Zeichen <m>x</m>,
+        <m>y</m>, <m>p</m> hat man der Reihe nach <m>\varphi</m>, <m>p</m>, <m>q</m>
+        einzuführen.</fn>
+        <!-- Original: (6) -->
+        <md number="yes" xml:id="blaschke-1910-eq-6">
+            q^* = \frac{\dfrac{\partial P}{\partial q}}{\dfrac{\partial \varphi^*}{\partial q}} = \frac{\dfrac{\partial P}{\partial \varphi} + kq}{\dfrac{\partial \varphi^*}{\partial \varphi}}.
+        </md>
+        Hieraus folgt dann durch Elimination von <m>P</m> die weitere Beziehung
+        <!-- Original: (7) -->
+        <md number="yes" xml:id="blaschke-1910-eq-7">
+            \frac{\partial \varphi^*}{\partial \varphi} \cdot \frac{\partial q^*}{\partial q} - \frac{\partial \varphi^*}{\partial q} \cdot \frac{\partial q^*}{\partial \varphi} = k.
+        </md>
+    </p>
+    <p>
+        Betrachten wir den bemerkenswerten Sonderfall, daß <m>E \rightarrow E^*</m> die
+        orientierten Geraden untereinander vertauscht. Dann muß <m>N \rightarrow N^*</m>
+        gleichsinnig parallele orientierte Gerade wieder in solche überführen, sodaß wir
+        folgende Formeln erhalten
+        <!-- Original: (8) -->
+        <md number="yes" xml:id="blaschke-1910-eq-8">
+            \begin{cases}
+            \varphi^* = \varphi^*(\varphi),\\
+            p^* = kp + P(\varphi),\\
+            q^* = \left\{\dfrac{dP}{d\varphi} + kq\right\} \dfrac{d\varphi}{d\varphi^*}.
+            \end{cases}
+        </md>
+        Dabei muß natürlich vorausgesetzt werden, daß <m>\frac{d\varphi^*}{d\varphi}</m> nicht
+        identisch verschwindet.
+    </p>
+    <p>
+        Setzen wir insbesondere <m>\varphi^* = \varphi</m> und <m>k = -1</m> und nehmen wir an,
+        daß die Kurve <m>q = f(\varphi) = \frac{dP}{d\varphi^*}</m> auf dem Drehzylinder
+        geschlossen sei und jede seiner Erzeugenden in einem Punkte treffe.
+        <!-- page 213 (PDF 217) -->
+        Dann besteht die Abbildung <m>n \rightarrow n^*</m> einfach darin, daß man die Punkte
+        jeder Erzeugenden an ihrem Schnittpunkt mit der Kurve <m>q = f(\varphi)</m> spiegelt.
+        In die Ebene überträgt sich dies folgendermaßen. Wir haben hier einen geschlossenen
+        Verein <m>q = f(\varphi)</m> vor uns, der aus jedem Büschel gleichsinnig paralleler
+        orientierter Geraden nur eine einzige als (orientierte) Tangente hat. Die
+        Transformation <m>N \rightarrow N^*</m> ist involutorisch und geht so vor sich, daß
+        jedes Büschel gleichsinnig paralleler orientierter Geraden um die in ihm enthaltene
+        Tangente des Vereines <m>q = f(\varphi)</m> herumgeklappt wird. Die zuvor so genannte
+        Größe <m>u_0</m> ist hier gleich dem doppelten Umfange des Vereines
+        <m>q = f(\varphi)</m>, geteilt durch seine Umlaufzahl
+        <m>(= \pm 1)</m>.<fn>Diese Abbildung ist für den Fall <m>u_0 = 0</m> schon von Herrn
+        Study angegeben worden (a. a. O.). Sie gehört auch der Schar der (uneigentlich-)
+        <q>äquidistanten</q> (Study) oder <q>äquilongen</q> (Scheffers)
+        Berührungstransformationen an. (Vgl. <pubtitle>Encykl. d. math. Wiss.</pubtitle> III
+        AB 4b. (G. Fano), S. 347.</fn>
+    </p>
+    <p>
+        Implicite kann man die allgemeinste Transformation <m>E \rightarrow E^*</m>, die
+        syntaktische Lage von Elementen nicht stört, die aber nicht die orientierten Geraden
+        untereinander vertauscht<fn>Derartige Abbildungen entziehen sich natürlich der
+        angegebenen Darstellung <xref ref="blaschke-1910-eq-9"/>.</fn>, auch in der Form
+        <!-- Original: (9) -->
+        <md number="yes" xml:id="blaschke-1910-eq-9">
+            cp + c^* p^* = F(\varphi, \varphi^*)
+        </md>
+        angeben. Dabei sind <m>c</m> und <m>c^*</m> von Null verschiedene Konstante, die mit
+        der früher benutzten Konstanten <m>k</m> in der Beziehung stehen
+        <md>
+            k = -\frac{c}{c^*}.
+        </md>
+        Von der Funktion <m>F</m> wird dabei vorausgesetzt, daß sie mit ihren partiellen
+        Differentialquotienten erster und zweiter Ordnung in einem Bereiche
+        <m>\{\varphi, \varphi^*\}</m> endlich und stetig ist, und daß der Differentialquotient
+        <m>\frac{\partial^2 F}{\partial \varphi\, \partial \varphi^*}</m> in diesem Bereiche
+        nicht verschwindet.
+    </p>
+    <p>
+        Dann ist
+        <!-- Original: (10) -->
+        <md number="yes" xml:id="blaschke-1910-eq-10">
+            cq = \frac{\partial F}{\partial \varphi}, \quad c^* q^* = \frac{\partial F}{\partial \varphi^*}
+        </md>
+        und durch Elimination aus den drei Gleichungen <xref ref="blaschke-1910-eq-9"/> und
+        <xref ref="blaschke-1910-eq-10"/> kann man die explicite Darstellung der
+        Berührungstransformation herleiten.
+    </p>
+
+    <!-- Extra vertical space before this paragraph in the original (no heading). -->
+    <p>
+        Es liegt die Frage nahe, ob es auch noch andere orientierte Berührungstransformationen
+        gibt, die die Umfänge geschlossener Vereine mit der Umlaufzahl Null ungeändert lassen,
+        als die bis jetzt betrachteten. Bisher haben wir nämlich immer vorausgesetzt, daß diese
+        Abbildungen die orientierten Geraden untereinander vertauschen, jetzt wollen wir
+        beweisen, daß diese Eigenschaft eine Folge der anderen ist.
+    </p>
+
+    <!-- page 214 (PDF 218) -->
+    <p>
+        Nehmen wir also an, es sei uns eine orientierte Berührungstransformation
+        <m>E \rightarrow E^*</m> vorgelegt, welche die Umfänge der genannten Vereine invariant
+        läßt und sich in den Bereichen <m>\{E\}</m>, <m>\{E^*\}</m> des dreifach ausgedehnten
+        Gebietes der orientierten Linienelemente regulär verhält. Es seien <m>V</m>,
+        <m>V^*</m> zwei einander zugeordnete Vereine im Innern von <m>\{E\}</m> und
+        <m>\{E^*\}</m> mit den Anfangs- und Endelementen <m>E_0</m>, <m>E_1</m> und
+        <m>E_0^*</m>, <m>E_1^*</m>. Seien ebenso <m>\underline{V}</m>,
+        <m>\underline{V}^*</m> zwei zu <m>V</m>, <m>V^*</m> benachbarte und in
+        <m>E \rightarrow E^*</m> zugeordnete Vereine, die ebenfalls den Bereichen
+        <m>\{E\}</m>, <m>\{E^*\}</m> angehören und mit <m>V</m>, beziehungsweise <m>V^*</m>
+        Anfangs- und Endelement gemein haben.
+    </p>
+    <p>
+        Beachten wir nun, daß <m>V</m> mit <m>\underline{V}</m>, und ebenso <m>V^*</m> mit
+        <m>\underline{V}^*</m> zusammengenommen einen Verein mit der Umlaufzahl Null ergibt, so
+        folgt nach unserer Voraussetzung zwischen den Bogenlängen <m>l</m>,
+        <m>\underline{l}</m>, <m>l^*</m>, <m>\underline{l}^*</m> der vier Vereine <m>V</m>,
+        <m>\underline{V}</m>, <m>V^*</m>, <m>\underline{V}^*</m> die Beziehung
+        <md>
+            l - \underline{l} = l^* - \underline{l}^*.
+        </md>
+    </p>
+    <p>
+        Daraus erkennt man aber: Ist die Bogenlänge des Vereines <m>V</m> unter den
+        Bogenlängen der benachbarten, die Elemente <m>E_0</m>, <m>E_1</m> verbindenden
+        Vereinen <m>\underline{V}</m> ein Minimum, d. h. also nach der Ausdrucksweise der
+        Variationsrechnung ein <q>schwaches</q> Minimum, so findet dasselbe für <m>V^*</m>
+        unter den benachbarten <m>\underline{V}^*</m> statt, und umgekehrt. Ein solches
+        Minimum für den Verein <m>V</m> tritt aber dann und nur dann ein, wenn <m>V</m>
+        geradlinig ist. Dies hat daher zur Folge, daß dann auch
+        <!-- As printed: an underlined V without a star (PDF 218). -->
+        <m>\underline{V}</m> geradlinig sein muß.
+    </p>
+    <p>
+        Wir haben also gefunden:
+    </p>
+
+    <!-- Statement set in italic, as a paragraph of its own, without a heading. -->
+    <theorem xml:id="blaschke-1910-satz-4">
+        <statement>
+            <p>
+                Jede orientierte Berührungstransformation, die die Umfänge geschlossener
+                Vereine mit der Umlaufzahl Null in gewissen Gebieten invariant läßt, führt
+                orientierte Geraden wieder in orientierte Geraden über.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Überträgt man dieses Ergebnis mit Hilfe unserer Abbildung auf den Kreiszylinder oder
+        deutet man <m>\varphi</m> und <m>q</m> als rechtwinklige Cartesische
+        Punktkoordinaten, so kann man unseren Satz auch so aussprechen:
+    </p>
+
+    <!-- Statement set in italic, as a paragraph of its own, without a heading. -->
+    <theorem xml:id="blaschke-1910-satz-5">
+        <statement>
+            <p>
+                Alle Berührungstransformationen, die die Flächeninhalte geschlossener Vereine
+                in gewissen Gebieten nicht ändern, sind Punkttransformationen.
+            </p>
+        </statement>
+    </theorem>
+
+    <!-- Extra vertical space before this paragraph in the original (no heading). -->
+    <p>
+        Es sollen jetzt noch einige Bemerkungen über die orientierten
+        Berührungstransformationen folgen, die <em>Kurven konstanter Breite</em> wieder in
+        solche überführen. Wir erklären zunächst, was unter einer Kurve oder besser unter
+        einem Vereine von konstanter Breite verstanden werden soll.
+    </p>
+    <p>
+        Es sei <m>p = f(\varphi)</m>, <m>\{\varphi_0 \leqq \varphi \leqq \varphi_0 + \pi\}</m>
+        ein Verein <m>V_1</m> mit der Umlaufzahl <m>\lambda = \frac{1}{2}</m>, dessen Anfangs-
+        und Endelemente <m>E_0 = (\varphi_0, f(\varphi_0), f'(\varphi_0))</m> und
+        <m>E_1 = (\varphi_0 + \pi, f(\varphi_0 + \pi), f'(\varphi_0 + \pi))</m> antitaktisch
+        liegen: <m>f'(\varphi_0) + f'(\varphi_0 + \pi) = 0</m>.
+        <!-- page 215 (PDF 219) -->
+        Wir lassen nun zwei gegensinnig parallele orientierte Geraden
+        <m>G_1 = (\varphi_1, p_1)</m> und <m>G_2 = (\varphi_2, p_2)</m>,
+        <m>\varphi_2 - \varphi_1 \equiv \pi</m> (mod <m>2\pi</m>), deren <q>Entfernung</q>
+        <md>
+            p_1 + p_2 = f(\varphi_0) + f(\varphi_0 + \pi) = 2r
+        </md>
+        konstant ist, sich so bewegen, daß eine von ihnen den Verein
+        <!-- PDF 219: a speck over V_1 looks like a dot accent; read as plain V_1. -->
+        <m>V_1</m> umhüllt. Dann umhüllt <m>G_2</m> einen Verein <m>V_2</m>
+        <md>
+            p = 2r - f(\varphi - \pi), \quad \{\varphi_0 + \pi \leqq \varphi \leqq \varphi_0 + 2\pi\},
+        </md>
+        der den Verein <m>V_1</m> zu einem geschlossenen Verein <m>V</m> von der Umlaufzahl
+        Eins ergänzt, den wir einen Verein von der konstanten Breite <m>2r</m> nennen
+        wollen.<fn>Über die konvexen Kurven dieser Art und über analoge Flächen hat Minkowski
+        interessante Untersuchungen angestellt.</fn> Die Geraden <m>G_1</m> und <m>G_2</m>
+        berühren <m>V</m> immer in zwei antitaktischen Elementen
+        <m>(\varphi, f(\varphi), f'(\varphi))</m> und
+        <m>(\varphi + \pi, 2r - f(\varphi), -f'(\varphi))</m>. Ist also <m>N</m> eine
+        orientierte Normale des Vereines, so ist immer auch eine mit <m>N</m> gegensinnig
+        zusammenfallende orientierte Gerade Normale des Vereines <m>V</m>. Das einfachste
+        Beispiel für einen Verein konstanter Breite bietet uns ein mit einem
+        Durchlaufungssinne versehener Kreis. Die orientierten Normalen eines Vereines von
+        konstanter Breite umhüllen einen geschlossenen Verein, der ebenfalls konstante
+        Breite, und zwar die Breite Null hat. Zu diesen Vereinen von der Breite Null gehören
+        auch die Punktvereine, d. h. die Gesamtheit der orientierten Linienelemente mit
+        gemeinsamem Punkt. Jede <q>Evolvente</q> eines Vereines von der Breite Null ist ein
+        Verein konstanter Breite. Berechnen wir noch den Umfang <m>u</m> eines Vereines von
+        der Breite <m>2r</m>. Man findet
+        <md>
+            u = \int_{\varphi_0}^{\varphi_0 + 2\pi} p\,d\varphi = \int_{\varphi_0}^{\varphi_0 + \pi} p\,d\varphi + \int_{\varphi_0}^{\varphi_0 + \pi} (2r - p)\,d\varphi = 2r\pi.
+        </md>
+        Wir beweisen nun den folgenden Satz:
+    </p>
+
+    <!-- Statement set in italic, as a paragraph of its own, without a heading. -->
+    <theorem xml:id="blaschke-1910-satz-6">
+        <statement>
+            <p>
+                Dafür, daß eine orientierte Berührungstransformation Vereine konstanter Breite
+                wieder in solche überführt, ist notwendig und hinreichend, daß sie
+                antitaktische Lage von Linienelementen nicht zerstört.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Daß diese Eigenschaft hinreichend ist, kann man unschwer bestätigen; wir beschränken
+        uns daher auf den Beweis der Notwendigkeit, den wir indirekt erbringen. Wir nehmen
+        also an, es sei eine Transformation <m>E \rightarrow E^*</m> gegeben, die in einem
+        gewissen Bereiche Vereine konstanter Breite wieder in solche überführt, aber nicht
+        antitaktische Lage von Elementen invariant läßt, aus dieser Annahme leiten wir dann
+        einen Widerspruch ab. Es seien <m>V</m> und <m>V^*</m> zwei zugeordnete Vereine
+        konstanter Breite, <m>E_0</m>, <m>E_1</m> zwei antitaktische Elemente des ersten,
+        denen zwei nicht-antitaktische <m>E_0^*</m>, <m>E_1^*</m> des zweiten entsprechen.
+        Durch die Elemente <m>E_0^*</m>
+        <!-- page 216 (PDF 220) -->
+        und <m>E_1^*</m> wird nun <m>V^*</m> in zwei Teilvereine <m>V_1^*</m> und
+        <m>V_2^*</m> zerlegt, deren einer, sagen wir etwa <m>V_1^*</m>, eine Umlaufzahl
+        <m>\lambda > \frac{1}{2}</m> hat. Dann kann man in beliebiger Nähe dieses Vereines
+        <m>V_1^*</m> auf mannigfache Weise einen Verein <m>V_1'^*</m> annehmen, der auch die
+        Elemente <m>E_0^*</m> und <m>E_1^*</m> enthält, der aber nicht zu einem Vereine
+        konstanter Breite <m>V_1'</m> ergänzt werden kann. Diesem entspricht in der Abbildung
+        <m>E^* \rightarrow E</m> ein Verein <m>V_1'</m> durch <m>E_0</m> und <m>E_1</m>, der
+        zu <m>V_1</m> benachbart ist und sehr wohl durch Hinzufügung eines Vereines
+        <m>V_2'</m> zu einem Vereine konstanter Breite ergänzt werden kann. Da aber diesem
+        Vereine <m>V'</m> nach unseren Voraussetzungen über die Transformation
+        <m>E \rightarrow E^*</m> ein Verein <m>V'^*</m> von konstanter Breite entsprechen
+        müßte, was nicht möglich ist, da <m>V'^*</m> den Verein <m>V_1'^*</m> enthielte, so
+        tritt der Widerspruch zu Tage.
+    </p>
+    <p>
+        Aus der eben bewiesenen Eigenschaft der Abbildungen <m>E \rightarrow E^*</m>,
+        antitaktische Lage zu erhalten, folgt aber sofort, daß sie auch syntaktische Lage
+        nicht zerstören können, denn sind zwei Elemente zu einem dritten antitaktisch, so sind
+        sie untereinander syntaktisch. Daraus folgt, daß die Transformationen
+        <m>E \rightarrow E^*</m> bis auf Ähnlichkeitstransformationen umfangstreue
+        Berührungstransformationen im weiteren Sinne sein müssen. Die zugehörigen
+        Normalentransformationen <m>N \rightarrow N^*</m> müssen die charakteristische
+        Eigenschaft haben, mit der <q>Umkehrung</q> vertauschbar zu sein, wenn wir unter
+        Umkehrung diejenige Abbildung verstehen, die jede orientierte Gerade durch die mit ihr
+        gegensinnig zusammenfallende ersetzt. Mit andern Worten: Die Abbildungen
+        <m>N \rightarrow N^*</m> müssen Transformationen <em>nicht</em>-orientierter Geraden
+        sein. Die entsprechenden Punkttransformationen <m>n \rightarrow n^*</m> auf dem
+        Drehzylinder sind daher mit der Spiegelung am Koordinatenanfangspunkte <m>o</m>
+        vertauschbar. Daraus kann man folgern, daß die Transformationen
+        <m>E \rightarrow E^*</m> auch umfangstreu im engeren Sinne sein müssen, oder vielmehr
+        sich von derartigen Transformationen nur um Ähnlichkeiten unterscheiden können.
+    </p>
+    <p>
+        Ein einfaches Beispiel für eine Abbildung, die die Vereine konstanter Breite und
+        ebenso auch die orientierten Geraden untereinander vertauscht, ergibt die folgende
+        Überlegung. Es sei <m>p = f(\varphi)</m> eine Kurve konstanter Breite, also
+        <m>f(\varphi) + f(\varphi + \pi) = 2r</m>. Dann hat die Transformation
+        <md>
+            \begin{cases}
+            \varphi^* = \varphi,\\
+            p^* = f(\varphi) + p
+            \end{cases}
+        </md>
+        die verlangte Eigenschaft. Ist nämlich
+        <md>
+            p = g(\varphi) \qquad \{g(\varphi) + g(\varphi + \pi) = 2\rho\}
+        </md>
+        ein Verein konstanter Breite, so ist auch
+        <!-- page 217 (PDF 221) -->
+        <!-- As printed: the second bracket "[f(...)+g(...)" is never closed. -->
+        <md>
+            p^* = f(\varphi^*) + g(\varphi^*), \quad \{[f(\varphi^*) + g(\varphi^*)] + [f(\varphi^* + \pi) + g(\varphi^* + \pi) = 2(r + \rho)\}
+        </md>
+        ein solcher. Zu diesen speziellen Abbildungen gehören auch die Dilatationen.
+    </p>
+
+    <!-- Extra vertical space before this paragraph in the original (no heading). -->
+    <p>
+        Ich möchte hier anmerkungsweise erwähnen, daß die oben benutzte Abbildung der Punkte
+        eines Drehzylinders auf die orientierten Geraden einer Ebene auch noch in anderer
+        Hinsicht bemerkenswert ist. Den ebenen Schnitten des Zylinders entsprechen
+        <q>orientierte Kreise</q> in der Ebene (bei gehöriger Umgrenzung dieses Begriffes). Der
+        automorphen projektiven Gruppe des Zylinders entspricht die siebengliedrige Gruppe von
+        Transformationen orientierter gerader Linien, die die orientierten Kreise
+        untereinander vertauschen.<fn>Man findet dies näher ausgeführt in einer Mitteilung des
+        Verfassers an das <pubtitle>Archiv f. Math. u. Phys.</pubtitle>, die unter dem Titel
+        <q>Zur Laguerreschen Geometrie orientierter Geraden in der Ebene</q> demnächst
+        erscheinen wird.</fn> Die Abbildung auf den Kreiszylinder bildet in gewisser Hinsicht
+        ein duales Gegenstück zur sogenannten Minimalprojektion.
+    </p>
+    <p>
+        Die umfangstreuen Abbildungen auf der Kugelfläche gehen aus den flächentreuen durch
+        die absolute Polarität hervor.
+    </p>
+    <p>
+        Bonn, den 25. Juli 1909.
     </p>
 </chapter>
