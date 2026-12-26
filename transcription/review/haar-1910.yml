@@ -1,0 +1,17 @@
+entry: haar-1910
+decisions:
+  - pdf_page: 335
+    where: "Byline beneath the title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The page does print 'Von Alfred Haar in Göttingen.', but the chapter's author element holds only the author's name, which the catalog keeps up to date. The book's practice, already used in koebe-1910, is to keep the full byline in an XML comment, and line 5 of the file does that."
+  - pdf_page: 335
+    where: "Inhalt, column heading 'Seite' above the page numbers"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The page does print the small heading 'Seite' at the right, above the page-number column. It is a layout label of the printed table of contents. The book's practice, already used for koebe-1910's Inhaltsverzeichnis, keeps the page numbers in each line and records the 'Seite' column in the comment that opens the list, as this file does. Setting it as a paragraph of its own would print a stray word under 'Inhalt.'."
+summary: "Both reviewers found only layout matters on the opening page (the byline's 'in Göttingen' and the 'Seite' column heading of the table of contents). Both are on the page, but the book's practice, as in koebe-1910, records them in comments, so the transcription is unchanged."

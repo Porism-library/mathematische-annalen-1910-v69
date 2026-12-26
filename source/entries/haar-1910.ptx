@@ -2,7 +2,1469 @@
 <chapter xml:id="haar-1910" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Zur Theorie der orthogonalen Funktionensysteme. (Erste Mitteilung.)</title>
     <author>Alfred Haar</author>
-    <p>
-        Not yet transcribed (printed pages 331-371).
-    </p>
+    <!-- Byline as printed: "Von Alfred Haar in Göttingen." -->
+    <!-- The title carries the footnote *) (PDF 335); PreTeXt allows no fn in a title, so it hangs on the first words of the Einleitung. -->
+    <!-- Equations are numbered (1) to (17) straight through the article; (4) and (5) are printed again on PDF 360, and (4'), (5'), (13') are hand-labelled. -->
+
+    <!-- page 331 (PDF 335) -->
+    <introduction xml:id="haar-1910-inhalt">
+        <!-- The printed table of contents, with its page numbers ("Seite") as printed; its centred bold heading is a paragraph of its own. -->
+        <p>Inhalt.</p>
+        <p>
+            <ul marker="">
+                <li><p><xref ref="haar-1910-einleitung" text="custom">Einleitung</xref> <ellipsis/> 331</p></li>
+                <li>
+                    <p><xref ref="haar-1910-kap-1" text="custom">Kapitel I.</xref> Divergente Reihen.
+                    <ul marker="">
+                        <li><p><xref ref="haar-1910-kap-1-art-1" text="custom">§ 1.</xref> Ein allgemeines Kriterium <ellipsis/> 335</p></li>
+                        <li><p><xref ref="haar-1910-kap-1-art-2" text="custom">§ 2.</xref> Anwendung auf die Sturm-Liouvilleschen Reihen <ellipsis/> 339</p></li>
+                        <li><p><xref ref="haar-1910-kap-1-art-3" text="custom">§ 3.</xref> Anwendung auf die Kugelfunktionen <ellipsis/> 345</p></li>
+                    </ul></p>
+                </li>
+                <li>
+                    <p><xref ref="haar-1910-kap-2" text="custom">Kapitel II.</xref> Theorie der Summation.
+                    <ul marker="">
+                        <li><p><xref ref="haar-1910-kap-2-art-1" text="custom">§ 1.</xref> Ein Hilfssatz <ellipsis/> 349</p></li>
+                        <li><p><xref ref="haar-1910-kap-2-art-2" text="custom">§ 2.</xref> Anwendung auf die Theorie der trigonometrischen und Sturm-Liouvilleschen Reihen <ellipsis/> 352</p></li>
+                        <li><p><xref ref="haar-1910-kap-2-art-3" text="custom">§ 3.</xref> Die Summation der Sturm-Liouvilleschen Reihen <ellipsis/> 356</p></li>
+                        <li><p><xref ref="haar-1910-kap-2-art-4" text="custom">§ 4.</xref> Verallgemeinerungen <ellipsis/> 359</p></li>
+                    </ul></p>
+                </li>
+                <li>
+                    <p><xref ref="haar-1910-kap-3" text="custom">Kapitel III.</xref> Über eine Klasse von orthogonalen Funktionensystemen.
+                    <ul marker="">
+                        <li><p><xref ref="haar-1910-kap-3-art-1" text="custom">§ 1.</xref> Das orthogonale Funktionensystem <m>\chi</m> <ellipsis/> 361</p></li>
+                        <li><p><xref ref="haar-1910-kap-3-art-2" text="custom">§ 2.</xref> Entwicklungen nach dem orthogonalen Funktionensystem <m>\chi</m> <ellipsis/> 363</p></li>
+                        <li><p><xref ref="haar-1910-kap-3-art-3" text="custom">§ 3.</xref> Weitere Eigenschaften des orthogonalen Funktionensystems <m>\chi</m> <ellipsis/> 368</p></li>
+                        <li><p><xref ref="haar-1910-kap-3-art-4" text="custom">§ 4.</xref> Verschiedene Verallgemeinerungen <ellipsis/> 369</p></li>
+                    </ul></p>
+                </li>
+            </ul>
+        </p>
+
+        <!-- Original: unnumbered centred bold heading "Einleitung."; an introduction admits no titled division, so the heading is a paragraph of its own, as "Inhalt." is. -->
+            <p xml:id="haar-1910-einleitung">Einleitung.</p>
+            <p>
+                In der<!-- Original: footnote *) on the title (PDF 335) --><fn xml:id="haar-1910-fn-1">Die vorliegende Arbeit ist, bis auf unwesentliche Änderungen, ein Abdruck meiner im Juli 1909 erschienenen Göttinger Inauguraldissertation.</fn> Theorie der Reihenentwicklung der reellen Funktionen spielen die sog. <em>orthogonalen Funktionensysteme</em> eine führende Rolle. Man versteht darunter ein System von unendlichvielen Funktionen <m>\varphi_1(s), \varphi_2(s), \cdots</m>, die in
+                <!-- page 332 (PDF 336) -->
+                bezug auf die beliebige meßbare Punktmenge <m>M</m> die <em>Orthogonalitätseigenschaft</em>
+                <md>
+                    <mrow>\int\limits_{(M)} \varphi_p(s)\, \varphi_q(s)\, ds = 0 \qquad (p \neq q,\ p, q = 1, 2, \cdots),</mrow>
+                    <mrow>\int\limits_{(M)} (\varphi_p(s))^2 ds = 1 \qquad (p = 1, 2, \cdots)</mrow>
+                </md>
+                besitzen, wobei die Integrale im Lebesgueschen Sinne genommen sind; erfüllen sie noch die sog. <em>Vollständigkeitsrelation</em>
+                <md>
+                    <mrow>\int\limits_{(M)} (u(s))^2 ds = \Bigl\{\int\limits_{(M)} u(s)\, \varphi_1(s)\, ds\Bigr\}^2 + \Bigl\{\int\limits_{(M)} u(s)\, \varphi_2(s)\, ds\Bigr\}^2 + \cdots</mrow>
+                </md>
+                identisch für alle in der Punktmenge <m>M</m> nebst ihrem Quadrate integrierbaren Funktionen <m>u(s)</m>, so nennen wir das System nach Hilbert ein <em>vollständiges orthogonales Funktionensystem</em> oder auch kürzer ein <em>vollständiges Orthogonalsystem</em> des Integrationsbereiches <m>M</m>.
+            </p>
+            <p>
+                Die formal gebildete unendliche Reihe
+                <md>
+                    <mrow>\varphi_1(s) \int\limits_{(M)} f(t)\, \varphi_1(t)\, dt + \varphi_2(s) \int\limits_{(M)} f(t)\, \varphi_2(t)\, dt + \cdots</mrow>
+                </md>
+                nennen wir die <em>Fourier-Reihe</em> von <m>f(s)</m> in bezug auf das orthogonale Funktionensystem <m>\varphi_1(s), \varphi_2(s), \cdots</m>.
+            </p>
+            <p>
+                Das einfachste Orthogonalsystem ist das Sysem<!-- As printed: "Sysem" (PDF 336) --> der trigonometrischen Funktionen (für das Intervall <m>0 \leqq s \leqq 2\pi</m>)
+                <md>
+                    <mrow>\frac{1}{\sqrt{2\pi}},\ \frac{1}{\sqrt{\pi}} \cos s,\quad \frac{1}{\sqrt{\pi}} \sin s, \cdots,\quad \frac{1}{\sqrt{\pi}} \cos ns,\quad \frac{1}{\sqrt{\pi}} \sin ns, \cdots.</mrow>
+                </md>
+                Eine große und interessante Klasse von orthogonalen Funktionensystemen entspringt aus dem sog. <em>Eigenwertproblem</em> der sich selbst adjungierten Differentialgleichungen. Dieses Problem besteht darin, diejenigen Werte des Parameters <m>\lambda</m> zu bestimmen, für die die Differentialgleichung
+                <md>
+                    <mrow>\frac{d}{dx}\Bigl(p(x) \frac{du}{dx}\Bigr) + q(x)\, u + \lambda u = 0</mrow>
+                </md>
+                eine Lösung besitzt, die an zwei Stellen, etwa <m>x = \alpha</m> und <m>x = \beta</m>, homogene Randbedingungen erfüllt, beispielsweise
+                <md>
+                    <mrow>u(\alpha) = 0 \quad \text{und} \quad u(\beta) = 0,</mrow>
+                </md>
+                oder
+                <md>
+                    <mrow>\frac{du}{dx} - hu = 0 \quad \text{für} \quad x = \alpha, \quad \text{und} \quad \frac{du}{dx} + Hu = 0 \quad \text{für} \quad x = \beta.</mrow>
+                </md>
+                Man zeigt nun, daß es, wenn die Funktionen <m>p(x)</m> und <m>q(x)</m> bestimmte Stetigkeitsbedingungen befriedigen, stets abzählbar viele solche Parameterwerte gibt, und daß die zugehörigen Lösungen ein vollständiges ortho<!-- page 333 (PDF 337) -->gonales Funktionensystem des betrachteten Intervalles bilden. Insbesondere ist der sog. <em>reguläre</em> Fall wichtig, wo die Funktion <m>p(x)</m> im Intervall (inkl. der Grenzen) nicht verschwindet. Man bezeichnet die so erhaltenen Funktionen als ein <em>Sturm-Liouvillesches Funktionensystem</em>. Der Fall, daß die Funktion <m>p(x)</m> an dem einen oder an beiden Enden des Intervalls <m>[\alpha, \beta]</m> verschwindet, ist nicht minder wichtig; die <em>Kugelfunktionen</em> und die <em>Besselschen Funktionen</em> befriedigen bekanntlich eine solche Differentialgleichung.
+            </p>
+            <p>
+                Wenn wir die klassisch gewordene Theorie der trigonometrischen Reihe betrachten, so sehen wir, daß sich die Resultate dieser Theorie in vier Klassen gruppieren. An erster Stelle ist die
+            </p>
+            <p>
+                <em>Konvergenztheorie</em> zu nennen, die die Aufgabe hat, hinreichende Bedingungen für eine Funktion aufzustellen, damit ihre trigonometrische Reihe konvergiere. Diesen Untersuchungen steht die
+            </p>
+            <p>
+                <em>Divergenztheorie</em> zur Seite, die sie in mannigfacher Weise ergänzt; sie zieht die Grenzen, wie weit die Konvergenztheorie vorzudringen überhaupt imstande ist. Das wichtigste Resultat dieser Theorie ist der Satz von Du Bois-Reymond, der die Existenz einer stetigen Funktion aussagt, deren trigonometrische Reihe nicht konvergiert. Damit wird aber eine
+            </p>
+            <p>
+                <em>Summationstheorie</em> notwendig, die berufen ist, in den Fällen der Divergenz einen Ersatz zu leisten. In der Tat sind verschiedene Summationsmethoden bekannt, mit deren Hilfe man die trigonometrischen Reihen aller stetigen Funktionen <q>summieren</q> kann. Die moderne Summationstheorie der trigonometrischen Reihen wurde von L. Fejér begründet; später wurden verschiedene Resultate von Poisson und Riemann von verschiedenen Autoren als Summationsmethoden gedeutet. Die letzten und schwierigsten Probleme liefert dann die
+            </p>
+            <p>
+                <em>Eindeutigkeitstheorie</em>, die mit ihrem Hauptproblem <mdash/> unter welchen Umständen eine konvergente trigonometrische Reihe die Fourier-Reihe der dargestellten Funktion ist <mdash/> den Schlußstein der ganzen Theorie bildet. Durch die berühmten Arbeiten von Riemann, Cantor und Du Bois-Reymond ist man bereits in der Lage, auch diese Fragen zu beantworten.
+            </p>
+            <p>
+                Was nun die Theorie der mit den trigonometrischen Funktionen nahe verwandten orthogonalen Funktionen, die aus Differentialgleichungen zweiter Ordnung entspringen, betrifft, so ist bis jetzt nur die Konvergenztheorie derselben behandelt worden. Durch eine Reihe von Arbeiten<!-- Original: footnote *) (PDF 337) --><fn xml:id="haar-1910-fn-2">Von den vielen Arbeiten, die sich mit dieser Frage beschäftigen, nenne ich nur die neueren Untersuchungen von Stekloff, Zaremba, Kneser, Hilbert und Hobson.</fn> wurde der Beweis erbracht, daß die in der Theorie der trigonometrischen Reihen angegebenen Bedingungen auch hier hinreichen, um die Konvergenz der Reihe zu sichern. Nur die Theorie der Kugelfunktionen ist über diese Resultate hinaus gefördert worden durch eine kürzlich er<!-- page 334 (PDF 338) -->schienene Arbeit von Herrn Fejér<!-- Original: footnote *) (PDF 338) --><fn xml:id="haar-1910-fn-3"><pubtitle>Math. Annalen</pubtitle> Bd. 67, S. 76.</fn>, in der der Verfasser die Summationstheorie dieses Funktionensystems behandelt.
+            </p>
+            <p>
+                In der vorliegenden Arbeit beschäftigen wir uns mit der <em>Divergenztheorie und mit der Summationstheorie der orthogonalen Funktionensysteme.</em>
+            </p>
+            <p>
+                Im Kapitel I wird die Divergenztheorie behandelt; <xref ref="haar-1910-kap-1-art-1" text="custom">§ 1</xref> gibt eine allgemeine hinreichende Bedingung an, vermöge deren man in vielen Fällen zu einem gegebenen orthogonalen<!-- The second e of "orthogonalen" is broken on the page (PDF 338). --> Funktionensystem eine stetige Funktion konstruieren kann, deren Fourier-Reihe in bezug auf dieses Orthogonalsystem nicht konvergiert. In <xref ref="haar-1910-kap-1-art-2" text="custom">§ 2</xref> und <xref ref="haar-1910-kap-1-art-3" text="custom">§ 3</xref> wird dieser Satz auf die Theorie der Sturm-Liouvilleschen Funktionen und auf die Kugelfunktionen angewandt zur Konstruktion einer stetigen Funktion, die nach diesen Funktionensystemen nicht entwickelbar ist.
+            </p>
+            <p>
+                Kapitel II ist der Summationstheorie gewidmet; in <xref ref="haar-1910-kap-2-art-1" text="custom">§ 1</xref> wird ein allgemeiner Hilfssatz bewiesen, auf Grund dessen die Umkehrung des im <xref ref="haar-1910-kap-1-art-1" text="custom">§ 1</xref> des ersten Kapitels bewiesenen Satzes möglich wird. <xref ref="haar-1910-kap-2-art-2" text="custom">§ 2</xref> und <xref ref="haar-1910-kap-2-art-3" text="custom">§ 3</xref> geben die Anwendung dieses Hilfssatzes auf die Sturm-Liouvilleschen Reihen. Man erhält das Resultat, das die Verallgemeinerung eines für trigonometrische Reihen von L. Fejér bewiesenen Satzes ist, daß, wenn man eine stetige Funktion <mdash/> die nötigenfalls noch bestimmte Randbedingungen befriedigt <mdash/> in eine Sturm-Liouvillesche Reihe entwickelt und aus den Partialsummen <m>s_n</m> dieser Reihe die arithmetischen Mittel
+                <md>
+                    <mrow>s_1,\ \frac{s_1 + s_2}{2},\ \frac{s_1 + s_2 + s_3}{3}, \cdots,\ \frac{s_1 + s_2 + \cdots + s_n}{n}, \cdots</mrow>
+                </md>
+                bildet, die so definierte Funktionenfolge gleichmäßig gegen die gegebene Funktion konvergiert. <xref ref="haar-1910-kap-2-art-4" text="custom">§ 4</xref> gibt ein allgemeines Kriterium, das zu entscheiden gestattet, ob ein gegebenes Summationsverfahren so beschaffen ist, daß mit seiner Hilfe die in bezug auf ein vorgelegtes Orthogonalsystem gebildeten Fourier-Reihen aller Funktionen, die im <q>Bereiche</q> dieses Orthogonalsystems liegen, summierbar sind.
+            </p>
+            <p>
+                Die Untersuchungen des Kapitels I legen die Frage nahe: Gibt es überhaupt ein orthogonales Funktionensystem, das so beschaffen ist, daß <em>jede stetige Funktion auf die Fouriersche Weise in eine gleichmäßig konvergente Reihe entwickelbar ist,</em> die nach den Funktionen dieses Systems fortschreitet? Wir werden im dritten Kapitel eine <em>ganze Klasse</em> von Orthogonalsystemen kennen lernen, die diese Eigenschaften besitzen. Diese Funktionensysteme sind aber auch von anderen Gesichtspunkten interessant, vermöge einer Reihe von Eigenschaften, die diese Klasse auszeichnet. Diese Eigenschaften weisen darauf hin, daß es bei manchen Problemen, wo die Orthogonalsysteme nur als Hilfsmittel angewandt
+                <!-- page 335 (PDF 339) -->
+                werden, zweckmäßig sein wird, eben diese besonderen Systeme heranzuziehen, wodurch man in vielen Fällen zu einer einfacheren Darstellung des Beweisganges gelangt. In vielen Fällen aber erfordert die Natur der Aufgabe selbst die Anwendung eines solchen speziellen Funktionensystems, ohne das die Lösung der Aufgabe nicht möglich erscheint.
+            </p>
+    </introduction>
+
+    <!-- Original: Kapitel I. -->
+    <section xml:id="haar-1910-kap-1">
+        <title>Divergente Reihen</title>
+        <introduction>
+            <p xml:id="haar-1910-p335">
+                Bilden die im Intervall <m>[\alpha, \beta]</m> definierten Funktionen
+                <md>
+                    <mrow>\varphi_1(s), \varphi_2(s), \cdots, \varphi_n(s), \cdots</mrow>
+                </md>
+                ein vollständiges orthogonales Funktionensystem, so heiße die formal gebildete Reihe
+                <md>
+                    <mrow>\varphi_1(s) \int_\alpha^\beta f(t)\, \varphi_1(t)\, dt + \varphi_2(s) \int_\alpha^\beta f(t)\, \varphi_2(t)\, dt + \cdots</mrow>
+                </md>
+                die <em>Fourier-Reihe</em> der Funktion <m>f(s)</m> in bezug auf dieses Orthogonalsystem. Brechen wir diese unendliche Reihe bei dem <m>n^{\text{ten}}</m> Gliede ab, so erhalten wir die endliche Summe
+                <md>
+                    <mrow>\varphi_1(s) \int_\alpha^\beta f(t)\, \varphi_1(t)\, dt + \cdots + \varphi_n(s) \int_\alpha^\beta f(t)\, \varphi_n(t)\, dt,</mrow>
+                </md>
+                die wir fortan mit <m>[f(s)]_n</m> bezeichnen wollen. Schreiben wir der Kürze halber
+                <md>
+                    <mrow>K_n(s, t) = \varphi_1(s)\, \varphi_1(t) + \varphi_2(s)\, \varphi_2(t) + \cdots + \varphi_n(s)\, \varphi_n(t),</mrow>
+                </md>
+                so ist
+                <md>
+                    <mrow>[f(s)]_n = \int_\alpha^\beta K_n(s, t)\, f(t)\, dt.</mrow>
+                </md>
+            </p>
+        </introduction>
+
+        <!-- Original: § 1. -->
+        <subsection xml:id="haar-1910-kap-1-art-1">
+            <title>Ein allgemeines Kriterium</title>
+            <p>
+                Wir legen unseren Untersuchungen ein beliebiges orthogonales Funktionensystem des Intervalls <m>[\alpha, \beta]</m> zugrunde:
+                <md>
+                    <mrow>\varphi_1(s), \varphi_2(s), \cdots.</mrow>
+                </md>
+            </p>
+            <!-- Original: unnumbered statement (PDF 339-340); its opening words "Wir bezeichnen ... Zahlen ω_n = ...;" are upright on the page, and the italics begin at "wenn die so definierten" -->
+            <theorem xml:id="haar-1910-kriterium">
+                <statement>
+                    <p>
+                        Wir bezeichnen mit <m>a</m> eine beliebige Stelle dieses Intervalls und betrachten die unendlichvielen Zahlen
+                        <md>
+                            <mrow>\omega_n = \int_\alpha^\beta |K_n(a, t)|\, dt;</mrow>
+                        </md>
+                        <!-- page 336 (PDF 340) -->
+                        wenn die so definierten Zahlen <m>\omega_n</m> nicht alle unterhalb einer endlichen Grenze liegen, d. h. wenn man aus der Reihe
+                        <md>
+                            <mrow>\omega_1, \omega_2, \omega_3, \cdots</mrow>
+                        </md>
+                        eine Teilreihe
+                        <md>
+                            <mrow>\omega_{\nu_1} \leqq \omega_{\nu_2} \leqq \omega_{\nu_3} \leqq \cdots</mrow>
+                        </md>
+                        herausgreifen kann, deren Elemente über alle Grenzen wachsen, so kann man stets eine stetige Funktion angeben, deren Fourier-Reihe in bezug auf das zugrunde gelegte Orthogonalsystem an der Stelle <m>s = a</m> divergiert.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Die Konstruktion dieser Funktion <m>F(s)</m> geschieht in drei Schritten.
+            </p>
+            <p>
+                1) Wir konstruieren <em>zuerst</em> die nebst ihren Quadraten integrierbaren Funktionen
+                <md>
+                    <mrow>v_{\nu_1}(s), v_{\nu_2}(s), v_{\nu_3}(s), \cdots,</mrow>
+                </md>
+                die durch die Gleichung
+                <md>
+                    <mrow>v_{\nu_p}(s) = \text{Vorzeichen von } K_{\nu_p}(a, s)</mrow>
+                </md>
+                definiert sind; d. h.
+                <md>
+                    <!-- The second and third lines carry ditto marks under "wenn K_{ν_p}(a, s)". -->
+                    <mrow>v_{\nu_p}(s) \amp = \phantom{-}1, \amp \text{wenn}\quad K_{\nu_p}(a, s) \amp \gt 0</mrow>
+                    <mrow>\amp = -1, \amp \text{„} \qquad\qquad \amp \lt 0</mrow>
+                    <mrow>\amp = \phantom{-}0, \amp \text{„} \qquad\qquad \amp = 0;</mrow>
+                </md>
+                es ist also stets
+                <md>
+                    <mrow>v_{\nu_p}(t)\, K_{\nu_p}(a, t) = |K_{\nu_p}(a, t)|,</mrow>
+                </md>
+                und folglich haben wir in unserer Bezeichnungsweise
+                <md>
+                    <mrow>[v_{\nu_p}(a)]_{\nu_p} = \int_\alpha^\beta |K_{\nu_p}(a, t)|\, dt = \omega_{\nu_p}.</mrow>
+                </md>
+                Die Funktionen <m>v_{\nu_p}(s)</m>, die überall den Betrag <m>\leqq 1</m> haben, besitzen also die Eigenschaft, daß die <m>\nu_p^{\text{te}}</m> Teilsumme ihrer Fourier-Reihe an der Stelle <m>s = a</m> den Wert <m>\omega_{\nu_p}</m> hat.
+            </p>
+            <p>
+                2) Sodann konstruieren wir eine Folge stetiger Funktionen
+                <md>
+                    <mrow>f_{\nu_1}(s), f_{\nu_2}(s), f_{\nu_3}(s), \cdots,</mrow>
+                </md>
+                die dem Betrage nach kleiner als 1 bleiben und so beschaffen sind, daß
+                <md>
+                    <mrow>\int_\alpha^\beta (v_{\nu_p}(s) - f_{\nu_p}(s))^2 ds \lt \delta_p \qquad (p = 1, 2, 3, \cdots),</mrow>
+                </md>
+                wobei <m>\delta_p</m> eine beliebig kleine positive Größe bedeutet.<!-- Original: footnote *) (PDF 340, continued on PDF 341) --><fn xml:id="haar-1910-fn-4">Die Konstruktion dieser Funktionen bietet gar keine Schwierigkeit. Man kann z. B. folgendermaßen verfahren: Nehmen wir der Einfachheit halber an, daß <m>[0, 2\pi]</m> das betrachtete Intervall sei, was ja keine wesentliche Einschränkung ist; wir setzen:
+                <!-- A display in the footnote (PDF 340) -->
+                <m>\displaystyle f_{\nu_p}(r, s) = \int_0^{2\pi} \frac{1 - r^2}{1 - 2r \cos(s - t) + r^2}\, v_{\nu_p}(t)\, dt \qquad (0 \lt r \lt 1).</m>
+                <!-- page 337 (PDF 341): the footnote continues -->
+                In der Theorie der trigonometrischen Reihen wird gezeigt, daß die stetigen Funktionen <m>f_{\nu_p}(r, s)</m> dem Betrage nach kleiner als das Maximum von <m>|v_{\nu_p}(s)|</m> bleiben, und daß
+                <!-- A display in the footnote (PDF 341) -->
+                <m>\displaystyle \mathop{L}\limits_{r = 1} \int_0^{2\pi} [f_{\nu_p}(r, s) - v_{\nu_p}(s)]^2 ds = 0</m>
+                ist. Man kann daher <m>r</m> so bestimmen, daß <m>f_{\nu_p}(r, s)</m> alle gestellten Forderungen erfüllt<!-- As printed: no full stop at the end of the footnote (PDF 341) --></fn>
+            </p>
+            <!-- page 337 (PDF 341) -->
+            <p>
+                Bilden wir die <m>\nu_p^{\text{te}}</m> Teilsumme der Entwicklung von <m>f_{\nu_p}(s)</m>, so ist:
+                <md>
+                    <mrow>|[f_{\nu_p}(a)]_{\nu_p}| \amp = \Bigl|\int_\alpha^\beta K_{\nu_p}(a, t)\, f_{\nu_p}(t)\, dt\Bigr|</mrow>
+                    <mrow>\amp = \Bigl|\int_\alpha^\beta K_{\nu_p}(a, t)\, v_{\nu_p}(t)\, dt - \int_\alpha^\beta K_{\nu_p}(a, t)\, (v_{\nu_p}(t) - f_{\nu_p}(t)\, dt\Bigr|<!-- As printed: no closing parenthesis after f_{ν_p}(t) (PDF 341) --></mrow>
+                    <mrow>\amp \geqq \omega_{\nu_p} - \Bigl|\int_\alpha^\beta K_{\nu_p}(a, t)\, (v_{\nu_p}(t) - f_{\nu_p}(t))\, dt\Bigr|</mrow>
+                    <mrow>\amp \geqq \omega_{\nu_p} - \sqrt{\int_\alpha^\beta (K_{\nu_p}(a, t))^2 dt \int_\alpha^\beta (v_{\nu_p}(t) - f_{\nu_p}(t))^2 dt}.</mrow>
+                </md>
+                Wählen wir nun die Größe <m>\delta_p</m> so, daß
+                <md>
+                    <mrow>\sqrt{\delta_p \int_\alpha^\beta (K_{\nu_p}(a, t))^2 dt} \lt \frac{\omega_{\nu_p}}{2}</mrow>
+                </md>
+                ist, so ist also
+                <md>
+                    <mrow>|[f_{\nu_p}(a)]_{\nu_p}| \gt \frac{\omega_{\nu_p}}{2}.</mrow>
+                </md>
+                Mit anderen Worten, die stetigen Funktionen <m>f_{\nu_p}(s)</m>, die dem Betrage nach kleiner als 1 bleiben, besitzen die Eigenschaft, daß die <m>\nu_p^{\text{te}}</m> Teilsumme ihrer Fourier-Reihe an der Stelle <m>s = a</m> größer als <m>\frac{\omega_{\nu_p}}{2}</m> ausfällt.
+            </p>
+            <p>
+                3) Wir gelangen nun zu der gesuchten Funktion <m>F(s)</m> durch folgende Überlegung: Die <m>\nu_1^{\text{te}}</m> Teilsumme der Fourier-Entwicklung der stetigen Funktion
+                <md>
+                    <mrow>F'(s) = f_{\nu_1}(s)</mrow>
+                </md>
+                ist an der Stelle <m>s = a</m> dem Betrage nach größer als <m>\frac{\omega_{\nu_1}}{2}</m>. Wenn diese Reihe an dieser Stelle nicht divergiert, so kann man eine Zahl <m>G'</m> so bestimmen, daß alle Teilsummen der Fourier-Reihe von <m>F'(s)</m> für <m>s = a</m> kleiner als <m>G'</m> sind, d. h. daß
+                <md>
+                    <mrow>|[F'(a)]_n| \lt G' \qquad (n = 1, 2, 3, \cdots).</mrow>
+                </md>
+                <!-- page 338 (PDF 342) -->
+                Wir greifen dann aus der Reihe der Indizes
+                <md>
+                    <mrow xml:id="haar-1910-eq-1" number="yes">\nu' = \nu_1, \nu_2, \nu_3, \cdots</mrow>
+                </md>
+                einen Index, den wir etwa mit <m>\nu''</m> bezeichnen wollen, derart heraus, daß
+                <md>
+                    <mrow>\omega_{\nu''} \gt 6 \cdot 4(G' + 1)</mrow>
+                </md>
+                ist, und bilden dann mit der zugehörigen Funktion <m>f_{\nu''}(s)</m> die stetige Funktion
+                <md>
+                    <mrow>F''(s) = f_{\nu'}(s) + \frac{1}{4} f_{\nu''}(s).</mrow>
+                </md>
+                Ist die Fourier-Reihe dieser stetigen Funktion <m>F''(s)</m> nicht divergent, so kann man eine Zahl <m>G''</m> bestimmen, daß für jedes <m>n</m>
+                <md>
+                    <mrow>|[F''(a)]_n| \lt G''</mrow>
+                </md>
+                ist. Sodann bestimmen wir in der Indizes-Reihe <xref ref="haar-1910-eq-1"/> einen Index <m>\nu'''</m> derart, daß das zugehörige
+                <md>
+                    <mrow>\omega_{\nu'''} \gt 6 \cdot 4^2 (G'' + 2)</mrow>
+                </md>
+                ist, und bilden die Funktion
+                <md>
+                    <mrow>F'''(s) = f_{\nu'}(s) + \frac{1}{4} f_{\nu''}(s) + \frac{1}{4^2} f_{\nu'''}(s).</mrow>
+                </md>
+                Auf diese Weise fahren wir fort: wenn die Fourier-Reihe der stetigen Funktion
+                <md>
+                    <mrow>F^{(q-1)} = f_{\nu'}(s) + \frac{1}{4} f_{\nu''}(s) + \cdots + \frac{1}{4^{q-2}} f_{\nu^{(q-1)}}(s)</mrow>
+                </md>
+                an der Stelle <m>s = a</m> nicht divergiert, so bestimmen wir <m>G^{(q-1)}</m> derart, daß für jedes <m>n</m>
+                <md>
+                    <mrow xml:id="haar-1910-eq-2" number="yes">|[F^{(q-1)}(a)]_n| \lt G^{(q-1)}</mrow>
+                </md>
+                ist, und greifen dann aus der Reihe <xref ref="haar-1910-eq-1"/> einen Index <m>\nu^{(q)}</m> heraus, sodaß
+                <md>
+                    <mrow xml:id="haar-1910-eq-3" number="yes">\omega_{\nu^{(q)}} \gt 6 \cdot 4^{q-1} (G^{(q-1)} + q - 1)</mrow>
+                </md>
+                ist; die Möglichkeit dieser Auswahl ist durch die Annahme gewährleistet, daß die <m>\omega_{\nu_p}</m> über alle Grenzen wachsen.
+            </p>
+            <p>
+                Ich behaupte nun, daß die <em>unendliche Reihe</em>
+                <md>
+                    <mrow>F(s) = f_{\nu'}(s) + \frac{1}{4} f_{\nu''}(s) + \cdots + \frac{1}{4^{q-1}} f_{\nu^{(q)}}(s) + \cdots</mrow>
+                </md>
+                <em>eine stetige Funktion darstellt, deren Fourier-Reihe in bezug auf das betrachtete Orthogonalsystem an der Stelle <m>s = a</m> divergiert.</em>
+            </p>
+            <p>
+                Die gleichmäßige Konvergenz der Reihe <m>F(s)</m> folgt unmittelbar aus dem Umstande, daß alle <m>f_{\nu^{(q)}}</m> dem Betrage nach kleiner als 1 bleiben. Um die Divergenz der Fourier-Reihe von <m>F(s)</m> bei <m>s = a</m> zu beweisen, zeigen wir, daß die <em>Zahlenfolge</em>
+                <md>
+                    <mrow>[F(a)]_{\nu'}, [F(a)]_{\nu''}, [F(a)]_{\nu'''}, \cdots</mrow>
+                </md>
+                <!-- page 339 (PDF 343) -->
+                <em>über alle Grenzen wächst.</em> Um etwa <m>[F(a)]_{\nu^{(q)}}</m> abzuschätzen, zerlegen wir die Funktion <m>F(s)</m> in drei Summanden, wie das in der Formel
+                <md>
+                    <mrow>F(s) = \Bigl(f_{\nu'}(s) + \cdots + \frac{1}{4^{q-2}} f_{\nu^{(q-1)}}(s)\Bigr) + \frac{1}{4^{q-1}} f_{\nu^{(q)}}(s) + \Bigl(\frac{1}{4^q} f_{\nu^{(q+1)}}(s) + \cdots\Bigr)</mrow>
+                </md>
+                durch die angebrachten Klammern angedeutet ist, und betrachten die <m>\nu^{(q)\text{te}}</m> Teilsumme der Fourier-Reihe jedes einzelnen Summanden an der Stelle <m>s = a</m>. Der erste Summand <mdash/> der in unserer Bezeichnungsweise <m>F^{(q-1)}(s)</m> ist <mdash/> liefert in dem Ausdrucke für <m>[F(a)]_{\nu^{(q)}}</m> einen Betrag, der wegen der Ungleichung <xref ref="haar-1910-eq-2"/> kleiner als <m>G^{(q-1)}</m> ist. Der letzte Summand ist dem Betrage nach kleiner als <m>\dfrac{1}{3 \cdot 4^{q-1}}</m> und der von ihm gelieferte Betrag ist daher kleiner als <m>\dfrac{\omega_{\nu^{(q)}}}{3 \cdot 4^{q-1}}</m><!-- Original: footnote *) (PDF 343) --><fn xml:id="haar-1910-fn-5">In der Tat, es ist, wenn <m>\varphi(s)</m> eine beliebige Funktion bedeutet, die im ganzen Intervall <m>[\alpha, \beta]</m> dem Betrage nach kleiner als <m>M</m> ist,
+                <!-- A display in the footnote (PDF 343) -->
+                <m>\displaystyle |[\varphi(a)]_{\nu^{(q)}}| = \Bigl|\int_\alpha^\beta K_{\nu^{(q)}}(a, t)\, \varphi(t)\, dt\Bigr| \leqq M \int_\alpha^\beta |K_{\nu^{(q)}}(a, t)|\, dt = M \omega_{\nu^{(q)}}.</m></fn>. Da schließlich
+                <md>
+                    <mrow>|f_{\nu^{(q)}}(a)]_{\nu^{(q)}}| \gt \frac{\omega_{\nu^{(q)}}}{2}<!-- As printed: no opening bracket "[" before f (PDF 343) --></mrow>
+                </md>
+                ist, so folgt daraus
+                <md>
+                    <mrow>|[F(a)]_{\nu^{(q)}}| \gt \frac{\omega_{\nu^{(q)}}}{2 \cdot 4^{q-1}} - G^{(q-1)} - \frac{\omega_{\nu^{(q)}}}{3 \cdot 4^{q-1}} = \frac{\omega_{\nu^{(q)}}}{6 \cdot 4^{q-1}} - G^{q-1}.<!-- As printed: G^{q-1} without the parentheses of G^{(q-1)} (PDF 343) --></mrow>
+                </md>
+                Zufolge der Ungleichung <xref ref="haar-1910-eq-3"/> ist daher
+                <md>
+                    <mrow>|[F(a)]_{\nu^{(q)}}| \gt q - 1.</mrow>
+                </md>
+                Damit ist aber unsere Behauptung bewiesen.
+            </p>
+            <p>
+                Die Bedingung, daß die <m>\omega_n</m> nicht unterhalb einer von <m>n</m> unabhängigen Grenze bleiben, erweist sich also als <em>hinreichend</em>, damit eine stetige Funktion existiere, deren Fourier-Reihe in bezug auf das betrachtete Orthogonalsystem nicht konvergiert. Wir werden im nächsten Abschnitte sehen, daß diese Bedingung für eine sehr ausgedehnte Klasse von Orthogonalsystemen auch <em>notwendig</em> ist.
+            </p>
+        </subsection>
+
+        <!-- Original: § 2. -->
+        <subsection xml:id="haar-1910-kap-1-art-2">
+            <title>Anwendung auf die Sturm-Liouvilleschen Reihen</title>
+            <p>
+                Der<!-- Original: footnote **) on the heading (PDF 343) --><fn xml:id="haar-1910-fn-6">Mit einer ähnlichen Methode hat Herr Lebesgue eine stetige Funktion konstruiert, deren trigonometrische Reihe divergent bezw. nicht gleichmäßig konvergent ist. (Cf. Lebesgue, <pubtitle>Séries trigonométriques</pubtitle><!-- The letters "ér" of "Séries" are damaged on the page (PDF 343). -->, S. 87.) In einer kürzlich in den <pubtitle>Annales de Toulouse</pubtitle> (3e<!-- Printed with a superior e: 3<sup>e</sup> --> série, t. I) erschienenen Abhandlung hat Herr Lebesgue seine Resultate verallgemeinert. Man findet daselbst manche Berührungspunkte mit der vorliegenden Arbeit.</fn> soeben abgeleitete Satz findet eine unmittelbare Anwendung auf die Theorie der Sturm-Liouvilleschen Reihen.
+            </p>
+            <!-- page 340 (PDF 344) -->
+            <p xml:id="haar-1910-p340">
+                Sind die Koeffizienten <m>p(x)</m> und <m>q(x)</m> der sich selbst adjungierten Differentialgleichung
+                <md>
+                    <mrow xml:id="haar-1910-eq-4" number="yes">L(u) \equiv \frac{d}{dx}\Bigl(p(x) \frac{du}{dx}\Bigr) + qu + \lambda u = 0</mrow>
+                </md>
+                im ganzen Intervall <m>[\alpha, \beta]</m> (einschließlich der Grenzen) von Null verschieden, so kann man den Parameter <m>\lambda</m> <mdash/> auf unendlichviele Weisen <mdash/> so bestimmen, daß die vorgelegte Gleichung eine Lösung besitzt, die die Randbedingungen
+                <md>
+                    <mrow xml:id="haar-1910-eq-5" number="yes">\frac{du}{dx} - hu = 0 \quad \text{für} \quad x = \alpha, \quad \frac{du}{dx} + Hu = 0 \quad \text{für} \quad x = \beta</mrow>
+                </md>
+                befriedigt. Die so erhaltenen unendlichvielen Funktionen
+                <md>
+                    <mrow>u_1(x), u_2(x), u_3(x), \cdots</mrow>
+                </md>
+                bilden ein vollständiges orthogonales Funktionensystem; wir wollen sie der Kürze halber ein <em>Sturm-Liouvillesches Orthogonalsystem</em> nennen und bemerken sofort, daß man statt der Randbedingungen <xref ref="haar-1910-eq-5"/> ein beliebiges anderes Paar von homogenen Randbedingungen wählen kann.
+            </p>
+            <p>
+                Um das Orthogonalsystem <m>u_n(x)</m> zu studieren, wenden wir auf die vorgelegte Differentialgleichung eine in dieser Theorie übliche Transformation an, die von Liouville herrührt. Wir setzen
+                <md>
+                    <mrow>z = \int_\alpha^x (p(x))^{-\frac{1}{2}} dx \qquad v(z) = (p(x))^{\frac{1}{4}}\, u(x).</mrow>
+                </md>
+                Unsere Differentialgleichung geht dann in die neue Differentialgleichung
+                <md>
+                    <mrow xml:id="haar-1910-eq-4p">\frac{d^2 v}{dz^2} + Qu + \lambda v = 0<!-- As printed: "Qu" (PDF 344); a reader has pencilled a v over the u. --> \tag{4'}</mrow>
+                </md>
+                über, wobei <m>Q(z)</m> eine durch die Funktionen <m>p(x)</m>, <m>q(x)</m> leicht ausdrückbare Funktion bedeutet.
+            </p>
+            <p>
+                Die Randbedingungen werden
+                <md>
+                    <mrow xml:id="haar-1910-eq-5p">\frac{dv}{dz} - h'v = 0 \quad \text{für} \quad z = 0, \quad \frac{dv}{dz} + H'v = 0 \quad \text{für} \quad z = \pi, \tag{5'}</mrow>
+                </md>
+                wobei wir der Einfachheit halber
+                <md>
+                    <mrow>\int_\alpha^\beta (p(x))^{-\frac{1}{2}} dx = \pi</mrow>
+                </md>
+                angenommen haben <mdash/> was man ja durch eine Multiplikation der unabhängigen Variablen mit einer Konstanten stets erreichen kann; <m>h'</m> und <m>H'</m> sind zwei Konstanten, die man durch die <m>h</m>, <m>H</m> leicht ausdrücken kann. Wir bezeichnen die Sturm-Liouvilleschen Funktionen, die aus der Differentialgleichung <xref ref="haar-1910-eq-4p" text="custom">(4')</xref> entspringen, mit
+                <md>
+                    <mrow>v_1(z), v_2(z), v_3(z), \cdots</mrow>
+                </md>
+                <!-- page 341 (PDF 345) -->
+                und zeigen vorab, daß es eine <em>stetige Funktion gibt, deren Fourier-Reihe in bezug auf dieses Orthogonalsystem nicht konvergiert.</em>
+            </p>
+            <p xml:id="haar-1910-p341">
+                Wir benutzen zu diesem Zwecke eine von Liouville herrührende und von Hobson<!-- Original: footnote *) (PDF 345) --><fn xml:id="haar-1910-fn-7">Cf. Hobson, <pubtitle>Proceedings of the London Mathematical Society</pubtitle>, Ser. 2, Bd. 6 (1908), S. 349.</fn> verschärfte asymptotische Darstellung des <m>n^{\text{ten}}</m> Gliedes dieses Funktionensystems, das wir gleich so normiert denken, daß
+                <md>
+                    <mrow>\int_0^\pi (v_n(z))^2 dz = 1</mrow>
+                </md>
+                ist. Es ist dann für jede Stelle des Intervalls <m>[0, \pi]</m>
+                <md>
+                    <mrow>v_n(z) = \sqrt{\frac{2}{\pi}} \cos nz \Bigl\{1 + \frac{\alpha_n(z)}{n^2}\Bigr\} + \sin nz \Bigl\{\frac{\beta(z)}{n} + \frac{\gamma_n(z)}{n^2}\Bigr\},</mrow>
+                </md>
+                wobei die Funktionen <m>\alpha_n(z)</m>, <m>\gamma_n(z)</m> und <m>\beta(z)</m> unterhalb einer von <m>n</m> und <m>z</m> unabhängigen Grenze <m>A</m> bleiben. Um nun die Existenz einer stetigen Funktion zu beweisen, deren Fourier-Reihe an der Stelle <m>z = a</m> divergiert, genügt es <mdash/> nach dem im <xref ref="haar-1910-kap-1-art-1" text="custom">§ 1</xref> abgeleiteten Satze <mdash/> zu zeigen, daß die Größen
+                <md>
+                    <mrow>\int_0^\pi |K_n(a, t)|\, dt = \int_0^\pi |v_1(a)\, v_1(t) + \cdots + v_n(a)\, v_n(t)|\, dt</mrow>
+                </md>
+                über alle Grenzen wachsen. Wir setzen zu diesem Zwecke
+                <md>
+                    <mrow>K_n(a, t) = \frac{2}{\pi} \sum_{p = 1, \cdots, n} \cos pa \cos pt + \Phi_n(a, t)</mrow>
+                </md>
+                und beweisen, daß <m>|\Phi_n(a, t)|</m> unterhalb einer von <m>n</m>, <m>a</m> und <m>t</m> unabhängigen Grenze bleibt,
+                <md>
+                    <mrow>\int_0^\pi \Bigl|\sum_{p = 1, \cdots, n} \cos pa \cos pt\Bigr|\, dt</mrow>
+                </md>
+                aber über alle Grenzen wächst. Bildet man nämlich <m>\Phi_n(a, t)</m>, so erhält man erstens die Reihen
+                <md>
+                    <mrow xml:id="haar-1910-eq-6" number="yes">\sqrt{\frac{2}{\pi}} \Bigl\{\beta(t) \sum_{p = 1, \cdots, n} \frac{\cos pa \sin pt}{p} + \beta(a) \sum_{p = 1, \cdots, n} \frac{\cos pt \sin pa}{p}\Bigr\}</mrow>
+                </md>
+                und zweitens drei endliche trigonometrische Reihen, deren <m>p^{\text{te}}</m> Glieder bzw. die Nenner <m>p^2</m>, <m>p^3</m>, <m>p^4</m> haben. Da die Zähler jedes Gliedes dieser letzten Reihen absolut genommen kleiner als <m>A^2</m> sind, so sind diese Reihen dem Betrage nach sicherlich kleiner als <m>A^2 \sum\limits_{p = 1, 2, \cdots} \frac{1}{p^2}</m>. Um nun auch zu
+                <!-- page 342 (PDF 346) -->
+                zeigen, daß die Reihen <xref ref="haar-1910-eq-6"/> oder <mdash/> was damit gleichbedeutend ist <mdash/> die Reihen
+                <md>
+                    <mrow>\sum_{p = 1, \cdots, n} \frac{\cos pa \sin pt}{p} \quad \text{bzw.} \quad \sum_{p = 1, \cdots, n} \frac{\cos pt \sin pa}{p}</mrow>
+                </md>
+                unterhalb einer von <m>n</m>, <m>a</m> und <m>t</m> unabhängigen Grenze bleiben, zerlegen wir
+                <md>
+                    <mrow>\sum_{p = 1, \cdots, n} \frac{\cos pa \sin pt}{p} \amp = \frac{1}{2} \Bigl\{\sum_{p = 1, \cdots, n} \frac{\sin p(t + a)}{p} + \sum_{p = 1, \cdots, n} \frac{\sin p(t - a)}{p}\Bigr\},</mrow>
+                    <mrow>\sum_{p = 1, \cdots, n} \frac{\cos pt \sin pa}{p} \amp = \frac{1}{2} \Bigl\{\sum_{p = 1, \cdots, n} \frac{\sin p(t + a)}{p} + \sum_{p = 1, \cdots, n} \frac{\sin p(a - t)}{p}\Bigr\}.</mrow>
+                </md>
+            </p>
+            <p>
+                Da aber die Reihe <m>\sum\limits_{p = 1, 2, \cdots} \frac{\sin pt}{p}</m> die Fourier-Reihe der Funktion <m>\frac{\pi - t}{2}</m> ist, so bleiben die Summen <m>\Bigl|\sum\limits_{p = 1, \cdots, n} \frac{\sin pt}{p}\Bigr|</m> <mdash/> wie in der Theorie der trigonometrischen Reihen gelehrt wird<!-- Original: footnote *) (PDF 346) --><fn xml:id="haar-1910-fn-8">Vgl. etwa Kneser, <pubtitle>Math. Ann.</pubtitle> Bd. 60, S. 402.</fn> <mdash/> unterhalb einer von <m>t</m> und <m>n</m> unabhängigen oberen Grenze, und damit ist gezeigt, daß <m>|\Phi_n(a, t)|</m> endlich bleibt.
+            </p>
+            <p>
+                Es bleibt noch übrig zu beweisen, daß die Größen
+                <md>
+                    <mrow>\omega_n = \int_0^\beta \Bigl|\sum_{p = 1, \cdots, n} \cos pt \cos pa\Bigr|\, dt<!-- As printed (PDF 346, zoomed at 600 dpi): the upper limit is β, where the interval is [0, π]. --></mrow>
+                </md>
+                mit wachsendem <m>n</m> unendlich groß werden. Wir verfahren zu diesem Zwecke ähnlich wie es Herr Lebesgue an der oben genannten Stelle tut.
+            </p>
+            <p>
+                Um die Rechnungen abzukürzen, nehmen wir an, daß die frei gewählte Stelle <m>z = a</m> zwischen 0 und <m>\frac{\pi}{2}</m> liegt, d. h.:
+                <md>
+                    <mrow>0 \lt \delta \lt a \lt \frac{\pi}{2} - \delta.</mrow>
+                </md>
+                <!-- Original: footnote **) inside the display above, printed "δ**)." (PDF 346); a footnote cannot stand in mathematics, so it follows the display. --><fn xml:id="haar-1910-fn-9">Wäre dies nicht der Fall, so müßte man das Integral <m>\omega_\nu</m> erst in geringer Weise abändern, um unsere weiteren Überlegungen anwenden zu können; da es uns aber nur darauf ankommt, zu zeigen, daß es stetige Funktionen gibt, deren Sturm-Liouvillesche Reihe nicht konvergiert, so ist diese Einschränkung unwesentlich.</fn>
+                Nun ist
+                <md>
+                    <mrow>2 \sum_{p = 1, \cdots, n} \cos pt \cos pa = \frac{\sin (2n + 1) \frac{t + a}{2}}{2 \sin \frac{t + a}{2}} + \frac{\sin (2n + 1) \frac{t - a}{2}}{2 \sin \frac{t - a}{2}} - 1;</mrow>
+                </md>
+                da aber der erste Summand in dieser Formel für jeden in Betracht kommenden Wert von <m>n</m> und <m>t</m> absolut genommen kleiner als die kleinere
+                <!-- page 343 (PDF 347) -->
+                der beiden Größen <m>\left|\dfrac{1}{2 \sin \frac{\delta}{2}}\right|</m> und <m>\left|\dfrac{1}{2 \sin \bigl(\frac{3\pi}{4} - \frac{\delta}{2}\bigr)}\right|</m> bleibt, so genügt es offenbar nachzuweisen, daß
+                <md>
+                    <mrow>\omega_n' = \int_0^\pi \left|\frac{\sin \frac{(2n + 1)(t - a)}{2}}{\sin \frac{t - a}{2}}\right| dt = \int_{-\frac{a}{2}}^{\frac{\pi - a}{2}} \left|\frac{\sin (2n + 1) \vartheta}{\sin \vartheta}\right| d\vartheta</mrow>
+                </md>
+                mit wachsendem <m>n</m> unendlich groß wird. Es ist nun offenbar
+                <md>
+                    <mrow>\int_{-\frac{a}{2}}^{\frac{\pi - a}{2}} \left|\frac{\sin (2n + 1) \vartheta}{\sin \vartheta}\right| dt \gt \int_0^{\frac{\pi - a}{2}} \left|\frac{\sin (2n + 1) \vartheta}{\vartheta}\right| d\vartheta.<!-- As printed: "dt" in the first integral, whose variable is ϑ (PDF 347) --></mrow>
+                </md>
+                Betrachten wir nun die Intervalle, in denen
+                <md>
+                    <mrow>|\sin (2n + 1) \vartheta| \gt \sin \frac{\pi}{8} = \mu</mrow>
+                </md>
+                ist;
+                <md>
+                    <mrow>i_p = \left[\pi \frac{\frac{1}{8} + p}{2n + 1},\ \pi \frac{\frac{7}{8} + p}{2n + 1}\right]</mrow>
+                </md>
+                ist ein solches Intervall; da
+                <md>
+                    <mrow>\int\limits_{(i_p)} \frac{\mu}{\vartheta}\, d\vartheta = \mu \log \Bigl(1 + \frac{6}{8p + 1}\Bigr)</mrow>
+                </md>
+                ist, so ist sicherlich
+                <md>
+                    <mrow>\omega_n' \geqq \mu \sum_{p = 1, \cdots, \nu} \log \Bigl(1 + \frac{6}{8p + 1}\Bigr),</mrow>
+                </md>
+                wobei <m>\nu</m> die kleinste ganze Zahl bedeutet von der Eigenschaft, daß <m>\pi \dfrac{\bigl(\frac{7}{8} + \nu\bigr)}{2n + 1} \leqq \dfrac{\pi - a}{2}</m>. Nun wächst aber diese Zahl <m>\nu</m> <mdash/> die noch von <m>n</m> abhängt <mdash/> mit wachsendem <m>n</m> über alle Grenzen; da ferner die unendliche Reihe
+                <md>
+                    <mrow>\sum_{p = 1, 2, \cdots} \log \Bigl(1 + \frac{6}{8p + 1}\Bigr)</mrow>
+                </md>
+                divergiert<!-- Original: footnote *) (PDF 347) --><fn xml:id="haar-1910-fn-10">Man beweist die Divergenz dieser Reihe von positiven Gliedern am einfachsten, indem man zeigt, daß das Produkt <m>p \log \Bigl(1 + \frac{6}{8p + 1}\Bigr)</m> für <m>p = \infty</m> den Grenzwert <m>\frac{3}{4}</m> hat.</fn>, so kann man <m>n</m> so groß wählen, daß <m>\omega_n</m> größer als eine beliebige Zahl wird.
+            </p>
+            <!-- page 344 (PDF 348) -->
+            <p>
+                Daraus können wir aber <mdash/> auf Grund unseres allgemeinen Satzes in <xref ref="haar-1910-kap-1-art-1" text="custom">§ 1</xref> <mdash/> schließen, daß es eine stetige Funktion <m>F(z)</m> gibt, deren Fourier-Reihe in bezug auf die <m>v_n(z)</m> an der Stelle <m>z = a</m> divergiert.
+            </p>
+            <p xml:id="haar-1910-p344">
+                Nachdem wir die Existenz dieser stetigen Funktion <m>F(z)</m> bewiesen haben, ist es nun leicht zu zeigen, daß <em>die in bezug auf die <m>u_n(x)</m> gebildete Fourier-Reihe der stetigen Funktion</em>
+                <md>
+                    <mrow>\overline{F}(x) = (p(x))^{-\frac{1}{4}} F\Bigl(\int_\alpha^x (p(x))^{-\frac{1}{2}} dx\Bigr)</mrow>
+                </md>
+                <em>divergent ist.</em> Da nämlich vermöge unserer Substitution
+                <md>
+                    <mrow>v_n(z) = (p(x))^{\frac{1}{4}}\, u_n(x), \quad dz = (p(x))^{-\frac{1}{2}} dx</mrow>
+                </md>
+                ist, so finden wir
+                <md>
+                    <mrow>\int_\alpha^\beta \overline{F}(x)\, u_n(x)\, dx \amp = \int_\alpha^\beta (p(x))^{-\frac{1}{4}} F\Bigl(\int_\alpha^x p(x)^{-\frac{1}{2}} dx\Bigr) (p(x))^{-\frac{1}{4}}\, v_n(z)\, dx</mrow>
+                    <mrow>\amp = \int_0^\pi F(z)\, v_n(z)\, dz.</mrow>
+                </md>
+                Da aber die Reihe
+                <md>
+                    <mrow>\sum_{n = 1, 2, \cdots} v_n(z) \int_0^\pi F(z)\, v_n(z)\, dz</mrow>
+                </md>
+                an der Stelle <m>z = a</m> divergiert, so gilt dasselbe auch von der Reihe
+                <md>
+                    <mrow>\sum_{n = 1, 2, \cdots} u_n(x) \int_\alpha^\beta \overline{F}(x)\, u_n(x)\, dx = (p(x))^{-\frac{1}{4}} \sum_{n = 1, 2, \cdots} v_n(z) \int_0^\pi F(z)\, v_n(z)\, dz</mrow>
+                </md>
+                an der Stelle <m>x = b</m>, die vermöge der Transformation
+                <md>
+                    <mrow>z = \int_\alpha^x (p(x))^{-\frac{1}{4}} dx<!-- As printed (PDF 348, zoomed at 600 dpi): the exponent is -1/4 here and in the footnote, where the substitution above has -1/2. --></mrow>
+                </md>
+                der Stelle <m>z = a</m> entspricht<!-- Original: footnote *) (PDF 348) --><fn xml:id="haar-1910-fn-11">Daß es eine solche Stelle <m>b</m> gibt, für die <m>a = \int_\alpha^b p(x)^{-\frac{1}{4}} dx</m> ist, wenn <m>0 \lt a \lt \pi</m>, folgt unmittelbar daraus, daß die stetige Funktion <m>z = \int_\alpha^x p(x)^{-\frac{1}{4}} dx</m> an den Stellen <m>x = \alpha</m>, bezw. <m>x = \beta</m> die Werte 0 bezw. <m>\pi</m> annimmt; es muß daher zwischen <m>\alpha</m> und <m>\beta</m> eine Stelle <m>b</m> existieren, wo sie den zwischen 0 und <m>\pi</m> liegenden Wert <m>a</m> annimmt.</fn>. Damit ist unsere Behauptung bewiesen.
+            </p>
+        </subsection>
+        <!-- page 345 (PDF 349) -->
+        <!-- Original: § 3. -->
+        <subsection xml:id="haar-1910-kap-1-art-3">
+            <title>Anwendung auf die Kugelfunktionen</title>
+            <p>
+                Als <m>n^{\text{te}}</m> Kugelfunktion oder <m>n^{\text{tes}}</m> Legendre-Polynom <m>P_n(x)</m> bezeichnet man diejenige Lösung der Differentialgleichung
+                <md>
+                    <mrow xml:id="haar-1910-eq-7" number="yes">\frac{d}{dx}\Bigl((1 - x^2) \frac{dy}{dx}\Bigr) + n(n + 1) y = 0,</mrow>
+                </md>
+                die an den Stellen <m>x = -1</m> und <m>x = +1</m> endlich bleibt. Sind <m>n</m> und <m>m</m> verschieden, so ist
+                <md>
+                    <mrow>\int_{-1}^{+1} P_n(x)\, P_m(x)\, dx = 0,</mrow>
+                </md>
+                und es ist üblich, die <m>P_n(x)</m> so zu normieren, daß
+                <md>
+                    <mrow>\int_{-1}^{+1} (P_n(x))^2 dx = \frac{2}{2n + 1}</mrow>
+                </md>
+                ist. Das System der Legendre-Polynome ist kein Sturm-Liouvillesches Orthogonalsystem, da in der Differentialgleichung <xref ref="haar-1910-eq-7"/> der Koeffizient von <m>\frac{d^2 y}{dx^2}</m> an den Stellen <m>x = 1</m> und <m>x = -1</m> verschwindet. Wir wollen zeigen, daß es stetige Funktionen gibt, deren Kugelfunktionenreihe divergiert.
+            </p>
+            <p>
+                Setzen wir, wie früher
+                <md>
+                    <mrow>K_n(x, t) = \sum_{p = 0, 1, 2, \cdots, n} \frac{2p + 1}{2} P_p(x)\, P_p(t),</mrow>
+                </md>
+                so ist die <m>n^{\text{te}}</m> Teilsumme der Kugelfunktionenreihe einer Funktion <m>f(x)</m>:
+                <md>
+                    <mrow>[f(x)]_n = \int_{-1}^{+1} K_n(x, t)\, f(t)\, dt,</mrow>
+                </md>
+                und wir haben daher zu zeigen, daß die unendlich vielen Größen <m>\int\limits_{-1}^{+1} |K_n(x, t)|\, dt</m> nicht unterhalb einer von <m>n</m> unabhängigen Grenze bleiben. Wir zeigen dies für die Stelle <m>x = 0</m>.
+            </p>
+            <p>
+                Eine wohlbekannte Formel lehrt<!-- Original: footnote *) (PDF 349) --><fn xml:id="haar-1910-fn-12">Vgl. Christoffel, <pubtitle>Journal für Mathematik</pubtitle> Bd. 55, S. 73.</fn>, daß
+                <md>
+                    <mrow>K_n(x, t) = \frac{n + 1}{2}\, \frac{P_{n+1}(x)\, P_n(t) - P_n(x)\, P_{n+1}(t)}{x - t}</mrow>
+                </md>
+                <!-- page 346 (PDF 350) -->
+                ist; und da <m>P_n(0)</m> für jeden ungeraden Index verschwindet, genügt es zu beweisen, daß die Größen
+                <md>
+                    <mrow>\omega_{2n} = \frac{2n + 1}{2} |P_{2n}(0)| \int_{-1}^{+1} \left|\frac{P_{2n+1}(t)}{t}\right| dt</mrow>
+                </md>
+                mit wachsendem <m>n</m> unendlich groß werden. Wir wenden zu diesem Zweke<!-- As printed: "Zweke" (PDF 350) --> die oft gebrauchte Approximationsformel an:
+                <md>
+                    <mrow>P_n(\cos \theta) = \sqrt{\frac{2}{n\pi \sin \theta}} \Bigl[\cos \Bigl(\Bigl(n + \frac{1}{2}\Bigr) \theta - \frac{\pi}{4}\Bigr) + \frac{\alpha_n(\theta)}{n}\Bigr],</mrow>
+                </md>
+                die innerhalb des Intervalls <m>[-1 + \varepsilon, 1 - \varepsilon]</m> für jeden Wert des Index <m>n</m> die Kugelfunktionen darstellt, wobei <m>\varepsilon</m> eine von Null verschiedene positive Zahl bedeutet; die Funktionen <m>a_n(\theta)</m><!-- As printed: italic a here (zoomed at 600 dpi), Greek α in the formula above (PDF 350) --> bleiben unterhalb einer von <m>n</m> und <m>\theta</m> unabhängigen Grenze, wenn <m>\cos \theta</m> im Intervall <m>[-1 + \varepsilon, 1 - \varepsilon]</m> variiert. Diese Formel zeigt unmittelbar, daß
+                <md>
+                    <mrow>\mathop{L}\limits_{n = \infty} \sqrt{n\pi}\, |P_{2n}(0)| = 1</mrow>
+                </md>
+                ist, und daraus folgt, daß die <m>\omega_{2n}</m> sicherlich über alle Grenzen wachsen, wenn die Größen
+                <md>
+                    <mrow>\sqrt{2n + 1} \int_{-1}^{+1} \left|\frac{P_{2n+1}(t)}{t}\right| dt \gt \sqrt{2n + 1} \int_0^{-\frac{1}{\sqrt{2}}} \left|\frac{P_{2n+1}(t)}{t}\right| dt = \omega_{2n}'</mrow>
+                </md>
+                mit wachsendem <m>n</m> unendlich groß werden. Um dies nachzuweisen, setzen wir
+                <md>
+                    <mrow>t = \cos \Bigl(\vartheta + \frac{\pi}{2}\Bigr) = -\sin \vartheta.</mrow>
+                </md>
+                Wir erhalten
+                <md>
+                    <mrow>\omega_{2n}' = \sqrt{2n + 1} \int_0^{\frac{\pi}{4}} \left|\frac{P_{2n+1}\bigl(\cos \bigl(\vartheta + \frac{\pi}{2}\bigr)\bigr)}{\sin \vartheta} \cos \vartheta\right| d\vartheta;</mrow>
+                </md>
+                da aber im ganzen Intervall <m>\bigl[0, \frac{\pi}{4}\bigr]</m>
+                <md>
+                    <mrow>\cos \vartheta \geqq \frac{1}{\sqrt{2}} \quad \text{und} \quad \sin \vartheta \leqq \vartheta</mrow>
+                </md>
+                ist, so finden wir
+                <md>
+                    <mrow>\omega_{2n}' \gt \sqrt[4]{2} \int_0^{\frac{\pi}{4}} \left|\frac{\sqrt{\frac{2n + 1}{2} \cos \vartheta}\, P_{2n+1}\bigl(\cos \bigl(\vartheta + \frac{\pi}{2}\bigr)\bigr)}{\vartheta}\right| d\vartheta.</mrow>
+                </md>
+                <!-- page 347 (PDF 351) -->
+                Es ist aber zufolge unserer Approximationsformel
+                <md>
+                    <mrow>\sqrt{\frac{2n + 1}{2} \cos \vartheta}\, P_{2n+1}\Bigl(\cos \Bigl(\vartheta + \frac{\pi}{2}\Bigr)\Bigr) \amp = \frac{1}{\sqrt{\pi}} \left(\cos \Bigl(\Bigl(2n + \frac{3}{2}\Bigr) \Bigl(\vartheta + \frac{\pi}{2}\Bigr) - \frac{\pi}{4}\Bigr) + \frac{\alpha_{2n+1}\bigl(\vartheta + \frac{\pi}{2}\bigr)}{2n + 1}\right)</mrow>
+                    <mrow>\amp = \frac{1}{\sqrt{\pi}} \left((-1)^{n+1} \sin \Bigl(2n + \frac{3}{2}\Bigr) \vartheta + \frac{\alpha_{2n+1}\bigl(\vartheta + \frac{\pi}{2}\bigr)}{2n + 1}\right)</mrow>
+                </md>
+                Setzen wir zur Abkürzung <m>\sin \frac{\pi}{8} = \mu</m> und wählen fortan <m>n</m> so groß, daß <m>\left|\dfrac{\alpha_{2n+1}\bigl(\vartheta + \frac{\pi}{2}\bigr)}{2n + 1}\right| \lt \dfrac{\mu}{2}</m> ist für jeden Wert von <m>\vartheta</m>, der im Intervall <m>\bigl[0, \frac{\pi}{4}\bigr]</m> liegt. Ist <m>\vartheta</m> zwischen den Grenzen <m>\pi \dfrac{\frac{1}{8} + p}{2n + \frac{3}{2}}</m> und <m>\pi \dfrac{\frac{7}{8} + p}{2n + \frac{3}{2}}</m> eingeschlossen, wobei <m>p</m> eine ganze Zahl bedeutet, so ist sicherlich
+                <md>
+                    <mrow>\Bigl|\sin \Bigl(2n + \frac{3}{2}\Bigr) \vartheta\Bigr| \gt \mu</mrow>
+                </md>
+                und da <m>\left|\dfrac{\alpha_{2n+1}\bigl(\vartheta + \frac{\pi}{2}\bigr)}{2n + 1}\right| \lt \dfrac{\mu}{2}</m> ist, so finden wir
+                <md>
+                    <mrow>\sqrt{\frac{2n + 1}{2} \cos \vartheta}\, P_{2n+1}\Bigl(\cos \Bigl(\vartheta + \frac{\pi}{2}\Bigr)\Bigr) \gt \frac{\mu}{2\sqrt{\pi}}.</mrow>
+                </md>
+            </p>
+            <p>
+                Wir haben folglich für das zwischen diesen Grenzen genommene Integral:
+                <md>
+                    <mrow>\int\limits_{(i_p)} \left|\frac{\sqrt{\frac{2n + 1}{2} \cos \vartheta}\, P_{2n+1}\bigl(\cos \bigl(\vartheta + \frac{\pi}{2}\bigr)\bigr)}{\vartheta}\right| d\vartheta \gt \frac{\mu}{2\sqrt{\pi}} \log \Bigl(1 + \frac{6}{8p + 1}\Bigr).</mrow>
+                </md>
+                Nun liegen aber die Intervalle <m>\left[\pi \dfrac{\frac{1}{8} + p}{2n + \frac{3}{2}}, \pi \dfrac{\frac{7}{8} + p}{2n + \frac{3}{2}}\right]</m> im Intervall <m>\bigl[0, \frac{\pi}{4}\bigr]</m>, sowie <m>0 \leqq p \leqq \frac{n - 1}{2}</m> ist, und wir erhalten also
+                <md>
+                    <mrow>\omega_{2n}' \gt \frac{\sqrt[4]{2}\, \mu}{2\sqrt{\pi}} \sum_{p = 1, 2, \cdots, \frac{n - 1}{2}} \log \Bigl(1 + \frac{6}{8p + 1}\Bigr).</mrow>
+                </md>
+                <!-- page 348 (PDF 352) -->
+                Aus der Divergenz der unendlichen Reihe<!-- A short vertical stroke stands before the Σ on the page (PDF 352), with no partner; taken to be a printing mark and not transcribed. --> <m>\sum\limits_{p = 1, \cdots} \log \Bigl(1 + \frac{6}{8p + 1}\Bigr)</m> folgt aber unmittelbar, daß die <m>\omega_{2n}'</m> über alle Grenzen wachsen, und damit ist unsere Behauptung bewiesen.
+            </p>
+            <!-- A short centred rule separates the following paragraphs from the proof above (PDF 352). -->
+            <p>
+                Unser allgemeines Kriterium ist ohne jede Schwierigkeit auch in solchen Fällen anwendbar, wo man die Orthogonalreihen mit irgend einem <em>Summationsverfahren <q>summieren</q></em> will. Man versteht darunter folgendes: Die unendlichvielen in der Punktmenge <m>M</m> definierten Funktionen
+                <md>
+                    <mrow>a_1(n), a_2(n), a_3(n), \cdots</mrow>
+                </md>
+                besitzen die Eigenschaft, daß für einen bestimmten Wert, etwa für <m>n = n_0</m>, der Häufungsstelle der Punktmenge <m>M</m> ist,
+                <md>
+                    <mrow>\mathop{L}\limits_{n = n_0} a_p(n) = 1 \qquad (p = 1, 2, 3, \cdots)</mrow>
+                </md>
+                ist. Betrachten wir nun eine beliebige unendliche Reihe
+                <md>
+                    <mrow>u_1 + u_2 + u_3 + \cdots,</mrow>
+                </md>
+                die aber so beschaffen ist, daß die Reihe
+                <md>
+                    <mrow>a_1(n) u_1 + a_2(n) u_2 + a_3(n) u_3 + \cdots</mrow>
+                </md>
+                für jeden Wert von <m>n</m>, der der Punktmenge <m>M</m> angehört, konvergiert. Existiert nun der Limes:
+                <md>
+                    <mrow>S = \mathop{L}\limits_{n = n_0} (a_1(n) u_1 + a_2(n) u_2 + a_3(n) u_3 + \cdots),</mrow>
+                </md>
+                so sagen wir, daß <em>die vorgelegte Reihe mit Hilfe der durch die Funktionen <m>a_p(n)</m> gegebenen Summationsmethode summierbar ist, und ordnen ihr <m>S</m> als <q>Summe</q> zu.</em>
+            </p>
+            <p>
+                Wenn die unendlichen Reihen:
+                <md>
+                    <mrow>K(n; a, t) = a_1(n)\, \varphi_1(a)\, \varphi_1(t) + a_2(n)\, \varphi_2(a)\, \varphi_2(t) + \cdots</mrow>
+                </md>
+                für jeden in Betracht kommenden Wert von <m>n</m> konvergieren, so liefern die Untersuchungen des <xref ref="haar-1910-kap-1-art-1" text="custom">§ 1</xref> den folgenden Satz:
+            </p>
+            <!-- Original: unnumbered Satz in italics (PDF 352) -->
+            <theorem xml:id="haar-1910-satz-summation">
+                <statement>
+                    <p>
+                        Ist
+                        <md>
+                            <mrow>\text{lim. sup.} \int_\alpha^\beta |K(n; a, t)|\, dt = \infty,</mrow>
+                        </md>
+                        so kann man eine stetige Funktion angeben, deren Fourier-Reihe (in bezug auf die <m>\varphi_p(s)</m>) an der Stelle <m>s = a</m> mit Hilfe des durch das Funktionensystem <m>a_p(n)</m> gegebenen Summationsverfahrens nicht summierbar ist.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+    </section>
+
+    <!-- page 349 (PDF 353) -->
+    <!-- Original: Kapitel II. -->
+    <section xml:id="haar-1910-kap-2">
+        <title>Theorie der Summation</title>
+        <introduction>
+            <p>
+                Ist
+                <md>
+                    <mrow>\varphi_1(s), \varphi_2(s), \cdots, \varphi_n(s), \cdots</mrow>
+                </md>
+                ein beliebiges im Intervall <m>[\alpha, \beta]</m> definiertes orthogonales Funktionensystem, so sagen wir, daß eine im Intervall <m>[\alpha, \beta]</m> definierte Funktion <m>f(s)</m> dem <q><em>Bereiche</em></q> dieses Funktionensystems angehört, wenn man zu jeder beliebig kleinen Zahl <m>\delta</m> <m>n</m> Konstanten <m>c_1, \cdots, c_n</m> so bestimmen kann, daß im ganzen Intervall
+                <md>
+                    <mrow>|f(s) - c_1 \varphi_1(s) - c_2 \varphi_2(s) - \cdots - c_n \varphi_n(s)| \lt \delta</mrow>
+                </md>
+                ist. Die Menge dieser Funktionen <m>f(s)</m> bildet den <em>Bereich</em> des vorgelegten Orthogonalsystems. Dieser Begriff spielt in der Summationstheorie eine überaus wichtige Rolle, da man nur für Funktionen des Bereiches die Fourier-Reihe so summieren kann, daß die durch Summation entstandene Funktionenfolge gleichmäßig konvergent sei. Übrigens ist dieser Begriff des Bereiches bei den bekannten Beispielen ein sehr umfassender; beispielsweise besteht er bei den trigonometrischen Funktionen, bei den Legendre-Polynomen oder auch bei einem beliebigen Orthogonalsystem, das aus einer Differentialgleichung entspringt, aus allen stetigen Funktionen, die nötigenfalls noch bestimmte Randbedingungen befriedigen. Allgemein können wir sagen: sind alle <em>analytischen</em> Funktionen nach den Funktionen eines Orthogonalsystems entwickelbar, so gehören alle <em>stetigen</em> Funktionen des Intervalls <mdash/> vermöge des bekannten Weierstraßschen Satzes <mdash/> zu dem Bereiche dieses Funktionensystems.
+            </p>
+        </introduction>
+
+        <!-- Original: § 1. -->
+        <subsection xml:id="haar-1910-kap-2-art-1">
+            <title>Ein Hilfssatz</title>
+            <p>
+                Wir haben im <xref ref="haar-1910-kap-1" text="custom">Kapitel I</xref> bewiesen, daß man, wenn das vorgelegte orthogonale Funktionensystem eine bestimmte Bedingung erfüllt, immer eine stetige Funktion angeben kann, deren in bezug auf dieses System gebildete Fourier-Reihe an einer gegebenen Stelle divergiert. Wir werden jetzt zeigen, daß diese Bedingung für diejenigen Orthogonalsysteme, deren Bereich alle stetigen Funktionen umfaßt, auch <em>notwendig</em> ist, damit eine solche Funktion existiere. Zu diesem Zwecke beweisen wir folgenden einfachen Hilfssatz<!-- Original: footnote *) (PDF 353) --><fn xml:id="haar-1910-fn-13">Als Spezialfall dieses Satzes ergibt sich ein von Herrn H. Lebesgue ausgesprochenes Theorem (<pubtitle>Rendiconti del Circolo matematico di Palermo</pubtitle> Bd. 26 (1908), S. 325).</fn>:
+            </p>
+            <!-- page 350 (PDF 354) -->
+            <!-- Original: unnumbered Hilfssatz in italics (PDF 354); the labels A) and B) are upright -->
+            <lemma xml:id="haar-1910-hilfssatz">
+                <statement>
+                    <p>
+                        Jeder Funktion <m>f(s)</m> einer bestimmten Funktionenklasse möge eine Reihe reeller Funktionen <m>f_1(s), f_2(s), \cdots</m> zugeordnet sein; in Zeichen
+                        <md>
+                            <mrow>f(s) \sim f_1(s), f_2(s), \cdots.</mrow>
+                        </md>
+                        Diese Zuordnung besitze folgende Eigenschaften:
+                    </p>
+                    <p xml:id="haar-1910-annahme-a">
+                        A) Ist
+                        <md>
+                            <mrow>f(s) \sim f_1(s), f_2(s), \cdots</mrow>
+                        </md>
+                        und
+                        <md>
+                            <mrow>g(s) \sim g_1(s), g_2(s), \cdots,</mrow>
+                        </md>
+                        so ist
+                        <md>
+                            <mrow>f(s) + g(s) \sim f_1(s) + g_1(s), f_2(s) + g_2(s), \cdots.</mrow>
+                        </md>
+                    </p>
+                    <p xml:id="haar-1910-annahme-b">
+                        B) Es sei für jedes <m>s</m> stets <m>|f_p(s)|</m> kleiner als die obere Grenze von <m>|f(s)|</m> multipliziert mit einer Größe <m>M</m>, die für alle Funktionen der Klasse dieselbe ist: <m>|f_p(s)| \lt M \cdot \text{Max}\, |f(s)|</m>.
+                    </p>
+                    <p>
+                        Wenn nun <m>f'(s), f''(s), \cdots</m> eine Reihe von Funktionen sind, die gleichmäßig in <m>s</m> gegen die Funktion <m>f(s)</m> konvergieren, und wenn die zu <m>f^{(n)}(s)</m> vermöge unserer Zuordnung zugeordnete Funktionenfolgen gleichmäßig in <m>s</m> bezw. gegen <m>F^{(n)}(s)</m> konvergieren, d. h. gleichmäßig in <m>s</m> die Limesgleichungen bestehen
+                        <md>
+                            <mrow xml:id="haar-1910-eq-8" number="yes">\mathop{L}\limits_{p = \infty} f_p^{(n)}(s) = F^{(n)}(s),</mrow>
+                        </md>
+                        so konvergiert die zu <m>f(s)</m> zugeordnete Funktionenfolge gleichmäßig gegen eine Funktion <m>F(s)</m>, und es ist
+                        <md>
+                            <mrow>\mathop{L}\limits_{n = \infty} F^{(n)}(s) = F(s).</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </lemma>
+            <p>
+                Aus der Konvergenz der Reihe <m>f'(s), f''(s), \cdots</m> gegen die Funktion <m>f(s)</m> folgt nämlich, daß bei hinreichend großen <m>q</m> und <m>q'</m>:
+                <md>
+                    <mrow>|f^{(q)}(s) - f^{(q')}(s)| \lt \varepsilon</mrow>
+                </md>
+                ist, wie klein auch <m>\varepsilon</m> gewählt sei; da ferner, wegen unserer ersten Annahme, die zu der Funktion <m>f^{(q)}(s) - f^{(q')}(s)</m> zugeordnete Reihe aus den Differenzen <m>f_p^{(q)}(s) - f_p^{(q')}(s)</m> besteht, so folgt aus der zweiten Annahme, daß
+                <md>
+                    <mrow xml:id="haar-1910-eq-9" number="yes">|f_p^{(q)}(s) - f_p^{(q')}(s)| \lt \varepsilon M</mrow>
+                </md>
+                ist für genügend große <m>q</m> und <m>q'</m> und beliebiges <m>p</m>. Da aber die Limesgleichungen <xref ref="haar-1910-eq-8"/> bestehen, so können wir zu den festgewählten Indizes <m>q, q'</m> den Index <m>p</m> noch so groß wählen, daß
+                <md>
+                    <mrow>|F^{(q')}(s) - f_p^{(q')}(s)| \lt \varepsilon \quad \text{und} \quad |F^{(q)}(s) - f_p^{(q)}(s)| \lt \varepsilon</mrow>
+                </md>
+                wird. Aus den letzten drei Ungleichungen folgt aber durch Addition
+                <md>
+                    <mrow>|F^{(q)}(s) - F^{(q')}(s)| \lt (M + 2) \varepsilon</mrow>
+                </md>
+                und diese Ungleichung sagt aus, daß <em>die Funktionen <m>F^{(n)}(s)</m> gleichmäßig gegen eine Funktion <m>F(s)</m> konvergieren.</em>
+            </p>
+            <!-- page 351 (PDF 355) -->
+            <p>
+                Um zu zeigen, daß diese Funktion <m>F(s)</m> der gleichmäßige Limes der zu <m>f(s)</m> zugeordneten Funktionenfolge <m>f_1(s), f_2(s), \cdots</m> ist, bemerken wir, daß bei genügend großem <m>n</m> und beliebigem <m>p</m>
+                <md>
+                    <mrow>|f_p^{(n)}(s) - f_p(s)| \lt \varepsilon M</mrow>
+                </md>
+                ausfällt. Dies folgt aus unseren Annahmen <xref ref="haar-1910-annahme-a" text="custom">A)</xref> und <xref ref="haar-1910-annahme-b" text="custom">B)</xref> genau so, wie die oben abgeleitete Ungleichung <xref ref="haar-1910-eq-9"/>. Wir wählen <m>n</m> überdies so groß, daß
+                <md>
+                    <mrow>|F(s) - F^{(n)}(s)| \lt \varepsilon</mrow>
+                </md>
+                ist, und bestimmen dann zu diesem festen Index <m>n</m> eine Größe <m>P</m> derart, daß
+                <md>
+                    <mrow>|F^{(n)}(s) - f_p^{(n)}(s)| \lt \varepsilon</mrow>
+                </md>
+                ist, sowie <m>p \gt P</m> ist. Durch Addition der letzten drei Ungleichungen erkennen wir, daß
+                <md>
+                    <mrow>|F(s) - f_p(s)| \lt (M + 2) \varepsilon</mrow>
+                </md>
+                ist für jedes hinreichend große <m>p</m>; damit aber ist unser Satz bewiesen<!-- Original: footnote *) (PDF 355) --><fn xml:id="haar-1910-fn-14">Man beachte, daß bei dem Beweise dieses Satzes der Umstand, daß die auftretenden Funktionen nur von einer Veränderlichen abhängen, gar nicht benutzt wurde. Der Satz bleibt daher richtig, wenn alle vorkommenden Funktionen von mehreren unabhängigen Variablen abhängen.</fn>.
+            </p>
+            <p>
+                Wir wollen aus diesem Satz sofort eine wichtige Folgerung ziehen.
+            </p>
+            <p>
+                Wir ordnen jeder Funktion <m>f(s)</m> die Funktionen <m>f_p(s)</m> zu, die im ganzen Intervall <m>[\alpha, \beta]</m> den Wert haben, den die <m>p^{\text{te}}</m> Teilsumme der in bezug auf das Orthogonalsystem <m>\varphi_1(s), \varphi_2(s), \cdots</m> gebildeten Fourier-Reihe von <m>f(s)</m> an einer beliebigen Stelle, etwa <m>s = a</m>, annimmt:
+                <md>
+                    <mrow>f_p(s) = [f(a)]_p = \int_\alpha^\beta K_p(a, t)\, f(t)\, dt.</mrow>
+                </md>
+                Diese Zuordnnng<!-- As printed: "Zuordnnng" (PDF 355, zoomed at 600 dpi) --> erfüllt offenbar die Bedingung <xref ref="haar-1910-annahme-a" text="custom">A)</xref>. Ist aber noch außerdem
+                <md>
+                    <mrow>\int_\alpha^\beta |K_p(a, t)|\, dt \lt M,</mrow>
+                </md>
+                wo <m>M</m> eine von <m>p</m> unabhängige Zahl bedeutet, so ist auch unsere zweite Annahme <xref ref="haar-1910-annahme-b" text="custom">B)</xref> erfüllt. Verstehen wir unter <m>\varphi(s)</m> irgend ein endliches Aggregat unserer Orthogonalfunktionen
+                <md>
+                    <mrow>\varphi(s) = a_1 \varphi_1(s) + \cdots + a_n \varphi_n(s),</mrow>
+                </md>
+                so konvergiert offenbar die zu <m>\varphi(s)</m> zugeordnete Funktionenfolge gleichmäßig gegen den Wert dieser Funktion an der Stelle <m>s = a</m>. Ist nun <m>f(s)</m> eine beliebige Funktion des Bereiches unseres Orthogonalsystems, so können wir aus den soeben betrachteten Funktionen <m>\varphi(s)</m> eine gleichmäßig
+                <!-- page 352 (PDF 356) -->
+                gegen <m>f(s)</m> konvergente Folge <m>\varphi'(s), \varphi''(s), \cdots</m> herausgreifen. Nach dem soeben bewiesenen Hilfssatze muß dann auch die zu <m>f(s)</m> zugeordnete Reihe
+                <md>
+                    <mrow>[f(a)]_1, [f(a)]_2, \cdots</mrow>
+                </md>
+                gegen <m>f(a)</m> konvergieren. Damit ist aber gezeigt, daß, <em>wenn</em>
+                <md>
+                    <mrow>\int_\alpha^\beta |K_p(a, t)|\, dt \lt M \qquad (p = 1, 2, 3, \cdots)</mrow>
+                </md>
+                <em>ist, die Fourier-Reihe jeder Funktion, die dem Bereiche dieses Orthogonalsystems angehört, an der Stelle <m>s = a</m> konvergiert.</em> Dieser Satz lehrt, daß in dem sehr allgemeinen Falle, daß der Bereich unseres Orthogonalsystems alle stetigen Funktionen enthält, die <xref ref="haar-1910-kriterium" text="custom">S. 336</xref> gegebene hinreichende Bedingung für die Existenz einer nach diesem Orthogonalsystem nicht entwickelbaren stetigen Funktion auch <em>notwendig</em> ist.
+            </p>
+        </subsection>
+
+        <!-- Original: § 2. -->
+        <subsection xml:id="haar-1910-kap-2-art-2">
+            <title>Anwendung auf die Theorie der trigonometrischen und Sturm-Liouvilleschen Reihen</title>
+            <p>
+                Mit Rücksicht auf die folgenden Ausführungen wollen wir vorab zwei Sätze aus der klassischen Theorie der trigonometrischen Reihen auf Grund unseres Hilfssatzes <xref ref="haar-1910-hilfssatz" text="custom">S. 350</xref> ableiten:
+            </p>
+            <p>
+                1) Durch das sog. Poissonsche Integral
+                <md>
+                    <mrow>f_r(s) = \frac{1}{2\pi} \int_0^{2\pi} \frac{1 - r^2}{1 - 2r \cos (s - t) + r^2} f(t)\, dt</mrow>
+                </md>
+                wird jeder Funktion <m>f(s)</m> eine Funktionenmemge<!-- As printed: "Funktionenmemge" (PDF 356, zoomed at 600 dpi) --> <m>f_r(s)</m> zugeordnet. Diese Zuordnung erfüllt offenbar die Annahme <xref ref="haar-1910-annahme-a" text="custom">A)</xref> unseres Hilfssatzes. Da aber
+                <md>
+                    <mrow>\frac{1 - r^2}{1 - 2r \cos (s - t) + r^2}</mrow>
+                </md>
+                stets positiv ist, wenn <m>r \lt 1</m> ist, und da infolgedessen
+                <md>
+                    <mrow>\amp \frac{1}{2\pi} \int_0^{2\pi} \left|\frac{1 - r^2}{1 - 2r \cos (s - t) + r^2}\right| dt</mrow>
+                    <mrow>\amp = \frac{1}{2\pi} \int_0^{2\pi} \Bigl\{1 + 2 \sum_{n = 1, 2, \cdots} r^n \cos n(s - t)\Bigr\}\, dt = 1</mrow>
+                </md>
+                ist, für jeden in Betracht kommenden Wert von <m>r</m> und <m>s</m>, so folgt, daß <m>f_r(s)</m> absolut genommen kleiner als das Maximum von <m>|f(s)|</m> ist, wie auch <m>r</m> und <m>s</m> gewählt sind. Mit anderen Worten, die durch das Poissonsche
+                <!-- page 353 (PDF 357) -->
+                Integral gegebene Zuordnung erfüllt auch die Annahme <xref ref="haar-1910-annahme-b" text="custom">B)</xref>. Bekanntlich ist aber für jeden Wert <m>r \lt 1</m>
+                <md>
+                    <mrow>f_r(s) \amp = \frac{1}{2\pi} \int_0^{2\pi} f(t)\, dt</mrow>
+                    <mrow>\amp + \frac{1}{\pi} \sum_{n = 1, 2, \cdots} r^n \Bigl\{\cos ns \int_0^{2\pi} f(t) \cos nt\, dt + \sin ns \int_0^{2\pi} f(t) \sin nt\, dt\Bigr\},</mrow>
+                </md>
+                wobei die rechts stehende Reihe für <m>r \lt 1</m> absolut und gleichmäßig konvergiert. Wir sehen daraus, daß die zu den Funktionen <m>\cos ns</m> bezw. <m>\sin ns</m> zugeordneten Funktionenmengen gleichmäßig gegen diese Funktionen konvergieren, wenn der Parameter <m>r</m> gegen 1 konvergiert. Eine unmittelbare Folge davon ist, daß, wenn <m>\Phi(s)</m> ein beliebiges trigonometrisches Polynom bedeutet:
+                <md>
+                    <mrow>\Phi(s) = a_0 + a_1 \cos s + a_1' \sin s + \cdots + a_n \cos ns + a_n' \sin ns,</mrow>
+                </md>
+                die zu ihm zugeordnete Funktionenmenge gleichmäßig gegen <m>\Phi(s)</m> konvergiert. Bedeutet nun <m>F(s)</m> irgend eine stetige Funktion mit der Periode <m>2\pi</m>, so kann man aus den trigonometrischen Polynomen eine Folge <m>\Phi'(s), \Phi''(s), \cdots</m> herausgreifen, die gleichmäßig gegen <m>F(s)</m> konvergiert. Unser Hilfssatz lehrt aber<!-- Original: footnote *) (PDF 357) --><fn xml:id="haar-1910-fn-15">Der Umstand, daß die zugeordnete Funktionenmenge nicht abzählbar, sondern von der Mächtigkeit des Kontinuums ist, ist offenbar unwesentlich.</fn>, daß dann auch <em>die zu <m>F(s)</m> zugeordneten Funktionen</em>
+                <md>
+                    <mrow>F_r(s) = \frac{1}{2\pi} \int_0^{2\pi} \frac{1 - r^2}{1 - 2r \cos (s - t) + r^2} F(t)\, dt</mrow>
+                </md>
+                <em>für <m>r = 1</m> gleichmäßig gegen <m>F(s)</m> konvergieren, wenn <m>F(s)</m> eine stetige periodische Funktion bedeutet.</em>
+            </p>
+            <p>
+                2) <em>Die Fejérsche Summationsmethode der trigonometrischen Reihen.</em> Ist <m>F(s)</m> eine periodische Funktion, so braucht bekanntlich die Reihe
+                <md>
+                    <mrow>[F(s)]_n = \frac{1}{2\pi} \int_0^{2\pi} \frac{\sin \frac{2n + 1}{2} (s - t)}{\sin \frac{s - t}{2}} F(t)\, dt</mrow>
+                </md>
+                nicht zu konvergieren. Setzen wir aber
+                <md>
+                    <mrow>[F^*(s)]_n = \frac{[F(s)]_0 + [F(s)]_1 + \cdots + [F(s)]_{n-1}}{n},</mrow>
+                </md>
+                so konvergiert, wie Herr Fejér gezeigt hat, die Folge dieser <m>[F^*(s)]_n</m>
+                <!-- page 354 (PDF 358) -->
+                gleichmäßig gegen <m>F(s)</m>. In der Tat man findet durch eine einfache Rechnung
+                <md>
+                    <mrow>[F^*(s)]_n = \frac{1}{2n\pi} \int_0^{2\pi} \frac{\sin^2 n \frac{s - t}{2}}{\sin^2 \frac{s - t}{2}} F(t)\, dt.</mrow>
+                </md>
+                Durch diese Formel ist jeder Funktion <m>F(s)</m> die Funktionenfolge <m>[F^*(s)]_n</m> zugeordnet; diese Zuordnung erfüllt die Annahme <xref ref="haar-1910-annahme-a" text="custom">A)</xref>, und da
+                <md>
+                    <mrow>\frac{1}{2n\pi} \int_0^{2\pi} \frac{\sin^2 n \frac{s - t}{2}}{\sin^2 \frac{s - t}{2}}\, dt = 1</mrow>
+                </md>
+                ist, ist auch die Annahme <xref ref="haar-1910-annahme-b" text="custom">B)</xref> erfüllt. Man sieht auch leicht ein, daß die zu den trigonometrischen Polynomen zugeordneten Funktionenfolgen gleichmäßig gegen diese Funktionen konvergieren. Daraus folgt aber auf Grund unseres Hilfssatzes und des oben genannten Weierstraßschen Theorems der Satz von Herrn Fejér.
+            </p>
+            <p>
+                3) Wir machen schließlich noch eine Anwendung von unserem Hilfssatze auf die <em>Konvergenztheorie der Sturm-Liouvilleschen Reihen.</em>
+            </p>
+            <p>
+                An den Bezeichnungen des vorigen Kapitels (<xref ref="haar-1910-p340" text="custom">S. 340</xref>) festhaltend, betrachten wir das dort behandelte Sturm-Liouvillesche Orthogonalsystem <m>v_1(z), v_2(z), \cdots</m> und setzen wieder
+                <md>
+                    <mrow>K_n(z, t) = v_1(z)\, v_1(t) + \cdots + v_n(z)\, v_n(t).</mrow>
+                </md>
+                Wir haben (<xref ref="haar-1910-p341" text="custom">S. 341</xref>) bewiesen, daß die Differenz:
+                <md>
+                    <mrow>\Phi_n(z, t) = K_n(z, t) - \frac{2}{\pi} \sum_{p = 1, \cdots, n} \cos pz \cos pt</mrow>
+                </md>
+                dem Betrage nach unterhalb einer von <m>n</m>, <m>z</m> und <m>t</m> unabhängigen oberen Grenze <m>\Phi</m> liegt; daraus schließen wir, daß die durch das Integral
+                <md>
+                    <mrow xml:id="haar-1910-eq-10" number="yes">f_n(z) = \int_0^\pi \Bigl\{K_n(z, t) - \frac{2}{\pi} \sum_{p = 1, \cdots, n} \cos pz \cos pt\Bigr\} f(t)\, dt = \int_0^\pi \Phi_n(z, t)\, f(t)\, dt</mrow>
+                </md>
+                gegebene Zuordnung die Voraussetzungen unseres Hilfssatzes befriedigt. Bedeutet nun <m>\varphi(z)</m> irgend eine <em>analytische</em> Funktion, die also dem Bereiche <em>beider</em> Orthogonalsysteme
+                <md>
+                    <mrow>1, \cos z, \cos 2z, \cdots, \quad \text{und} \quad v_1(z), v_2(z), v_3(z), \cdots</mrow>
+                </md>
+                angehört, so konvergieren bekanntlich beide Integrale:
+                <md>
+                    <mrow>\frac{2}{\pi} \int_0^\pi \sum_{p = 1, \cdots, n} \cos pz \cos pt\, \varphi(t)\, dt \quad \text{und} \quad \int_0^\pi K_n(z, t)\, \varphi(t)\, dt</mrow>
+                </md>
+                <!-- page 355 (PDF 359) -->
+                mit wachsendem <m>n</m> gleichmäßig gegen <m>\varphi(z)</m>, da die Fourier-Reihen dieser Funktionen in bezug auf beide Orthogonalsysteme gleichmäßig konvergieren. Folglich hat das Integral
+                <md>
+                    <mrow>\int_0^\pi \Phi_n(z, t)\, \varphi(t)\, dt</mrow>
+                </md>
+                den Grenzwert Null. Unser Hilfssatz lehrt nun, daß das Integral <xref ref="haar-1910-eq-10"/> auch dann gegen Null konvergiert, wenn <m>f(z)</m> eine beliebige Funktion ist, die durch die Funktionen <m>\varphi(z)</m> gleichmäßig approximierbar ist. Mit anderen Worten, unser Integral konvergiert gegen Null, wenn <m>f(z)</m> eine beliebige stetige Funktion ist.<!-- Original: footnote *) (PDF 359); the page prints no mark for it in the text, and it is attached here, where its remark belongs. --><fn xml:id="haar-1910-fn-16">Bei Zugrundelegung der Randbedingungen <xref ref="haar-1910-eq-5"/> bezw. <xref ref="haar-1910-eq-5p" text="custom">(5')</xref> umfaßt nämlich der Bereich des Funktionensystems <m>v_1(z), v_2(z), \cdots</m> <em>alle</em> stetigen Funktionen.</fn> Es folgt daraus unmittelbar der folgende Satz:
+            </p>
+            <!-- Original: unnumbered Satz (PDF 359); its first words "Sei f(z) eine beliebige stetige Funktion;" are upright, the rest italic -->
+            <theorem xml:id="haar-1910-satz-kosinus">
+                <statement>
+                    <p>
+                        Sei <m>f(z)</m> eine beliebige stetige Funktion; die Fourier-Reihe dieser Funktion in bezug auf das Orthogonalsystem <m>v_1(z), v_2(z), \cdots</m> konvergiert bezw. divergiert, je nachdem die Kosinus-Reihe dieser Funktion konvergent oder divergent ist.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Ist nun <m>F(z)</m> eine <em>beliebige</em> im Lebesgueschen Sinne integrierbare Funktion, so konstruieren wir eine Folge von <em>stetigen</em> Funktionen: <m>f'(z), f''(z), \cdots</m> derart, daß
+                <md>
+                    <mrow>\mathop{L}\limits_{p = \infty} \int_0^\pi |F(z) - f^{(p)}(z)|\, dz = 0</mrow>
+                </md>
+                ist. Es ist dann offenbar für jedes <m>p</m>
+                <md>
+                    <mrow>\Bigl|\int_0^\pi \Phi_n(z, t)\, F(t)\, dt\Bigr| \leqq \Phi \int_0^\pi |F(t) - f^{(p)}(t)|\, dt + \Bigl|\int_0^\pi \Phi_n(z, t)\, f^{(p)}(t)\, dt\Bigr|.</mrow>
+                </md>
+                Aus dieser Ungleichung schließen wir mit Hilfe des soeben bewiesenen Satzes, daß
+                <md>
+                    <mrow>\mathop{L}\limits_{n = \infty} \int_0^\pi \Phi_n(z, t)\, F(t)\, dt = 0</mrow>
+                </md>
+                ist, d. h. <em>die Sturm-Liouvillesche Entwicklung einer integrablen Funktion ist an einer Stelle konvergent bezw. divergent, je nachdem die Kosinus-Reihe dieser Funktion an dieser Stelle konvergent oder divergent ist</em><!-- Original: footnote **) (PDF 359) --><fn xml:id="haar-1910-fn-17">Diese Bemerkung gestattet einen neuen Beweis des Satzes, daß es stetige Funktionen gibt, deren Sturm-Liouvillesche Reihen divergieren.</fn>.
+            </p>
+            <p>
+                Man sieht auch sofort, wie diese Sätze eventuell zu modifizieren sind, wenn man statt der Randbedingungen <xref ref="haar-1910-eq-5"/> (<xref ref="haar-1910-p340" text="custom">S. 340</xref>) irgend ein anderes Paar von homogenen Randbedingungen zugrunde legt.
+            </p>
+        </subsection>
+        <!-- page 356 (PDF 360) -->
+        <!-- Original: § 3. -->
+        <subsection xml:id="haar-1910-kap-2-art-3">
+            <title>Die Summation der Sturm-Liouvilleschen Reihen</title>
+            <p>
+                Wir wollen nun zeigen, daß die von Herrn Fejér auf die trigonometrischen Reihen angewandte Summationsmethode bei den Sturm-Liouvilleschen Reihen mit demselben Erfolg anwendbar ist.
+            </p>
+            <p>
+                Wir halten an den Bezeichnungen des <xref ref="haar-1910-kap-1-art-2" text="custom">§ 2</xref> des ersten Kapitels fest und betrachten im Intervall <m>[\alpha, \beta]</m> die Eigenfunktionen <m>u_1(x), u_2(x), \cdots</m> der Differentialgleichung
+                <!-- Original: (4), printed again from PDF 344 -->
+                <md>
+                    <mrow>L(u) \equiv \frac{d}{dx}\Bigl(p \frac{du}{dx}\Bigr) + qu + \lambda u = 0, \tag{4}</mrow>
+                    <mrow>(p(x) \gt 0 \text{ im Intervall } [\alpha, \beta])</mrow>
+                </md>
+                mit einem Paar von homogenen Randbedingungen
+                <!-- Original: (5), printed again from PDF 344 -->
+                <md>
+                    <mrow>\frac{du}{dx} - hu = 0 \quad \text{für} \quad x = \alpha \quad \text{und} \quad \frac{du}{dx} + Hu = 0 \quad \text{für} \quad x = \beta. \tag{5}</mrow>
+                </md>
+            </p>
+            <p>
+                Die Eigenfunktionen der vermöge der Liouvilleschen Transformation aus <xref ref="haar-1910-eq-4"/> entstehenden Differentialgleichung mögen wiederum mit <m>v_1(z), v_2(z), \cdots</m> bezeichnet werden. Wegen der <xref ref="haar-1910-p344" text="custom">S. 344</xref> abgeleiteten Relationen zwischen den beiden Orthogonalsystemen <m>u_n(x)</m> und <m>v_n(z)</m> genügt es offenbar, sich auf dieses letzte System zu beschränken, da die für diese erhaltenen Resultate ohne jede Schwierigkeit auf das Funktionensystem <m>u_n(x)</m> übertragbar sind.
+            </p>
+            <p>
+                Sei <m>f(z)</m> eine beliebige Funktion, deren Fourier-Reihe
+                <md>
+                    <mrow>\sum_{n = 1, 2, \cdots} v_n(z) \int_0^\pi f(z)\, v_n(z)\, dt<!-- As printed: "f(z) v_n(z) dt" (PDF 360); the 2 of "1, 2" is broken and looks like a z. --></mrow>
+                </md>
+                ist; wir betrachten die <em>aus den Teilsummen dieser Reihe gebildeten arithmetischen Mittel</em>
+                <md>
+                    <mrow>[f^*(z)]_1 = [f(z)]_1,\ [f^*(z)]_2 = \frac{[f(z)]_1 + [f(z)]_2}{2},</mrow>
+                    <mrow>[f^*(z)]_3 = \frac{[f(z)]_1 + [f(z)]_2 + [f(z)]_3}{3}, \cdots.</mrow>
+                </md>
+                Setzen wir nun in gleicher Weise wie früher
+                <md>
+                    <mrow xml:id="haar-1910-eq-11" number="yes">K_n^*(z, t) = \frac{K_1(z, t) + K_2(z, t) + \cdots + K_n(z, t)}{n},</mrow>
+                </md>
+                so ist
+                <md>
+                    <mrow>[f_n^*(z)]_n = \int_0^\pi K_n^*(z, t)\, f(t)\, dt.</mrow>
+                </md>
+                <!-- page 357 (PDF 361) -->
+                Ordnen wir nun jeder Funktion <m>f(z)</m> die so definierten Funktionen
+                <md>
+                    <mrow>[f^*(z)]_1, [f^*(z)]_2, [f^*(z)]_3, \cdots</mrow>
+                </md>
+                zu, so befriedigt diese Zuordnung offenbar die Annahme <xref ref="haar-1910-annahme-a" text="custom">A)</xref> unseres Hilfssatzes <xref ref="haar-1910-hilfssatz" text="custom">S. 350</xref>. Ist außerdem <m>f(z) = v_n(z)</m>, so ist die zu <m>v_n(z)</m> zugeordnete Funktionenfolge:
+                <md>
+                    <mrow>0, 0, \cdots, 0, \frac{v_n(z)}{n}, \frac{2 v_n(z)}{n + 1}, \cdots, \frac{p v_n(z)}{n + p}, \cdots</mrow>
+                </md>
+                und wir sehen, daß diese Funktionenfolge für <m>p = \infty</m> gleichmäßig gegen <m>v_n(z)</m> konvergiert. Es folgt daraus auch unmittelbar, daß, wenn <m>v(z)</m> ein endliches Aggregat von der Form
+                <md>
+                    <mrow>v(z) = a_1 v_1(z) + \cdots + a_n v_n(z)</mrow>
+                </md>
+                (mit konstanten Koeffizienten <m>a</m>) bedeutet, die dieser Funktion zugeordnete Funktionenfolge gleichmäßig gegen <m>v(z)</m> konvergiert. Erfüllt nun diese Zuordnung auch die Annahme <xref ref="haar-1910-annahme-b" text="custom">B)</xref> unseres Hilfssatzes, so kann man daraus schließen, daß <em>die Fourier-Reihe jeder Funktion, die im Bereiche des orthogonalen Funktionensystems <m>v_n(z)</m> liegt, durch die Methode des arithmetischen Mittels summierbar ist.</em>
+            </p>
+            <p>
+                Es genügt aber, um dies zu zeigen, offenbar zu beweisen, daß das Integral
+                <md>
+                    <mrow>\int_0^\pi |K_n^*(z, t)|\, dt</mrow>
+                </md>
+                unterhalb einer von <m>n</m> und <m>z</m> unabhängigen Grenze <m>M</m> bleibt. Nun ist aber (cf. <xref ref="haar-1910-p341" text="custom">S. 341</xref>)
+                <md>
+                    <mrow>K_n(z, t) = \frac{2}{\pi} \sum_{p = 1, \cdots, n} \cos pz \cos pt + \Phi_n(z, t),</mrow>
+                </md>
+                und wir haben an jener Stelle gezeigt, daß <m>\Phi_n(z, t)</m> unterhalb einer von <m>n</m>, <m>z</m> und <m>t</m> unabhängigen Grenze bleibt. Da aber
+                <md>
+                    <mrow>K_n^*(z, t) \amp = \frac{\sum\limits_{p = 1} \cos pz \cos pt + \sum\limits_{p = 1, 2} \cos pz \cos pt + \cdots + \sum\limits_{p = 1, \cdots, n} \cos pz \cos pt}{n}</mrow>
+                    <mrow>\amp \qquad + \frac{\Phi_1(z, t) + \cdots + \Phi_n(z, t)}{n}</mrow>
+                </md>
+                ist, so folgt daraus, daß <m>\int\limits_0^\pi |K_n^*(z, t)|\, dt</m> sicherlich unterhalb einer endlichen Grenze liegt, da
+                <!-- page 358 (PDF 362) -->
+                <!-- The small exponents of sin are read as 2 throughout this display; at this size the printed 2 and 3 can look alike (PDF 362). -->
+                <md>
+                    <mrow>\amp \int_0^\pi \left|\frac{\sum\limits_{p = 1} \cos pz \cos pt + \cdots + \sum\limits_{p = 1, \cdots, n} \cos pz \cos pt}{n}\right| dt</mrow>
+                    <mrow>\amp = \frac{1}{2n} \int_0^\pi \left|-(n + 1) + \frac{1}{2} \left\{\frac{\sin^2 (n + 1) \frac{z + t}{2}}{\sin^2 \frac{z + t}{2}} + \frac{\sin^2 (n + 1) \frac{z - t}{2}}{\sin^2 \frac{z - t}{2}}\right\}\right| dt</mrow>
+                    <mrow>\amp \leqq \frac{n + 1}{2n} \pi + \frac{1}{4n} \int_0^\pi \left|\frac{\sin^2 (n + 1) \frac{z + t}{2}}{\sin^2 \frac{z + t}{2}} + \frac{\sin^2 (n + 1) \frac{z - t}{2}}{\sin^2 \frac{z - t}{2}}\right| dt</mrow>
+                    <mrow>\amp = \frac{n + 1}{2n} \pi + \frac{n + 1}{4n} \pi = \frac{3(n + 1)}{4n} \pi</mrow>
+                </md>
+                ist, und <m>\frac{\Phi_1(z, t) + \cdots + \Phi_n(z, t)}{n}</m> kleiner als eine von <m>n</m>, <m>z</m>, <m>t</m> unabhängige Zahl bleibt.
+            </p>
+            <p>
+                Damit ist gezeigt, daß auch die zweite Annahme unseres Hilfssatzes erfüllt ist, und wir erhalten das Resultat<!-- Original: footnote *) (PDF 362) --><fn xml:id="haar-1910-fn-18">Natürlich kann man diesen Satz auch aus dem Satze <xref ref="haar-1910-satz-kosinus" text="custom">S. 355</xref> ableiten, doch scheint es zweckmäßig zu sein, diesen sehr verallgemeinerungsfähigen Weg einzuschlagen.</fn>:
+            </p>
+            <!-- Original: unnumbered statement in italics (PDF 362) -->
+            <theorem xml:id="haar-1910-satz-summierbar">
+                <statement>
+                    <p>
+                        Die Sturm-Liouvillesche Entwicklung einer Funktion, die im Bereiche des betrachteten Sturm-Liouvilleschen Orthogonalsystems liegt, ist stets durch die Methode des arithmetischen Mittels summierbar.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Legt man die Randbedingungen <xref ref="haar-1910-eq-5"/> zugrunde, so besteht der Bereich des betrachteten Orthogonalsystems aus allen stetigen Funktionen (da alle zweimal differenzierbaren Funktionen, die die Randbedingung <xref ref="haar-1910-eq-5"/> erfüllen, entwickelbar sind); daraus folgt der folgende Satz:
+            </p>
+            <!-- Original: unnumbered Satz in italics (PDF 362) -->
+            <theorem xml:id="haar-1910-satz-fejer-sl">
+                <statement>
+                    <p>
+                        Entwickelt man eine stetige Funktion <m>f(x)</m> auf die Fouriersche Weise in eine Reihe, die nach den die Randbedingungen <xref ref="haar-1910-eq-5"/> erfüllenden Eigenfunktionen der Differentialgleichung <xref ref="haar-1910-eq-4"/> fortschreitet, so konvergiert die Folge der arithmetischen Mittel <m>[f^*(x)]_n</m> gleichmäßig gegen die Funktion <m>f(x)</m><!-- Original: footnote **) (PDF 362) --><fn xml:id="haar-1910-fn-19">Eine unmittelbare Folge dieses Satzes ist, daß, wenn die Sturm-Liouvillesche Reihe einer stetigen Funktion <m>f(s)</m> an der Stelle <m>s = a</m> konvergiert, ihre Summe gleich <m>f(a)</m> ist.</fn>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Legt man statt der Randbedingungen <xref ref="haar-1910-eq-5"/> ein anderes Paar von Bedingungen zugrunde, etwa
+                <md>
+                    <mrow xml:id="haar-1910-eq-12" number="yes">u(\alpha) = 0 \quad \text{und} \quad u(\beta) = 0,</mrow>
+                </md>
+                so kann man in genau derselben Weise den Satz beweisen, daß die Folge
+                <!-- page 359 (PDF 363) -->
+                der arithmetischen Mittel <m>[f^*(x)]_n</m> gleichmäßig gegen <m>f(x)</m> konvergiert, wenn <m>f(x)</m> im Bereich der <m>u_n(x)</m> liegt. Dabei ist aber zu beachten, daß der Bereich jetzt aus den stetigen Funktionen gebildet wird, die an den Stellen <m>x = \alpha</m> und <m>x = \beta</m> verschwinden, d. h.:
+            </p>
+            <!-- Original: unnumbered statement in italics, run into the paragraph after "d. h.:" (PDF 363) -->
+            <theorem xml:id="haar-1910-satz-unbestimmt">
+                <statement>
+                    <p>
+                        Entwickelt man eine die Randbedingung <xref ref="haar-1910-eq-12"/> erfüllende stetige Funktion nach den Eigenfunktionen der Differentialgleichung <xref ref="haar-1910-eq-4"/>, die die Randbedingung <xref ref="haar-1910-eq-12"/> befriedigen, so ist diese Reihe nach der üblichen Terminologie <q>einfach unbestimmt</q>, d. h. die aus den Partialsummen <m>[f(z)]_n</m> gebildete Folge der arithmetischen Mittel <m>\frac{[f(z)]_1 + \cdots + [f(z)]_n}{n}</m> konvergiert gleichmäßig gegen die Funktion <m>f(z)</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- The page runs the next sentence on in the same paragraph. -->
+            <p>
+                Entsprechend ist der Satz zu modifizieren, wenn man ein anderes Paar von homogenen Randbedingungen zugrunde legt.
+            </p>
+        </subsection>
+
+        <!-- Original: § 4. -->
+        <subsection xml:id="haar-1910-kap-2-art-4">
+            <title>Verallgemeinerungen</title>
+            <p>
+                Die Untersuchungen dieses Kapitels sind unmittelbar auf die Entwicklung von Funktionen mehrerer Veränderlichen anwendbar, da unser Hilfssatz <mdash/> der die alleinige Grundlage der Beweise dieses Abschnittes ist <mdash/> auch in diesen allgemeineren Fällen richtig bleibt. (Cf. <xref ref="haar-1910-hilfssatz" text="custom">S. 350</xref>.)
+            </p>
+            <p>
+                Brechen wir die formal gebildete Fourier-Reihe einer Funktion <m>f(s, \sigma)</m> in bezug auf das Orthogonalsystem <m>\varphi_1(s), \varphi_2(s), \cdots</m>
+                <md>
+                    <mrow xml:id="haar-1910-eq-13" number="yes">\sum_{(p)} \sum_{(q)} \varphi_p(s)\, \varphi_q(\sigma) \int_\alpha^\beta \int_\alpha^\beta f(t, \tau)\, \varphi_p(t)\, \varphi_q(\tau)\, dt\, d\tau</mrow>
+                </md>
+                bei dem Gliede mit den Indizes <m>n</m>, <m>m</m> ab, so bezeichnen wir die so erhaltene endliche Summe mit <m>[f(s, \sigma)]_{n, m}</m>:
+                <md>
+                    <mrow>[f(s, \sigma)]_{n, m} = \sum_{p = 1, \cdots, n,} \sum_{q = 1, \cdots, m} \varphi_p(s)\, \varphi_q(\sigma) \int_\alpha^\beta \int_\alpha^\beta f(t, \tau)\, \varphi_p(t)\, \varphi_q(\tau)\, dt\, d\tau.</mrow>
+                </md>
+                In unserer Bezeichnungsweise (<xref ref="haar-1910-p335" text="custom">S. 335</xref>) ist
+                <md>
+                    <mrow xml:id="haar-1910-eq-13p">[f(s, \sigma)]_{n, m} = \int_\alpha^\beta \int_\alpha^\beta K_n(s, t)\, K_m(\sigma, \tau)\, f(t, \tau)\, dt\, d\tau. \tag{13'}</mrow>
+                </md>
+            </p>
+            <p>
+                Erfüllt diese Zuordnung die Bedingungen unseres Hilfssatzes, so können wir schließen, daß die Entwicklung jeder Funktion zweier Variabler, die im Bereiche unseres Orthogonalsystems liegt, gleichmäßig gegen diese Funktion konvergiert.
+            </p>
+            <p>
+                Kehren wir nun zu den Sturm-Liouvilleschen Funktionensystemen zurück; man zeigt leicht, daß für dieses System die Formel <xref ref="haar-1910-eq-13p" text="custom">(13')</xref> die Voraussetzung <xref ref="haar-1910-annahme-b" text="custom">B)</xref> unseres Hilfssatzes nicht erfüllt. Die Zuordnung
+                <!-- page 360 (PDF 364) -->
+                <md>
+                    <mrow xml:id="haar-1910-eq-14" number="yes">[f^*(s, \sigma)]_{n, n} = \int_0^\pi \int_0^\pi K_n^*(s, t)\, K_n^*(\sigma, \tau)\, f(t, \tau)\, dt\, d\tau,</mrow>
+                </md>
+                wobei <m>K^*(s, t)</m> die durch die Formel <xref ref="haar-1910-eq-11"/> <xref ref="haar-1910-eq-11" text="custom">S. 356</xref> definierte Funktion bedeutet, befriedigt aber beide Voraussetzungen unseres Hilfssatzes, da wir gezeigt haben, daß
+                <md>
+                    <mrow>\int_0^\pi |K_n^*(s, t)|\, dt</mrow>
+                </md>
+                unterhalb einer von <m>n</m>, <m>s</m> und <m>t</m> unabhängigen oberen Grenze liegt. Es folgt daraus unmittelbar, daß die durch <xref ref="haar-1910-eq-14"/> definierte Funktionenfolge <em>gleichmäßig gegen <m>f(s, \sigma)</m> konvergiert, wenn diese Funktion im Bereiche des betrachteten Sturm-Liouvilleschen Systems liegt.</em>
+            </p>
+            <p>
+                Es entspricht dieser Tatsache das folgende Summationsverfahren: <em>Aus den Teilsummen <m>[f]_{n, m}</m>, der zweifach unendlichen Reihe <xref ref="haar-1910-eq-13"/> bilde man die einfache Folge:</em>
+                <md>
+                    <mrow xml:id="haar-1910-eq-15" number="yes">[f^*]_{n, n} = \frac{1}{n^2} \sum_{p = 1, \cdots, n} \sum_{q = 1, \cdots, n} [f]_{p, q} \qquad (n = 1, 2, \cdots).</mrow>
+                </md>
+            </p>
+            <!-- Original: unnumbered statement in italics (PDF 364) -->
+            <theorem xml:id="haar-1910-satz-doppelreihe">
+                <statement>
+                    <p>
+                        Liegt nun die Funktion <m>f(s, \sigma)</m> im Bereiche des betrachteten Sturm-Liouvilleschen Funktionensystems, so konvergiert die Folge <xref ref="haar-1910-eq-15"/> gleichmäßig gegen <m>f(s, \sigma)</m><!-- Original: footnote *) (PDF 364) --><fn xml:id="haar-1910-fn-20">Man könnte statt der einfachen Folge <m>[f^*]_{n, n}</m> auch eine Doppelfolge <m>[f^*]_{n, m}</m> von derselben Eigenschaft definieren, doch diese <q>einfache</q> Summation ist der anderen vorzuziehen.</fn>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Wir machen schließlich noch eine Anwendung von unserem Hilfssatze auf die allgemeine Theorie der Summation von Orthogonalreihen.
+            </p>
+            <!-- Original: unnumbered statement (PDF 364); its first words "Es sei ein Summationsverfahren ... K(n; a, t) = ..." are upright, and the italics begin at "konvergiert" -->
+            <theorem xml:id="haar-1910-satz-kriterium-summation">
+                <statement>
+                    <p>
+                        Es sei ein Summationsverfahren durch die unendlichvielen Funktionen
+                        <md>
+                            <mrow>a_1(n), a_2(n), a_3(n), \cdots</mrow>
+                        </md>
+                        gegeben; wenn die Summe:
+                        <md>
+                            <mrow>K(n; a, t) = \sum_{p = 1, 2, \cdots} a_p(n)\, \varphi_p(a)\, \varphi_p(t)</mrow>
+                        </md>
+                        konvergiert, so ist die notwendige und hinreichende Bedingung, daß die Fourier-Reihe jeder Funktion, die dem Bereich des vorgelegten Orthogonalsystems angehört, mit Hilfe dieses Summationsverfahrens an der Stelle <m>a</m> <q>summierbar</q> sei, daß das Integral
+                        <md>
+                            <mrow>\int_\alpha^\beta |K(n; a, t)|\, dt</mrow>
+                        </md>
+                        unterhalb einer von <m>n</m> unabhängigen oberen Grenze bleibt.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+    </section>
+
+    <!-- page 361 (PDF 365) -->
+    <!-- Original: Kapitel III. -->
+    <section xml:id="haar-1910-kap-3">
+        <title>Über eine Klasse von orthogonalen Funktionensystemen</title>
+        <introduction>
+            <p>
+                Zweck dieses Abschnittes ist es, eine Klasse von orthogonalen Funktionensystemen zu behandeln, die, neben einer Reihe von sonstigen merkwürdigen Eigenschaften, besonders dadurch ausgezeichnet sind, daß die in bezug auf diese Systeme gebildeten <em>Fourier-Reihen jeder stetigen Funktion konvergieren und die Funktion darstellen.</em> In den <xref first="haar-1910-kap-3-art-1" last="haar-1910-kap-3-art-3" text="custom">§§ 1<ndash/>3</xref> betrachten wir den einfachsten Repräsentanten dieser Klasse; <xref ref="haar-1910-kap-3-art-4" text="custom">§ 4</xref> wird dann die Verallgemeinerung der gewonnenen Sätze auf weitere Systeme geben.
+            </p>
+        </introduction>
+
+        <!-- Original: § 1. -->
+        <subsection xml:id="haar-1910-kap-3-art-1">
+            <title>Das orthogonale Funktionensystem <m>\chi</m></title>
+            <p>
+                Das vollständige orthogonale Funktionensystem <m>\chi</m>, den einfachsten Repräsentanten jener Klasse von Orthogonalsystemen, definieren wir wie folgt:
+            </p>
+            <p>
+                Es sei <m>\chi_0(s) = 1</m> im ganzen Intervall <m>[0, 1]</m> einschließlich der Grenzen; sodann sei:
+                <md>
+                    <mrow>\chi_1(s) \amp = \phantom{-}1 \quad \text{für} \quad 0 \leqq s \lt \tfrac{1}{2},</mrow>
+                    <mrow>\amp = -1 \quad \text{für} \quad \tfrac{1}{2} \lt s \leqq 1.</mrow>
+                </md>
+                Wir setzen ferner:
+                <!-- The second to fourth lines carry ditto marks under "für". -->
+                <md>
+                    <mrow>\chi_2^{(1)}(s) \amp = \phantom{-}\sqrt{2} \amp \quad \text{und} \quad \chi_2^{(2)}(s) \amp = \phantom{-}0 \amp \quad \text{für} \quad \amp 0 \leqq s \lt \tfrac{1}{4},</mrow>
+                    <mrow>\amp = -\sqrt{2} \amp \amp = \phantom{-}0 \amp \quad \text{„} \quad \amp \tfrac{1}{4} \lt s \lt \tfrac{1}{2},</mrow>
+                    <mrow>\amp = \phantom{-}0 \amp \amp = \phantom{-}\sqrt{2} \amp \quad \text{„} \quad \amp \tfrac{1}{2} \lt s \lt \tfrac{3}{4},</mrow>
+                    <mrow>\amp = \phantom{-}0 \amp \amp = -\sqrt{2} \amp \quad \text{„} \quad \amp \tfrac{3}{4} \lt s \leqq 1.</mrow>
+                </md>
+                Auf diese Weise fahren wir fort; allgemein definieren wir die Funktionen unseres Systems folgendermaßen: Wir teilen das Intervall <m>[0, 1]</m> in <m>2^n</m> gleiche Teile und bezeichnen diese Teilintervalle der Reihe nach mit <m>i_n^{(1)}, i_n^{(2)}, \cdots, i_n^{(2^n)}</m>. Wir setzen nun:
+                <md>
+                    <mrow>\chi_n^{(k)} \amp = \phantom{-}0 \amp \amp \text{innerhalb der Intervalle} \quad i_n^{(1)}, i_n^{(2)}, \cdots, i_n^{(2k-2)};</mrow>
+                    <mrow>\amp = \phantom{-}\sqrt{2^{n-1}} \amp \amp \text{innerhalb des Intervalles} \quad i_n^{(2k-1)};</mrow>
+                    <mrow>\amp = -\sqrt{2^{n-1}} \amp \amp \text{innerhalb des Intervalles} \quad i_n^{(2k)};</mrow>
+                    <mrow>\amp = \phantom{-}0 \amp \amp \text{innerhalb der Intervalle} \quad i_n^{(2k+1)}, \cdots, i_n^{(2^n)}</mrow>
+                    <mrow>\amp \amp \amp (k = 1, 2, \cdots, 2^{n-1}).</mrow>
+                </md>
+                <!-- page 362 (PDF 366) -->
+                An den Stellen 0 und 1 erteilen wir jeder Funktion <m>\chi_n^{(k)}(s)</m>, die im Intervall <m>\bigl[0, \frac{1}{2^n}\bigr]</m> bezw. <m>\bigl[1 - \frac{1}{2^n}, 1\bigr]</m> konstant ist, den Wert zu, den sie bezw. in diesen Intervallen annimmt. Demnach ist <m>\chi_n^{(k)}(s)</m> eine streckenweise konstante Funktion, die mit der Ausnahme der Stellen <m>\frac{2k - 2}{2^n}, \frac{2k - 1}{2^n}, \frac{2k}{2^n}</m>, wo sie einen endlichen Sprung erleidet, überall stetig ist. Wir setzen nun fest, daß <m>\chi_n^{(k)}</m> an diesen Stellen gleich dem arithmetischen Mittel der Werte sei, die sie in den beiden daselbst zusammenstoßenden Intervallen annimmt.
+            </p>
+            <p xml:id="haar-1910-p362">
+                Wir behaupten nun, daß die so definierten abzählbar unendlichvielen Funktionen
+                <md>
+                    <mrow>\chi\colon \qquad \chi_0(s), \chi_1(s), \chi_2^{(1)}(s), \chi_2^{(2)}(s), \chi_3^{(1)}(s), \chi_3^{(2)}(s), \cdots</mrow>
+                </md>
+                <em>ein vollständiges orthogonales Funktionensystem bilden.</em> In der Tat, sind <m>\chi_n^{(k)}(s)</m> und <m>\chi_\nu^{(\kappa)}(s)</m><!-- The superscript is read as κ, the partner of the index ν as k is of n (PDF 366, zoomed at 600 dpi); it could be an italic x. --> zwei verschiedene Funktionen des Systems <m>\chi</m> und ist <m>n \gt \nu</m>, so besitzt <m>\chi_\nu^{(\kappa)}(s)</m> in dem ganzen Intervall, wo <m>\chi_n^{(k)}(s)</m> von Null verschieden ist, einen konstanten Wert. Es ist daher
+                <md>
+                    <mrow>\int_0^1 \chi_n^{(k)}(s)\, \chi_\nu^{(\kappa)}(s)\, ds = \text{const.} \int_0^1 \chi_n^{(k)}(s)\, ds = 0,</mrow>
+                </md>
+                woraus man unmittelbar schließt, daß das Funktionensystem <m>\chi</m> die <em>Orthogonalitätseigenschaft</em> besitzt. Um zu zeigen, daß auch die <em>Vollständigkeitsrelation</em> erfüllt ist, genügt es offenbar zu beweisen, daß jede im Lebesgueschen Sinne integrierbare Funktion <m>f(s)</m>, die für alle in Betracht kommenden Wertepaare <m>n</m>, <m>k</m> die Relation
+                <md>
+                    <mrow xml:id="haar-1910-eq-16" number="yes">\int_0^1 f(s)\, \chi_n^{(k)}(s)\, ds = 0</mrow>
+                </md>
+                befriedigt, bis auf eine Nullmenge identisch verschwindet. Betrachten wir zu diesem Zwecke die Funktion
+                <md>
+                    <mrow>F(s) = \int_0^s f(s)\, ds;</mrow>
+                </md>
+                wegen der Gleichung
+                <md>
+                    <mrow>\int_0^1 f(s)\, \chi_0(s)\, ds = 0</mrow>
+                </md>
+                ist
+                <md>
+                    <mrow>F(1) = 0.</mrow>
+                </md>
+                Die letzte Gleichung liefert in Verbindung mit der Gleichung
+                <md>
+                    <mrow>\int_0^1 f(s)\, \chi_1(s)\, ds = \int_0^{\frac{1}{2}} f(s)\, ds - \int_{\frac{1}{2}}^1 f(s)\, ds<!-- A reader has pencilled "= 0" after this display (PDF 366); it is not printed and not transcribed. --></mrow>
+                </md>
+                <!-- page 363 (PDF 367) -->
+                die Aussage, daß <m>F\bigl(\frac{1}{2}\bigr) = 0</m> ist. Daraus und aus den Gleichungen
+                <md>
+                    <mrow>\int_0^1 f(s)\, \chi_2^{(1)}(s)\, ds \amp = \sqrt{2}\, \Bigl\{\int_0^{\frac{1}{4}} f(s)\, ds - \int_{\frac{1}{4}}^{\frac{1}{2}} f(s)\, ds\Bigr\} = 0,</mrow>
+                    <mrow>\int_0^1 f(s)\, \chi_2^{(2)}(s)\, ds \amp = \sqrt{2}\, \Bigl\{\int_{\frac{1}{2}}^{\frac{3}{4}} f(s)\, ds - \int_{\frac{3}{4}}^1 f(s)\, ds\Bigr\} = 0</mrow>
+                </md>
+                schließen wir, daß
+                <md>
+                    <mrow>F\Bigl(\frac{1}{4}\Bigr) = F\Bigl(\frac{3}{4}\Bigr) = 0</mrow>
+                </md>
+                ist, usf. Man kann auf diese Weise folgern, daß die Funktion <m>F(s)</m> stets gleich Null ist, wenn <m>s</m> ein endlicher Dualbruch von der Form <m>\frac{1}{2^{p_1}} + \cdots + \frac{1}{2^{p_n}}</m> ist, und diese Punkte bilden eine überall dichte Punktmenge. Bekanntlich ist aber die Funktion <m>F(s)</m> eine stetige Funktion, und es ist mit Ausschluß einer Menge vom Maße Null
+                <md>
+                    <mrow>f(s) = \frac{d}{ds}(F(s)).</mrow>
+                </md>
+                Wir schließen daraus, daß <m>F(s)</m> im ganzen Intervall <m>[0, 1]</m> identisch verschwindet, und daß auch <m>f(s)</m> <mdash/> von einer Punktmenge vom Maße Null abgesehen <mdash/> überall Null ist. Damit ist auch die Vollständigkeit des betrachteten Orthogonalsystems bewiesen und gezeigt, daß <em>jede integrierbare Funktion, die die Relationen <xref ref="haar-1910-eq-16"/> befriedigt, mit Ausschluß einer Nullmenge verschwindet.</em>
+            </p>
+        </subsection>
+
+        <!-- Original: § 2. -->
+        <subsection xml:id="haar-1910-kap-3-art-2">
+            <title>Entwicklungen nach dem orthogonalen Funktionensystem <m>\chi</m></title>
+            <p>
+                Wir kommen nun zu dem wichtigsten Punkte dieser Untersuchung, indem wir zeigen, daß die <em>in bezug auf das soeben definierte Orthogonalsystem <m>\chi</m> gebildete Fourier-Reihe jeder im Intervall <m>[0, 1]</m> stetigen Funktion <m>f(s)</m> gleichmäßig gegen diese Funktion konvergiert.</em>
+            </p>
+            <p>
+                Brechen wir die unendliche Reihe
+                <md>
+                    <mrow>\amp \chi_0(s) \int_0^1 f(t)\, \chi_0(t)\, dt + \chi_1(s) \int_0^1 f(t)\, \chi_1(t)\, dt + \cdots</mrow>
+                    <mrow>\amp \quad + \chi_n^{(1)}(s) \int_0^1 f(t)\, \chi_n^{(1)}(t)\, dt + \cdots + \chi_n^{(p)}(s) \int_0^1 f(t)\, \chi_n^{(p)}(t)\, dt + \cdots</mrow>
+                </md>
+                <!-- page 364 (PDF 368) -->
+                bei irgend einem Glied, etwa bei <m>\chi_n^{(p)}(s) \int\limits_0^1 f(t)\, \chi_n^{(p)}(t)\, dt</m>, ab; wir erhalten eine endliche Summe, die wir fortan mit <m>[f(s)]_n^{(p)}</m> bezeichnen:
+                <md>
+                    <mrow>[f(s)]_n^{(p)} = \chi_0(s) \int_0^1 f(t)\, \chi_0(t)\, dt + \cdots + \chi_n^{(p)}(s) \int_0^1 f(t)\, \chi_n^{(p)}(t)\, dt.</mrow>
+                </md>
+                Setzen wir analog wie früher
+                <md>
+                    <mrow>K_n^{(p)}(s, t) = \chi_0(s)\, \chi_0(t) + \cdots + \chi_n^{(1)}(s)\, \chi_n^{(1)}(t) + \cdots + \chi_n^{(p)}(s)\, \chi_n^{(p)}(t),</mrow>
+                </md>
+                so ist
+                <md>
+                    <mrow>[f(s)]_n^{(p)} = \int_0^1 K_n^{(p)}(s, t)\, f(t)\, dt.</mrow>
+                </md>
+                Die letzte Gleichung definiert unendlichviele Funktionen zweier Variabler
+                <md>
+                    <mrow>K_0(s, t), K_1(s, t), K_2^{(1)}(s, t), K_2^{(2)}(s, t), \cdots</mrow>
+                </md>
+                und wir wenden uns nun zu der Untersuchung der Eigenschaften dieser Funktionen.
+            </p>
+            <p>
+                Die in dem Quadrate <m>0 \leqq s \leqq 1</m>, <m>0 \leqq t \leqq 1</m> definierte Funktion <m>K_0(s, t)</m> ist überall gleich 1. Die Funktion <m>\chi_1(s)\, \chi_1(t)</m> ist innerhalb der Quadrate
+                <md>
+                    <mrow>Q_{11} : 0 \leqq s \leqq \tfrac{1}{2},\ 0 \leqq t \leqq \tfrac{1}{2} \quad \text{und} \quad Q_{22} : \tfrac{1}{2} \leqq s \leqq 1,\ \tfrac{1}{2} \leqq t \leqq 1</mrow>
+                </md>
+                gleich 1, in den anderen beiden Quadraten
+                <md>
+                    <mrow>Q_{12} : \tfrac{1}{2} \leqq s \leqq 1,\ 0 \leqq t \leqq \tfrac{1}{2} \quad \text{und} \quad Q_{21} : 0 \leqq s \leqq \tfrac{1}{2},\ \tfrac{1}{2} \leqq t \leqq 1<!-- The colon after Q_{12} prints as a single dot (PDF 368); read as the colon of Q_{11}, Q_{22}, Q_{21}. --></mrow>
+                </md>
+                gleich <m>-1</m>; daher ist <m>K_1(s, t)</m> in <m>Q_{11}</m> und <m>Q_{22}</m> gleich 2, in <m>Q_{12}</m>, <m>Q_{21}</m> aber gleich Null.
+            </p>
+            <!-- Original: unnumbered diagram, labelled K_1(s, t) underneath (PDF 368) -->
+            <figure xml:id="haar-1910-fig-1">
+                <caption><m>K_1(s, t)</m></caption>
+                <image source="haar-1910-figure-1" width="25%">
+                    <description><p>The unit square in the s, t-plane, with axes marked 0, 1/2, 1 on s and 1/2, 1 on t, divided into four equal squares; the lower left and upper right squares hold the value 2, the upper left and lower right squares the value 0.</p></description>
+                </image>
+            </figure>
+            <p>
+                An den Geraden <m>s = \frac{1}{2}</m> bezw. <m>t = \frac{1}{2}</m> ist die Funktion <m>K_1(s, t)</m> natürlich gleich dem arithmetischen Mittel der Werte, die sie in den daselbst zusammenstoßenden Quadraten annimmt. Um noch <m>K_2^{(1)}(s, t)</m> und <m>K_2^{(2)}(s, t)</m>
+                <!-- page 365 (PDF 369) -->
+                zu erhalten, zeichnen wir in der Figur die Werte an, die die Funktionen <m>\chi_2^{(1)}(s)\, \chi_2^{(1)}(t)</m> bezw. <m>\chi_2^{(2)}(s)\, \chi_2^{(2)}(t)</m> annehmen.
+            </p>
+            <!-- Original: two unnumbered diagrams side by side, with no caption (PDF 369) -->
+            <figure xml:id="haar-1910-fig-2">
+                <caption/>
+                <image source="haar-1910-figure-2" width="70%">
+                    <description><p>Two unit squares in the s, t-plane, axes marked 0, 1/2, 1. Left, the values of χ_2^(1)(s) χ_2^(1)(t): the lower left quarter is divided into four small squares holding −2, 2 (top row) and 2, −2 (bottom row); the other three quarters hold 0. Right, the values of χ_2^(2)(s) χ_2^(2)(t): the upper right quarter is divided into four small squares holding −2, 2 (top row) and 2, −2 (bottom row); the other three quarters hold 0.</p></description>
+                </image>
+            </figure>
+            <p>
+                Die Werte von <m>K_2^{(1)}(s, t)</m> und <m>K_2^{(2)}(s, t)</m> sind daher graphisch durch die Figuren
+            </p>
+            <!-- Original: two unnumbered diagrams side by side, each labelled under its s-axis, K_2^(1)(s, t) and K_2^(2)(s, t) (PDF 369); the labels are part of the crop. -->
+            <figure xml:id="haar-1910-fig-3">
+                <caption/>
+                <image source="haar-1910-figure-3" width="70%">
+                    <description><p>Two unit squares in the s, t-plane, axes marked 0 and 1. Left, K_2^(1)(s, t): the lower left quarter is divided into four small squares holding 0, 4 (top row) and 4, 0 (bottom row); the upper left and lower right quarters hold 0, and the upper right quarter holds 0 as printed (a reader has pencilled a 2 over it). Right, K_2^(2)(s, t): the four small squares along the diagonal s = t hold 4, and the rest of the square holds 0.</p></description>
+                </image>
+            </figure>
+            <!-- The page runs the sentence on after the figures. -->
+            <p>
+                dargestellt. Daraus ist schon das Bildungsgesetz der Funktionen <m>K_n^{(p)}(s, t)</m> ersichtlich: Um den Wertevorrat der Funktion <m>K_n^{(2^{n-1})}(s, t)</m> zu erhalten, teilen wir das Einheitsquadrat <m>Q</m> in <m>2^{2n}</m> gleiche Teilquadrate; in den Teilquadraten <m>q_1, \cdots, q_{2^n}</m>, die an der Diagonale <m>s = t</m> des Quadrates <m>Q</m> liegen, ist
+                <md>
+                    <mrow>K_n^{(2^{n-1})} = 2^n;</mrow>
+                </md>
+                innerhalb der anderen Quadrate ist <m>K_n^{(2^{n-1})}</m> gleich Null. An den Stellen, wo diese Funktion einen Sprung erleidet, nimmt sie das arithmetische Mittel der Werte an, die sie in den daselbst zusammenstoßenden Quadraten besitzt. Um nun etwa <m>K_{n+1}^{(p)}(s, t)</m> zu erhalten, teilen wir jedes der <m>p</m> ersten Teilquadrate <m>q_1, q_2, \cdots, q_p</m> der vorigen Einteilung, die an der Diagonale <m>s = t</m> liegen, in vier gleiche Quadrate ein, wie es die Figur andeutet:
+                <!-- page 366 (PDF 370) -->
+                <md>
+                    <mrow>q_\kappa = q_\kappa^{(1, 1)} + q_\kappa^{(1, 2)} + q_\kappa^{(2, 1)} + q_\kappa^{(2, 2)} \qquad (\kappa = 1, \cdots, p).<!-- The index is read as Greek κ, as on PDF 366. --></mrow>
+                </md>
+            </p>
+            <!-- Original: unnumbered diagram, labelled q_κ underneath (PDF 370) -->
+            <figure xml:id="haar-1910-fig-4">
+                <caption><m>q_\kappa</m></caption>
+                <image source="haar-1910-figure-4" width="15%">
+                    <description><p>A square divided into four equal squares, labelled q_κ^(2,1) and q_κ^(2,2) in the top row and q_κ^(1,1) and q_κ^(1,2) in the bottom row.</p></description>
+                </image>
+            </figure>
+            <p>
+                Dann ist <m>K_{n+1}^{(p)}(s, t)</m> durch folgendes Gesetz gegeben: In den Teilquadraten <m>q_\kappa^{(1, 1)}</m>, <m>q_\kappa^{(2, 2)}</m> ist <m>K_{n+1}^{(p)}(s, t) = 2^{n+1}</m>; in den Teilquadraten <m>q_\kappa^{(1, 2)}</m>, <m>q_\kappa^{(2, 1)}</m> aber gleich 0. Innerhalb jedes anderen Quadrates ist <m>K_{n+1}^{(p)}(s, t) = K_n^{(2^{n-1})}(s, t)</m><!-- Original: footnote *) (PDF 370) --><fn xml:id="haar-1910-fn-21">d. h. gleich <m>2^n</m> in den Teilquadraten <m>q_{p+1}, \cdots, q_{2^n}</m> und gleich 0, wenn der Punkt <m>s</m>, <m>t</m> nicht in einem dieser Quadrate liegt.</fn>. An den Stellen, wo <m>K_{n+1}^{(p)}(s, t)</m> unstetig wird (d. h. an denjenigen Stellen <m>s</m>, <m>t</m>, wo die eine der Größen <m>s</m> und <m>t</m> ein endlicher Dualbruch von der Form <m>\frac{1}{2^{p_1}} + \cdots + \frac{1}{2^{n+1}}</m> ist), bestimmen wir sie nach der oben erwähnten Regel.
+            </p>
+            <p>
+                Um die Richtigkeit dieses Gesetzes nachzuweisen, nehmen wir an, es sei für <m>K_n^{(2^{n-1})}(s, t)</m> richtig; es ist nun
+                <md>
+                    <mrow>K_{n+1}^{(1)}(s, t) = K_n^{(2^{n-1})}(s, t) + \chi_{n+1}^{(1)}(s)\, \chi_{n+1}^{(1)}(t).</mrow>
+                </md>
+                Da aber <m>\chi_{n+1}^{(1)}(s)</m> nur im Intervalle <m>0 \leqq s \leqq \frac{1}{2^n}</m> von Null verschieden ist, so kann <m>K_{n+1}^{(1)}(s, t)</m> nur in dem Quadrate
+                <md>
+                    <mrow>0 \leqq s \leqq \frac{1}{2^n}, \quad 0 \leqq t \leqq \frac{1}{2^n}</mrow>
+                </md>
+                d. h. in <m>q_1</m> von <m>K_n^{(2^{n-1})}(s, t)</m> verschieden sein. Da aber
+                <md>
+                    <mrow>\chi_{n+1}^{(1)}(s)\, \chi_{n+1}^{(1)}(t) \amp = \phantom{-}2^n \text{ ist in den Teilquadraten } q_1^{(1, 1)}, q_1^{(2, 2)},</mrow>
+                    <mrow>\amp = -2^n \text{ ist in den Teilquadraten } q_1^{(1, 2)}, q_1^{(2, 1)},</mrow>
+                </md>
+                so folgt, daß <m>K_{n+1}^{(1)}(s, t)</m> den soeben angegebenen Wert hat:
+                <md>
+                    <mrow>K_{n+1}^{(1)}(s, t) \amp = 2^{n+1} \amp \amp \text{in } q_1^{(1, 1)}, q_1^{(2, 2)}</mrow>
+                    <mrow>\amp = 0 \amp \amp \text{in } q_1^{(1, 2)}, q_1^{(2, 1)}.</mrow>
+                </md>
+            </p>
+            <p>
+                Bezeichnen wir mit <m>f(s)</m> eine beliebige im Lebesgueschen Sinne integrierbare Funktion, die im Intervall <m>[0, 1]</m> definiert ist, und mit <m>s = a</m> eine beliebige Stelle des Intervalls. Es ist dann
+                <md>
+                    <mrow>[f(a)]_n^{(p)} = \int_0^1 K_n^{(p)}(a, t)\, f(t)\, dt;</mrow>
+                </md>
+                nehmen wir für den Augenblick an, daß <m>a</m> kein endlicher Dualbruch von der obigen Form sei, so ist die Funktion <m>K_n^{(p)}(a, t)</m> von <m>t</m> überall gleich Null mit Ausnahme eines Intervalls <m>i_n^{(p)}</m>, dessen Länge <m>l_n^{(p)}</m> gleich <m>\frac{1}{2^{n-1}}</m>
+                <!-- page 367 (PDF 371) -->
+                oder <m>\frac{1}{2^n}</m> ist. In diesem Intervall <m>i_n^{(p)}</m> ist aber <m>K_n^{(p)}(a, t) = \frac{1}{l_n^{(p)}}</m> und wir finden daher
+                <md>
+                    <mrow>[f(a, t)]_n^{(p)} = \frac{1}{l_n^{(p)}} \int\limits_{(i_n^{(p)})} f(t)\, dt.</mrow>
+                </md>
+                Ist hingegen <m>a</m> ein endlicher Dualbruch, so ist <m>K_n^{(p)}(s, t)</m> in einem Intervalle <m>\bar{i}_n^{(p)}</m> von Null verschieden, dessen Länge
+                <md>
+                    <mrow>\bar{l}_n^{(p)} = \frac{1}{2^{n-2}} \quad \text{oder} \quad = \frac{1}{2^{n-1}}</mrow>
+                </md>
+                ist; der Wert von <m>K_n^{(p)}(s, t)</m> in diesem Intervall ist aber gleich <m>\frac{1}{\bar{l}_n^{(p)}}</m>, und wir erhalten daher auch in diesem Falle
+                <md>
+                    <mrow>[f(a)]_n^{(p)} = \frac{1}{\bar{l}_n^{(p)}} \int\limits_{(\bar{i}_n^{(p)})} f(t)\, dt.</mrow>
+                </md>
+                In beiden Fällen ist daher die Länge des Integrationsintervalls <mdash/> das den Punkt <m>t = a</m> enthält <mdash/> gleich dem reziproken Wert des vor dem Integral stehenden Faktors.
+            </p>
+            <p>
+                Nun konvergieren aber <m>l_n^{(p)}</m> und <m>\bar{l}_n^{(p)}</m> mit wachsendem <m>n</m> gegen Null, und es konvergieren daher die Partialsummen <m>[f(a)]_n^{(p)}</m> gegen
+                <md>
+                    <mrow>\mathop{L}\limits_{n = \infty} \frac{1}{l_n^{(p)}} \int\limits_{(i_n^{(p)})} f(t)\, dt.</mrow>
+                </md>
+                Da die Intervalle <m>i_n^{(p)}</m> sich mit wachsendem <m>n</m> in den Punkt <m>t = a</m> zusammenziehen, so ist dieser Grenzwert nichts anderes als der Wert des Differentialquotienten von <m>\int\limits_0^s f(t)\, dt</m> nach <m>s</m> an der Stelle <m>s = a</m>:
+                <md>
+                    <mrow>\mathop{L}\limits_{n = \infty} \frac{1}{l_n^{(p)}} \int\limits_{(i_n^{(p)})} f(t)\, dt = \Bigl[\frac{d}{ds}\Bigl(\int_0^s f(t)\, dt\Bigr)\Bigr]_{s = a},</mrow>
+                </md>
+                und wir haben das Resultat:
+            </p>
+            <!-- Original: unnumbered statement in italics, run into the paragraph after "das Resultat:" (PDF 371) -->
+            <theorem xml:id="haar-1910-satz-differentialquotient">
+                <statement>
+                    <p>
+                        Ist <m>f(s)</m> eine beliebige Funktion, so konvergieren die Teilsummen ihrer Entwicklung an jeder Stelle <m>s = a</m>, wo der Differentialquotient <m>\frac{d}{ds}\Bigl(\int\limits_0^s f(t)\, dt\Bigr)</m> existiert, und stellen diesen Wert dar.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Da aber <mdash/> nach einem Satze von Lebesgue <mdash/>
+                <md>
+                    <mrow>\frac{d}{ds}\Bigl(\int_0^s f(t)\, dt\Bigr)</mrow>
+                </md>
+                <!-- page 368 (PDF 372) -->
+                mit Ausnahme einer Menge vom Maße Null überall existiert und mit <m>f(s)</m> übereinstimmt, so folgt daraus: <em>die Entwicklung einer willkürlichen Funktion nach den Funktionen unseres Orthogonalsystems konvergiert an jeder Stelle mit Ausnahme einer Punktmenge vom Maße Null.</em>
+            </p>
+            <p>
+                Ist aber <m>f(s)</m> an jeder Stelle des Intervalls stetig, so ist bekanntlich für jede Stelle ohne Ausnahme
+                <md>
+                    <mrow>f(s) = \frac{d}{ds}\Bigl(\int_0^s f(t)\, dt\Bigr),</mrow>
+                </md>
+                d. h. <em>die Fourier-Entwicklung einer beliebigen stetigen Funktion (in bezug auf unser Orthogonalsystem <m>\chi</m>) konvergiert an jeder Stelle des Intervalls <m>[0, 1]</m>.</em><!-- Original: footnote *) (PDF 372) --><fn xml:id="haar-1910-fn-22">In einer kürzlich in den <q><pubtitle>Jahresberichten der deutschen Mathematiker-Vereinigung</pubtitle></q> (1910) erschienenen Note hat Herr Faber mein Orthogonalsystem zum Gegenstande seiner Untersuchungen gemacht und leitet meine Sätze von neuem ab. Sein Beweisverfahren ist aber von dem hier gegebenen nicht wesentlich verschieden.<!-- XREF: Faber's note in the Jahresbericht der DMV (1910), not in this book --></fn>
+            </p>
+        </subsection>
+
+        <!-- Original: § 3. -->
+        <subsection xml:id="haar-1910-kap-3-art-3">
+            <title>Weitere Eigenschaften des orthogonalen Funktionensystems <m>\chi</m></title>
+            <p>
+                Wir wollen jetzt einige weitere Eigenschaften unseres Funktionensystems ableiten, die jenen Sätzen der Theorie der trigonometrischen Reihen entsprechen, die man dort durch verschiedene Summationsmethoden erhält.
+            </p>
+            <p>
+                Aus dem Umstande, daß die Funktionen <m>K_n^{(p)}(s, t)</m> stets positiv sind, schließen wir folgenden Satz:
+            </p>
+            <!-- Original: unnumbered Satz in italics (PDF 372) -->
+            <theorem xml:id="haar-1910-satz-schranken">
+                <statement>
+                    <p>
+                        Bleibt die im Intervall <m>[0, 1]</m> im Lebesgueschen Sinne integrierbare Funktion <m>f(s)</m> zwischen den Grenzen <m>m</m> und <m>M</m>:
+                        <md>
+                            <mrow>m \leqq f(s) \leqq M,</mrow>
+                        </md>
+                        so bleiben auch alle Teilsummen der in bezug auf <m>\chi</m> gebildeten Fourier-Reihe von <m>f(s)</m> zwischen diesen Grenzen:
+                        <md>
+                            <mrow>m \leqq [f(s)]_n^{(p)} \leqq M.</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                In der Tat, es ist z. B.
+                <md>
+                    <mrow>[f(s)]_n^{(p)} = \int_0^1 K_n^{(p)}(s, t)\, f(t)\, dt \leqq M \int_0^1 K_n^{(p)}(s, t)\, dt = M.</mrow>
+                </md>
+            </p>
+            <p>
+                Es sei nun <m>s = a</m> eine beliebige Stelle des Intervalls <m>[0, 1]</m>. Da bei genügend großem <m>n</m> die Funktionen <m>K_n^{(p)}(a, t)</m> sicherlich verschwinden, wenn
+                <md>
+                    <mrow>0 \leqq t \leqq a - \varepsilon</mrow>
+                </md>
+                oder wenn
+                <md>
+                    <mrow>a + \varepsilon \leqq t \leqq 1</mrow>
+                </md>
+                <!-- page 369 (PDF 373) -->
+                ist, wie klein auch die positive Zahl <m>\varepsilon</m> gewählt ist, so ist
+                <md>
+                    <mrow>[f(a)]_n^{(p)} = \int_{a - \varepsilon}^{a + \varepsilon} K_n^{(p)}(a, t)\, f(t)\, dt,</mrow>
+                </md>
+                sobald <m>n</m> eine bestimmte Grenze überschreitet. Da in dieser Formel das Verhalten der Funktion <m>f(s)</m> in den Intervallen <m>0 \leqq s \leqq a - \varepsilon</m> bezw. <m>a + \varepsilon \leqq s \leqq 1</m> gar nicht zum Ausdruck kommt, schließen wir daraus, daß <em>die Konvergenz der in bezug auf <m>\chi</m> gebildeten Fourier-Reihe einer willkürlichen Funktion an der Stelle <m>s = a</m> nur von dem Verhalten dieser Funktion in der Umgebung dieser Stelle abhängt</em>:
+            </p>
+            <!-- Original: unnumbered statement in italics (PDF 373) -->
+            <theorem xml:id="haar-1910-satz-lokal">
+                <statement>
+                    <p>
+                        Stimmen die Funktionen <m>f(s)</m> und <m>g(s)</m> in einem noch so kleinen Intervalle überein, so kann man einen Index <m>N</m> so angeben, daß, sobald <m>n \gt N</m> ist, alle <m>[f(s)]_n^{(p)}</m> und <m>[g(s)]_n^{(p)}</m> in diesem Intervall ebenfalls übereinstimmen.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                In Verbindung mit dem Hauptsatze des vorigen Paragraphen liefern diese letzten Ergebnisse den folgenden Satz:
+            </p>
+            <!-- Original: unnumbered Satz in italics, run into the paragraph after "den folgenden Satz:" (PDF 373) -->
+            <theorem xml:id="haar-1910-satz-stetigkeitsstelle">
+                <statement>
+                    <p>
+                        Die in bezug auf <m>\chi</m> gebildete Fourier-Reihe einer Funktion <m>f(s)</m> konvergiert an jeder Stetigkeitsstelle von <m>f(s)</m> gegen diese Funktion.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: § 4. -->
+        <subsection xml:id="haar-1910-kap-3-art-4">
+            <title>Verschiedene Verallgemeinerungen</title>
+            <p>
+                Wir können das soeben konstruierte Orthogonalsystem in verschiedenen Richtungen verallgemeinern, ohne seine wesentlichen Eigenschaften zu zerstören. Wir wollen jetzt einige dieser Verallgemeinerungen andeuten.
+            </p>
+            <p>
+                Wir können vorab ein allgemeineres Einteilungsverfahren der <m>s</m>-Achse zur Konstruktion eines ähnlichen Orthogonalsystems in folgender Weise benutzen: Die erste Funktion des Systems sei wiederum gleich 1; sodann wählen wir eine beliebige Stelle im Intervall <m>[0, 1]</m>, etwa <m>\alpha_1</m>, und konstruieren eine Funktion <m>\overline{\chi}_1(s)</m>, die in den Intervallen <m>[0, \alpha_1]</m> bezw. <m>[\alpha_1, 1]</m> konstant ist und außerdem die beiden Bedingungen
+                <md>
+                    <mrow>\int_0^1 \overline{\chi}_1(s)\, ds = 0, \quad \int_0^1 (\overline{\chi}_1(s))^2 ds = 1</mrow>
+                </md>
+                befriedigt. Wir wählen sodann zwei Stellen <m>\alpha_2^{(1)}</m><!-- The subscript is covered by a reader's pencilled 2 (PDF 373); read as 2, as in α_2^{(2)} and the lines below. --> und <m>\alpha_2^{(2)}</m> bezw. in den Intervallen <m>[0, \alpha_1]</m> und <m>[\alpha_1, 1]</m> beliebig, und bestimmen die Funktionen <m>\overline{\chi}_2^{(1)}(0)</m><!-- As printed: "(0)" for "(s)" (PDF 373, zoomed at 600 dpi) --> und <m>\overline{\chi}_2^{(2)}(s)</m> durch die folgende Regel: <m>\overline{\chi}_2^{(1)}(s)</m> verschwinde in <m>[\alpha_1, 1]</m> und nehme in den Intervallen <m>[0, \alpha_2^{(1)}]</m> und <m>[\alpha_2^{(1)}, \alpha_1]</m> je einen konstanten Wert an, die so gewählt sein mögen, daß
+                <md>
+                    <mrow>\int_0^1 \overline{\chi}_2^{(1)}(s)\, ds = 0, \quad \int_0^1 (\overline{\chi}_2^{(1)}(s))^2 ds = 1</mrow>
+                </md>
+                <!-- page 370 (PDF 374) -->
+                ist. <m>\overline{\chi}_2^{(2)}(s)</m> verschwinde aber in <m>[0, \alpha_1]</m> und nehme in den Intervallen <m>[\alpha_1, \alpha_2^{(2)}]</m> und <m>[\alpha_2^{(2)}, 1]</m><!-- The subscript of the second α_2^{(2)} is covered by a reader's pencil mark (PDF 374); read as 2. --> je einen konstanten Wert an, die so gewählt seien, daß die Relationen
+                <md>
+                    <mrow>\int_0^1 \overline{\chi}_2^{(2)}(s)\, ds = 0, \quad \int_0^1 (\overline{\chi}_2^{(2)}(s))^2 ds = 1</mrow>
+                </md>
+                erfüllt sind. Nun wählen wir vier Stellen <m>\alpha_3^{(1)}, \alpha_3^{(2)}, \alpha_3^{(3)}, \alpha_3^{(4)}</m>, die bezw. in den Intervallen <m>[0, \alpha_2^{(1)}], \cdots, [\alpha_2^{(2)}, 1]</m> liegen mögen, und konstruieren in entsprechender Weise die Funktionen <m>\overline{\chi}_3^{(1)}(s), \cdots, \overline{\chi}_3^{(4)}(s)</m>; und so fahren wir fort. Wir setzen wiederum fest, daß an den Sprungstellen die Funktionen immer gleich dem arithmetischen Mittel der Werte seien, die sie in den daselbst zusammenstoßenden Intervallen annehmen.
+            </p>
+            <p>
+                Bilden die so gewählten Stellen <m>\alpha_n^{(p)}</m> eine überall dichte Punktmenge, so können wir in genau derselben Weise wie früher <xref ref="haar-1910-p362" text="custom">S. 362</xref> schließen, daß das so <em>definierte Orthogonalsystem vollständig ist.</em> Um zu zeigen, daß dieses Funktionensystem auch die Eigenschaft besitzt, daß alle stetigen Funktionen auf die Fouriersche Weise in eine Reihe entwickelbar sind, die nach den Funktionen dieses Systems fortschreitet, bemerken wir, daß die Funktionen
+                <md>
+                    <mrow>\overline{K}_n^{(p)}(s, t) = \overline{\chi}_0(s)\, \overline{\chi}_0(t) + \cdots + \overline{\chi}_n^{(1)}(s)\, \overline{\chi}_n^{(1)}(t) + \cdots + \overline{\chi}_n^{(p)}(s)\, \chi_n^{p)}(t)<!-- As printed (PDF 374, zoomed at 600 dpi): the last factor has no bar and no opening parenthesis in its superscript. --></mrow>
+                </md>
+                für jedes Wertepaar <m>n</m>, <m>p</m> positiv bleiben und daß
+                <md>
+                    <mrow>\int_0^1 \overline{K}_n^{(p)}(s, t)\, dt = 1</mrow>
+                </md>
+                ist. Bezeichnen wir also wiederum mit <m>[f(s)]_n^{(p)}</m> die endliche Summe, die wir erhalten, wenn wir die Fourier-Reihe der Funktion <m>f(s)</m> bei dem Gliede <m>\overline{\chi}_n^{(p)}(s) \int\limits_0^1 f(t)\, \overline{\chi}_n^{(p)}(t)\, dt</m> abbrechen, so ist
+                <md>
+                    <mrow xml:id="haar-1910-eq-17" number="yes">[f(s)]_n^{(p)} = \int_0^1 \overline{K}_n^{(p)}(s, t)\, f(t)\, dt;</mrow>
+                </md>
+                und da die Funktionen <m>\overline{K}_n^{(p)}(s, t)</m> stets positiv sind, so schließen wir daraus, daß <m>[f(s)]_n^{(p)}</m> stets zwischen dem Maximum und Minimum von <m>f(s)</m> bleibt. M. a. W. die vermöge der Gleichung <xref ref="haar-1910-eq-17"/> gegebene Zuordnung erfüllt alle Bedingungen unseres Hilfssatzes <xref ref="haar-1910-hilfssatz" text="custom">S. 350</xref>, woraus folgt, daß die <em>in bezug auf das betrachtete Orthogonalsystem gebildete Fourier-Reihe einer beliebigen Funktion <m>f(s)</m> gleichmäßig gegen diese Funktion konvergiert, wenn <m>f(s)</m> in dem Bereiche des Orthogonalsystems liegt.</em>
+            </p>
+            <p>
+                Nun ist aber unmittelbar klar, daß jedes endliche Aggregat unserer Orthogonalfunktionen eine streckenweise konstante Funktion ist; umgekehrt
+                <!-- page 371 (PDF 375) -->
+                ist aber auch jede streckenweise konstante Funktion, die nur an endlich vielen Stellen <m>\alpha_n^{(p)}</m> einen Sprung erleidet und an einer solchen Stelle gleich dem arithmetischen Mittel der Werte ist, die sie in den daselbst zusammenstoßenden Intervallen annimmt, ein endliches Aggregat unserer Orthogonalfunktionen. Da aber die Sprungstellen <m>\alpha_n^{(p)}</m> überall dicht im Intervall <m>[0, 1]</m> verteilt sind, so sehen wir unmittelbar, daß man jede stetige Funktion durch eine solche streckenweise konstante Funktion beliebig approximieren kann. Damit ist aber gezeigt, daß <em>der Bereich unseres Orthogonalsystems alle stetigen Funktionen umfaßt, und daher konvergiert die Fourier-Reihe jeder stetigen Funktion gleichmäßig im ganzen Intervall.</em> Es macht auch gar keine weiteren Schwierigkeiten, den Beweis zu erbringen, daß die Reihe jeder integrierbaren Funktion mit Ausschluß einer Nullmenge überall konvergent ist.
+            </p>
+            <p>
+                Eine weitere Verallgemeinerung unseres Orthogonalsystems könnten wie<!-- As printed: "wie" for "wir" (PDF 375) --> dadurch erhalten, daß wir statt der Zweiteilung der Intervalle eine Dreiteilung oder Vierteilung usw. vornehmen; dann definieren wir in gleicher Weise wie früher ein vollständiges orthogonales Funktionensystem, indem wir bei jeder Teilung der Intervalle ein endliches System von streckenweise konstanten Funktionen konstruieren, die auf jeder vorhergehenden Funktion orthogonal stehen und die in den geteilten Intervallen je konstante Werte annehmen. Definiert man <mdash/> was ja stets möglich ist <mdash/> bei <em>jeder</em> Einteilung eine solche Anzahl von Funktionen, daß keine nicht identisch verschwindende streckenweise konstante Funktion existiert, die auf allen <em>bisher</em> definierten Funktionen orthogonal steht und nur an den Einteilungspunkten <em>dieser</em> Einteilung einen endlichen Sprung erleidet, so sind <mdash/> wenn die Einteilungspunkte eine überall dichte Punktmenge bilden <mdash/> die so erhaltenen Funktionensysteme in dem allgemeinen Sinne vollständig, daß jede im Lebesgueschen Sinne integrierbare Funktion, die auf allen Funktionen des Systems orthogonal steht, mit Ausnahme einer Menge vom Maße Null verschwindet. Sie alle besitzen die oben angegebene Konvergenzeigenschaft, und schließlich gilt auch der Satz, daß die Konvergenz der Fourier-Reihe (in bezug auf diese Funktionensysteme) einer Funktion an einer Stelle nur von dem Verhalten der Funktion in der Umgebung dieser Stelle abhängt.
+            </p>
+            <!-- The article ends with a short centred rule (PDF 375). -->
+        </subsection>
+    </section>
 </chapter>
