@@ -2,7 +2,632 @@
 <chapter xml:id="brouwer-1910-4" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Die Theorie der endlichen kontinuierlichen Gruppen, unabhängig von den Axiomen von Lie. (Zweite Mitteilung.)</title>
     <author>L. E. J. Brouwer</author>
-    <p>
-        Not yet transcribed (printed pages 181-203).
-    </p>
+    <!-- Byline as printed: "Von L. E. J. Brouwer in Amsterdam." -->
+    <!-- Abbreviations kept as printed: P. M. (Parametermannigfaltigkeit), T. B. (Transformationsbereich), T. M. (Transformationsmannigfaltigkeit). -->
+
+    <!-- page 181 (PDF 185) -->
+    <!-- Original: § 1. -->
+    <section xml:id="brouwer-1910-4-section-1">
+        <title>Die Transformationsbereiche der Gruppen der zweidimensionalen Mannigfaltigkeiten</title>
+        <p>
+            Wir konstruieren, wie im § 2 der ersten Mitteilung,<!-- XREF: Math. Ann. Bd. 67 (Erste Mitteilung), § 2, not in this book --><!-- Original: footnote *) (PDF 185) --><fn xml:id="brouwer-1910-4-fn-1"><pubtitle>Math. Ann.</pubtitle> Bd. 67, S. 246.</fn> in der P. M. eine Kugel <m>K</m> um die Identität, und betrachten denjenigen Teil <m>T</m> des T. B. eines Punktes <m>P</m> für die Gruppe selbst oder für eine reduzierte Untergruppe <m>H</m>, welcher dem Innengebiete von <m>K</m> entspricht. Überdies setzen wir <m>K</m> so klein voraus, daß <m>T</m> in der T. M. innerhalb einer gewissen Kreisfläche <m>F</m> liegt. Genau wie im § 2 der ersten Mitteilung<!-- XREF: Math. Ann. Bd. 67 (Erste Mitteilung), § 2, not in this book --> zeigen wir dann, daß, wenn <m>P_1, P_2, P_3, \cdots</m> in <m>T</m> gegen <m>P_\omega</m> konvergieren, es eine Folge von Transformationen der Gruppe gibt, welche der Reihe nach <m>P_1, P_2, \cdots</m> in <m>P_\omega</m> überführen und gegen die identische Transformation konvergieren.
+        </p>
+        <p>
+            Ist weiter <m>\mu_\nu</m> diejenige Teilmenge von <m>H</m> in der P. M., welche der Stelle <m>P_\nu</m> von <m>P</m> entspricht, so konvergieren gegen jede abgeschlossene Teilmenge von <m>\mu_\omega</m> gleichmäßig abgeschlossene Teilmengen von <m>\mu_1, \mu_2, \mu_3, \cdots</m>
+        </p>
+        <p>
+            Wir unterscheiden jetzt folgende drei Fälle:
+        </p>
+        <p>
+            1. <em><m>T</m> enthält keinen zusammenhängenden Bestandteil.</em> Dann ist <m>P</m> ein für die Gruppe <m>H</m> fester Punkt.
+        </p>
+        <p>
+            2. <em><m>T</m> ist nirgends dicht, enthält aber zusammenhängende Bestandteile.</em>
+        </p>
+        <p>
+            Sei <m>z</m> ein solcher Bestandteil, so setzen wir erstens voraus, daß die Komplementärmenge von <m>z</m> ein einziges Gebiet ist. Dann wählen wir in <m>F</m> einen Punkt außerhalb <m>z</m>, den wir innerhalb <m>F</m> mit <m>z</m> verbinden durch zwei einfache Kurvenbogen <m>a</m> und <m>b</m>, welche einander nicht, und <m>z</m> in <m>A</m> und <m>B</m> treffen, und in dieser Weise mit <m>z</m> ein Gebiet <m>G</m> bestimmen, welches in <m>F</m> enthalten ist. Sei <m>u</m> der mit <m>a</m> und <m>b</m> den äußeren Rand von <m>G</m> bildende Teilkurvenbogen von <m>z</m>, und <m>G'</m> das Komplementärgebiet von <m>G</m>.
+        </p>
+
+        <!-- page 182 (PDF 186) -->
+        <p>
+            Gäbe es nun Teilmengen von <m>z</m>, welche mit <m>u</m> in einem anderen Punkte als <m>A</m> und <m>B</m> zusammenhingen, so gäbe es, außerhalb von <m>A</m> und <m>B</m>, in beliebiger Nähe eines in <m>u</m> liegenden gemeinschaftlichen Grenzpunktes von <m>G</m> und <m>G'</m> Punkte von <m>z</m>, welche nicht gemeinschaftliche Grenzpunkte von <m>G</m> und <m>G'</m> wären.
+        </p>
+        <p>
+            Es könnten also durch beliebig kleine Transformationen aus einem Punkte von <m>u</m>, welcher gemeinschaftlicher Grenzpunkt von <m>G</m> und <m>G'</m> außerhalb von <m>A</m> und <m>B</m> wäre, andere Punkte von <m>z</m>, welche nicht gemeinschaftliche Grenzpunkte von <m>G</m> und <m>G'</m> wären, erreicht werden; dies ist aber unmöglich.
+        </p>
+        <p>
+            Gäbe es weiter Punkte von <m>u</m>, welche für <m>G</m> nicht erreichbar<!-- Original: footnote *) (PDF 186) --><fn xml:id="brouwer-1910-4-fn-2">Schoenflies, <pubtitle>Bericht über die Lehre von den Punktmannigfaltigkeiten</pubtitle>, Bd. II, S. 126.</fn> wären, so könnten sie durch beliebig kleine Transformationen in für <m>G</m> erreichbare Punkte übergeführt werden, was ebenfalls unmöglich ist. In dieser Weise stellt sich heraus, daß jeder Punkt von <m>z</m> für das Komplementärgebiet allseitig erreichbar ist.
+        </p>
+        <p>
+            Also ist sowohl <m>u</m> wie <m>z</m> ein <em>einfacher Kurvenbogen</em>.
+        </p>
+        <p>
+            Indem wir nun weiter beachten, daß jeder Punkt von <m>H</m> aus jedem andern Punkte von <m>H</m> innerhalb <m>H</m> zusammenhängend erreichbar ist, während man dabei innerhalb einer endlichen Zahl von Analogen der Kugel <m>K</m> bleiben kann, folgern wir, daß der ganze T. B. von <m>P</m> für die Gruppe <m>H</m> sich zusammensetzt aus einem Ordnungstypus <m>{}^{*}\omega + \omega</m> von aneinander schließenden einfachen Kurvenbogen derart, daß entweder jede endliche ununterbrochene Folge aus diesem Ordnungstypus wieder ein einfacher Kurvenbogen ist, oder alle Kurvenbogen Teilmengen einer gewissen einfachen geschlossenen Kurve sind.
+        </p>
+        <p>
+            Im ersten Falle dürfen wir nicht schließen, daß nun auch der T. B. innerhalb einer gewissen Umgebung eines willkürlichen zu ihm gehörigen Punktes nur einen einfachen Kurvenbogen besitzt; vielmehr darf hier eine Gestalt, wie die einmal beiläufig von Lorentz<!-- Original: footnote **) (PDF 186) --><fn xml:id="brouwer-1910-4-fn-3"><pubtitle>Encyklopädie der Math. Wiss.</pubtitle> V 2, S. 120, 121. Die Kurve läßt sich auch leicht in der Weise abändern, daß sie nirgends dicht wird.</fn> angedeutete Kurve besitzt, nicht ausgeschlossen werden.<!-- Original: footnote ***) (PDF 186) --><fn xml:id="brouwer-1910-4-fn-4">Für <m>T</m> sind wir indes sicher, daß sie nicht in beliebiger Nähe von <m>z</m> weitere Teilkurvenbogen besitzen kann. Denn zunächst könnten diese nur auf einer der beiden Seiten von <m>z</m> auftreten. Hätte man nun aber ein <m>z'</m> <em>links</em> von <m>z</m> und <m>\varrho(z, z') \lt \varepsilon</m>, so könnte man <m>z'</m> in <m>z</m> überführen durch eine Transformation <m>\lt \varepsilon'</m>; weil aber <m>z'</m> <em>rechts</em> von sich weitere Teilkurvenbogen im Abstande <m>\lt \varepsilon</m> besitzen würde, so besäße <m>z</m> auch solche rechts von sich im Abstande <m>\lt \varepsilon''</m>, wo <m>\varepsilon''</m> mit <m>\varepsilon</m> unter jede Grenze herabsinkt.</fn>
+        </p>
+        <p>
+            Wir setzen nun zweitens voraus, daß die Komplementärmenge von <m>z</m> mehrere Gebiete enthält. Die oben angewendete Methode bringt dann
+            <!-- page 183 (PDF 187) -->
+            heraus, daß jeder Punkt von <m>z</m> gemeinschaftlicher Grenzpunkt von allen durch <m>z</m> begrenzten Gebieten ist, und für alle diese Gebiete allseitig erreichbar sein muß. Also ist <m>z</m> eine <em>einfache geschlossene Kurve</em>.
+        </p>
+        <p>
+            3. <em><m>T</m> ist in einem Gebiete der T. M. überall dicht.</em> Dann hat <m>P</m> für die Gruppe <m>H</m> ein Gebiet, und für die entprechende festgelegte Untergruppe eine endliche oder abzählbare Gebietsmenge zum Transformationsbereich.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="brouwer-1910-4-section-2">
+        <title>Die Zusammensetzung der Hauptgruppe aus den reduzierten Gruppen</title>
+        <p>
+            Wir denken der Reihe nach eine endliche Zahl von je zuvor noch stetig beweglichen Punkten festgehalten, und setzen voraus, daß die hierdurch bestimmte festgelegte Untergruppe <m>\nu</m> immer noch einen stetig beweglichen Punkt <m>P</m> besitzt.
+        </p>
+        <p>
+            Sei zunächst <m>P</m> nur auf einer Kurvenmenge <m>k</m> beweglich, so zeigen wir analog wie im § 2 der ersten Mitteilung,<!-- XREF: Math. Ann. Bd. 67 (Erste Mitteilung), § 2, not in this book --> daß, wenn wir wieder mit <m>Z_{\alpha_1}</m> eine zusammenhängende Teilmenge der der Stelle <m>P_{\alpha_1}</m> von <m>P</m> auf <m>k</m> entsprechenden festgelegten Untergruppe <m>\lambda_{\alpha_1}</m> bezeichnen, ein Teilkurvenbogen von <m>k</m> aus jedem <m>Z</m> eine zusammenhängende Teilmenge <m>Y</m> von <m>\nu</m> erzeugt, in der die <m>Z</m> eineindeutiges und stetiges Bild der entsprechenden Stellen von <m>P</m> sind, während je zwei aus verschiedenen Mengen <m>Z_{\alpha_1}</m> erzeugte Mengen <m>Y</m> miteinander <em>nicht</em> zusammenhängen.
+        </p>
+        <p>
+            Sei weiter <m>P</m> in einer Gebietsmenge beweglich, so konstruieren wir in einem Teilquadrate <m>q</m> ein rechtwinkliges Koordinatensystem, wählen zu den Punkten einer Linie <m>y = c</m> ein System von zusammenhängenden Teilmengen <m>Z_{uc}</m>, welche eineindeutiges stetiges Bild der Punkte <m>(u, c)</m> sind, und analog zu den Punkten <em>jeder</em> Linie <m>x = c'</m> ein analoges System von Mengen <m>Z_{c'v}</m>, zu denen die Menge <m>Z_{c'c}</m> des ersten Systems gehört. Wir konstruieren in dieser Weise eine zusammenhängende Teilmenge <m>Y</m> von <m>\nu</m>, und behaupten, daß <em>alle</em> sie zusammensetzenden Mengen <m>Z</m> eineindeutiges stetiges Bild der entsprechenden Punkte von <m>q</m> sind.
+        </p>
+        <p>
+            Nehmen wir nämlich einen Augenblick an, daß dies nicht der Fall wäre, so gäbe es für <m>P(u, v)</m> beliebig nahe an <m>P_1(u_1, v_1)</m> entsprechende Mengen <m>Z_{uv}</m> in unbeschränkter Nähe einer mit <m>Z_{u_1 v_1}</m> <em>nicht</em> identischen Menge <m>Z_{u_1 v_1}</m><!-- As printed, without the prime the sense needs (the set is Z'_{u_1 v_1} a few lines below) (PDF 187). -->, und wir könnten die Menge <m>\lambda_{u_1 v_1}</m> zerlegen in zwei Teilmengen <m>T_{u_1 v_1}</m> und <m>T'_{u_1 v_1}</m> derart, daß <m>E(T_{u_1 v_1}, T'_{u_1 v_1})</m><!-- Original: footnote *) (PDF 187) --><fn xml:id="brouwer-1910-4-fn-5">D. h. das Minimum der Transformationen, durch welche ein Punkt von <m>T_{u_1 v_1}</m> in einen Punkt von <m>T'_{u_1 v_1}</m>, oder ein Punkt von <m>T'_{u_1 v_1}</m> in einen Punkt von <m>T_{u_1 v_1}</m> übergeführt werden kann.</fn> einen endlichen Wert besitzt, während <m>Z_{u_1 v_1}</m> zu <m>T_{u_1 v_1}</m> und <m>Z'_{u_1 v_1}</m> zu <m>T'_{u_1 v_1}</m> gehört.
+        </p>
+
+        <!-- page 184 (PDF 188) -->
+        <p>
+            Wir können sodann in der bekannten Weise an der Linie <m>x = u_1</m> entlang zwischen den Punkten <m>(u_1, v_1)</m> und <m>(u_1, c)</m> eine Folge von Mengen <m>Z'_{u_1 v}</m> konstruieren, welche <m>Z'_{u_1 v_1}</m> enthält und eineindeutiges stetiges Bild der Punkte <m>(u_1, v)</m> ist; die Mengen <m>T_{u_1 v_1}</m> und <m>T'_{u_1 v_1}</m> bestimmen dabei je eine Folge von Abbildungen <m>T_{u_1 v}</m> resp. <m>T'_{u_1 v}</m>, und die dabei auftretenden <m>E(T_{u_1 v}, T'_{u_1 v})</m> besitzen ein endliches Minimum.
+        </p>
+        <p>
+            Wählt man <m>\delta</m> hinreichend klein, so muß, unabhängig von <m>v</m>, entweder <m>E(Z_{u_1 + \delta, v}, T_{u_1 v})</m> oder <m>E(Z_{u_1 + \delta, v}, T'_{u_1 v})</m> unter jede Grenze herabsinken.
+        </p>
+        <p>
+            Nun ist es aber unmöglich, daß eine an der Linie <m>x = u_1 + \delta</m> entlang konstruierte, stetige Folge von Mengen <m>Z</m> in eine dem Werte von <m>\delta</m> entsprechende Nähe zunächst von <m>T_{u_1 c}</m> und sodann von <m>T'_{u_1 v_1}</m> gelangt, eben wegen des endlichen Minimums der <m>E(T_{u_1 v}, T'_{u_1 v})</m>. Unsere Annahme hat sich also als unmöglich erwiesen.
+        </p>
+        <p>
+            Zwei im Quadrate <m>q</m> aus verschiedenen Mengen <m>Z_{u_1 v_1}</m> erzeugte Mengen <m>Y</m> hängen miteinander <em>nicht</em> zusammen. Wenn man sie aber über ein volles Gebiet des T. B. von <m>P</m> erweitert, so können die Zusammenhangsverhältnisse desselben ermöglichen, daß mehrere Mengen <m>Y</m> sich zu einer einzigen zusammenhängenden Teilmenge <m>\eta</m> von <m>\nu</m> zusammenfügen.
+        </p>
+
+        <!-- Extra vertical space before this paragraph in the original (no heading). -->
+        <p>
+            Machen wir jetzt von denjenigen Punkten, welche durch ihre Festhaltung die Gruppe <m>\nu</m> bestimmt haben, den zuletzt festgehaltenen, den wir <m>R</m> nennen wollen, frei, lassen aber die übrigen fest wie zuvor, so kommt eine festgelegte Untergruppe <m>\varrho</m> heraus, für welche <m>R</m> wieder entweder in einer Kurvenmenge oder in einer Gebietsmenge beweglich ist. Wir behandeln zunächst den ersten Fall.
+        </p>
+        <p>
+            Jeder Teilkurvenbogen <m>s</m> des T. B. von <m>R</m> erzeugt dann aus einer zusammenhängenden Teilmenge <m>Y</m> von <m>\nu</m> eine zusammenhängende Teilmenge von <m>\varrho</m>. Wir behaupten nun, daß man in jeder dieser Mengen <m>Y</m> eine Menge <m>Z</m> auserwählen kann derart, daß diese Mengen <m>Z</m> eineindeutiges stetiges Bild der entsprechenden Punkte von <m>s</m> sind.
+        </p>
+        <p>
+            Seien nämlich nämlich<!-- "nämlich" doubled as printed (PDF 188). --> <m>{}_1B</m> und <m>{}_2B</m> zwei Punkte von <m>s</m>, und bezeichnen wir mit <m>{}_1B_f</m> einen willkürlichen Punkt von <m>s</m> zwischen <m>{}_1B</m> und <m>{}_2B</m>. Wir wählen <m>{}_1B</m> und <m>{}_2B</m> so nahe aneinander, daß man, nachdem <m>{}_1Z</m> willkürlich angenommen ist, für jeden Punkt <m>{}_1B_f</m> eine Menge <m>Z</m> wählen kann, derart, daß
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="brouwer-1910-4-eq-1" number="yes">E({}_1Z, {}_1Z_f) \lt \varepsilon_0.</mrow>
+            </md>
+        </p>
+        <p>
+            Sodann wählen wir zwischen <m>{}_1B</m> und <m>{}_2B</m> eine endliche Zahl von Punkten <m>{}_1B_1, {}_1B_2, {}_1B_3, \cdots</m> in solcher Weise, daß für jede der Formel <xref ref="brouwer-1910-4-eq-1" text="custom">(1)</xref> entsprechende Wahl der <m>{}_1Z_p</m> in <m>{}_1Y_{p+1}</m> eine Menge <m>{}_1Z'_{p+1}</m> gewählt werden kann, für welche <m>E({}_1Z_p, {}_1Z'_{p+1}) \lt \varepsilon_1</m>, und in jedem <m>{}_1Y_{pf}</m> eine Menge
+            <!-- page 185 (PDF 189) -->
+            <m>{}_1Z'_{pf}</m>, für welche <m>E({}_1Z_p, {}_1Z'_{pf}) \lt \varepsilon_1</m>. In dieser Weise wählt man nun, nachdem einmal die <m>{}_1Z_p</m> angenommen sind, zu jedem von ihnen ein <m>{}_1Z'_{p+1}</m>.
+        </p>
+        <p>
+            Weiter bestimmen wir in jedem <m>{}_1Y_{p+1}</m> die Mengen <m>{}_1Z'_{p+1}, {}_1Z''_{p+1}, \cdots, {}_1Z^{(h)}_{p+1}, {}_1Z_{p+1}</m> in solcher Weise, daß
+            <md>
+                <mrow>E\left({}_1Z^{(q)}_{p+1}, {}_1Z^{(q+1)}_{p+1}\right) \lt \varepsilon_1 \text{ und } E\left({}_1Z^{(h)}_{p+1}, {}_1Z_{p+1}\right) \lt \varepsilon_1,</mrow>
+            </md>
+            während zugleich
+            <md>
+                <mrow>E\left({}_1Z^{(q)}_{p+1}, {}_1Z_{p+1}\right) \lt f(\varepsilon_0),</mrow>
+            </md>
+            wo <m>f(\varepsilon_0)</m> mit <m>\varepsilon_0</m> unter jede Grenze herabsinkt.
+        </p>
+        <p>
+            Schließlich nehmen wir die Punkte <m>{}_1^1B_p, {}_1^2B_p, \cdots, {}_1^hB_p</m> in der angegebenen Reihenfolge auf <m>s</m> zwischen <m>{}_1B_p</m> und <m>{}_1B_{p+1}</m> derart an, daß es möglich ist, die Mengen <m>{}_1^qZ_p</m> so zu bestimmen, daß
+            <md>
+                <mrow>E\left({}_1^qZ_p, {}_1Z^{(q)}_{p+1}\right) \lt \varepsilon_1.</mrow>
+            </md>
+            Sodann gelten für die Reihe <m>{}_1Z_p, {}_1^1Z_p, {}_1^2Z_p, \cdots, {}_1^hZ_p, {}_1Z_{p+1}</m> die Formeln:
+            <md>
+                <mrow>E\left({}_1Z_p, {}_1^1Z_p\right) \lt f(\varepsilon_1), \ E\left({}_1^qZ_p, {}_1^{q+1}Z_p\right) \lt f(\varepsilon_1), \ E\left({}_1^hZ_p, {}_1Z_{p+1}\right) \lt f(\varepsilon_1),</mrow>
+                <mrow>E\left({}_1Z_p, {}_1^qZ_p\right) \lt f(\varepsilon_0),</mrow>
+            </md>
+            wo <m>f(\varepsilon_0)</m> und <m>f(\varepsilon_1)</m> mit <m>\varepsilon_0</m> resp. <m>\varepsilon_1</m> unter jede Grenze herabsinken.
+        </p>
+        <p>
+            Wir erhalten in dieser Weise zwischen <m>{}_1Z</m> und <m>{}_2Z</m> eine endliche Reihe von Mengen <m>Z</m>, welche, wenn man ihr <m>{}_1Z</m> und <m>{}_2Z</m> hinzurechnet, die Eigenschaft besitzt, daß je zwei Elemente ein <m>E \lt f(\varepsilon_0)</m> und je zwei aufeinanderfolgende Elemente ein <m>E \lt f(\varepsilon_1)</m> bestimmen.
+        </p>
+        <p>
+            Zwischen je zwei aufeinanderfolgende Elemente dieser Reihe können wir eine weitere Reihe einschalten mit der Eigenschaft, daß in ihr je zwei Elemente ein <m>E \lt f(\varepsilon_1)</m>, und je zwei aufeinanderfolgende Elemente ein <m>E \lt f(\varepsilon_2)</m> bestimmen.
+        </p>
+        <p>
+            In dieser Weise fortfahrend, gelangen wir, indem wir die Zahlen <m>\varepsilon_0, \varepsilon_1, \varepsilon_2, \varepsilon_3, \cdots</m> gegen Null konvergieren lassen, zu einer in <m>s</m> überall dichten Punktmenge, und zu einer entsprechenden Menge von Mengen <m>Z</m>, welche ihr eineindeutiges stetiges Bild ist; zugleich ist nun zu <em>jedem</em> Punkte von <m>s</m> eine sich mit diesem Punkte stetig ändernde Menge <m>Z</m> bestimmt. Die Transformationen, welche diese Mengen <m>Z</m> ineinander überführen, erzeugen zugleich eine eindimensionale Mannigfaltigkeit von Mengen <m>Y</m>, und, je nachdem <m>Y</m> ein- oder zweidimensional in den <m>Z</m> war, eine zwei- oder dreidimensionale Mannigfaltigkeit von Mengen <m>Z</m>, welche zugleich eine innerhalb einer gewissen Umgebung nicht weiter ausdehnbare zusammenhängende Teilmenge <m>\vartheta</m><!-- A speck follows the theta on the page (PDF 189); not a mark of the text. --> von <m>\varrho</m> ist.
+        </p>
+
+        <!-- Extra vertical space before this paragraph in the original (no heading). -->
+        <p>
+            Wir gehen zum zweiten Falle über und nehmen an, daß <m>R</m> für die Gruppe <m>\varrho</m> in einer Gebietsmenge beweglich ist. Alsdann erzeugt jedes
+            <!-- page 186 (PDF 190) -->
+            Teilquadrat <m>q</m> dieses T. B. aus einer Menge <m>Y</m> eine zusammenhängende Teilmenge von <m>\varrho</m>.
+        </p>
+        <!-- From here to the end of PDF 191 the points B and sets Y, Z carry two rows of indices: the first row at the
+             ordinary subscript height, the second set below it (left and right of the letter).  Written with
+             \twoix{first}{second} (a \substack); an empty first-row place is written \twoix{}{...}. -->
+        <p>
+            Wir wollen zeigen, daß man auch hier wieder in jedem <m>Y</m> ein <m>Z</m> auswählen kann derart, daß diese <m>Z</m> eineindeutiges stetiges Bild der entsprechenden Punkte von <m>q</m> sind. Dazu wollen wir in einem Rechtecke innerhalb <m>q</m> ein rechtwinkliges Netz konstruieren, und zu jedem seiner Kreuzungspunkte eine solche Menge <m>Z</m>, daß je zwei von ihnen ein <m>E \lt f(\varepsilon_0)</m>, und je zwei in einer horizontalen oder vertikalen Querlinie des Netzes aufeinanderfolgende ein <m>E \lt f(\varepsilon_1)</m> bestimmen.
+        </p>
+        <p>
+            Um dies zu erreichen, gehen wir aus von einem Rechtecke <m>{}_{\twoix{1}{1}}B {}_{\twoix{1}{2}}B {}_{\twoix{2}{1}}B {}_{\twoix{2}{2}}B</m> mit den horizontalen Seiten <m>{}_{\twoix{1}{1}}B {}_{\twoix{1}{2}}B</m> und <m>{}_{\twoix{2}{1}}B {}_{\twoix{2}{2}}B</m>, welches die Eigenschaft besitzt, daß man, nachdem <m>{}_{\twoix{1}{1}}Z</m> willkürlich angenommen ist, zu jedem Punkte <m>{}_{\twoix{1}{1}}B_{\twoix{f}{f}}</m> (d. h. zu jedem inneren Punkte des Rechteckes) ein solches <m>{}_{\twoix{1}{1}}Z_{\twoix{f}{f}}</m> wählen kann, daß <m>E({}_{\twoix{1}{1}}Z, {}_{\twoix{1}{1}}Z_{\twoix{f}{f}}) \lt \varepsilon_0</m>.
+        </p>
+        <p>
+            Sodann bestimmen wir zwischen <m>{}_{\twoix{1}{1}}B</m> und <m>{}_{\twoix{1}{2}}B</m> solche Punkte <m>{}_{\twoix{1}{1}}B_{\twoix{}{1}}</m>, <m>{}_{\twoix{1}{1}}B_{\twoix{}{2}}, \cdots</m>, zwischen <m>{}_{\twoix{1}{1}}B</m> und <m>{}_{\twoix{2}{1}}B</m> solche Punkte <m>{}_{\twoix{1}{1}}B_1, {}_{\twoix{1}{1}}B_2, \cdots</m>, und zu jedem Punkte <m>{}_{\twoix{1}{1}}B_{\twoix{q}{p}}</m> ein solches <m>{}_{\twoix{1}{1}}Z_{\twoix{q}{p}}</m>, daß zunächst in jedem <m>{}_{\twoix{1}{1}}Y_{\twoix{qf}{pf}}</m> ein solches <m>{}_{\twoix{1}{1}}Z'_{\twoix{qf}{pf}}</m> und in jedem <m>{}_{\twoix{1}{1}}Y_{\twoix{q+1}{p}}</m> ein solches <m>{}_{\twoix{1}{1}}Z'_{\twoix{q+1}{p}}</m> bestimmt werden kann, daß <m>E({}_{\twoix{1}{1}}Z_{\twoix{q}{p}}, {}_{\twoix{1}{1}}Z'_{\twoix{qf}{pf}}) \lt \varepsilon_1</m> und <m>E({}_{\twoix{1}{1}}Z_{\twoix{q}{p}}, {}_{\twoix{1}{1}}Z'_{\twoix{q+1}{p}}) \lt \varepsilon_1</m>, daß aber zweitens
+            <md>
+                <mrow>E({}_{\twoix{1}{1}}Z, {}_{\twoix{1}{1}}Z_{\twoix{q}{p}}) \lt f(\varepsilon_0), \ E({}_{\twoix{1}{1}}Z_{q}, {}_{\twoix{1}{1}}Z_{q+1}) \lt f(\varepsilon_1),</mrow>
+                <mrow>E({}_{\twoix{1}{1}}Z_{\twoix{}{p}}, {}_{\twoix{1}{1}}Z_{\twoix{}{p+1}}) \lt f(\varepsilon_1),</mrow>
+                <mrow>E({}_{\twoix{1}{1}}Z_{\twoix{q}{p}}, {}_{\twoix{1}{1}}Z_{\twoix{q}{p+1}}) \lt f(\varepsilon_1).</mrow>
+            </md>
+        </p>
+        <p>
+            Wenn dann zu jedem <m>{}_{\twoix{1}{1}}Z_{\twoix{q}{p}}</m> ein entsprechendes <m>{}_{\twoix{1}{1}}Z'_{\twoix{q+1}{p}}</m> gewählt wird, dann gelten zugleich die Formeln
+            <md>
+                <mrow>E({}_{\twoix{1}{1}}Z'_{\twoix{q}{p}}, {}_{\twoix{1}{1}}Z'_{\twoix{q}{p'}}) \lt f(\varepsilon_0), \ E({}_{\twoix{1}{1}}Z'_{\twoix{q}{p}}, {}_{\twoix{1}{1}}Z'_{\twoix{q}{p+1}}) \lt f(\varepsilon_1).</mrow>
+            </md>
+        </p>
+        <p>
+            Transformationen <m>\tau_1, \tau_2, \tau_3, \cdots</m>, welche <m>{}_{\twoix{1}{1}}Z_{\twoix{q}{1}}, {}_{\twoix{1}{1}}Z_{\twoix{q}{2}}, {}_{\twoix{1}{1}}Z_{\twoix{q}{3}}, \cdots</m> in <m>{}_{\twoix{1}{1}}Z_2</m><!-- Misprint kept as printed (PDF 190): the page prints the right-hand index as 2 (upright, flat foot, as the 2s of the corner B's on this page); the sense needs q, cf. the chain beginning with 1,1 Z_q below and on PDF 191. --> überführen, führen <m>{}_{\twoix{1}{1}}Z'_{\twoix{q}{1}}, {}_{\twoix{1}{1}}Z'_{\twoix{q}{2}}, \cdots</m> über in <m>{}^1_{\twoix{1}{1}}Z_q, {}^2_{\twoix{1}{1}}Z_q, {}^3_{\twoix{1}{1}}Z_q, \cdots</m> Letztere Reihe
+            <!-- page 187 (PDF 191) -->
+            liegt ganz in einer und derselben Menge <m>{}_{\twoix{1}{1}}Y_q</m>, und auch für sie gelten die Relationen:
+            <md>
+                <mrow>E\left({}^p_{\twoix{1}{1}}Z_q, {}^{p'}_{\twoix{1}{1}}Z_q\right) \lt f(\varepsilon_0), \ E\left({}^p_{\twoix{1}{1}}Z_q, {}^{p+1}_{\twoix{1}{1}}Z_q\right) \lt f(\varepsilon_1).</mrow>
+            </md>
+        </p>
+        <p>
+            Weil nun aber die Menge <m>{}_{\twoix{1}{1}}Y_q</m> eine gewöhnliche ein- oder zweidimensionale Mannigfaltigkeit in den <m>Z</m> ist, kann man in ihr zwischen die Kette <m>{}^1_{\twoix{1}{1}}Z_q, {}^2_{\twoix{1}{1}}Z_q, \cdots</m> und die Menge <m>{}_{\twoix{1}{1}}Z_q</m> eine gewisse Zahl <m>u_q</m> von solchen weiteren Ketten <m>{}^1_{\twoix{1}{1}}Z^h_q, {}^2_{\twoix{1}{1}}Z^h_q, {}^3_{\twoix{1}{1}}Z^h_q, \cdots</m> einschalten, daß
+            <md>
+                <mrow>E\left({}^p_{\twoix{1}{1}}Z^h_q, {}^{p+1}_{\twoix{1}{1}}Z^h_q\right) \lt f(\varepsilon_1), \ E\left({}^p_{\twoix{1}{1}}Z^h_q, {}^p_{\twoix{1}{1}}Z^{h+1}_q\right) \lt f(\varepsilon_1),</mrow>
+                <mrow>E\left({}^p_{\twoix{1}{1}}Z^h_q, {}^{p'}_{\twoix{1}{1}}Z^{h'}_q\right) \lt f(\varepsilon_0).</mrow>
+            </md>
+        </p>
+        <p>
+            Wenden wir nun wieder auf jede Menge <m>{}^p_{\twoix{1}{1}}Z^h_q</m> die Transformation <m>\tau_p^{-1}</m> an, so finden wir zwischen den beiden Ketten:
+            <md>
+                <mrow>{}_{\twoix{1}{1}}Z_q, {}_{\twoix{1}{1}}Z'_{\twoix{q}{1}}, {}_{\twoix{1}{1}}Z'_{\twoix{q}{2}}, {}_{\twoix{1}{1}}Z'_{\twoix{q}{3}}, \cdots</mrow>
+            </md>
+            und
+            <md>
+                <mrow>{}_{\twoix{1}{1}}Z_q, {}_{\twoix{1}{1}}Z_{\twoix{q}{1}}, {}_{\twoix{1}{1}}Z_{\twoix{q}{2}}, {}_{\twoix{1}{1}}Z_{\twoix{q}{3}}, \cdots</mrow>
+            </md>
+            eine Zahl <m>u_q</m> von Ketten
+            <md>
+                <mrow>{}_{\twoix{1}{1}}Z_q, {}_{\twoix{1}{1}}Z^h_{\twoix{q}{1}}, {}_{\twoix{1}{1}}Z^h_{\twoix{q}{2}}, {}_{\twoix{1}{1}}Z^h_{\twoix{q}{3}}, \cdots</mrow>
+            </md>
+            eingeschaltet, und auch für diese gelten die Formeln:
+            <md>
+                <mrow>E\left({}_{\twoix{1}{1}}Z^h_{\twoix{q}{p}}, {}_{\twoix{1}{1}}Z^h_{\twoix{q}{p+1}}\right) \lt f(\varepsilon_1), \ E\left({}_{\twoix{1}{1}}Z^h_{\twoix{q}{p}}, {}_{\twoix{1}{1}}Z^{h+1}_{\twoix{q}{p}}\right) \lt f(\varepsilon_1),</mrow>
+                <mrow>E\left({}_{\twoix{1}{1}}Z^h_{\twoix{q}{p}}, {}_{\twoix{1}{1}}Z^{h'}_{\twoix{q}{p'}}\right) \lt f(\varepsilon_0).</mrow>
+            </md>
+        </p>
+        <p>
+            Zwischen <m>{}_{\twoix{1}{1}}B_{q-1}</m> und <m>{}_{\twoix{1}{1}}B_q</m> bringen wir nun durch Punkte <m>{}_{\twoix{1}{1}}B^{(0)}_q, {}_{\twoix{1}{1}}B^{(1)}_q, {}_{\twoix{1}{1}}B^{(2)}_q, \cdots</m> <m>u_q + 1</m> weitere horizontale Querschnitte des Rechteckes an, welche von den alten Vertikalschnitten getroffen werden in horizontalen Punktreihen:
+            <md>
+                <mrow>{}_{\twoix{1}{1}}B^{(h)}_q, {}_{\twoix{1}{1}}B^{(h)}_{\twoix{q}{1}}, {}_{\twoix{1}{1}}B^{(h)}_{\twoix{q}{2}}, \cdots</mrow>
+            </md>
+        </p>
+        <p>
+            Diese neuen Horizontalschnitte wählen wir in hinreichender Nähe desjenigen, welcher <m>{}_{\twoix{1}{1}}B_q</m> enthält, damit wir Mengen <m>{}_{\twoix{1}{1}}Z^{(h)}_{\twoix{q}{p}}</m> bestimmen können, welche den Formeln
+            <md>
+                <mrow>E\left({}_{\twoix{1}{1}}Z^{(h)}_q, {}_{\twoix{1}{1}}Z_q\right) \lt \varepsilon_1, \ E\left({}_{\twoix{1}{1}}Z^{(h)}_{\twoix{q}{p}}, {}_{\twoix{1}{1}}Z^h_{\twoix{q}{p}}\right) \lt \varepsilon_1, \ E\left({}_{\twoix{1}{1}}Z^{(0)}_{\twoix{q}{p}}, {}_{\twoix{1}{1}}Z'_{\twoix{q}{p}}\right) \lt \varepsilon_1</mrow>
+            </md>
+            genügen.
+        </p>
+
+        <!-- page 188 (PDF 192) -->
+        <p>
+            In den Punkten <m>{}_{\twoix{1}{1}}B_{\twoix{q}{p}}</m> zusammen mit den Punkten <m>{}_{\twoix{1}{1}}B^{(h)}_{\twoix{q}{p}}</m> besitzen wir nunmehr die Kreuzungspunkte des gesuchten Netzes, wenn man diesen Punkten noch die gefundenen Mengen <m>{}_{\twoix{1}{1}}Z_{\twoix{q}{p}}</m> und <m>{}_{\twoix{1}{1}}Z^{(h)}_{\twoix{q}{p}}</m> entsprechen läßt.
+        </p>
+        <p>
+            Innerhalb jedes Elementarrechteckes dieses Netzes konstruieren wir sodann ein weiteres Netz, das nach Ersetzung von <m>\varepsilon_0</m> durch <m>\varepsilon_1</m> und von <m>\varepsilon_1</m> durch <m>\varepsilon_2</m> analoge Eigenschaften besitzt.
+        </p>
+        <p>
+            So fahren wir fort, und gelangen, indem wir <m>\varepsilon_0, \varepsilon_1, \varepsilon_2, \cdots</m> gegen Null konvergieren lassen, zu einer in <m>q</m> überall dichten Punktmenge; den Punkten dieser Menge, also nun auch allen Punkten von <m>q</m>, entspricht eine Menge von Mengen <m>Z</m>, welche ihr eineindeutiges stetiges Bild ist, während die Transformationen, welche diese Mengen <m>Z</m> ineinander überführen, eine zweidimensionale Mannigfaltigkeit von Mengen <m>Y</m> erzeugen, welche, je nachdem <m>Y</m> ein- oder zweidimensional in den <m>Z</m> ist, eine drei- oder vierdimensionale Mannigfaltigkeit von Mengen <m>Z</m>, und zugleich eine innerhalb einer gewissen Umgebung nicht weiter ausdehnbare, zusammenhängende Teilmenge <m>\vartheta</m> von <m>\varrho</m> ist.
+        </p>
+        <p>
+            Ziehen wir ein volles Teilgebiet des T. B. von <m>R</m> für die Gruppe <m>\varrho</m> in Betracht, so kann sein Zusammenhang ermöglichen, daß jedem seiner Punkte mehrere, durch nicht kontrahierbare Umläufe getrennte Mengen <m>Z</m>, und diesen entsprechende Mengen <m>Y</m>, zugeordnet sind. Diese Mengen <m>Z</m> und <m>Y</m> bleiben, unabhängig von ihrer Vieldeutigkeit, für jedes Teilrechteck eineindeutiges stetiges Bild voneinander.
+        </p>
+
+        <!-- Extra vertical space before this paragraph in the original (no heading). -->
+        <p>
+            Machen wir jetzt wieder von denjenigen Punkten, welche durch ihre Festhaltung die Gruppe <m>\varrho</m> bestimmt haben, den zuletzt festgehaltenen, <m>U</m>, frei, so gibt es für die jetzt zugelassene festgelegte Untergruppe eine innerhalb einer gewissen Umgebung nicht weiter ausdehnbare zusammenhängende Teilmenge <m>v</m>,<!-- This letter is shaped like the italic v of P(u, v) on PDF 187, not like the Greek nu of the group on PDF 187; possibly an upsilon (PDF 192). --> welche einem Teilbogen resp. Teilrechtecke des T. B. von <m>U</m> entspricht, dessen Punkten eineindeutig und stetig Mengen <m>Z</m>, und diese enthaltende Mengen <m>\vartheta</m> zugeordnet sind. Die Menge <m>v</m> ist eine ein- oder zweidimensionale Mannigfaltigkeit von Mengen <m>\vartheta</m>, und eine drei-, vier-, fünf-, oder sechsdimensionale Mannigfaltigkeit von Mengen <m>Z</m>.
+        </p>
+
+        <!-- Extra vertical space before this paragraph in the original (no heading). -->
+        <p>
+            Sind wir, in dieser Weise fortfahrend, bis zur Freilassung des anfangs zuerst festgehaltenen Punktes <m>F</m> aufgestiegen, so gelangen wir zu einer gewöhnlichen Mannigfaltigkeit von gewisser Dimensionenzahl in den <m>Z</m>, welche innerhalb einer gewissen Umgebung die ganze P. M. enthält; also ist auch die ganze P. M. eine solche Mannigfaltigkeit von Mengen <m>Z</m>.
+        </p>
+        <p>
+            Aus dieser Rekonstruktion der P. M. aus Mengen <m>Z</m> folgern wir noch, daß, wenn es in beliebiger Nähe eines Punktes <m>W</m> einer Menge <m>Z_W</m> andere Punkte der entsprechenden festgelegten Untergruppe <m>\lambda_W</m> gäbe, welche
+            <!-- page 189 (PDF 193) -->
+            nicht aus <m>W</m> innerhalb <m>Z_W</m> auf beliebig kurzem Wege zusammenhängend erreichbar wären, dieselbe Eigenschaft für die <m>W</m> enthaltenden Mengen <m>Y_W, \vartheta_W, v_W</m> usw. bestehen würde, also auch für die P. M. selber, was absurd ist. <em>Die Teilmengen <m>Z</m> einer Menge <m>\lambda</m> liegen also in der P. M. außerhalb der Grenze der P. M. isoliert</em>, und hieraus zeigt sich, daß wir bei der obigen Rekonstruktion statt Teilkurvenbogen oder Teilrechtecken auch die vollen zusammenhängenden Bestandteile der T. B. benutzen dürfen.
+        </p>
+        <p>
+            Schließlich bemerken wir, daß, wenn die P. M. eine <m>p</m>-dimensionale Mannigfaltigkeit von durch Festhaltung der Punkte <m>P_1, P_2, \cdots, P_m</m> bestimmten Mengen <m>Z</m> ist, das Stellensystem, wo die Punkte <m>P</m> festgehalten sind, für eine gewisse Umgebung der Identität eine solche eineindeutige Funktion der entsprechenden Menge <m>Z</m> ist, welche auf der Seite des Stellensystems, also wegen der Eineindeutigkeit auch auf der Seite der Menge <m>Z</m>, stetig ist. Und hieraus folgern wir, daß diese Stellensysteme eine gewöhnliche <m>p</m>-dimensionale Mannigfaltigkeit bilden.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="brouwer-1910-4-section-3">
+        <title>Die Invarianz der Gliederzahl</title>
+        <p>
+            Wir wollen weiter zeigen, daß man immer durch Festhaltung einer endlichen Zahl von Punkten erreichen kann, daß die entsprechende festgelegte Untergruppe keinen zusammenhängenden Bestandteil mehr enthält.
+        </p>
+        <p>
+            Im entgegengesetzten Falle könnten wir nämlich der Reihe nach eine Fundamentalreihe von Punkten festhalten, welche in der T. M. überall dicht liegt. Wir folgern dann genau wie im § 2 der ersten Mitteilung,<!-- XREF: Math. Ann. Bd. 67 (Erste Mitteilung), § 2, not in this book --> daß die nach jeder neuen Festhaltung noch mögliche reduzierte Untergruppe gegen die Identität konvergiert, und hieraus weiter, daß man durch Festhaltung einer endlichen Zahl von Punkten bewirken kann, daß in einer gewissen abgeschlossenen Teilmenge der T. M. die T. B. einerseits eine Breite unterhalb einer beliebig klein angenommenen Größe <m>\varepsilon</m> besitzen, und andererseits abgeschlossen sind.
+        </p>
+        <p>
+            Diese T. B. können somit nur einfache geschlossene Kurven sein.
+        </p>
+        <p>
+            Hält man in einer solchen Kurve einen Punkt fest, so bleiben alle Punkte fest; sonst nämlich würden wieder nicht abgeschlossene T. B. auftreten; und hieraus schließen wir, daß die in Betracht gezogene reduzierte Untergruppe in jedem ihrer T. B. eine gewöhnliche Rotationsgruppe bestimmt.
+        </p>
+        <p>
+            Sei <m>\gamma</m> eine dieser einfachen geschlossenen Kurven, und <m>P</m> ein Punkt auf ihr. Weil die reduzierte Untergruppe abgeschlossen ist, müssen, wenn
+            <!-- page 190 (PDF 194) -->
+            ein Punkt <m>P'</m> außerhalb <m>\gamma</m> sich <m>P</m> unbeschränkt nähert, alle Punkte des T. B. <m>\gamma'</m> von <m>P'</m> gleichmäßig gegen <m>\gamma</m> konvergieren, und dabei die ganze Menge <m>\gamma</m> approximieren. Aus demselben Grunde muß <m>P'</m> schließlich die Eigenschaft erhalten, mit <m>P</m> zusammen festzubleiben, bzw. seinen T. B. zu durchlaufen.
+        </p>
+        <p>
+            Betrachten wir nun die Orte von <m>P</m> und <m>P'</m> bei dieser Rotation als Funktionen des Rotationsargumentes, so konvergiert der Ort von <m>P'</m> gleichmäßig gegen den von <m>P</m>; also muß <m>\gamma'</m> schließlich <m>\gamma</m> umschließen.
+        </p>
+        <p>
+            In derselben Weise zeigen wir, daß außerhalb von <m>\gamma'</m> wieder eine einfache geschlossene Kurve <m>\gamma''</m> existiert, welche <m>\gamma'</m> umschließt, T. B. für die reduzierte Gruppe ist, und mit <m>\gamma</m> und <m>\gamma'</m> zusammen durchlaufen wird. Diese Reihe
+            <md>
+                <mrow>\gamma, \gamma', \gamma'', \gamma''', \cdots</mrow>
+            </md>
+            läßt sich fortsetzen bis zu jedem Index der ersten, und, weil es zu <m>\gamma^{(\omega)}</m> wieder ein <m>\gamma^{(\omega+1)}</m> gibt, auch der zweiten Zahlenklasse. Die Breite dieser Kurven muß dabei aber sicher einmal die Größe <m>\varepsilon</m> übersteigen, was die Unmöglichkeit unserer Annahme zeigt.
+        </p>
+        <p>
+            Man kann somit durch Festhaltung einer endlichen Zahl von Punkten eine festgelegte Untergruppe bestimmen, welche in der P. M. nur noch aus isolierten Punkten besteht.
+        </p>
+        <p>
+            Ist dies erreicht durch Festhaltung von der Reihe nach <m>n_1 + n_2</m> Punkten, und waren davon gerade vor ihrer Festhaltung <m>n_1</m> in Gebieten, <m>n_2</m> nur in Kurven beweglich, so nennen wir die Gruppe <em><m>(2n_1 + n_2)</m>-gliedrig</em>, und werden zeigen, daß die Zahl <m>n = 2n_1 + n_2</m> eine <em>Invariante der Gruppe</em> ist.
+        </p>
+        <p>
+            Zunächst beweisen wir, daß die Zahl <m>n</m> sich nicht ändern kann, wenn man <em>dieselben</em> Punkte in anderer Reihenfolge festhält, und dabei eventuell einen Punkt, welcher, wenn die Reihe an ihn kommt, schon feststeht, <em>nichts</em> zur Zahl <m>n</m> beitragen läßt; dabei genügt es zu zeigen, daß eine Vertauschung von zwei in der Reihe <em>aufeinander folgenden</em> Punkten die Zahl <m>n</m> nicht ändert. Dies gelingt nun in folgender Weise:
+        </p>
+        <p>
+            Sei <m>W</m> die reduzierte Untergruppe <em>vor</em> der Festhaltung der beiden Punkte, <m>Z</m> die reduzierte Untergruppe <em>nach</em> dieser Festhaltung, so würde, wenn die Zahl <m>n</m> sich durch die Verwechselung änderte, <m>W</m> sowohl <m>p</m>-dimensionaler, wie <m>q</m>-dimensionaler Raum von Mengen <m>Z</m> sein, wo <m>p \lt q</m>, und <m>p \lt 4</m>. Dies ist aber nach dem Beweise von Lüroth<!-- Original: footnote *) (PDF 194) --><fn xml:id="brouwer-1910-4-fn-6"><pubtitle>Math. Annalen</pubtitle> Bd. 63, S. 222<ndash/>238.</fn> gerade für <m>p \lt 4</m> sicher unmöglich.
+        </p>
+        <p>
+            Sei ferner die Gruppe ein erstes Mal mittels der Punkte <m>P_1, P_2, \cdots, P_m</m> festgesetzt, ein zweites Mal durch Festhaltung zunächst von einem neuen
+            <!-- page 191 (PDF 195) -->
+            Punkte <m>Q_1</m>, und sodann von so vielen Punkten <m>P</m>, als wir noch brauchen. Seien diese Punkte <m>P_{h_1}, P_{h_2}, \cdots, P_{h_\tau}</m>.<!-- The last index of h is tiny; read as tau, possibly r (PDF 195; also below on this page). -->
+        </p>
+        <p>
+            Die so gefundene Gliederzahl <m>n'</m> ist dieselbe, welche herauskommt, wenn wir zunächst die Punkte <m>P_{h_1}, \cdots, P_{h_\tau}</m>, und erst dann <m>Q_1</m><!-- This Q is printed upright, not italic (PDF 195). --> festhalten. Hierbei aber trägt einerseits Festhaltung von <m>P_{h_1}, \cdots, P_{h_\tau}</m>, je nachdem <m>Q_1</m> gerade vor seiner Festhaltung in Gebieten oder in Kurven beweglich ist, <m>n' - 2</m> oder <m>n' - 1</m> zur Gliederzahl <m>n'</m> bei, und es zeigt sich andererseits, daß die der Festhaltung von <m>P_{h_1}, \cdots, P_{h_\tau}</m> entsprechende reduzierte Untergruppe eine gewöhnliche zwei- resp. eindimensionale Punktmannigfaltigkeit ist. Also auch wenn man nach dieser Festhaltung die endgültige Festlegung der Gruppe mittels anderer Punkte, z. B. Punkte <m>P</m>, zustande bringt <mdash/> und im letzteren Falle gebraucht man für das ganze Verfahren wieder nur Punkte <m>P</m> <mdash/> findet man die Gliederzahl <m>(n' - 2) + 2</m> resp. <m>(n' - 1) + 1</m>, also <m>n'</m>. Und da man andererseits auch <m>n</m> finden muß, so ist <m>n' = n</m>.
+        </p>
+        <p>
+            Man darf also die Festlegung bewerkstelligen mittels Punkte, welche unter den verschiedenen <m>P</m> und <m>Q_1</m> willkürlich gewählt werden, und wird immer dieselbe Gliederzahl <m>n</m> finden.
+        </p>
+        <p>
+            Wir fügen nun einen zweiten Punkt <m>Q_2</m> hinzu, und zeigen in derselben Weise, daß man die Festlegung bewerkstelligen darf mittels Punkte, welche unter den verschiedenen <m>P</m>, <m>Q_1</m> und <m>Q_2</m> willkürlich gewählt werden, und immer dieselbe Gliederzahl finden wird.
+        </p>
+        <p>
+            In dieser Weise fortfahrend, kann man allmählich so viele neue Punkte <m>Q</m> hinzufügen, welche zur Festsetzung benutzt werden dürfen, daß schließlich die Punkte <m>Q</m> allein dazu ausreichen, und wird immer dieselbe Gliederzahl <m>n</m> herausbringen. Da andererseits die Punkte <m>Q</m> willkürlich gewählt sind, ist hiermit unser Satz bewiesen.
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="brouwer-1910-4-section-4">
+        <title>Die eingliedrigen letzten reduzierten Untergruppen</title>
+        <p>
+            Wir betrachten jetzt eine solche reduzierte Untergruppe, welche nach Festhaltung noch eines auf einer Kurve beweglichen Punktes nur noch isolierte Punkte in der P. M. enthält. Dieser Gruppe entspricht nach dem vorhergehenden in der P. M. entweder eine einfache offene Kurve, welche nur in der Grenze der P. M. Enden besitzen kann,<!-- Original: footnote *) (PDF 195) --><fn xml:id="brouwer-1910-4-fn-7">Lorentzsche Kurven sind hier ausgeschlossen.</fn> oder eine einfache geschlossene Kurve.
+        </p>
+        <p>
+            Im ersten Falle zeigen wir, genau wie im § 3 der ersten Mitteilung,<!-- XREF: Math. Ann. Bd. 67 (Erste Mitteilung), § 3, not in this book --> daß die Gruppe eineindeutiges und für jede abgeschlossene Teilmenge gleichmäßig stetiges Bild der Additionsgruppe der reellen Zahlen ist. Die zusammenhängenden T. B. in der T. M. sind dabei entweder einfache
+            <!-- page 192 (PDF 196) -->
+            geschlossene Kurven, oder einfache Kurvenbogen, oder einfache offene Kurven, welche auf einer oder auf beiden Seiten in der T. M. oder ihrer Grenze zusammenhängende Enden besitzen können, oder schließlich Lorentzsche Kurven.
+        </p>
+        <p>
+            Die eventuellen Enden in der Grenze der T. M. können entweder fest sein, oder T. B. aufweisen von derselben Art, wie die in der T. M. selber liegenden.<!-- Original: footnote *) (PDF 196); printed in two paragraphs, joined here since a footnote holds no paragraphs. --><fn xml:id="brouwer-1910-4-fn-8">Besitzt die P. M. der reduzierten Gruppe auf einer resp. beiden Seiten ein Ende, so müssen auch alle zusammenhängenden T. B. der T. M. entweder geschlossen sein, oder auf einer resp. beiden Seiten ein Ende besitzen. Näheres läßt sich schließen, wenn die P. M. der reduzierten Gruppe<!-- The second p of "Gruppe" is broken in the print (PDF 196). --> nicht nur ein Ende besitzt, sondern dazu in diesem Ende eine einfache geschlossene Kurve als T. B. In diesem Falle müssen alle Enden innerhalb der T. M. einfache geschlossene Kurven sein, die ihrerseits wieder T. B. der Gruppe sind. Letztere können, weil eine geschlossene Kurve von Grenztransformationen existiert, sich einander nicht unbeschränkt nähern, ohne daß sie schließlich einander umschließen und dieselbe Umlaufperiode bekommen. Sie fügen sich also zusammen zu einer abzählbaren Menge von Ringgebieten, welche jedes für sich eine feste Umlaufperiode besitzen, während die Umlaufperioden der verschiedenen Ringgebiete untereinander kommensurabel sind, da sie alle in der Periode<!-- The r of "Periode" is broken in the print (PDF 196). --> der geschlossenen Kurve von Grenztransformationen enthalten sein müssen. Die T. B. in der unmittelbaren Nähe eines solchen Ringgebietes sind einfache offene Kurven, welche sich ihm spiralförmig anschmiegen.</fn>
+        </p>
+        <p>
+            Im zweiten Falle zeigen wir genau wie in § 4 der ersten Mitteilung,<!-- XREF: Math. Ann. Bd. 67 (Erste Mitteilung), § 4, not in this book --> daß die Gruppe eineindeutiges und für jede abgeschlossene Teilmenge gleichmäßig stetiges Bild der Rotationsgruppe des Kreises ist. Die T. B. in der T. M. sind jetzt alle einander umschließende, einfache, geschlossene Kurven, welche dieselbe Umlaufperiode besitzen.
+        </p>
+        <p>
+            Geht man von einer solchen Kurve aus, und betrachtet auf jeder Seite von ihr die an sie anschließende stetige Folge der geschlossenen T. B., so können diese beiden Folgen entweder ineinander übergehen, oder sich noch jede für sich in dreierlei Weise verhalten, nämlich erstens sich in einen Punkt zusammenziehen, zweitens in einer unilateralen einfachen geschlossenen Kurve ihren Abschluß finden, und drittens innerhalb der T. B. kein Ende besitzen.
+        </p>
+        <p>
+            Hieraus folgern wir, daß im Falle einer geschlossenen eingliedrigen letzten reduzierten Untergruppe die T. M. folgende sieben Gestalten besitzen kann:
+        </p>
+        <p xml:id="brouwer-1910-4-p-seven-shapes">
+            a) die zweiseitigen: Cartesische Ebene, Zylinder, zweiseitige Ringfläche, Kugel.
+        </p>
+        <p>
+            b) die einseitigen: elliptische Ebene, Komplementärmenge einer Kreisfläche in der elliptischen Ebene, einseitige Ringfläche.
+        </p>
+        <p>
+            Bezeichnen wir nun eine endliche kontinuierliche Gruppe, welche eineindeutiges und für jede abgeschlossene Teilmenge gleichmäßig stetiges
+            <!-- page 193 (PDF 197) -->
+            Abbild entweder der Additionsgruppe der reellen Zahlen oder der Rotationsgruppe des Kreises ist, als <q>von einer Infinitesimaltransformation erzeugt</q>, so formulieren wir folgenden Satz:
+        </p>
+        <!-- Original: unnumbered theorem, set in italics without a heading (PDF 197) -->
+        <theorem xml:id="brouwer-1910-4-theorem-one-parameter">
+            <statement>
+                <p>
+                    Jede eingliedrige letzte reduzierte Untergruppe einer Gruppe einer zweidimensionalen Mannigfaltigkeit wird von einer Infinitesimaltransformation erzeugt.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="brouwer-1910-4-section-5">
+        <title>Die zweigliedrigen letzten reduzierten Untergruppen; die Gestalt der Fläche <m>F</m></title>
+        <p>
+            Wir studieren weiter eine solche reduzierte Untergruppe, für welche die zusammenhängenden T. B. in der T. M. sämtlich Gebiete sind, während die Festhaltung eines Punktes davon die Gruppe festlegt. Einer solchen Gruppe entspricht nach dem vorhergehenden in der P. M. eine Fläche, die wir <m>F</m> nennen wollen, und die nur in der Grenze der P. M. eine Grenze besitzen kann. Wir wollen die Gestalt dieser Fläche im Sinne der Analysis Situs untersuchen.
+        </p>
+        <p>
+            Enthält sie nicht kontrahierbare geschlossene Kurven, so kann es deren nicht zwei voneinander unabhängige geben, welche einander nicht treffen. Denn, wenn <m>c</m> und <m>c'</m><!-- A speck follows the prime on the page (PDF 197); the next line has c' with one prime. --> zwei solche Kurven wären, so würde ein voller Umlauf von <m>c'</m> eine Transformation bedeuten, welche <m>c</m> in ihre alte Lage zurückführen müßte; andererseits aber sehen wir, daß, wenn ein bestimmter Punkt <m>P</m> von <m>c</m> dabei seine ursprüngliche Lage wieder erreicht hat, die Kurve <m>c</m> in eine Lage gelangt sein müßte, welche nicht bei Festhaltung von <m>P</m> in ihre ursprüngliche Lage stetig übergeführt werden könnte.
+        </p>
+        <p>
+            Hieraus folgern wir leicht, daß nur die sieben am Schlusse des <xref ref="brouwer-1910-4-section-4" text="custom">§ 4</xref> aufgezählten Gestalten möglich sind, und wir behaupten weiter, daß von diesen noch die drei einseitigen in Fortfall kommen.
+        </p>
+        <p>
+            Denn wenn man in einer solchen Fläche <m>F</m> nach einem Umlaufe, welcher den Umlaufssinn ändert, einen Punkt <m>P</m> in seine ursprüngliche Lage zurückgeführt hätte, müßten auch alle Punkte von <m>F</m> ihre ursprünglichen Lagen wieder eingenommen haben, was, da der Umlaufssinn in <m>P</m> sich geändert hat, nicht zutrifft.
+        </p>
+        <p>
+            Schließlich kann auch die Kugel nicht auftreten, weil eine willkürliche Transformation der Gruppe <m>F</m> sie ohne Fixpunkt transformieren müßte, was unmöglich ist.<!-- Original: footnote *) (PDF 197) --><fn xml:id="brouwer-1910-4-fn-9">Vgl. <articletitle><em>Über eineindeutige, stetige Transformationen von Flächen in sich</em></articletitle>, <xref ref="brouwer-1910-2" text="custom"><pubtitle>Math. Annalen</pubtitle> Bd. 69, S. 176</xref>; <pubtitle>Amsterdamer Berichte</pubtitle>, holländische Ausgabe XVII 2, S. 741; englische Ausgabe XI 2, S. 788.</fn>
+        </p>
+
+        <!-- Extra vertical space before this paragraph in the original (no heading). -->
+        <p>
+            Die Fläche <m>F</m> unterliegt erstens einer zweigliedrigen Gruppe, für
+            <!-- page 194 (PDF 198) -->
+            welche sie selbst die P. M. ist, aber zweitens auch einer <em>Parametergruppe</em>, nach welcher die Transformation <m>T_z</m> von der Transformation <m>T_a</m> in <m>T_z' = T_a^{-1} T_z T_a</m> übergeführt wird.
+        </p>
+        <p>
+            Die Transformationen dieser Parametergruppe sind paarweise invers, und jedenfalls außerhalb der Grenze eineindeutig und stetig; von der Fläche <m>F</m> sind sie aber zwar eindeutiges und für jede abgeschlossene Teilmenge gleichmäßig stetiges, nicht aber notwendig eineindeutiges Bild. Dennoch besitzen die T. B. in <m>F</m> für die Parametergruppe genau dieselben Eigenschaften, wie die T. B. in der T. M. für eine willkürliche reduzierte Untergruppe; die Herleitung des <xref ref="brouwer-1910-4-section-1" text="custom">§ 1</xref> bleibt hier nämlich ungeändert bestehen.
+        </p>
+        <p>
+            Einem für die Parametergruppe invarianten Punkte <m>\sigma</m> der Fläche <m>F</m> entspricht eine mit allen übrigen vertauschbare Transformation <m>\sigma</m>.
+        </p>
+        <p>
+            Die Menge der <m>\sigma</m> enthält immer wenigstens einen Punkt, nämlich die Identität.
+        </p>
+        <p>
+            Bezeichnen wir mit <m>s</m> eine willkürliche, <em>nicht</em> mit jeder andern vertauschbare Transformation, so dürfen wir schreiben:
+            <md>
+                <mrow>\sigma\sigma = \sigma, \qquad \sigma s = s\sigma = s.</mrow>
+            </md>
+        </p>
+        <p>
+            Die Menge der <m>\sigma</m> bildet also eine Untergruppe der Gruppe <m>F</m>; weiter ist sie außerhalb der Grenze von <m>F</m> abgeschlossen.
+        </p>
+        <p>
+            Nach der Methode des <xref ref="brouwer-1910-4-section-1" text="custom">§ 1</xref> können wir nun folgern, daß die Menge der <m>\sigma</m> entweder keinen zusammenhängenden Bestandteil enthält, oder aus isolierten, einfachen, offenen oder geschlossenen Kurven, oder aus Gebieten besteht.
+        </p>
+        <p>
+            Jeden dieser drei Fälle werden wir zur Herleitung der Infinitesimaltransformationen der Gruppe <m>F</m> einzeln diskutieren.
+        </p>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="brouwer-1910-4-section-6">
+        <title>Erster Fall: Die Menge der <m>\sigma</m> ist punktartig</title>
+        <p>
+            In diesem Falle gibt es unter den Transformationsbereichen der übrigen Punkte von <m>F</m> für die Parametergruppe sicher eine Kurve.
+        </p>
+        <p>
+            Sonst nämlich gäbe es außerhalb der Menge der <m>\sigma</m> nur einen einzigen T. B., das Komplementärgebiet <m>G</m> der <m>\sigma</m>. Läßt man dann mittels einer Fundamentalreihe von Transformationen der Parametergruppe einen willkürlichen Punkt von <m>G</m> gegen die Identität konvergieren, so muß auch jede zusammenhängende perfekte Menge <m>\mu</m> in <m>G</m>, welche diesen Punkt enthält, gleichmäßig gegen die Identität konvergieren. Sonst nämlich besäße die Fundamentalreihe der Lagen von <m>\mu</m> einen Limespunkt <m>L</m> in <m>G</m>, und deshalb auch die Anfangslage von <m>\mu</m> einen Punkt <m>M</m>, den in der Parametergruppe eine Limestransformation der ebengenannten Fundamentalreihe in <m>L</m> überführte. Diese Limestransformation wäre sodann
+            <!-- page 195 (PDF 199) -->
+            eine eigentliche Transformation der Gruppe <m>F</m>, und keine Grenztransformation, während andererseits nur eine Grenztransformation in der Parametergruppe eine Transformation, welche nicht die identische ist, in die identische überführen kann.
+        </p>
+        <p>
+            Indem wir nun für die Menge <m>\mu</m> eine geschlossene Kurve um die Identität wählen, sehen wir, daß die Menge der <m>\sigma</m> keine weiteren Punkte, als nur die Identität enthalten kann.
+        </p>
+        <p>
+            Weil weiter sicher Grenztransformationen existieren, kann die Fläche <m>F</m> nur noch eine Cartesische Ebene oder ein Zylinder sein. Letztere Gestalt kommt aber in Fortfall, denn man müßte in ihr mittels der Parametergruppe eine nicht kontrahierbare geschlossene Kurve gleichmäßig gegen die Identität konvergieren lassen können, was unmöglich ist. Ist aber die Fläche <m>F</m> eine Cartesische Ebene, so ist der T. B. für die Parametergruppe ein Zylinder, dessen beide Ränder der Rand der Fläche <m>F</m> und die Identität sind; dieser Zylinder muß sich also, um <em>alle</em> Transformationen der Gruppe <m>F</m> in der Parametergruppe operieren zu lassen, <m>{}^{*}\omega + \omega</m> Male abwickeln auf die Fläche <m>F</m>, und dementsprechend müßte eine Transformation <m>\tau</m> existieren, welche nicht die identische wäre, und welche in der Parametergruppe, nicht aber in der Gruppe <m>F</m>, alle Punkte in ihre ursprüngliche Lage zurückführte. Diese Transformation <m>\tau</m> müßte sodann zur Menge der <m>\sigma</m> gehören, aber diese Menge enthält nur die Identität; also hat unsere Annahme auf einen Widerspruch geführt.
+        </p>
+        <p>
+            Wir besitzen also sicher eine einfache Kurve <m>c</m>, welche T. B. für die Parametergruppe ist. Halten wir in ihr einen Punkt <m>P</m> an der Stelle <m>P'</m> fest, so wird dadurch in der Gruppe <m>F</m> eine stetige Untergruppe <m>u'</m> bestimmt; die T. B. in der T. M. für diese Gruppe <m>u'</m> können nur einfache Kurven sein, und in der Fläche <m>F</m> entspricht ihr eine eindimensionale Mannigfaltigkeit <m>\varkappa'</m> (welche nicht eine Lorentzsche Kurve sein kann).
+        </p>
+        <p>
+            Auf jeder der Kurven <m>\varkappa'</m> kann man mittels Überlegungen wie in <xref ref="brouwer-1910-4-section-2" text="custom">§ 2</xref> einen Punkt <m>p'</m> so bestimmen, daß diese Punkte zusammen eine einfache Kurve <m>\pi</m> bilden, welche jede Kurve <m>\varkappa'</m> nur in einem Punkte trifft. Die Transformationen, welche den Schnittpunkt von <m>\varkappa_1'</m> und <m>\pi</m> in die übrigen Punkte von <m>\pi</m> überführen, erzeugen aus jedem Punkte von <m>\varkappa_1'</m> eine weitere einfache Kurve <m>\pi'</m>. Sowohl die Schar der <m>\pi'</m>, wie die invariante Schar der <m>\varkappa'</m> erstrecken sich über die ganze Fläche <m>F</m>, und innerhalb jedes von ihnen gebildeten Viereckes sind sie eineindeutiges stetiges Bild der horizontalen und vertikalen Querschnitte eines gewöhnlichen Rechteckes.
+        </p>
+        <p>
+            Je nachdem die Kurven <m>\varkappa'</m><!-- The prime here is a blurred mark (PDF 199); read as the prime of the other occurrences. --> und <m>\pi'</m> offen oder geschlossen sind, ist die Fläche <m>F</m> eine Cartesische Ebene, oder ein Zylinder, oder eine zweiseitige Ringfläche.
+        </p>
+
+        <!-- page 196 (PDF 200) -->
+        <p>
+            Bei der wirklichen Aufzählung der Gruppen werden wir aber sehen, daß im Falle dieses Paragraphen nur die Gestalt der Cartesischen Ebene auftreten kann. Dennoch lassen wir in den folgenden Überlegungen lieber alle drei Gestalten zu, damit sie sich auf <xref ref="brouwer-1910-4-section-8" text="custom">§ 8</xref> ungeändert übertragen lassen.
+        </p>
+        <p>
+            Die eindimensionale Mannigfaltigkeit der Kurven <m>\varkappa'</m> wird von der Gruppe <m>F</m> entweder ein- oder zweigliedrig transformiert. Im letzteren Falle muß die Fläche <m>F</m> zugleich P. M. dieser zweigliedrigen Gruppe der eindimensionalen Mannigfaltigkeit sein. <em>Mithin wird dann jede endliche Transformation von einer Infinitesimaltransformation erzeugt, und genügen zwei willkürliche dieser Infinitesimaltransformationen, um die ganze Gruppe <m>F</m> zu erzeugen.</em>
+        </p>
+        <p>
+            Im ersteren Falle gibt es zu einer willkürlichen Transformation <m>T</m>, welche <m>\varkappa_1'</m> in <m>\varkappa_2'</m> überführt, sicher eine weitere Transformation <m>\lambda</m>, welche <m>\varkappa_1'</m> in <m>\varkappa_3'</m> und <m>\varkappa_3'</m> in <m>\varkappa_2'</m> überführt. Wenn nun auch <m>\lambda\lambda</m> nicht gleich <m>T</m> ist, so kann man jedenfalls <m>\lambda</m> stetig variieren in solcher Weise, daß sie immer noch <m>\varkappa_1'</m> in <m>\varkappa_3'</m> überführt; auch wird <m>\lambda\lambda</m> dann immer <m>\varkappa_1'</m> in <m>\varkappa_2'</m> überführen, und muß, wenn die stetige Änderung von <m>\lambda</m> hinreichend weit fortgesetzt wird, schließlich in <m>T</m> übergehen. Dann ist also <m>\lambda\lambda = T</m>; dasselbe soll die Formel <m>\lambda = \frac{1}{2} T</m> besagen, oder auch die Ausdrucksweise, daß <m>\lambda</m> eine <em>Halbierung</em> von <m>T</m> ist. <em>Jede Transformation der Gruppe <m>F</m> ist also halbierbar.</em>
+        </p>
+        <p>
+            Konstruieren wir nun zu <m>T</m> Transformationen <m>\frac{1}{2} T, \frac{1}{4} T, \frac{1}{8} T</m>, usw.
+        </p>
+        <p>
+            Diese Transformationen <m>\frac{1}{2^n} T</m> sind, wenn die Kurven <m>\varkappa'</m> entweder geschlossen sind, oder untereinander einen zyklischen Ordnungstypus bilden, nicht eindeutig bestimmt; man kann aber leicht solche Festsetzungen treffen, daß wenigstens die Kurve <m>\varkappa'</m>, in der die Halbierung liegt, eindeutig bestimmt ist, und weiter für Transformationen in genügender Nähe der die Identität enthaltenden Kurve <m>\varkappa'</m> volle Eindeutigkeit erhalten. Dann konvergiert sicher <m>\frac{1}{2^n} T</m> gegen Null. Wir werden aber weiter zeigen, daß auch die Transformation <m>\frac{f}{2^n} T</m> zugleich mit der Zahl <m>\frac{f}{2^n}</m> gegen Null konvergiert.
+        </p>
+        <p>
+            Zunächst bemerken wir, daß, wenn <m>T</m> die Identität <m>J</m> in den Punkt <m>P</m>, welcher innerhalb einer gewissen Umgebung von <m>J</m> liegt, überführt, man jeden in obiger Weise konstruierten Punkt <m>\frac{a}{2^n} T (a \lt 2^n)</m> mit <m>\frac{a+1}{2^n} T</m> verbinden kann durch einen einfachen Kurvenbogen, welcher keinen weiteren Punkt der von den Punkten <m>\frac{a}{2^n} T</m> und <m>\frac{a+1}{2^n} T</m> bestimmten Kurven <m>\varkappa'</m> enthält
+            <!-- page 197 (PDF 201) -->
+            und bei unbeschränkter Zunahme von <m>n</m> gegen Null konvergiert. Der aus diesen Kurvenbogen gebildete, <m>J</m> und <m>P</m> verbindende Weg ist sodann, unabhängig von <m>n</m>, für festes <m>J</m> und festes <m>P</m> im Sinne der Analysis Situs äquivalent mit dem kürzesten Wege zwischen <m>J</m> und <m>P</m>.
+        </p>
+
+        <!-- Extra vertical space before this paragraph in the original (no heading). -->
+        <p>
+            Wir wollen nun annehmen, daß <m>\frac{f}{2^n} T</m> <em>nicht</em> mit der Zahl <m>\frac{f}{2^n}</m> gegen Null konvergiert, und setzen dabei zunächst voraus, daß die Kurven <m>\varkappa'</m> geschlossen sind. Es gibt dann eine Transformation <m>T_1 \left(= \frac{1}{2^k} T\right) \lt \varepsilon</m>, und eine Transformation <m>T_2 = \frac{h}{2^m} T_1 \left(\frac{h}{2^m} \lt 1\right) \gt a</m>, wo wir <m>\varepsilon</m> beliebig klein und <m>a</m> oberhalb einer gewissen endlichen Grenze voraussetzen dürfen. Wir wiederholen nun die Transformation <m>T_2</m> <m>n</m> Male, nämlich so lange, bis die Zahl <m>\frac{nh}{2^m} \gt 1</m> ist. Darauf wenden wir die Transformation <m>T_1^{-1}</m> an; das Produkt aller angewandten Transformationen ist dann äquivalent mit <m>\frac{r}{2^m} T_1 \left(\frac{r}{2^m} \lt 1\right)</m>. Jetzt wenden wir wieder <m>n'</m> Male <m>T_2</m> an, nämlich bis <m>\frac{n'h + r}{2^m} \gt 1</m> ist, subtrahieren wieder <m>T_1</m> und fahren so fort, bis wir schließlich die Transformation <m>\frac{1}{2^m} T_1</m> erreichen.
+        </p>
+        <p>
+            Wir sind dann immer im selben Sinne in einer Entfernung <m>\lt \varepsilon_1</m> an <m>\varkappa_J'</m> entlang gelaufen und haben dabei, indem wir jeden vollen Umlauf mitrechnen, einen gewissen Kurvenbogen <m>\gt a</m> in <m>\varkappa_J'</m> zurückgelegt.
+        </p>
+        <p>
+            Eine Wiederholung von <m>\frac{1}{2^m} T_1</m>, bis <m>T_1</m> erreicht wird, kann diesen Gang an <m>\varkappa_J'</m> entlang nur noch verlängern. Nennen wir also <m>P_1</m> den Punkt, in den <m>J</m> von <m>T_1</m> übergeführt wird, so kann der von den Punkten <m>\frac{a}{2^m} T_1</m> (<m>m</m> fest; <m>a \leqq 2^m</m>) im obigen Sinne bestimmte Weg niemals für festes <m>J</m> und festes <m>P_1</m> äquivalent sein mit dem kürzesten Wege zwischen <m>J</m> und <m>P_1</m>, und wir sind auf einen Widerspruch gekommen.
+        </p>
+        <p>
+            Wenn zweitens die Kurven <m>\varkappa'</m> offen sind, so gibt es jedenfalls ein gewisses endliches Gebiet um die Identität, innerhalb dessen, bei Anwendung auf einen willkürlichen Punkt, <m>T_1</m> und ihre Inverse <m>\lt \varepsilon'</m>, und <m>T_2</m> und ihre Inverse <m>\gt a'</m> bleiben. Hieraus folgern wir aber, daß, wenn bei den oben geschilderten Wiederholungen zunächst von <m>T_2</m> und sodann von <m>\frac{1}{2^m} T_1</m> dieses Gebiet einmal verlassen wird, es auf immer verlassen wird, was wieder die Unmöglichkeit der Annahme zeigt.
+        </p>
+        <p>
+            Die Transformationen <m>\frac{a}{2^n} T</m><!-- A dot follows T on the page (PDF 201); a speck, not a product sign. --> (<m>a</m> und <m>n</m> willkürliche ganze Zahlen) bilden also nebst ihren Grenztransformationen für jedes abgeschlossene Zahlensegment einen einfachen Kurvenbogen, und die Transformationen an diesem
+            <!-- page 198 (PDF 202) -->
+            Kurvenbogen und seinen Fortsetzungen auf beiden Seiten (welche in einer Ringfläche auch eine Lorentzsche Kurve bilden können) entlang <em>werden von einer Infinitesimaltransformation erzeugt</em>.
+        </p>
+        <p>
+            Man kann auch hier wieder zeigen, daß <em>zwei willkürliche dieser Infinitesimaltransformationen <m>\varphi_1</m> und <m>\varphi_2</m> hinreichen, um die ganze Gruppe <m>F</m> zu erzeugen</em>.
+        </p>
+        <p>
+            Seien nämlich <m>c_1</m> und <m>c_2</m> die Bahnkurven von <m>\varphi_1</m> und <m>\varphi_2</m> durch die Identität <m>J</m>. Ein endlicher, <m>J</m> enthaltender Teilbogen von <m>c_1</m> trifft dann alle Bahnkurven von <m>\varphi_2</m>, welche durch eine gewisse Umgebung <m>O</m> von <m>J</m> hindurchgehen. Also lassen alle Punkte von <m>O</m>, aber deshalb nun auch alle Punkte von <m>F</m>, sich aus <m>J</m> mittels <m>\varphi_1</m> und <m>\varphi_2</m> erreichen.
+        </p>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="brouwer-1910-4-section-7">
+        <title>Zweiter Fall: Die Menge der <m>\sigma</m> ist linienartig</title>
+        <p>
+            Die Menge der <m>\sigma</m> enthält in diesem Falle eine isolierte einfache Kurve <m>\varkappa</m> durch die Identität, welche eine invariante Uutergruppe<!-- As printed (turned n), PDF 202. --> der Gruppe <m>F</m> repräsentiert. Jede Transformation der Gruppe <m>F</m> führt diese Kurve über entweder in sich selbst oder in eine Kurve <m>\varkappa'</m>, welche gänzlich außerhalb <m>\varkappa</m> liegt. Die Fläche <m>F</m> wird in eine für die Gruppe <m>F</m> invariante Schar von gänzlich getrennt liegenden einfachen Kurven <m>\varkappa'</m> zerlegt.
+        </p>
+        <p>
+            Die Überlegungen des <xref ref="brouwer-1910-4-section-6" text="custom">§ 6</xref> bleiben nun weiter ungeändert in Kraft. Wenn wir aber das Schlußresultat erreicht haben, sehen wir, daß der Fall dieses Paragraphen unmöglich ist. Weil nämlich die Infinitesimaltransformation <m>\varphi_1</m>, welche die Untergruppe <m>\varkappa</m> erzeugt, und eine willkürliche andere Infinitesimaltransformation <m>\varphi_2</m> hinreichen, um jede Transformation der Gruppe <m>F</m> zu erzeugen, während <m>\varphi_1</m> und <m>\varphi_2</m> miteinander vertauschbar sind, so sind <em>alle</em> Transformationen der Gruppe, welche ja als Produkte von aus <m>\varphi_1</m> und aus <m>\varphi_2</m> erzeugten anzusehen sind, miteinander vertauschbar, d. h. wir sind im Falle des nächsten Paragraphen.
+        </p>
+    </section>
+
+    <!-- Original: § 8. -->
+    <section xml:id="brouwer-1910-4-section-8">
+        <title>Dritter Fall: Die Menge der <m>\sigma</m> ist flächenartig</title>
+        <p>
+            In diesem Falle kann ein von den <m>\sigma</m> eingenommenes Gebiet <m>G</m> keine Grenze innerhalb der Fläche <m>F</m> besitzen. Denn ein Punkt <m>P</m> einer solchen Grenze würde ebenfalls zur Menge der <m>\sigma</m> gehören, und in beliebiger Nähe von ihm gäbe es Punkte, welche zur Menge der <m>s</m> gehörten; es gäbe also auch beliebig kleine Transformationen <m>s</m>, und diese müßten das Gebiet <m>G</m> überführen in ein Gebiet ganz außerhalb von <m>G</m>, was unmöglich ist.
+        </p>
+
+        <!-- page 199 (PDF 203) -->
+        <p>
+            Das Gebiet <m>G</m> überdeckt mithin die ganze Fläche <m>F</m>, und <em>je zwei Transformationen der Gruppe <m>F</m> sind vertauschbar</em>.
+        </p>
+        <p>
+            Bezeichnen wir nun weiter eine willkürliche halbierbare Transformation mit <m>\tau</m>, eine willkürliche nicht halbierbare mit <m>t</m>, so dürfen wir schreiben:
+            <md>
+                <mrow>\tau\tau = \tau, \quad \tau t = t\tau = t.</mrow>
+            </md>
+        </p>
+        <p>
+            Die Menge der <m>\tau</m> ist eine die Identität enthaltende Untergruppe der Gruppe <m>F</m>; außerdem ist sie zusammenhängend, und außerhalb der Grenze von <m>F</m> abgeschlossen.
+        </p>
+        <p>
+            Nach der Methode des <xref ref="brouwer-1910-4-section-1" text="custom">§ 1</xref> läßt sich nun weiter zeigen, daß sie entweder ein Gebiet ist oder eine einfache Kurve, welche nicht eine Lorentzsche Kurve sein kann.
+        </p>
+        <p>
+            Letzterer Fall kann aber gleich ausgeschlossen werden, denn wenn die Menge der <m>\tau</m> eine einfache Kurve <m>\beta</m> wäre, so gäbe es beliebig kleine nicht halbierbare Transformationen <m>t</m>, welche <m>\beta</m> in eine einfache Kurve <m>\beta'</m> außerhalb von <m>\beta</m>, z. B. rechts von <m>\beta</m>, überführten; <m>tt</m> führte sodann <m>\beta</m> über in <m>\beta''</m>, rechts von <m>\beta</m>, also ebenfalls außerhalb <m>\beta</m>. Andererseits ist aber <m>tt</m> halbierbar, müßte also geradezu zu <m>\beta</m> gehören.
+        </p>
+        <p>
+            Die Menge der <m>\tau</m> ist also jedenfalls ein Gebiet; von diesem aber zeigt man an genau derselben Weise, wie oben von dem von der Menge der <m>\sigma</m> gebildeten, daß es keine Grenze innerhalb der Fläche <m>F</m> aufweisen kann, also die ganze Fläche <m>F</m> überdeckt. <em>Mithin sind wieder alle Transformationen der Gruppe <m>F</m> halbierbar.</em>
+        </p>
+        <p>
+            Und in derselben Weise zeigen wir, daß es für jedes <m>n</m> zu jeder Transformation <m>T</m> eine Transformation <m>\frac{T}{n}</m> gibt.
+        </p>
+
+        <!-- Extra vertical space before this paragraph in the original (no heading). -->
+        <p>
+            Wir unterscheiden nun folgende drei Fälle, von denen wir die ersten beiden auf den dritten zurückführen:
+        </p>
+        <p>
+            1. <em>Die Fläche <m>F</m> ist eine Cartesische Ebene.</em> Wir konstruieren zu einer willkürlichen Transformation <m>T</m> das <em>Transformationsfeld</em><!-- Original: footnote *) (PDF 203) --><fn xml:id="brouwer-1910-4-fn-10">Vgl. <pubtitle>Math. Annalen</pubtitle> Bd. 69, S. 178<!-- XREF: brouwer-1910-2, page 178 (PDF 182), where the Transformationsfeld is defined -->; <pubtitle>Amsterdamer Berichte</pubtitle>, holl. Ausg. XVIII 1, S. 107; engl. Ausg. XII 1, S. 286.</fn>, welches, da <m>T</m> keinen Punkt invariant läßt, in solcher Weise gebildet werden kann, daß es die Identität <m>J</m> enthält und begrenzt wird von zwei einfachen Kurven, welche einander nicht treffen, und sich beiderseits bis zum Unendlichen erstrecken.<!-- Original: footnote **) (PDF 203) --><fn xml:id="brouwer-1910-4-fn-11">Vgl. <pubtitle>Math. Ann.</pubtitle> Bd. 69, S. 179<!-- XREF: brouwer-1910-2, page 179 (PDF 183) -->; <pubtitle>Amsterd. Ber.</pubtitle>, holl. Ausg. XVIII 1, S. 117; engl. Ausg. XII 1, S. 297.</fn>
+        </p>
+        <p>
+            Betrachten wir dann je zwei Punkte von <m>F</m>, welche durch <m>T</m> ineinander übergeführt werden, als identisch, so wird aus <m>F</m> eine Zylinderfläche <m>F'</m>, und weil die Transformation <m>T</m> bei der Gruppe <m>F</m> invariant ist,
+            <!-- page 200 (PDF 204) -->
+            unterliegt auch <m>F'</m> einer Gruppe von eineindeutigen, stetigen und paarweise inversen Transformationen, welche sich, da jede von ihnen von <m>T</m> in sich selbst übergeführt wird, eineindeutig und für jede abgeschlossene Teilmenge gleichmäßig stetig auf <m>F'</m> selbst abbilden lassen.
+        </p>
+        <p>
+            Hiermit ist der Fall 1 auf 3 zurückgeführt.
+        </p>
+        <p>
+            2. <em>Die Fläche <m>F</m> ist eine zweiseitige Ringfläche.</em> Wir können dann jeden ihrer Punkte <m>{}^{*}\omega + \omega</m> Male vervielfältigen, und dieselbe Vervielfältigung auch für jede der von ihnen repräsentierten Transformationen erreichen, indem wir für diese nicht nur eine Endlage, sondern zugleich einen stetigen Weg, auf dem die Endlage aus der Identität erreicht ist, berücksichtigen, wobei wir uns beschränken auf Unterschiede der Wege bezüglich <em>einer</em> der beiden voneinander unabhängigen, nicht kontrahierbaren geschlossenen Kurven der Ringfläche.
+        </p>
+        <p>
+            Aus der Fläche <m>F</m> wird dann eine Zylinderfläche <m>F'</m>, welche einer zweigliedrigen Gruppe mit paarweise vertauschbaren Transformationen, für die sie selbst die P. M. ist, unterliegt, und hiermit ist auch der Fall 2 auf 3 zurückgeführt.
+        </p>
+        <p>
+            3. <em>Die Fläche <m>F</m> ist eine Zylinderfläche.</em> Sie besitzt dann zwei getrennte Ränder. Wenn wir eine Fundamentalreihe <m>f</m> von Transformationen gegen einen dieser Ränder konvergieren (bzw. ins Unendliche rücken) lassen, muß durch sie jede zusammenhängende perfekte Menge <m>\mu</m> von <m>F</m> gleichmäßig gegen diesen Rand konvergieren (bzw. gleichmäßig auf der Seite dieses Randes ins Unendliche rücken). Denn wenn die Fundamentalreihe der Lagen von <m>\mu</m> einen Limespunkt <m>L</m> innerhalb <m>F</m> besäße, gäbe es auch in der Anfangslage von <m>\mu</m> einen Punkt <m>M</m>, den eine Limestransformation von <m>f</m> in <m>L</m> überführte, was unmöglich ist, da die Punkte, in welche <m>M</m> von <m>f</m> übergeführt wird, nur gegen einen Rand konvergieren können.
+        </p>
+        <p>
+            Seien nun <m>\varrho</m> und <m>\varrho'</m> die beiden Ränder, so können wir in <m>F</m> durch die Identität eine geschlossene Kurve <m>c</m> legen, welche diese beiden Ränder trennt. Sie teilt <m>F</m> in zwei Teilgebiete, nämlich <m>G</m> auf der Seite von <m>\varrho</m>, und <m>G'</m> auf der Seite von <m>\varrho'</m>. Man kann sodann immer den Rand <m>\varrho</m> mit einer solchen geschlossenen Kurve <m>\gamma</m> umgeben, daß jede zwischen <m>\varrho</m> und <m>\gamma</m> enthaltene Transformation <m>G</m> in ein beliebig weit gegen <m>\varrho</m> fortgerücktes Teilgebiet überführt. Analog kann man <m>\varrho'</m> mit einer geschlossenen Kurve <m>\gamma'</m> umgeben, welche die analoge Eigenschaft in bezug auf <m>G'</m> besitzt.
+        </p>
+        <p>
+            Wir behaupten nun, daß es unmöglich ist, daß Wiederholungen derselben Transformation <m>x</m> die Identität beliebig weit sowohl gegen <m>\varrho</m>, wie gegen <m>\varrho'</m> fortrücken lassen.
+        </p>
+        <p>
+            Wenn nämlich das Gebiet <m>G</m> von <m>px</m> in ein Teilgebiet transformiert wird, so wird es von jeder Transformation <m>(p + n)x</m> in ein Gebiet transformiert, das gänzlich in der Summe des Gebietes <m>G</m> und derjenigen Gebiete,
+            <!-- page 201 (PDF 205) -->
+            in welche <m>G</m> durch <m>x, 2x, 3x, \cdots, (n - 1)x</m> übergeführt wird, enthalten sein muß.
+        </p>
+        <p>
+            Sei also <m>T</m> eine willkürliche Transformation der Gruppe <m>F</m>, und sei <m>\varrho'</m> der Rand, gegen den ihre Wiederholungen nicht unbeschränkt weit fortrücken, so kann man die geschlossene Kurve <m>\gamma'</m> in solcher Weise wählen, daß für jede zwischen <m>\gamma'</m> und <m>\varrho'</m> enthaltene Transformation <m>T'</m> die Unmöglichkeit stattfindet, daß <m>aT</m> in beliebige Nähe von <m>bT'</m> gelangen könnte (<m>a</m> und <m>b</m> willkürliche positive ganze Zahlen).
+        </p>
+        <p>
+            Wir sehen also, daß <m>\gamma'</m> derart gewählt werden kann, daß die Menge <m>\frac{a}{b} T</m> (<m>\frac{a}{b}</m> eine willkürliche positive rationale Zahl) nicht zwischen <m>\varrho'</m> und <m>\gamma'</m> eindringen kann.
+        </p>
+        <p>
+            In analoger Weise können wir zeigen, daß wir zu <m>T</m> <m>\gamma</m> und <m>\gamma'</m> <em>beide</em> in solcher Weise wählen können, daß die Menge <m>\frac{1}{b} T</m> (<m>b</m> eine willkürliche positive ganze Zahl) <em>weder</em> zwischen <m>\varrho</m> und <m>\gamma</m>, <em>noch</em> zwischen <m>\varrho'</m> und <m>\gamma'</m> eindringen kann.
+        </p>
+        <p>
+            Wir betrachten nun im weiteren eine solche Transformation <m>T</m>, welche keine Wiederholung besitzt, die die identische Transformation ist. (Dieser Bedingung genügen nach dem vorhergehenden alle Transformationen, die hinreichend weit gegen einen der Ränder fortgerückt sind.) Gibt es dann zu einer gewissen positiven rationalen Zahl <m>\frac{a}{b}</m> mehrere Transformationen <m>\frac{a}{b} T</m>, so unterscheiden sich je zwei von ihnen um eine Transformation <m>\frac{1}{b} J</m>, wo <m>J</m> die identische Transformation bedeutet.
+        </p>
+        <p>
+            Wir bezeichnen weiterhin <m>\frac{a}{b} T^{-1}</m> auch mit <m>-\frac{a}{b} T</m>, und unterscheiden zwei Fälle, je nachdem die Menge <m>z \cdot T</m> (<m>z</m> eine willkürliche positive rationale Zahl) in gewissen Gebieten überall dicht ist oder nicht.<!-- Original: footnote *) (PDF 205) --><fn xml:id="brouwer-1910-4-fn-12">Daß, wenn man die eventuelle Vielwertigkeit von <m>\frac{a}{b} T</m> in Betracht zieht, beide Fälle vorkommen können, zeigt schon die Bewegungsgruppe eines Kreiszylinders in sich im Euklidischen Raume.</fn>
+        </p>
+        <!-- Extra vertical space before this paragraph in the original; "Erster Fall." is letterspaced. -->
+        <p>
+            Erster Fall. <em>Die Menge <m>z \cdot T</m> enthält überall dichte Bestandteile.</em> Ist sie dann um den Punkt <m>p \cdot T</m> (<m>p</m> ein spezieller Wert von <m>z</m>) überall dicht, so ist sie es auch um einen Punkt <m>(p + z_1)T</m>. Dies leuchtet ein durch Anwendung der Transformation <m>z_1 \cdot T</m> auf den Punkt <m>p \cdot T</m> und seine Umgebung, welche dabei wieder in eine Teilmenge von <m>z \cdot T</m> übergeht.
+        </p>
+        <p>
+            Wäre nun <m>h</m> eine solche positive Zahl, daß für <m>z_1 \gt h</m> die Menge <m>z \cdot T</m> um <m>z_1 \cdot T</m> überall dicht ist, für <m>z_1 \lt h</m> aber nicht, so würde die Menge <m>(z - \varepsilon_1) \cdot T</m> (<m>\varepsilon_1</m> eine bestimmte, beliebig klein gewählte, positive rationale Zahl) um <m>z_1 \cdot T</m> dann und nur dann überall dicht liegen, wenn <m>z_1 \gt h - \varepsilon_1</m>.
+        </p>
+
+        <!-- page 202 (PDF 206) -->
+        <p>
+            Die Menge <m>-\varepsilon \cdot T</m> (<m>\varepsilon</m> eine willkürliche, zwischen <m>0</m> und <m>\varepsilon_1</m> variierende, positive rationale Zahl) müßte also überall dichte Bestandteile enthalten. Dies ist aber, weil andererseits die Menge <m>y \cdot T</m> (<m>y</m> eine willkürliche, zwischen <m>0</m> und <m>h</m> variierende, positive rationale Zahl) keinen überall dichten Bestandteil enthalten darf, ein Widerspruch.
+        </p>
+        <p>
+            Die Menge <m>z \cdot T</m> muß also um jeden ihrer Punkte überall dicht sein, und zugleich muß die Menge <m>w \cdot T</m> (<m>w</m> eine willkürliche positive oder negative rationale Zahl) in <m>F</m> überall dicht sein, weil sie nämlich eine Untergruppe mit paarweise inversen Transformationen ist, und überall dichte Bestandteile besitzt. Dann muß aber auch für jedes <m>\varepsilon_1</m> die Menge <m>-\varepsilon \cdot T</m> überall dichte Bestandteile außerhalb der von <m>z \cdot T</m> bedeckten Gebietsmenge <m>f</m><!-- This f (here and twice below, PDF 206) is a lighter, differently shaped glyph from the bold italic f of PDF 200-201 and 204; the same glyph as the index f on PDF 188-190.  Transcribed f; see the notes. --> besitzen. Sie muß sogar gänzlich außerhalb von <m>f</m> liegen; sonst nämlich gäbe es eine Transformation <m>-\varepsilon_2 \cdot T</m>, welche einerseits die von <m>z \cdot T</m> bedeckte Gebietsmenge in eine sie enthaltende überführen müßte, andererseits aber approximiert werden würde von Transformationen, welche sie in eine Teilmenge von sich überführten. Also ist auch die Menge <m>-\varepsilon \cdot T</m> um jeden ihrer Punkte überall dicht.
+        </p>
+        <p>
+            Der Rand <m>\varrho'</m> wird von der Menge <m>z \cdot T</m> nicht erreicht; mithin wird <m>\varrho'</m>, nicht aber <m>\varrho</m>, von der Menge <m>-z \cdot T</m> erreicht. Dann aber gehört zu <m>f</m> ein gewisses Ringgebiet, in dessen Grenze <m>\varrho</m> und außerdem ein nicht zusammenziehbarer Rand <m>g</m> als Teile enthalten sind. Bezeichnen wir mit <m>g_h</m> den Rand, in den <m>g</m> von einer Transformation <m>h \cdot T</m> (<m>h</m> eine positive oder negative rationale Zahl) übergeführt wird, so kann <m>g_h</m> für positives <m>h</m> nicht zwischen <m>g</m> und <m>\varrho'</m>, für negatives <m>h</m> nicht zwischen <m>g</m> und <m>\varrho</m> eindringen, und konvergiert <m>g_h</m> für gegen Null konvergierende Werte von <m>h</m> gleichmäßig gegen <m>g</m>.
+        </p>
+        <p>
+            Gibt man also <m>h</m> alle rationalen Werte, so bilden die <m>g_h</m> nebst ihren Grenzmengen <m>g_l</m><!-- The index is tiny: read as l, possibly i (PDF 206). --> die Elemente einer gewöhnlichen eindimensionalen Mannigfaltigkeit, welche die ganze Fläche <m>F</m> überdeckt, und von allen Transformationen der Gruppe <m>w \cdot T</m>, also auch von allen Transformationen der Gruppe <m>F</m> in sich transformiert wird und zwar eingliedrig.
+        </p>
+        <p>
+            Die stetige Untergruppe von <m>F</m>, welche jede Menge <m>g_h</m> in sich transformiert, wird in <m>F</m> auf Grund der Überlegungen der §§ <xref ref="brouwer-1910-4-section-1" text="custom">1</xref> und <xref ref="brouwer-1910-4-section-2" text="custom">2</xref> von einer eindimensionalen Punktmannigfaltigkeit durch die Identität repräsentiert; ihre T. B. in <m>F</m> sind getrennt liegende einfache Kurven, welche eine die ganze Fläche <m>F</m> überdeckende invariante Schar bilden. Diese Schar spielt nun genau dieselbe Rolle, wie die Schar der Kurven <m>\varkappa'</m> im <xref ref="brouwer-1910-4-section-6" text="custom">§ 6</xref>, und nach den Methoden jenes Paragraphen zeigen wir wieder, <em>daß jede endliche Transformation der Gruppe <m>F</m> von einer Infinitesimaltransformation erzeugt wird, und je zwei dieser Infinitesimaltransformationen hinreichen, um die ganze Gruppe <m>F</m> zu erzeugen.</em>
+        </p>
+
+        <!-- page 203 (PDF 207) -->
+        <!-- "Zweiter Fall." is letterspaced. -->
+        <p>
+            Zweiter Fall. <em>Die Menge <m>z \cdot T</m> ist nirgends dicht.</em> Dann ist auch die Menge <m>w \cdot T</m> nirgends dicht. Letztere Menge muß sich aber jedenfalls aus zusammenhängenden Bestandteilen zusammensetzen. Sonst nämlich könnten wir einen gewissen Punkt <m>w_1 \cdot T</m> mit <m>P</m>, den Punkt <m>(w_1 + 1) \cdot T</m> mit <m>Q</m>, und eine gewisse geschlossene Kurve, welche <m>P</m> in ihrem Inneren, <m>Q</m> in ihrem Äußeren enthält, mit <m>j</m> bezeichnend, eine solche Größe <m>\varepsilon</m> bestimmen, daß es unmöglich wäre, eine solche Reihe von zu <m>w \cdot T</m> gehörigen Punkten <m>P, P', P'' \cdots P^{(n)}</m> anzugeben, daß <m>\varrho(P^{(k)}, P^{(k+1)}) \lt \varepsilon</m> wäre, und <m>P^{(n)}</m> außerhalb von <m>j</m> läge.
+        </p>
+        <p>
+            Nun muß aber die Menge <m>\frac{1}{2^n} T</m>, weil sie zwischen zwei Kurven <m>\gamma</m> und <m>\gamma'</m> eingeschlossen ist, mindestens einen Grenzpunkt innerhalb <m>F</m> besitzen; es gibt also sicher eine Transformation <m>\frac{a}{2^n} T</m> (<m>a</m> ungerade), welche innerhalb <m>j</m> jeden Punkt um weniger als <m>\varepsilon</m> verrückt. Aus demselben Grunde gibt es eine Transformation <m>\frac{p}{a^m} T</m> (<m>p</m> und <m>a</m> relativ prim) mit dieser Eigenschaft.
+        </p>
+        <p>
+            Man kann nun <m>\frac{1}{2^n a^m} T</m>, also auch <m>T</m> selbst, ersetzen durch eine Folge von Transformationen <m>\frac{a}{2^n} T</m> und <m>\frac{p}{a^m} T</m>. Eine solche Folge, auf <m>P</m> angewandt, oder ein gewisser Anfangsteil von ihr besäße aber gerade die Eigenschaft, welche wir, wenn <m>w \cdot T</m> keinen zusammenhängenden Bestandteil enthielte, als unmöglich erkannt haben.
+        </p>
+        <p>
+            Fügen wir der Gruppe <m>w \cdot T</m> ihre Grenzpunkte hinzu, so erhalten wir eine Untergruppe mit paarweise inversen Transformationen der Gruppe <m>F</m>. Diese muß eine isolierte einfache Kurve <m>\varkappa</m> durch die Identität enthalten, welche von der Gruppe <m>F</m> übergeführt wird in eine invariante Schar von getrennt liegenden, die ganze Fläche <m>F</m> überdeckenden, einfachen Kurven <m>\varkappa'</m>, auf welche sich wieder die Überlegungen des <xref ref="brouwer-1910-4-section-6" text="custom">§ 6</xref> anwenden lassen.
+        </p>
+
+        <!-- Extra vertical space before this paragraph in the original (no heading). -->
+        <p>
+            Mithin ist folgender Satz allgemein bewiesen:
+        </p>
+        <!-- Original: unnumbered theorem, set in italics without a heading (PDF 207) -->
+        <theorem xml:id="brouwer-1910-4-theorem-two-parameter">
+            <statement>
+                <p>
+                    Jede Transformation einer zweigliedrigen letzten reduzierten Untergruppe einer Gruppe einer zweidimensionalen Mannigfaltigkeit wird von einer Infinitesimaltransformation erzeugt; irgend zwei Infinitesimaltransformationen erzeugen die ganze Untergruppe; die Untergruppe ist imprimitiv.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In diesem Satze, kombiniert mit dem Resultate des <xref ref="brouwer-1910-4-section-4" text="custom">§ 4</xref>, besitzen wir die Mittel, die Gruppen der zweidimensionalen Mannigfaltigkeiten der Reihe nach aufzuzählen, was ich in der nächsten Mitteilung auszuführen beabsichtige.
+        </p>
+    </section>
 </chapter>
