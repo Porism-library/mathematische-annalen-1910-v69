@@ -2113,8 +2113,9 @@
                 </md>
                 konvergiert, und ändere die bisherige Bedeutung der <m>\psi_{N_\nu}(x)</m> folgendermaßen ab:
                 <md xml:id="faber-1910-eq-160">
-                    \psi_N(x) = f_M\Bigl(\frac{\pi}{M} + x - x_N\Bigr), \tag{160}
+                    \psi_N(x) = f_M\Bigl(\frac{\pi}{M} + x - x_N\Bigr), \tag*{160)}
                 </md>
+                <!-- As printed: the label "160)" without its opening parenthesis (PDF 432) -->
                 wo <m>x_N = \frac{2k\pi}{M}</m> und <m>k</m> die größte in <m>\frac{M}{2} - \frac{M}{\lg M}</m> enthaltene ganze Zahl ist:
                 <md xml:id="faber-1910-eq-161">
                     k = \Bigl[\frac{M}{2}\Bigl(1 - \frac{2}{\lg M}\Bigr)\Bigr]; \tag{161}
