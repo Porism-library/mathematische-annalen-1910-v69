@@ -2,7 +2,518 @@
 <chapter xml:id="brill-1910" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über den Weierstraßschen Vorbereitungssatz.</title>
     <author>A. Brill</author>
-    <p>
-        Not yet transcribed (printed pages 538-549).
-    </p>
+    <!-- Byline as printed: "Von A. Brill in Tübingen." (name in small capitals) -->
+
+    <!-- page 538 (PDF 542) -->
+    <introduction xml:id="brill-1910-intro">
+        <p>
+            Bei der Bedeutung, die der Weierstraßsche <q>Vorbereitungssatz</q> (siehe dessen <q><pubtitle>Abhdlgn. a. d. Funktionenlehre</pubtitle></q>, Berlin 1886, Seite 107; <pubtitle>Math. Werke</pubtitle> II, S. 135) besitzt, ist vielleicht ein Beweis desselben, wenn auch beschränkt auf den Fall von zwei Veränderlichen, willkommen, der nicht bloß Existenzbeweis ist, wie der von Weierstraß selbst gegebene, sowie die von L. Stickelberger (<pubtitle>Math. Ann.</pubtitle> Bd. 30) und F. Hartogs (<pubtitle>Münch. Akad. Ber.</pubtitle> 1909), sondern zugleich zu der keineswegs auf der Hand liegenden Berechnung der Koeffizienten der auftretenden Potenzreihen führt.<!-- Original: footnote *) (PDF 542); its two paragraphs are joined, since a fn holds no p --><fn xml:id="brill-1910-fn-1">Der indirekte Beweis, den für den genannten Satz E. Goursat im <pubtitle>Bull. de la Soc. math. de France</pubtitle>, t. 36, 1908 gegeben hat, ist zwar nicht bloß Existenzbeweis, jedoch für die wirkliche Berechnung jener Potenzreihen nicht geeignet. In den <pubtitle>Münch. Akad. Ber.</pubtitle> vom Dez. 1909 hat G. Dumas einen neuen Beweis veröffentlicht, in dem die Berechnung der Potenzreihen statt für die Funktion <m>F(x, y)</m> des Textes für die aus <m>F</m> durch Multiplikation mit <m>y^k / F(0, y)</m> hervorgegangene vorgenommen wird (Nachtrag während der Korrektur).</fn> In der folgenden Fassung, die in der Theorie der Singularitäten algebraischer Kurven eine Rolle spielt, habe ich jenen Satz vor längerer Zeit gefunden und bewiesen, bevor mir die <mdash/> freilich umfassendere <mdash/> Formulierung von Weierstraß bekannt geworden ist.
+        </p>
+    </introduction>
+
+    <!-- Original: I. (renumbered by PreTeXt as section 1) -->
+    <section xml:id="brill-1910-i">
+        <title/>
+
+        <!-- Original: 1. -->
+        <paragraphs xml:id="brill-1910-art-1">
+            <title>1</title>
+            <p>
+                Eine Funktion von zwei Veränderlichen <m>x, y</m>, die sich in der Umgebung der Stelle <m>x = 0</m>, <m>y = 0</m> eindeutig und regulär verhält, und die für <m>x = y = 0</m> verschwindet, läßt sich in diesem Bereiche durch eine gewöhnliche absolut konvergente Potenzreihe <m>F(x, y)</m> von <m>x</m> und <m>y</m> darstellen. Ich mache zunächst die Voraussetzung, daß in dieser nach Dimensionen von <m>x</m> und <m>y</m> geordneten Reihe das Polynom niedrigster (<m>k^{\text{ter}}</m>) Ordnung (<m>k \geqq 1</m>) für <m>x = 0</m> nicht verschwinde und das Glied <m>y^k</m> mit 1 multipliziert enthalte, und nenne diesen Fall den <q>Sonderfall</q>. Es möge also in der Entwicklung
+                <!-- page 539 (PDF 543) -->
+                <md number="yes" xml:id="brill-1910-eq-1">
+                    F(x, y) = F_k + F_{k+1} + F_{k+2} + \cdots,
+                </md>
+                wo der Index immer die Dimension, hier die der homogenen Polynome <m>F_k</m>, <m>F_{k+1}</m>, <m>\cdots</m>, angibt,
+                <md number="yes" xml:id="brill-1910-eq-2">
+                    F_k = y^k + xF_{k-1}
+                </md>
+                sein. Der zu beweisende Satz sagt dann aus, daß zu der angegebenen Reihe <m>F</m> sich eine in einer gewissen Umgebung der Stelle <m>x = y = 0</m> absolut konvergente Potenzreihe in <m>x, y</m> von der Form
+                <md>
+                    \alpha = 1 + \alpha_1 + \alpha_2 + \cdots
+                </md>
+                finden läßt derart, daß das Produkt <m>F \cdot \alpha</m> in eine hinsichtlich <m>y</m> nur bis zum <m>k^{\text{ten}}</m> Grad ansteigende Reihe übergeht, die mit <m>y^k</m> abschließt, daß also:
+                <md>
+                    <mrow>F \cdot \alpha \amp = (F_k + F_{k+1} + \cdots)(1 + \alpha_1 + \alpha_2 + \cdots)</mrow>
+                    <mrow number="yes" xml:id="brill-1910-eq-3">\amp = y^k + y^{k-1} x \mathfrak{P}'(x) + y^{k-2} x^2 \mathfrak{P}''(x) + \cdots + x^k \mathfrak{P}^{(k)}(x)</mrow>
+                    <mrow>\amp = f_k + x^2 f_{k-1}' + x^3 f_{k-1}'' + x^4 f_{k-1}''' + \cdots,</mrow>
+                </md>
+                ist, wo die <m>\mathfrak{P}</m> gewöhnliche Potenzreihen von <m>x</m> allein, die <m>f, f', f'', \cdots</m> homogene Polynome in <m>x, y</m> vom Grade der unteren Indizes sind.
+            </p>
+            <p>
+                Vergleicht man nämlich in der behaupteten Identität <xref ref="brill-1910-eq-3"/> die Glieder von gleichhoher Dimension, so erhält man das folgende System von identischen Gleichungen:
+                <md>
+                    <mrow>f_k \amp = F_k,</mrow>
+                    <mrow>x^2 f_{k-1}' \amp = F_{k+1} + \alpha_1 F_k,</mrow>
+                    <mrow number="yes" xml:id="brill-1910-eq-4">x^3 f_{k-1}'' \amp = F_{k+2} + \alpha_1 F_{k+1} + \alpha_2 F_k,</mrow>
+                    <mrow>\cdot \quad \cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                    <mrow>x^{p+1} f_{k-1}^{(p)} \amp = F_{k+p} + \alpha_1 F_{k+p-1} + \cdots + \alpha_p F_k,</mrow>
+                </md>
+                welche, rein formal zunächst, die Polynome <m>\alpha_i</m>, <m>f_{k-1}^{(i)}</m> eindeutig zu bestimmen gestatten. Mittels des Verfahrens des größten gemeinsamen Teilers ergibt sich nämlich, da <m>x^2</m> und <m>F_k</m> teilerfremd sind, aus der zweiten Gleichung <xref ref="brill-1910-eq-4"/>
+                <md>
+                    x^2 f_{k-1}' - \alpha_1 F_k = F_{k+1}
+                </md>
+                das Funktionenpaar <m>\alpha_1</m>, <m>f_{k-1}'</m>. Setzt man <m>\alpha_1</m> in die dritte Gleichung <xref ref="brill-1910-eq-4"/>, ein, so erhält man ebenso <m>\alpha_2</m>, <m>f_{k-1}''</m> usw., und allgemein, mit Hilfe der bekannten Funktionen <m>\alpha_1, \alpha_2, \cdots, \alpha_{p-1}</m> (<m>p \geqq 1</m>) das Funktionenpaar <m>\alpha_p</m>, <m>f_{k-1}^{(p)}</m> aus
+                <md xml:id="brill-1910-eq-4a">
+                    x^{p+1} f_{k-1}^{(p)} - \alpha_p F_k = F_{k+p} + \alpha_1 F_{k+p-1} + \cdots + \alpha_{p-1} F_{k+1}. \tag{4a}
+                </md>
+            </p>
+        </paragraphs>
+
+        <!-- Original: 2. -->
+        <paragraphs xml:id="brill-1910-art-2">
+            <title>2</title>
+            <p>
+                Man kann aber auch eine Formel angeben, aus der sich die Koeffizienten der Funktionen <m>\alpha_i</m> ermitteln lassen, ohne daß man zugleich die der <m>f^{(i)}</m> mitbestimmt. Aus <xref ref="brill-1910-eq-4a" text="custom">(4a)</xref> erhält man mit Hilfe von <xref ref="brill-1910-eq-2"/>:
+                <md number="yes" xml:id="brill-1910-eq-5">
+                    -\alpha_p y^k \equiv \alpha_p x F_{k-1} + \alpha_{p-1} F_{k+1} + \alpha_{p-2} F_{k+2} + \cdots + F_{k+p} \pmod{x^{p+1}},
+                </md>
+                <!-- page 540 (PDF 544) -->
+                wo das Zeichen <m>\equiv \pmod{x^{p+1}}</m> bedeutet, daß die Gleichheit der Koeffizienten der Potenzen von <m>x</m> und <m>y</m> beiderseits sich nur auf diejenigen Glieder erstreckt, die hinsichtlich <m>x</m> die <m>p^{\text{te}}</m> Dimension nicht übersteigen. Setzt man nun in den Polynomen <m>F_i</m>, <m>\alpha_i</m> (ohne deshalb die Bezeichnung zu ändern) <m>y = 1</m>, was wegen der Homogenität in <m>x, y</m> ohne Einbuße an Allgemeinheit geschehen kann, und vergleicht man in
+                <md number="yes" xml:id="brill-1910-eq-6">
+                    -\alpha_p \equiv \alpha_p x F_{k-1} + \alpha_{p-1} F_{k+1} + \cdots + F_{k+p} \pmod{x^{p+1}}
+                </md>
+                die Koeffizienten gleichhoher Potenzen von <m>x</m>, von der nullten bis aufsteigend zur <m>p^{\text{ten}}</m>, so ergibt sich, nachdem man auf diesem Wege den <m>1, 2, \cdots, m^{\text{ten}}</m> Koeffizienten in
+                <md number="yes" xml:id="brill-1910-eq-7">
+                    \alpha_p = [\alpha_p]_{y=1} = \alpha_{0p} + \alpha_{1p} x + \alpha_{2p} x^2 + \cdots + \alpha_{pp} x^p
+                </md>
+                bestimmt hat, durch Vergleichen des Koeffizienten von <m>x^m</m> (<m>m \leqq p</m>) ein Ausdruck für den <m>(m+1)^{\text{ten}}</m>: <m>\alpha_{mp}</m>, der bilinear und homogen einerseits in <m>\alpha_{m-1,p}, \alpha_{m-2,p}, \cdots, \alpha_{0p}; \alpha_{p-1,p-1}, \cdots, \alpha_{0,p-1}; \cdots \alpha_{00}</m>, andererseits in den Koeffizienten der <m>F_i</m> ist, auf dessen Angabe wir aber verzichten wollen.
+            </p>
+            <p>
+                Hiermit ist ein Weg angegeben, um in <xref ref="brill-1910-eq-3"/> die Glieder der Reihe <m>\alpha</m> links und die Funktionen <m>f_{k-1}^{(i)}</m> rechts und damit die Potenzreihen <m>\mathfrak{P}^{(i)}</m> zu bestimmen. <mdash/> Die formale Gleichheit der beiden Seiten von <xref ref="brill-1910-eq-3"/> verwandelt sich aber in eine wirkliche dann, wenn sich in der Umgebung von <m>x = 0</m>, <m>y = 0</m> ein Bereich nachweisen läßt, innerhalb dessen die Reihe <m>\alpha</m> konvergiert. Dies gelingt durch ein Majorantenverfahren: statt einen Konvergenzbereich für die Reihe <m>\alpha</m> anzugeben, bestimmen wir einen solchen für eine Reihe, die aus <m>\alpha</m> durch gliedweise Vergrößerung der Koeffizienten hervorgeht.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 3. -->
+        <paragraphs xml:id="brill-1910-art-3">
+            <title>3</title>
+            <p>
+                Die Glieder der vorliegenden Reihe
+                <md>
+                    F(x, y) = \sum^{p} \sum^{m} a_{mp} x^m y^{p-m},
+                </md>
+                die in dem Bereich <m>|x| \lt |x_0|</m>; <m>|y| \lt |y_0|</m> absolut konvergieren möge, seien für <m>x = x_0</m>, <m>y = y_0</m> ihrem absoluten Betrage nach kleiner als die positive endliche Größe <m>g</m>:
+                <!-- The closing bar of |y_0| is faint on the page (PDF 544). -->
+                <md>
+                    |a_{mp}|\, |x_0|^m\, |y_0|^{p-m} \lt g.
+                </md>
+                Dann konvergiert ebenso die Reihe
+                <md>
+                    <mrow>\frac{1}{g} \cdot F(x, y) \amp = \sum \sum \frac{a_{mp} |x_0|^m |y_0|^{p-m}}{g} \cdot \left(\frac{x}{|x_0|}\right)^m \cdot \left(\frac{y}{|y_0|}\right)^{p-m}</mrow>
+                    <mrow>\amp = \sum \sum b_{mp} \xi^m \eta^{p-m},</mrow>
+                </md>
+                wo
+                <md>
+                    b_{mp} = \frac{a_{mp}}{g} |x_0|^m |y_0|^{p-m}; \quad \xi = \frac{x}{|x_0|}; \quad \eta = \frac{y}{|y_0|}
+                </md>
+                <!-- page 541 (PDF 545) -->
+                ist, und wo die absoluten Beträge der Koeffizienten <m>b</m> sämtlich kleiner als 1 sind, für alle Wertepaare <m>|\xi| \lt 1</m>; <m>|\eta| \lt 1</m>. Wir können uns die Identität <xref ref="brill-1910-eq-3"/> durch <m>g</m> dividiert und darin statt <m>x, y</m> die <m>\xi, \eta</m>; statt der <m>a_{ij}</m> die <m>b_{ij}</m> eingeführt denken, dann aber die alten Bezeichnungen wieder benutzen. Wir wollen also in der Folge in <xref ref="brill-1910-eq-3"/>:
+                <ol marker="1.">
+                    <li><p>die Koeffizienten <m>a_{ij}</m> in der Reihe <m>F</m> ihrem absolutem Betrage nach sämtlich <m>\leqq 1</m>,</p></li>
+                    <li><p><m>|x|</m> und <m>|y|</m> beide kleiner als 1 annehmen.</p></li>
+                </ol>
+            </p>
+            <p>
+                Unter diesen Voraussetzungen ist für die Reihe <m>\alpha</m> ein Konvergenzbereich anzugeben.
+            </p>
+            <p>
+                Zu dem Zweck mögen in der Formel <xref ref="brill-1910-eq-6"/> die Polynome <m>F_i</m> durch solche
+                <md>
+                    \mathsf{F}_i = 1 + x + x^2 + \cdots + x^i
+                </md>
+                (deren Koeffizienten also nicht kleiner als die in den <m>F_i</m> sind) und zugleich die Polynome <m>\alpha_i</m> durch solche <m>\beta_i</m> ersetzt werden, die mit Hilfe der <m>\mathsf{F}_i</m> und von
+                <md>
+                    \beta_{00} = \alpha_{00} = 1
+                </md>
+                sich aus der Rekursionsformel
+                <md number="yes" xml:id="brill-1910-eq-8">
+                    \beta_p \equiv \beta_p x \mathsf{F}_{k-1} + \beta_{p-1} \mathsf{F}_{k+1} + \beta_{p-2} \mathsf{F}_{k+2} + \cdots + \mathsf{F}_{k+p} \pmod{x^{p+1}}
+                </md>
+                bestimmen, wo wieder
+                <md number="yes" xml:id="brill-1910-eq-9">
+                    \beta_p = \beta_{0p} + \beta_{1p} x + \beta_{2p} x^2 + \cdots + \beta_{pp} x^p
+                </md>
+                ist. Dann werden die Koeffizienten <m>\beta_{mp}</m> alle positiv und nicht kleiner als die absoluten Beträge der aus <xref ref="brill-1910-eq-6"/> sich berechnenden <m>\alpha_{mp}</m> sein. Denn angenommen, für die Koeffizienten in den Polynomen <m>\beta_0, \beta_1, \beta_2, \cdots, \beta_{p-1}</m> wäre dies erwiesen, so ergeben sich aus <xref ref="brill-1910-eq-8"/> durch Vergleichung der Koeffizienten von <m>x^0, x^1, x^2, \cdots</m> bezw. auch die Größen <m>\beta_{0p}, \beta_{1p}, \beta_{2p}, \cdots, \beta_{mp}</m> als positiv und als nicht kleiner wie die entsprechenden <m>|\alpha|</m>, weil die Koeffizienten in <m>\mathsf{F}_i</m> positiv und nicht kleiner als die in <m>F_i</m> sind. Wegen <m>\beta_{00} = \alpha_{00} = 1</m> ist aber für <m>p = 1</m> jene Voraussetzung erfüllt; daher gilt allgemein
+                <md number="yes" xml:id="brill-1910-eq-10">
+                    \beta_{mp} \geqq |\alpha_{mp}|.
+                </md>
+                Insbesondere folgt aus <xref ref="brill-1910-eq-8"/> (für <m>p = 1</m>):
+                <md>
+                    \beta_{01} = 1; \quad \beta_{11} = 2.
+                </md>
+            </p>
+            <p>
+                Für die Zahlenwerte <m>\beta_{ij}</m> läßt sich nun eine obere Grenze auf folgende Weise bestimmen. Schreibt man in Gleichung <xref ref="brill-1910-eq-8"/> <m>p - 1</m> statt <m>p</m>, und bildet mit
+                <!-- The last two sans-serif F of this display are printed in a lighter, smaller face (PDF 545). -->
+                <md>
+                    \beta_{p-1} \equiv \beta_{p-1} x \mathsf{F}_{k-1} + \beta_{p-2} \mathsf{F}_{k+1} + \cdots + \mathsf{F}_{k+p-1} \pmod{x^p}
+                </md>
+                <!-- page 542 (PDF 546) -->
+                (für nunmehr <m>p \gt 1</m>) die Differenz <m>\beta_p - x\beta_{p-1}</m>, so wird wegen der Beziehungen:
+                <md>
+                    \mathsf{F}_{k+1} - x^2 \mathsf{F}_{k-1} = 1 + x; \quad \mathsf{F}_{k+2} - x \mathsf{F}_{k+1} = 1,
+                </md>
+                <md>
+                    \beta_p - x\beta_{p-1} \equiv x\beta_p \mathsf{F}_{k-1} + (1+x)\beta_{p-1} + \beta_{p-2} + \beta_{p-3} + \cdots + \beta_1 + 1 \pmod{x^{p+1}},
+                </md>
+                oder:
+                <md number="yes" xml:id="brill-1910-eq-11">
+                    \beta_p \equiv x\beta_p \mathsf{F}_{k-1} + 2x\beta_{p-1} + \beta_{p-1} + \beta_{p-2} + \cdots + \beta_1 + 1 \pmod{x^{p+1}}.
+                </md>
+                Hieraus ergibt sich zunächst mit <m>m \geqq k</m> durch Vergleichung der Koeffizienten von <m>x^m</m> die Rekursionsformel
+                <md number="yes" xml:id="brill-1910-eq-12">
+                    \beta_{mp} = \beta_{m-1,p} + \beta_{m-2,p} + \cdots + \beta_{m-k,p} + 2\beta_{m-1,p-1} + \beta_{m,p-1} + \beta_{m,p-2} + \cdots + \beta_{m,m}.
+                </md>
+                Sie gilt indessen auch für <m>m \lt k</m>, sofern man nur alle Glieder unterdrückt, die einen negativen Index haben.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 4. -->
+        <paragraphs xml:id="brill-1910-art-4">
+            <title>4</title>
+            <p>
+                Ich behaupte nun, daß für alle Wertepaare <m>p \geqq 2</m>, <m>m \leqq p</m> der Zahlenwert des durch die Rekursionsformel <xref ref="brill-1910-eq-12"/> bestimmten positiven Koeffizienten
+                <md number="yes" xml:id="brill-1910-eq-13">
+                    \beta_{mp} \lt \varrho^{m+p}
+                </md>
+                ist, wenn <m>\varrho</m> den Wert 4 überschreitet.
+            </p>
+            <p>
+                In der Tat, unter der Annahme, daß die Ungleichung <xref ref="brill-1910-eq-13"/> für die Koeffizienten von <m>\beta_0, \beta_1, \beta_2, \cdots, \beta_{p-1}</m> und für <m>\beta_{0p}, \beta_{1p}, \cdots, \beta_{m-1,p}</m>, also für alle in <xref ref="brill-1910-eq-12"/> rechts auftretenden Koeffizienten einzeln erfüllt ist, vergrößert sich die rechte Seite von <xref ref="brill-1910-eq-12"/>, wenn man überall statt der <m>\beta_{ij}</m> bezw. <m>\varrho^{i+j}</m> (<m>\varrho \geqq 4</m>) einführt. Es ist also
+                <md>
+                    \beta_{mp} \lt \varrho^{m+p-1} + \varrho^{m+p-2} + \cdots + \varrho^{m+p-k} + 2\varrho^{m+p-2} + \varrho^{m+p-1} + \varrho^{m+p-2} + \cdots + \varrho^{m+m},
+                </md>
+                oder
+                <md>
+                    <mrow number="yes" xml:id="brill-1910-eq-14">\beta_{mp} \amp \lt \varrho^{m+p-k} \frac{\varrho^k - 1}{\varrho - 1} + 2\varrho^{m+p-2} + \varrho^{2m} \frac{\varrho^{p-m} - 1}{\varrho - 1};</mrow>
+                    <mrow>\beta_{mp} \amp \lt \varrho^{m+p} \left(\frac{2}{\varrho - 1} + \frac{2}{\varrho^2} - \frac{1}{\varrho^k(\varrho - 1)} - \frac{1}{\varrho^{p-m}(\varrho - 1)}\right).</mrow>
+                </md>
+                Damit nun das <m>\beta_{mp}</m> mit dieser Ungleichung zugleich auch die <xref ref="brill-1910-eq-13"/> erfülle, muß der Klammerausdruck kleiner als 1 sein, und zwar für alle (noch so großen) positiven Zahlen <m>k\,(\geqq 1)</m>, <m>p - m\,(\geqq 0)</m>. Dieser Bedingung genügen offenbar alle positiven Zahlen <m>\varrho \geqq 4</m>. Haben aber die aus <xref ref="brill-1910-eq-12"/> berechneten Koeffizienten <m>\beta_{ij}</m> für die bezeichneten Werte von <m>\varrho</m> kleinere Werte als <m>\varrho^{i+j}</m>, so ist dies wegen <xref ref="brill-1910-eq-10"/> um so mehr mit den Koeffizienten <m>|\alpha_{ij}|</m> der Fall. Die Reihe
+                <md>
+                    \alpha = 1 + \alpha_1 + \alpha_2 + \cdots = \sum_{j=0}^{+\infty} \sum_{i=0}^{j} \alpha_{ij} x^i y^{j-i}
+                </md>
+                <!-- page 543 (PDF 547) -->
+                konvergiert also mit <m>\varrho = 4</m> absolut für alle Wertepaare
+                <md number="yes" xml:id="brill-1910-eq-15">
+                    |x| \lt \frac{1}{64}; \quad |y| \lt \frac{1}{16},
+                </md>
+                weil für <m>x = \frac{1}{64}</m>, <m>y = \frac{1}{16}</m> der absolute Betrag der einzelnen Glieder die endliche Größe 1 nicht übersteigt.
+            </p>
+            <p>
+                In diesem Bereiche konvergiert aber <m>\alpha</m> auch gleichmäßig, weil, wegen <m>\alpha_j \lt \left(\frac{1}{4}\right)^j \cdot (j+1)</m>,
+                <md>
+                    <mrow>\sum_{p}^{\infty} \alpha_j \amp \lt (p+1)\left(\frac{1}{4}\right)^p + (p+2)\left(\frac{1}{4}\right)^{p+1} + \cdots</mrow>
+                    <mrow>\amp \lt \frac{16}{9}(p+1)\left(\frac{1}{4}\right)^p</mrow>
+                </md>
+                eine Größe ist, die für einen genügend großen Wert von <m>p</m> unter jeden vorgegebenen Betrag heruntersinkt.
+            </p>
+            <p>
+                In dem gemeinsamen Konvergenzbereich der Reihen <m>F</m> und <m>\alpha</m> konvergieren dann auch das Produkt <m>F \cdot \alpha</m> und die auf der rechten Seite der Identität
+                <md>
+                    <mrow>F \cdot \alpha \amp = (F_k + F_{k+1} + \cdots)(1 + \alpha_1 + \alpha_2 + \cdots)</mrow>
+                    <mrow>\amp = y^k + y^{k-1} x \mathfrak{P}'(x) + y^{k-2} x^2 \mathfrak{P}''(x) + \cdots + x^k \mathfrak{P}^{(k)}(x)</mrow>
+                </md>
+                auftretenden Potenzreihen <m>\mathfrak{P}</m>.<!-- Original: footnote *) (PDF 547) --><fn xml:id="brill-1910-fn-2">Wegen der hier verwendeten Sätze aus der Theorie der Potenzreihen vergl. K. Weierstraß, <articletitle>Zur Funktionenlehre</articletitle>, <pubtitle>Monatsber. d. Berl. Akad.</pubtitle> 1880 (<pubtitle>Abh. a. d. Funktionenlehre</pubtitle>, S. 67; <pubtitle>Werke</pubtitle> II, S. 201) und O. Biermann, <pubtitle>Theor. d. analyt. Funktionen</pubtitle>, Leipzig 1887, SS. 146, 152.</fn>
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: II. (renumbered by PreTeXt as section 2) -->
+    <section xml:id="brill-1910-ii">
+        <title/>
+
+        <!-- Original: 5. -->
+        <paragraphs xml:id="brill-1910-art-5">
+            <title>5</title>
+            <p>
+                Die Annahme, die den bisher behandelten Sonderfall bezeichnet, daß nämlich die Glieder niedrigster Dimension der Funktion <m>F</m> für <m>x = 0</m> nicht verschwinden, wollen wir jetzt fallen lassen und allgemein für <m>F</m> eine Reihe von der Form annehmen
+                <md number="yes" xml:id="brill-1910-eq-16">
+                    F = x(F_0 + F_1 + \cdots + F_{k-2}) + F_k + F_{k+1} + \cdots,
+                </md>
+                wo nun das den Faktor <m>x</m> nicht enthaltende Glied niedrigster Dimension
+                <md>
+                    F_k = y^k + xF_{k-1}
+                </md>
+                sein möge. <m>F_i</m> ist wieder ein in <m>x, y</m> homogenes Polynom vom Grade des Index.
+            </p>
+            <!-- page 544 (PDF 548) -->
+            <p>
+                Dieser Fall läßt sich durch folgende Transformation<!-- Original: footnote *) (PDF 548) --><fn xml:id="brill-1910-fn-3"><pubtitle>Münchener Akad. Ber.</pubtitle> von 1891, S. 212. Das dort angegebene Verfahren hat auf den vorliegenden Fall R. Schwarz in seiner Dissertation (Tübingen 1908) <q><pubtitle>Der Eisensteinsche Satz</pubtitle></q> angewendet.</fn> auf den in <xref ref="brill-1910-i" text="custom">I</xref> abgehandelten zurückführen.
+            </p>
+            <p>
+                Die Glieder des Ausdruckes
+                <md number="yes" xml:id="brill-1910-eq-17">
+                    x(F_0 + F_1 + \cdots + F_{k-2}) = a_{\alpha\beta} x^\alpha y^{k-\beta} + a_{\gamma\delta} x^\gamma y^{k-\delta} + \cdots
+                </md>
+                sind durch die positiven Zahlenpaare <m>\alpha, \beta; \gamma, \delta; \cdots</m> charakterisiert, für welche sämtlich Beziehungen von der Form
+                <md>
+                    \alpha + (k - \beta) \lt k
+                </md>
+                oder
+                <md>
+                    \alpha \lt \beta; \quad \gamma \lt \delta; \cdots
+                </md>
+                bestehen. Man ordne nun die echten Brüche <m>\alpha/\beta; \gamma/\delta; \cdots</m> nach ihrer Größe. Der kleinste sei <m>\alpha/\beta</m>, oder, auf die einfachste Form gebracht,
+                <md>
+                    \frac{\alpha}{\beta} = \frac{\varrho}{\sigma},
+                </md>
+                wo nun <m>\varrho</m> und <m>\sigma</m> teilerfremd sind. Führt man dann mittels der Substitution
+                <md>
+                    <mrow number="yes" xml:id="brill-1910-eq-18">y \amp = \eta \xi^{\varrho - 1}</mrow>
+                    <mrow>x \amp = \xi^\sigma</mrow>
+                </md>
+                neue Variabeln <m>\xi, \eta</m> ein, so wird die Dimension in <m>\xi, \eta</m> des Gliedes
+                <md>
+                    y^k = \eta^k \xi^{k(\varrho - 1)}
+                </md>
+                gleich <m>k\varrho</m>, wobei <m>\varrho \geqq 1</m> ist.
+            </p>
+            <p>
+                Alle übrigen Glieder aber steigen zu höherer oder gleicher Dimension an. Denn diejenige eines Gliedes in:
+                <md>
+                    x(F_0 + F_1 + \cdots + F_{k-2})
+                </md>
+                wird, weil der Exponent <m>k - \delta</m> z. B. in
+                <md>
+                    x^\gamma y^{k-\delta} = \xi^{\sigma\gamma} \eta^{k-\delta} \xi^{(\varrho - 1)(k-\delta)}
+                </md>
+                positiv ist, gleich
+                <md number="yes" xml:id="brill-1910-eq-19">
+                    \sigma\gamma + (k - \delta)\varrho = k\varrho + \sigma\delta\left(\frac{\gamma}{\delta} - \frac{\varrho}{\sigma}\right),
+                </md>
+                also nur für <m>\gamma/\delta = \varrho/\sigma</m> gleich <m>k\varrho</m>, sonst größer.
+            </p>
+            <p>
+                Was die Glieder von der <m>k^{\text{ten}}</m> und höherer Dimension in <m>F</m>, wie <m>x^\gamma y^{k+\delta}</m>, mit positiven <m>\gamma, \delta</m>, angeht, so erhält man deren Dimension in <m>\xi, \eta</m>, wenn man in <xref ref="brill-1910-eq-19"/> das Vorzeichen von <m>\delta</m> umkehrt. Dann aber wird
+                <md>
+                    \varrho(k + \delta) + \sigma\gamma
+                </md>
+                ebenfalls größer als <m>k\varrho</m>.
+            </p>
+            <!-- page 545 (PDF 549) -->
+            <p>
+                Hiernach erhält der Ausdruck für <m>F</m> <xref ref="brill-1910-eq-16"/>, nach Dimensionen von <m>\xi, \eta</m> geordnet, die Gestalt
+                <md number="yes" xml:id="brill-1910-eq-20">
+                    F(x, y) = \xi^{k(\varrho - 1)}(\Phi_k + \Phi_{k+1} + \cdots),
+                </md>
+                wo nun
+                <md>
+                    \Phi_k = \eta^k + \xi\Phi_{k-1}
+                </md>
+                aus mindestens <em>zwei</em> Gliedern, nämlich dem von <m>y^k</m> und dem von <m>x^\alpha y^{k-\beta}</m> herrührenden besteht.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 6. -->
+        <paragraphs xml:id="brill-1910-art-6">
+            <title>6</title>
+            <p>
+                Der Klammerausdruck
+                <md>
+                    \Phi = \Phi_k + \Phi_{k+1} + \cdots
+                </md>
+                hat somit hinsichtlich <m>\xi, \eta</m> die Gestalt der Funktion <m>F</m> des <q>Sonderfalles</q> (<xref ref="brill-1910-i" text="custom">I</xref>) in <m>x, y</m>. Man kann also wieder eine Potenzreihe <m>\alpha(\xi, \eta)</m> so bestimmen, daß <m>\Phi \cdot \alpha</m> übergeht in
+                <md number="yes" xml:id="brill-1910-eq-21">
+                    \Phi(\xi, \eta)\, \alpha(\xi, \eta) = \eta^k + \eta^{k-1} \xi \mathfrak{P}'(\xi) + \eta^{k-2} \xi^2 \mathfrak{P}''(\xi) + \cdots + \xi^k \mathfrak{P}^{(k)}(\xi),
+                </md>
+                wo sich die Potenzreihen <m>\mathfrak{P}', \mathfrak{P}'', \cdots, \mathfrak{P}^{(k)}</m> wie früher bestimmen und mit einem Konvergenzbereich versehen lassen. Führt man dann rückwärts die aus <xref ref="brill-1910-eq-18"/> sich ergebenden Ausdrücke für <m>\xi, \eta</m> ein:
+                <md>
+                    \xi = x^{\frac{1}{\sigma}}, \quad \eta = y x^{\frac{1-\varrho}{\sigma}},
+                </md>
+                so erhält man nach Multiplikation von <xref ref="brill-1910-eq-21"/> mit <m>\xi^{(\varrho - 1)k}</m> die Identität
+                <md>
+                    <mrow number="yes" xml:id="brill-1910-eq-22">F(x, y)\, \alpha\left(x^{\frac{1}{\sigma}}, y x^{\frac{1-\varrho}{\sigma}}\right) \amp = y^k + y^{k-1} x^{\frac{\varrho}{\sigma}} \mathfrak{P}'\left(x^{\frac{1}{\sigma}}\right)</mrow>
+                    <mrow>\amp \quad + y^{k-2} x^{\frac{2\varrho}{\sigma}} \mathfrak{P}''\left(x^{\frac{1}{\sigma}}\right) + \cdots + x^{\frac{k\varrho}{\sigma}} \mathfrak{P}^{(k)}\left(x^{\frac{1}{\sigma}}\right),</mrow>
+                </md>
+                wo die <m>\mathfrak{P}</m> die vorher ebenso bezeichneten Potenzreihen sind, nur nach ganzen Potenzen von <m>x^{\frac{1}{\sigma}}</m> statt von <m>\xi</m> entwickelt.
+            </p>
+            <p>
+                Man erkennt nun aber leicht, daß die irrationale Größe <m>x^{\frac{1}{\sigma}}</m> nur scheinbar auftritt, weil alle Glieder herausfallen, die in <m>x</m> irrational sind. Addiert man nämlich zu der Gleichung <xref ref="brill-1910-eq-22"/> <m>(\sigma - 1)</m>mal dieselbe, je geschrieben mit einem anderen der zu <m>x^{\frac{1}{\sigma}}</m> konjugierten Werte, so werden beiderseits die Einzelglieder rationale Funktionen von <m>x</m>. An die Stelle der Identität <xref ref="brill-1910-eq-22"/> tritt dann eine solche von der Gestalt:
+                <md>
+                    <mrow>F \cdot \beta \amp = [x(F_0 + F_1 + \cdots + F_{k-2}) + F_k + F_{k+1} + \cdots](1 + \beta_1 + \beta_2 + \cdots)</mrow>
+                    <mrow number="yes" xml:id="brill-1910-eq-23">\amp = y^k + y^{k-1} x \mathfrak{Q}'(x) + y^{k-2} x \mathfrak{Q}''(x) + \cdots + x \mathfrak{Q}^{(k)}(x)</mrow>
+                    <mrow>\amp \equiv x(f_0 + f_1 + \cdots + f_{k-2}) + y^k + x^2 f_{k-1}' + x^3 f_{k-1}'' + \cdots</mrow>
+                    <mrow>\amp \equiv f(x, y),</mrow>
+                </md>
+                <!-- page 546 (PDF 550) -->
+                wo die <m>\mathfrak{Q}</m> und <m>f(x, y)</m> wieder gewöhnliche Potenzreihen sind, deren Konvergenzbereich in der Umgebung von <m>x = 0</m>, <m>y = 0</m> sich aus dem für die Reihen <m>\mathfrak{P}(\xi)</m>, bezw. <m>\alpha(\xi, \eta)</m> bestimmt, die <m>\beta_i</m>, <m>f_i</m> homogene Funktionen von <m>x, y</m> vom Grade der Indizes, die sich sogleich aus den bekannten <m>\alpha</m>, <m>\mathfrak{P}</m> in <xref ref="brill-1910-eq-21"/> berechnen.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 7. -->
+        <paragraphs xml:id="brill-1910-art-7">
+            <title>7</title>
+            <p>
+                Weierstraß hat seinem Vorbereitungssatze die Gestalt gegeben
+                <md number="yes" xml:id="brill-1910-eq-24">
+                    F = f \cdot \gamma,
+                </md>
+                wo <m>F, f</m> die bisherige Bedeutung haben, <m>\gamma</m> eine Reihe von der Form der Reihen <m>\alpha, \beta</m> ist. Diese Formel folgt aus der vorstehenden
+                <md>
+                    F \cdot \beta = f
+                </md>
+                sogleich. In dem Bereiche nämlich, in dem <m>\beta</m> konvergiert, läßt sich durch genügend kleine Werte von <m>|x|</m>, <m>|y|</m> die Größe
+                <md>
+                    |\beta - 1| = |\beta_1 + \beta_2 + \cdots|
+                </md>
+                kleiner als 1 machen. Denn mit
+                <md>
+                    x = r \cos\varphi; \quad y = r \sin\varphi
+                </md>
+                erhält <m>\beta - 1</m> die Gestalt:
+                <md>
+                    \beta - 1 = r\psi(r, \varphi),
+                </md>
+                wo <m>\psi</m> eine in jenem Bereiche reguläre Funktion von <m>r, \varphi</m> ist. Hat in demselben <m>|\psi|</m> den Maximalwert <m>|\psi_0|</m>, und setzt man
+                <md>
+                    \varrho |\psi_0| = 1,
+                </md>
+                so wird, für <m>r \lt \varrho</m>, <m>r|\psi_0| \lt 1</m> und um so mehr
+                <md>
+                    r|\psi| = |\beta - 1| \lt 1.
+                </md>
+                Daher läßt sich in diesem Bereiche
+                <md>
+                    \frac{1}{\beta} = \frac{1}{1 + (\beta - 1)} = \gamma
+                </md>
+                in eine nach Potenzen von <m>\beta - 1</m> aufsteigende gleichmäßig konvergente Reihe entwickeln, die, aus unendlich vielen konvergenten Potenzreihen bestehend, auch nach Dimensionen von <m>x, y</m> angeordnet werden kann und damit die Form von <m>\alpha</m> oder <m>\beta</m>:
+                <md number="yes" xml:id="brill-1910-eq-25">
+                    \gamma = 1 + \gamma_1 + \gamma_2 + \cdots
+                </md>
+                annimmt, w. z. b. w.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- page 547 (PDF 551) -->
+    <!-- Original: III. (renumbered by PreTeXt as section 3) -->
+    <section xml:id="brill-1910-iii">
+        <title/>
+
+        <!-- Original: 8. -->
+        <paragraphs xml:id="brill-1910-art-8">
+            <title>8</title>
+            <p>
+                Setzt man in der Gleichung <xref ref="brill-1910-eq-23"/> des <xref ref="brill-1910-art-6" text="custom">Art. 6</xref>
+                <md>
+                    F \cdot \beta = f
+                </md>
+                den Ausdruck
+                <!-- From (26) on, the displays are hand-labelled: (26) shares a display with (26a). -->
+                <md>
+                    <mrow xml:id="brill-1910-eq-26">f \amp = x(f_0 + f_1 + \cdots + f_{k-2}) + y^k + x^2 f_{k-1}' + x^3 f_{k-1}'' + \cdots \tag{26}</mrow>
+                    <mrow xml:id="brill-1910-eq-26a">\amp = y^k + y^{k-1} x \mathfrak{Q}'(x) + y^{k-2} x \mathfrak{Q}''(x) + \cdots + x \mathfrak{Q}^{(k)}(x) \tag{26a}</mrow>
+                </md>
+                gleich Null, so kommt eine Gleichung <m>k^{\text{ten}}</m> Grades für <m>y</m>, deren Wurzeln bekanntlich in der Theorie der algebraischen Funktionen einer Veränderlichen und in der Lehre von den singulären Punkten einer Kurve eine Rolle spielen. <em>Man zerlegt nun <m>f(x, y)</m> in Linearfaktoren hinsichtlich <m>y</m></em>, indem man zunächst wieder auf die Entwicklung <xref ref="brill-1910-eq-26" text="custom">(26)</xref> die in <xref ref="brill-1910-art-5" text="custom">Art. 5</xref> für <m>F(x, y)</m> angegebene Transformation
+                <md xml:id="brill-1910-eq-27">
+                    x = \xi^\sigma; \quad y = \eta \xi^{\varrho - 1} \tag{27}
+                </md>
+                anwendet, die zu dem <q>Sonderfall</q> führt. Dann geht <m>f(x, y)</m> in
+                <md>
+                    f(x, y) = \xi^{k(\varrho - 1)} \cdot \varphi(\xi, \eta),
+                </md>
+                über, wo in
+                <md xml:id="brill-1910-eq-28">
+                    \varphi(\xi, \eta) = \varphi_k + \xi^2 \varphi_{k-1}' + \xi^3 \varphi_{k-1}'' + \cdots \tag{28}
+                </md>
+                das Glied niedrigster Ordnung <m>\varphi_k</m> aus mindestens zwei Termen besteht, von denen einer <m>\eta^k</m> ist, sodaß <m>\varphi_k</m> in Linearfaktoren von der Form
+                <md>
+                    \eta - a\xi
+                </md>
+                zerlegbar ist (<m>a</m> eine Konstante). Jeder Linearfaktor von <m>\varphi_k</m> liefert nun das Anfangsglied eines Linearfaktors von <m>\varphi(\xi, \eta)</m> in <m>\eta</m> und damit von <m>f(x, y)</m> in <m>y</m>.
+            </p>
+            <p>
+                Man erhält die späteren Glieder auf folgende Weise:
+            </p>
+        </paragraphs>
+
+        <!-- Original: 9. -->
+        <paragraphs xml:id="brill-1910-art-9">
+            <title>9</title>
+            <p>
+                Das Glied niedrigster Dimension <m>\varphi_k</m> in <xref ref="brill-1910-eq-28" text="custom">(28)</xref> zerfalle in die zwei teilerfremden Faktoren <m>\psi_p</m>, <m>\chi_q</m> (<m>k = p + q</m>)
+                <md xml:id="brill-1910-eq-29">
+                    \varphi_k = \psi_p \chi_q. \tag{29}
+                </md>
+                Dann setze man rein formal zunächst die Identität an:
+                <md>
+                    <mrow xml:id="brill-1910-eq-30">\varphi \amp = \varphi_k + \xi^2 \varphi_{k-1}' + \xi^3 \varphi_{k-1}'' + \cdots \tag{30}</mrow>
+                    <mrow>\amp \equiv (\psi_p + \xi^2 \psi_{p-1}' + \xi^3 \psi_{p-1}'' + \cdots)(\chi_q + \xi^2 \chi_{q-1}' + \xi^3 \chi_{q-1}'' + \cdots).</mrow>
+                </md>
+                Sie wird befriedigt, indem man die <m>\psi</m> und <m>\chi</m> aus den folgenden durch Gleichsetzen der Glieder gleich hoher Dimension sich ergebenden Gleichungen berechnet:
+                <md>
+                    <mrow>\varphi_k \amp = \psi_p \chi_q,</mrow>
+                    <mrow>\varphi_{k-1}' \amp = \psi_p \chi_{q-1}' + \chi_q \psi_{p-1}',</mrow>
+                    <mrow>\varphi_{k-1}'' \amp = \psi_p \chi_{q-1}'' + \chi_q \psi_{p-1}'',</mrow>
+                    <mrow>\cdot \quad \cdot \quad \cdot \amp \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                </md>
+                was wie in <xref ref="brill-1910-art-1" text="custom">Art. 1</xref> auf eindeutige Weise möglich ist.
+            </p>
+            <!-- page 548 (PDF 552) -->
+            <p>
+                Um nun nachzuweisen, daß die Identität <xref ref="brill-1910-eq-30" text="custom">(30)</xref> für einen endlichen<!-- The letters "ch" of "endlichen" are broken on the page (PDF 552). --> Bereich gilt, führen wir sie auf die Formel des Weierstraßschen Satzes zurück. In der Tat, sei:
+                <md>
+                    \psi_p = (\eta - a\xi)^p,
+                </md>
+                also
+                <md>
+                    \varphi_k = (\eta - a\xi)^p \chi_q,
+                </md>
+                so enthält <m>\chi_q</m> den Faktor <m>\eta - a\xi</m> nicht mehr. Setzt man dann
+                <md xml:id="brill-1910-eq-31">
+                    \xi = x'; \quad \eta - a\xi = y'x', \tag{31}
+                </md>
+                so wird
+                <md>
+                    \varphi_k = \varphi_k(\xi, \eta) = x'^k \bar{\varphi}_k(1, y') = x'^k y'^p \bar{\chi}_q(1, y'),
+                </md>
+                wo der Index wieder den Grad der homogenen Funktionen <m>\bar{\varphi}, \bar{\chi}</m> der eingeklammerten Größen angibt. Das Absolutglied in <m>\bar{\chi}_q</m> ist sicher von Null verschieden. Wir wollen uns mit ihm die Identität <xref ref="brill-1910-eq-30" text="custom">(30)</xref> durchdividiert und es dadurch auf 1 gebracht denken. Hiermit geht die Identität <xref ref="brill-1910-eq-30" text="custom">(30)</xref>, nachdem man beiderseits noch den Faktor <m>x'^k = x'^{p+q}</m> herausgehoben, in
+                <!-- As printed: the second line ends with a full stop on the baseline (the product continues on the third line), and the χ of the third line carry no bars (PDF 552). -->
+                <md>
+                    <mrow>\bar{\varphi}(x', y') \amp \equiv \bar{\varphi}_k(1, y') + x' \bar{\varphi}_{k-1}'(1, y') + x'^2 \bar{\varphi}_{k-1}''(1, y') + \cdots</mrow>
+                    <mrow xml:id="brill-1910-eq-32">\amp \equiv (y'^p + x' \bar{\psi}_{p-1}'(1, y') + x'^2 \bar{\psi}_{p-1}''(1, y') + \cdots). \tag{32}</mrow>
+                    <mrow>\amp \qquad (\chi_q(1, y') + x' \chi_{q-1}'(1, y') + x'^2 \chi_{q-1}''(1, y') + \cdots)</mrow>
+                    <mrow>\amp \equiv \bar{\psi} \cdot \bar{\chi}</mrow>
+                </md>
+                über, wo nun die Anordnung nach Dimensionen in <m>x', y'</m> Reihen liefert von der Form
+                <md>
+                    <mrow>\bar{\varphi} \amp = x'(\bar{\varphi}_0 + \bar{\varphi}_1 + \cdots + \bar{\varphi}_{p-2}) + (y'^p + x' \bar{\varphi}_{p-1}) + \bar{\varphi}_{p+1} + \bar{\varphi}_{p+2} + \cdots,</mrow>
+                    <mrow>\bar{\psi} \amp = x'(\bar{\psi}_0 + \bar{\psi}_1 + \cdots + \bar{\psi}_{p-2}) + (y'^p + x' \bar{\psi}_{p-1}) + x'^2 \bar{\psi}_{p-1}' + x'^3 \bar{\psi}_{p-1}'' + \cdots,</mrow>
+                    <mrow>\bar{\chi} \amp = 1 + \bar{\chi}_1 + \bar{\chi}_2 + \cdots.</mrow>
+                </md>
+                (Im Falle <m>p = 1</m> fällt rechts das erste mit <m>x'</m> multiplizierte Glied fort.) Aber die Gleichung <xref ref="brill-1910-eq-32" text="custom">(32)</xref>
+                <md>
+                    \bar{\varphi} = \bar{\psi} \bar{\chi}
+                </md>
+                ist nichts anderes, als die Formel des Weierstraßschen Vorbereitungssatzes in der Gestalt <xref ref="brill-1910-eq-24"/> des <xref ref="brill-1910-art-7" text="custom">Art. 7</xref>, für die in der Umgebung des Punktes <m>x = 0</m>, <m>y = 0</m> ein Gültigkeitsbereich bekannt ist, wenn für <m>\varphi</m> ein solcher existiert. In diesem konvergieren dann auch diejenigen Reihen <m>\psi, \chi</m>, die aus <m>\bar{\psi}, \bar{\chi}</m> durch Rücktransformation <xref ref="brill-1910-eq-31" text="custom">(31)</xref> mittels
+                <md>
+                    x' = \xi; \quad y' = \frac{1}{\xi}(\eta - a\xi)
+                </md>
+                nach Multiplikation mit <m>\xi^k</m> hervorgehen.
+            </p>
+            <p>
+                Ist insbesondere <m>p = 1</m>, so ergibt sich
+                <md>
+                    \psi = x' \bar{\psi} = \eta - a\xi + \xi^2 \bar{\psi}_0{}' + \xi^3 \bar{\psi}_0{}'' + \cdots,
+                </md>
+                wo
+                <md>
+                    \bar{\psi}_0{}' = b; \quad \bar{\psi}_0{}'' = c; \cdots
+                </md>
+                <!-- page 549 (PDF 553) -->
+                Konstanten sind, als ein Linearfaktor von <m>\varphi</m>, der durch Umkehrung der Formeln <xref ref="brill-1910-eq-27" text="custom">(27)</xref>, also wenn man
+                <md>
+                    \xi = x^{\frac{1}{\sigma}}, \quad \eta = y \cdot x^{\frac{1-\varrho}{\sigma}}
+                </md>
+                setzt, nach Division mit <m>\xi^{\varrho - 1}</m> in den Linearfaktor
+                <md>
+                    \frac{\psi}{\xi^{\varrho - 1}} = \frac{\psi}{x^{\frac{\varrho - 1}{\sigma}}} = y - ax^{\frac{1}{\sigma}} + bx^{\frac{2}{\sigma}} + cx^{\frac{3}{\sigma}} + \cdots
+                </md>
+                von <m>f</m> (und also von <m>F</m> in <xref ref="brill-1910-eq-23"/>) übergeht.
+            </p>
+            <p>
+                Wie man im Falle <m>p \geqq 2</m> durch Wiederholung des angegebenen Verfahrens zu allen Linearfaktoren von <m>f</m> gelangt, habe ich in der angegebenen Abhandlung (<pubtitle>Münch. Ber.</pubtitle> 1891, S. 213) gezeigt.
+            </p>
+        </paragraphs>
+    </section>
 </chapter>
