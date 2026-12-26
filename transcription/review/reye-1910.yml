@@ -1,0 +1,17 @@
+entry: reye-1910
+decisions:
+  - pdf_page: 554
+    where: "Byline below the title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The book's practice in every entry is the author's name in <author> with the full printed byline (\"Von Th. Reye in Straßburg i. E.\") kept in an XML comment; this entry follows it."
+  - pdf_page: 560
+    where: "§ 21, footnote reye-1910-fn-5, Waelsch's equation"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "PreTeXt's fn admits only inline content, no me/md; the equation is set inline with a comment recording that the page displays it on its own line."
+summary: "Claude found nothing; Codex's two findings are rejected: the byline location follows the book-wide practice of keeping it in a comment, and a footnote cannot hold a display in PreTeXt. The transcription is unchanged."
