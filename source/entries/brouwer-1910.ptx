@@ -323,6 +323,7 @@
 
         <!-- Original: Hilfssatz. (unnumbered) -->
         <lemma xml:id="brouwer-1910-hilfssatz">
+            <title>Hilfssatz</title>
             <statement>
                 <p>
                     Wird die Grenze eines Gebietes von einer Jordanschen Kurve oder einer

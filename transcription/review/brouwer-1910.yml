@@ -1,0 +1,17 @@
+entry: brouwer-1910
+decisions:
+  - pdf_page: 176
+    where: "§ 2, the path F in 'durch einen Weg F verbinden', and the label F in Fig. 2"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints a black-letter capital F as the name of a path, in the text and as the label in the figure. \\mathfrak{F} is the right reading, and the size of a letter used only as a label does not change the mathematics. The reviewer raised it as a low-confidence query and also found the transcription's reading plausible. The page was read at 150 dpi, since the zoom command could not be run in this session."
+  - pdf_page: 177
+    where: "§ 3, Hilfssatz heading"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "The page heads the unnumbered statement 'Hilfssatz.' The book is in de-DE, so the lemma would render only as a numbered 'Lemma'. I added <title>Hilfssatz</title>, the same way the Satz blocks carry their printed names."
+summary: "Two findings. The Hilfssatz on PDF 177 now carries its printed heading as a title. The query about the black-letter F on PDF 176 is rejected: the transcription's \\mathfrak{F} matches the page. Nothing else was changed."
