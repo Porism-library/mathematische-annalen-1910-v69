@@ -2,7 +2,37 @@
 <chapter xml:id="klein-1910" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Bericht über den Stand der Herausgabe von Gauß' Werken. Achter Bericht.</title>
     <author>Felix Klein</author>
-    <p>
-        Not yet transcribed (printed pages 444-445).
+    <!-- Byline as printed: "Von Felix Klein in Göttingen." (name in small capitals) -->
+    <!-- The title is printed on two lines, "Achter Bericht." spaced, with the footnote mark *) after it. PreTeXt allows no footnote in a title, so the footnote hangs on the first words of the text. -->
+
+    <!-- page 444 (PDF 448) -->
+    <p xml:id="klein-1910-p-1">
+        Seit dem letzten über die Herausgabe erstatteten Bericht<!-- Original: footnote *) on the heading "Achter Bericht.", moved here --><fn xml:id="klein-1910-fn-1">Abgedruckt aus den <pubtitle>Nachrichten der K. Ges. der Wissenschaften zu Göttingen. Geschäftliche Mitteilungen</pubtitle> 1910. <mdash/> Vergl. den siebenten Bericht (<pubtitle>Math. Ann.</pubtitle> Bd. 63, S. 333<ndash/>336)<!-- XREF: Mathematische Annalen Bd. 63, siebenter Bericht, not in this book -->.</fn> hat sich eine Neuauflage des VI. Bandes als notwendig erwiesen, da dieser vergriffen war. Da nicht beabsichtigt wurde, eine Neubearbeitung des Bandes herbeizuführen, welche längere Zeit in Anspruch genommen und eine gewisse Inkohärenz in die Gesamtausgabe gebracht hätte, so wurde ein anastatischer Neudruck veranstaltet. Dieser Druck hat sich nachträglich als ziemlich schwierig herausgestellt, so daß es sich nicht hat vermeiden lassen, daß er eine Reihe von Reproduktionsfehlern enthält. Durch eine sorgfältige Durchsicht ist indessen erreicht worden, daß sich keine sinnentstellenden Fehler vorfinden, sondern nur solche, die der Leser zweifellos bemerken wird; natürlich konnten auch bei dieser Art der Neuauflage die bereits bekannten Druckfehler der alten Ausgabe nicht verbessert werden; da überhaupt das Prinzip verfolgt wurde, den Neudruck ganz gleich der alten Auflage zu gestalten, so wurde auch kein Druckfehlerverzeichnis hinzugefügt.
+    </p>
+    <p xml:id="klein-1910-p-2">
+        Der noch ausstehende X. Band der Gesamtausgabe ist in Vorbereitung und wir dürfen hoffen, in nicht ferner Zeit über seine Fertigstellung berichten zu können, da nach der Unterbrechung, die durch die Übersiedelung von Herrn Brendel nach Frankfurt entstand, die Arbeit nun wieder in vollem Gange ist. Über das, was dieser Band bringen wird, ist bereits am Schlusse des vorigen Berichtes (<pubtitle>Math. Ann.</pubtitle> Bd. 63)<!-- XREF: Mathematische Annalen Bd. 63, siebenter Bericht, not in this book --> berichtet worden.
+    </p>
+    <p xml:id="klein-1910-p-3">
+        Das Gauß-Archiv hat vor einiger Zeit eine sehr wertvolle Bereicherung dadurch erfahren, daß es in den Besitz von vier noch fehlenden
+        <!-- page 445 (PDF 449) -->
+        Originalbriefen von Gauß an Wolfgang Bolyai gelangt ist, unter denen sich der wichtige vom 6. März 1832 befindet, der von Johann Bolyais berühmtem Appendix<!-- Original: footnote *) (PDF 449) --><fn xml:id="klein-1910-fn-2"><pubtitle>Appendix scientiam spatii absolute veram exhibens</pubtitle>, der von der Lösung des Problems der absoluten Geometrie handelt und als Anhang zu Wolfgang Bolyais <pubtitle>Tentamen juventutem studiosam in elementa matheseos purae <ellipsis/> introducendi</pubtitle> 1832 zu Maros Vásárhely in Siebenbürgen erschienen ist.</fn> handelt und von dem das Archiv eine Abschrift besaß.<!-- Original: footnote **) (PDF 449) --><fn xml:id="klein-1910-fn-3">Vgl. <pubtitle>Briefwechsel zwischen Gauß und Wolfgang Bolyai</pubtitle>, herausgegeben von F. Schmidt und P. Stäckel, Seite 171<ndash/>172.</fn> Die Erwerbung ist den Bemühungen von Herrn P. Stäckel zu danken, auf dessen Veranlassung der bisherige Besitzer, Herr Professor P. Szabó in Budapest diese Briefe, die er erst kürzlich im Nachlasse seines Vaters auffand, dem Archiv schenkte.
+    </p>
+    <p xml:id="klein-1910-p-4">
+        Ferner überreichte Herr Stäckel dem Gauß-Archiv:
+    </p>
+    <p xml:id="klein-1910-p-5">
+        einen Originalbrief von Gauß an Prof. Strempel, Rektor der Universität Rostock, als Geschenk von Herrn Prof. Staude in Rostock,
+    </p>
+    <p xml:id="klein-1910-p-6">
+        drei Originalbriefe von Gauß an den ständigen Sekretär der Petersburger Akademie, P. H. v. Fuß, als Geschenk von Herrn Geheimrat Viktor Fuß in St. Petersburg.
+    </p>
+    <p xml:id="klein-1910-p-7">
+        Über diese vier letzten Briefe berichtet Herr Stäckel in den <pubtitle>Nachrichten der K. Ges. der Wiss., Math.-Phys. Klasse</pubtitle>, 1907.
+    </p>
+    <p xml:id="klein-1910-p-8">
+        Herr Prof. Frischauf in Graz übermittelte dem Archiv einige willkommene Bemerkungen zu Gauß' geodätischen Abhandlungen, sowie einige seiner Veröffentlichungen, welche mit diesen in Beziehung stehen; auch verdanken wir ihm die Berichtigung einiger Druckfehler in Band IV.
+    </p>
+    <p xml:id="klein-1910-p-9">
+        Wir bemerken endlich, daß in dem von Herrn C. Schilling (Bremen) unter Mitwirkung von Herrn J. Kramer (Berlin) soeben herausgegebenen zweiten Bande des Werkes: <pubtitle>Wilhelm Olbers, sein Leben und seine Werke</pubtitle> (Berlin, Springer) der Briefwechsel zwischen Gauß und Olbers nunmehr abgeschlossen veröffentlicht vorliegt.
     </p>
 </chapter>
