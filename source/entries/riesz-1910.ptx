@@ -347,6 +347,7 @@
             </md>
             also
             <!-- Original: (11) -->
+            <!-- The left bar of |f(x) - f_1(x)| is printed very faintly in the scan; kept, as the closing bar and displays (12), (13) require. -->
             <md>
                 <mrow xml:id="riesz-1910-eq-11" number="yes">\int_a^b |f(x) - f_1(x)|^p\, dx \leqq \Bigl(\frac{\delta}{3}\Bigr)^p</mrow>
             </md>
