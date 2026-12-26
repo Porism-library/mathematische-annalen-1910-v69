@@ -9,6 +9,7 @@
         <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
         <macros>
             \newcommand{\arc}[1]{\overset{\frown}{#1}}
+            \newcommand{\twoix}[2]{\substack{\vphantom{1}#1\\#2}}
         </macros>
     </docinfo>
 
