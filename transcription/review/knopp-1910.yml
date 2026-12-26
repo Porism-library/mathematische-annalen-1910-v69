@@ -1,0 +1,38 @@
+entry: knopp-1910
+decisions:
+  - pdf_page: 288
+    where: "byline below the title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The page prints 'Von Konrad Knopp in Tsingtau.' Every entry in this book keeps only the name in <author> and records the full printed byline in a comment, as this file does."
+  - pdf_page: 288
+    where: "first Satz, opening quotation mark"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page opens the statement with „ and prints no closing mark after 'fortsetzbar ist.' The opening mark is now <lq/>. No closing mark is added, and a comment notes that the page leaves it out."
+  - pdf_page: 290
+    where: "second Satz (knopp-1910-satz-2), quotation marks around the statement"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page prints „Aus jeder ... genügt.“ A q cannot hold the two displays inside the statement, so the marks are now <lq/> at the start and <rq/> after 'genügt.'"
+  - pdf_page: 290
+    where: "footnote *), series after 'die Dirichletsche Reihe'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page does centre the series as a display, but a PreTeXt fn cannot hold an md. The file sets it inline in display style with a comment, which is how the rest of the book handles footnote displays (Haar, Bernstein)."
+  - pdf_page: 290
+    where: "footnote *), paragraph 'Die von Herrn Landau ...'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page does start a new indented paragraph there, but a PreTeXt fn cannot hold p elements. The break is recorded in a comment."
+summary: "Both reviewers found the transcription accurate. I fixed the quotation marks around the two Satz statements with lq/rq; the first Satz has an opening mark only, as printed. I rejected the byline location (the book's own practice) and the footnote display and paragraph break (a PreTeXt fn holds no md or p). The new lq/rq elements could not be checked against the schema here."

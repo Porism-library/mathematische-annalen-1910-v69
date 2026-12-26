@@ -1,8 +1,274 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="knopp-1910" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Nichtfortsetzbare Dirichletsche Reihen.</title>
+    <!-- Byline as printed: "Von Konrad Knopp in Tsingtau." (name in small capitals) -->
     <author>Konrad Knopp</author>
+
+    <!-- page 284 (PDF 288) -->
     <p>
-        Not yet transcribed (printed pages 284-288).
+        Eine Dirichletsche Reihe, die eine über das Konvergenzgebiet nicht fortsetzbare
+        analytische Funktion darstellt, ist meines Wissens zum ersten Male von Herrn
+        Landau<!-- Original: footnote *) (PDF 288) --><fn xml:id="knopp-1910-fn-1">S. <pubtitle>Sitzungsber. der math.-phys. Klasse der Kgl. Bayr. Akad. der Wissenschaften</pubtitle>, Bd. XXXVI (1906), [S. 151<ndash/>218], S. 192.</fn>
+        in seiner Arbeit <q>Über die Grundlagen der Theorie der Fakultätenreihen</q>
+        aufgestellt worden. Da die Dirichletschen Reihen neuerdings eine immer
+        selbständigere Beachtung finden, ist der folgende Satz nicht ohne Interesse, der
+        zeigt, daß die Klasse der über ihre Grenzgerade nicht fortsetzbaren Dirichletschen
+        Reihen nicht weniger Elemente enthält als die Klasse der über ihren Konvergenzkreis
+        nicht fortsetzbaren Potenzreihen.
+    </p>
+
+    <!-- Original: "Satz:" (letterspaced run-in heading, unnumbered); statement in italics.
+         The statement opens with „ (set as lq) and the page prints no closing quotation
+         mark after "fortsetzbar ist."; kept as printed, with no rq. -->
+    <theorem xml:id="knopp-1910-satz-1">
+        <statement>
+            <p>
+                <lq/>Aus jeder über ihren Konvergenzkreis nicht fortsetzbaren Potenzreihe läßt
+                sich eine (gewöhnliche) Dirichletsche Reihe ableiten, die über ihre
+                Grenzgerade nicht fortsetzbar ist.
+            </p>
+        </statement>
+        <!-- Original: "Beweis." (letterspaced) -->
+        <proof>
+            <p>
+                Es habe
+                <!-- Original: (1) -->
+                <md number="yes" xml:id="knopp-1910-eq-1">
+                    \sum_{n=0}^{\infty} b_n\, y^n
+                </md>
+                den Einheitskreis zum Konvergenzbereich und sei über denselben hinaus nicht
+                fortsetzbar. Dann werde ich zeigen, daß die (gewöhnliche) Dirichletsche Reihe
+                <!-- Original: (2) -->
+                <md number="yes" xml:id="knopp-1910-eq-2">
+                    \sum_{\nu=1}^{\infty} \frac{a_\nu}{\nu^x} = \sum_{n=0}^{\infty} \frac{b_n}{[e^n]^x},
+                </md>
+                in der also
+                <md>
+                    a_\nu = b_n \quad\text{für}\quad \nu = [e^n]
+                </md>
+                und
+                <md>
+                    a_\nu = 0 \quad\text{für alle andern } \nu
+                </md>
+                ist, die Grenzgerade <m>\mathfrak{R}(x) = 0</m> hat und über diese hinaus
+                nicht fortsetzbar ist.
+            </p>
+
+            <!-- page 285 (PDF 289) -->
+            <p>
+                Führt man in <xref ref="knopp-1910-eq-1"/> die Substitution
+                <md>
+                    y = e^{-x}
+                </md>
+                aus, so folgt zunächst, daß die Reihe
+                <!-- Original: (3) -->
+                <md number="yes" xml:id="knopp-1910-eq-3">
+                    \sum_{n=0}^{\infty} b_n (e^{-x})^n = \sum_{n=0}^{\infty} \frac{b_n}{(e^n)^x}
+                </md>
+                das Gebiet <m>\mathfrak{R}(x) \gt 0</m> zum Konvergenzbereich hat, in diesem
+                absolut konvergiert, und daß die durch sie dargestellte Funktion nicht über den
+                genannten Bereich fortsetzbar ist; denn das gleiche soll ja von der Reihe
+                <xref ref="knopp-1910-eq-1"/> bezüglich des Bereiches <m>|y| \lt 1</m> gelten.
+            </p>
+            <p>
+                Den gleichen Bereich <em>absoluter</em> Konvergenz hat dann auch die Reihe
+                <xref ref="knopp-1910-eq-2"/>, denn der Quotient zweier entsprechender Glieder
+                hat den Grenzwert 1.
+            </p>
+            <p>
+                Daß nun dieser Bereich das alleinige Existenzgebiet der durch
+                <xref ref="knopp-1910-eq-2"/> dargestellten Funktion ist, wird offenbar
+                bewiesen sein, sobald ich zeige, daß die Differenz der Reihen
+                <xref ref="knopp-1910-eq-2"/> und <xref ref="knopp-1910-eq-3"/> eine für
+                <m>\mathfrak{R}(x) \gt -1</m> reguläre Funktion darstellt.
+            </p>
+            <p>
+                In der Tat ist nun
+                <!-- Original: (4), three lines; the bracket (0 ≦ ϑ_n ...) is set flush right on the second line -->
+                <md>
+                    <mrow number="yes" xml:id="knopp-1910-eq-4">\sum_{n=0}^{\infty} b_n \left\{\frac{1}{[e^n]^x} - \frac{1}{(e^n)^x}\right\} \amp = \sum_{n=0}^{\infty} \frac{b_n}{[e^n]^x} \left\{1 - \left(1 - \frac{\vartheta_n}{e^n}\right)^x\right\}</mrow>
+                    <mrow>\amp \qquad\qquad\qquad\qquad (0 \leqq \vartheta_n = e^n - [e^n] \lt 1)</mrow>
+                    <mrow>\amp = \sum_{n=0}^{\infty} \frac{b_n f(n, x)}{e^n [e^n]^x},</mrow>
+                </md>
+                wo die <m>f(n, x)</m> Zahlen bedeuten, die für alle Werte von <m>n</m> und alle
+                in irgend einem endlichen Gebiete eingeschlossenen Werte von <m>x</m> ihrem
+                Betrage nach unterhalb einer festen endlichen Schranke bleiben. Denn für alle
+                Werte von <m>n</m> ist
+                <md>
+                    z = \frac{\vartheta_n}{e^n} \leqq \frac{1}{2} \lt 1
+                </md>
+                und für alle diese Werte von <m>z</m> und für alle eben genannten Werte von
+                <m>x</m> konvergiert die binomische Entwicklung von <m>(1 - z)^x</m>
+                gleichmäßig.
+            </p>
+            <p>
+                Da nun <xref ref="knopp-1910-eq-2"/> bezw. <xref ref="knopp-1910-eq-3"/> für
+                <m>\mathfrak{R}(x) \gt 0</m> absolut konvergiert, so konvergiert
+                <xref ref="knopp-1910-eq-4"/> für
+                <md>
+                    \mathfrak{R}(x) \gt -1
+                </md>
+                absolut, wie man sofort erkennt, wenn man statt der in
+                <xref ref="knopp-1910-eq-4"/> rechts auftretenden Summe
+                <!-- A faint speck stands at the upper right of the summation sign (PDF 289); not a mark of the formula. -->
+                <md>
+                    \sum_{n=0}^{\infty} \left\{\frac{b_n f(n, x)}{[e^n]^{1+x}} \cdot \frac{[e^n]}{e^n}\right\}
+                </md>
+                schreibt, da ja der abgelöste Faktor nie größer als 1 ist.
+            </p>
+
+            <!-- page 286 (PDF 290) -->
+            <p>
+                Die Reihe <xref ref="knopp-1910-eq-4"/> stellt also, wie behauptet, eine für
+                <m>\mathfrak{R}(x) \gt -1</m> reguläre Funktion dar, womit die
+                Nichtfortsetzbarkeit der Reihe <xref ref="knopp-1910-eq-3"/><!-- As printed: "(3)"; the argument concerns (2). -->
+                bewiesen ist.<!-- Original: footnote *) (PDF 290) --><fn xml:id="knopp-1910-fn-2">Macht man in <xref ref="knopp-1910-eq-1"/> die Substitution <m>y = 2^{-x}</m> statt <m>y = e^{-x}</m> und betrachtet demnach statt <xref ref="knopp-1910-eq-2"/> die Dirichletsche Reihe
+                <!-- A display in the footnote (PDF 290) -->
+                <m>\displaystyle \sum_{n=0}^{\infty} \frac{b_n}{(2^n)^x},</m>
+                so folgt <em>deren</em> Nichtfortsetzbarkeit über das Konvergenzgebiet <m>\mathfrak{R}(x) \gt 0</m> ganz unmittelbar aus den über <xref ref="knopp-1910-eq-1"/> gemachten Voraussetzungen. Um indessen auf den zweiten Satz vorzubereiten, habe ich den etwas umständlicheren Weg des Textes gewählt.
+                <!-- A new paragraph of the footnote begins here (PDF 290); fn holds no p. -->
+                Die von Herrn Landau a. a. O. aufgestellte Reihe fällt unter diesen Typus, sodaß deren Nichtfortsetzbarkeit ganz unmittelbar abgelesen werden kann.</fn>
+            </p>
+        </proof>
+    </theorem>
+
+    <p>
+        Das im vorangehenden benutzte Prinzip läßt sich natürlich auch auf allgemeinere
+        Dirichletsche Reihen anwenden und führt dann zu dem
+    </p>
+
+    <!-- Original: "Satz:" (letterspaced run-in heading, unnumbered), ending the sentence
+         "... und führt dann zu dem"; statement in italics, enclosed in „ ... “ on the page
+         (the marks span two displays, so they are set as lq and rq rather than q). -->
+    <theorem xml:id="knopp-1910-satz-2">
+        <statement>
+            <p>
+                <lq/>Aus jeder über ihren Konvergenzkreis nicht fortsetzbaren Potenzreihe läßt
+                sich eine über ihre Grenzgerade nicht fortsetzbare Dirichletsche Reihe von
+                vorgeschriebenem Typus
+                <md>
+                    \sum_{\nu=0}^{\infty} c_\nu\, e^{-\lambda_\nu x}
+                </md>
+                ableiten, wenn bei diesem nur die Folge der Zahlen <m>\lambda_\nu</m> der
+                Bedingung
+                <!-- Original: (5) -->
+                <md number="yes" xml:id="knopp-1910-eq-5">
+                    \lambda_{\nu+1} - \lambda_\nu \lt e^{-p\lambda_\nu}
+                </md>
+                für ein positives <m>p</m> und alle hinreichend großen <m>\nu</m> genügt.<rq/>
+            </p>
+        </statement>
+        <!-- Original: "Beweis." (letterspaced) -->
+        <proof>
+            <p>
+                Es sei wieder
+                <!-- Original: (1), the label of the first proof's display repeated -->
+                <md xml:id="knopp-1910-eq-1-again">
+                    \sum_{n=0}^{\infty} b_n\, y^n \tag{1}
+                </md>
+                im Einheitskreise konvergent, aber darüber hinaus nicht fortsetzbar, sodaß
+                die Reihe
+                <!-- Original: (6) -->
+                <md number="yes" xml:id="knopp-1910-eq-6">
+                    \sum_{n=0}^{\infty} b_n (e^{-x})^n = \sum_{n=0}^{\infty} b_n\, e^{-nx}
+                </md>
+                für <m>\mathfrak{R}(x) \gt 0</m> (absolut) konvergiert und über diesen Bereich
+                hinaus nicht fortsetzbar ist. Ich werde nun zeigen, daß das gleiche für die
+                unter den vorgeschriebenen Typus fallende Reihe
+                <!-- Original: (7) -->
+                <md number="yes" xml:id="knopp-1910-eq-7">
+                    \sum_{\nu=0}^{\infty} a_\nu\, e^{-\lambda_\nu x} = \sum_{n=0}^{\infty} b_n\, e^{-[n] x}
+                </md>
+                <!-- page 287 (PDF 291) -->
+                gilt, wenn hier unter dem Symbol <m>[n]</m> die größte in <m>n</m> enthaltene
+                Zahl aus der Folge der <m>\lambda_\nu</m> verstanden wird, wenn also
+                <m>[n]</m> dasjenige <m>\lambda_\nu</m> bedeutet, das der Bedingung
+                <!-- Original: (8) -->
+                <md number="yes" xml:id="knopp-1910-eq-8">
+                    [n] = \lambda_\nu \leqq n \lt \lambda_{\nu+1}
+                </md>
+                genügt.
+            </p>
+            <p>
+                Da der absolute Konvergenzbereich der Reihe <xref ref="knopp-1910-eq-7"/> aus
+                denselben Gründen wie oben mit dem der Reihe <xref ref="knopp-1910-eq-6"/>
+                übereinstimmt, so wird unsere Behauptung erwiesen sein, sobald ich zeige, daß
+                die Differenz der Reihen <xref ref="knopp-1910-eq-6"/> und
+                <xref ref="knopp-1910-eq-7"/> eine für <m>\mathfrak{R}(x) \gt -p</m> reguläre
+                Funktion darstellt.
+            </p>
+            <p>
+                In der Tat ist nun
+                <md>
+                    <mrow>\sum_{n=0}^{\infty} b_n (e^{-[n]x} - e^{-nx}) \amp = \sum_{n=0}^{\infty} b_n\, e^{-[n]x} \left(1 - \left(\frac{e^{[n]}}{e^n}\right)^x\right)</mrow>
+                    <mrow>\amp = \sum_{n=0}^{\infty} b_n\, e^{-[n]x} \left\{1 - \left[1 - \left(1 - \frac{e^{[n]}}{e^n}\right)\right]^x\right\}.</mrow>
+                </md>
+                Hierin ist für alle hinreichend großen <m>n</m> (bezw. die nach
+                <xref ref="knopp-1910-eq-8"/> durch <m>n</m> definierten <m>\nu</m>)
+                <md>
+                    1 - \frac{e^{[n]}}{e^n} \lt 1 - \frac{1}{e^{\lambda_{\nu+1} - \lambda_\nu}} \lt \frac{1}{2},
+                </md>
+                da ja <m>\lambda_{\nu+1} - \lambda_\nu</m> nach <xref ref="knopp-1910-eq-5"/>
+                gegen 0 abnimmt. Daher konvergiert die binomische Entwicklung von
+                <md>
+                    \left(1 - \left(1 - \frac{e^{[n]}}{e^n}\right)\right)^x
+                </md>
+                gleichmäßig für alle diese <m>n</m> und alle in irgend einem endlichen Gebiete
+                eingeschlossenen Werte von <m>x</m>, und es wird daher
+                <!-- Original: (9) -->
+                <md number="yes" xml:id="knopp-1910-eq-9">
+                    \sum_{n=0}^{\infty} b_n (e^{-[n]x} - e^{-nx}) = \sum_{n=0}^{\infty} b_n (e^n - e^{[n]})\, e^{-n-[n]x} \cdot f(n, x),
+                </md>
+                wo die <m>f(n, x)</m> wieder Zahlen bedeuten, die für alle <m>n</m> und für
+                alle eben genannten <m>x</m> unterhalb einer festen Schranke <m>A</m> bleiben.
+                Die auf der rechten Seite von <xref ref="knopp-1910-eq-9"/> stehende Reihe
+                konvergiert nun, wie man leicht sieht, über die Gerade
+                <m>\mathfrak{R}(x) = 0</m> hinaus. Denn es ist
+                <!-- A speck stands below the bracket of e^{[n]} (PDF 291); not a mark of the formula. -->
+                <md>
+                    (e^n - e^{[n]})\, e^{-n} = 1 - e^{-(n - [n])},
+                </md>
+                also für alle hinreichend großen <m>n</m>
+                <md>
+                    \lt 1 - e^{-(\lambda_{\nu+1} - \lambda_\nu)} \lt 2(\lambda_{\nu+1} - \lambda_\nu) \lt 2e^{-p\lambda_\nu} = 2e^{-p[n]}.
+                </md>
+                <!-- page 288 (PDF 292) -->
+                Demnach ist der Betrag des allgemeinen Gliedes der Summe auf der rechten Seite
+                von <xref ref="knopp-1910-eq-9"/>
+                <md>
+                    \lt 2A\left|b_n\, e^{-[n](p+x)}\right|,
+                </md>
+                woraus wegen der für <m>\mathfrak{R}(x) \gt 0</m> absoluten Konvergenz der
+                Reihe <xref ref="knopp-1910-eq-7"/> sofort erhellt, daß diese Summe für
+                <m>\mathfrak{R}(x) \gt -p</m> konvergiert. Damit ist gezeigt, daß die
+                Differenz der durch die Reihen <xref ref="knopp-1910-eq-6"/> und
+                <xref ref="knopp-1910-eq-7"/> dargestellten Funktionen eine für
+                <m>\mathfrak{R}(x) \gt -p</m> reguläre Funktion ist. Folglich ist, wie
+                behauptet, die Reihe <xref ref="knopp-1910-eq-7"/> nicht über die Gerade
+                <m>\mathfrak{R}(x) = 0</m> fortsetzbar.
+            </p>
+        </proof>
+    </theorem>
+
+    <p>
+        Auf Grund dieses Satzes lassen sich ersichtlich alle Untersuchungen, die die
+        Auffindung von Klassen nicht fortsetzbarer Potenzreihen zum Ziele haben, unmittelbar
+        für Dirichletsche Reihen nutzbar machen.
+    </p>
+    <p>
+        Die vorstehenden Sätze scheinen mir darum nicht ganz ohne selbständiges Interesse,
+        weil sie nicht, wie dies bei vielen bekannten Sätzen der Fall ist, eine Analogie
+        zwischen den Dirichletschen Reihen und den Potenzreihen liefern, sondern weil sie
+        einen direkten Zusammenhang zwischen zwei solchen Reihen aufdecken, deren
+        Koeffizienten eine gewisse Beziehung aufeinander haben.
+    </p>
+    <p>
+        Eine weitere Ausnützung des hiermit angedeuteten Gedankens soll an anderer
+        Stelle<!-- Original: footnote *) (PDF 292) --><fn xml:id="knopp-1910-fn-3">Grenzwerte von Dirichletschen Reihen bei der Annäherung an die Konvergenzgrenze, <pubtitle>Journal für reine und angewandte Mathematik</pubtitle>, Bd. 138 (1910), S. 109<ndash/>132.</fn>
+        veröffentlicht werden.
+    </p>
+    <!-- Place name "Nagasaki" letterspaced on the page. -->
+    <p>
+        Nagasaki, den 24. Juni 1909.
     </p>
 </chapter>
