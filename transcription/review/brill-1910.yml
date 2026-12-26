@@ -1,0 +1,10 @@
+entry: brill-1910
+decisions:
+  - pdf_page: 543
+    where: "Art. 1, line after display (1): 'F_k, F_{k+1}, ⋯, angibt'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The zoom confirms the F of F_{k+1} is an upright wrong-font sort, but it is plainly the same polynomial F_{k+1} that display (1) just above sets in italic; the sans-serif majorants of Art. 3 do not appear until later and carry no such index. Setting it italic is the right reading of a printer's accident, not an error, so the file is left as it is."
+summary: "The single finding (an upright wrong-font F on PDF 543) was checked on the scan: the page does show it, but it is the same italic F_{k+1} as in display (1), so the transcription is kept unchanged. No other errors were noticed."
