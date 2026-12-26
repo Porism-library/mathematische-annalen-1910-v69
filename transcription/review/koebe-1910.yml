@@ -1,0 +1,24 @@
+entry: koebe-1910
+decisions:
+  - pdf_page: 6
+    where: "Einleitung, footnote * (koebe-1910-fn-1), PDF 6–7: the list of cited works"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page does start each cited work on a new indented line. But a PreTeXt fn cannot hold p or a list, and the skill records that a footnote with several paragraphs becomes one (references/scans.md). The source already puts each item on its own line, and the words and order match the page."
+  - pdf_page: 13
+    where: "Every v/ν in the entry (PDF 13, 15, 22, 28, 29, 44, 69, 70, 72, 74, 76–79, 83, 84)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "new rule. Zoomed at 300 dpi: the ν on PDF 13 ('wenn ν die Ordnungszahl') and the v on PDF 22 ('= v, … v-Ebene') have the same shape, so the mathematics decides, as the book already does for ≠/+. conventions.md now says: \\nu for integer indices, orders, exponents and signature numbers; v for a variable or coordinate. The transcription already follows this everywhere (ν for the Zweieck order, the signature ν_1…ν_q, ν_α and ν̄_α, the sequence index ν, ν'; v for e^{uπi/ω} = v on PDF 22). No occurrence is left that the context does not decide."
+  - pdf_page: 48
+    where: "§ 13, footnote * (koebe-1910-fn-40)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page does start a second indented paragraph at 'Ich verweise schließlich …'. A PreTeXt fn holds no p, so a footnote with two paragraphs becomes one (skill, references/scans.md). The text is complete and in order."
+summary: "The one reviewer made three minor findings, and I rejected all three. The v/ν question is now settled book-wide as a new rule in conventions.md (decide from the mathematics, since the glyphs are the same), and the transcription already follows it. The two footnote paragraph breaks cannot be expressed, because a PreTeXt fn holds no p. The entry file is unchanged."
