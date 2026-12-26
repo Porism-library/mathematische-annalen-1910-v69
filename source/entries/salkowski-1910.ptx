@@ -2,7 +2,783 @@
 <chapter xml:id="salkowski-1910" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Beiträge zur Kenntnis der Bertrandschen Kurven.</title>
     <author>E. Salkowski</author>
-    <p>
-        Not yet transcribed (printed pages 560-579).
-    </p>
+    <!-- Byline as printed: "Von E. Salkowski in Charlottenburg." (name in small capitals) -->
+    <!-- The article numbers its displays afresh in sections I, II and IV, so every printed label is written by hand with \tag. -->
+    <!-- The sign printed like # between segments (PDF 566, 583) means "parallel and equal"; it is written \mathrel{\#}. -->
+    <!-- The Fraktur letters of the developed plane (PDF 566, 582) are written \mathfrak{...}. -->
+    <!-- The indented or italic statements without a heading are marked up as theorem (reviewers' standing rule); the original numbers none of them. -->
+
+    <!-- page 560 (PDF 564) -->
+    <introduction xml:id="salkowski-1910-intro">
+        <p>
+            Die Raumkurven, deren Hauptnormalen gleichzeitig die Hauptnormalen einer zweiten Raumkurve sind, treten dem Geometer bei einer großen Anzahl kurven- und flächentheoretischer Fragestellungen entgegen, und sie haben daher auch eine außerordentlich häufige Untersuchung erfahren.<!-- Original: footnote *) (PDF 564) --><fn xml:id="salkowski-1910-fn-1">Vgl. die Literaturübersichten in der <pubtitle>Encyklopädie der math. Wiss.</pubtitle> III D 4. G. Scheffers, Besondere transzendente Kurven, S. 230<ndash/>237.</fn> Ihre Bestimmung fordert allgemein drei Quadraturen, die indessen eine Einsicht in den Verlauf der Kurven im Raume nicht geben können und auch zu einer weiteren Behandlung konkreter Probleme wenig geeignet scheinen. Auch ihre einfache kinematische Erzeugungsweise, welche sie als Deformationskurve des Kehlkreises bei der Biegung eines Rotationshyperboloids ergibt, läßt eine genauere Einsicht in die gestaltlichen Verhältnisse der Kurven nicht zu. Es wird daher nützlich sein, einige Typen solcher Bertrandschen Kurven zu bestimmen, die auch selbständiges geometrisches Interesse besitzen und bei welchen sich die Fragestellungen sowohl geometrisch als auch analytisch leicht übersehbar erledigen lassen.
+        </p>
+        <p>
+            Das erste Beispiel, wie ich glaube, einer Bertrandschen Kurve, die genauerer Untersuchung zugänglich war, ist von mir durch die Bestimmung einer besonderen Klasse algebraischer Raumkurven konstanter Krümmung gegeben worden.<!-- Original: footnote **) (PDF 564) --><fn xml:id="salkowski-1910-fn-2">Zur Transformation der Raumkurven. <pubtitle>Math. Ann.</pubtitle> Bd. 66, S. 517<ndash/>557.</fn> Verbiegt man nämlich die Ebene einer geraden Astroide so, daß die Tangenten geradlinig bleiben und die Kurve zu einer Schraubenlinie wird, so gehen die Achsen der Astroide in Kurven konstanter Krümmung, also spezielle Bertrandsche Kurven, über, die auf Rotationsflächen zweiter Ordnung liegen und unter besonderen Voraussetzungen algebraisch sein können.
+        </p>
+        <p>
+            Die damals behandelte Fragestellung, die mittels einer speziellen Zuordnung zweier Kurven durch senkrechte Bogenelemente erledigt wurde, läßt nun eine elegante geometrische Behandlungsweise zu, wenn man
+            <!-- page 561 (PDF 565) -->
+            einige Sätze über die zweite rektifizierende Fläche einer Raumkurve heranzieht, die vor kurzem a. a. O. mitgeteilt worden sind.<!-- Original: footnote *) (PDF 565) --><fn xml:id="salkowski-1910-fn-3">Über die zweite rektifizierende Fläche einer Raumkurve. <pubtitle>Sitzungsber. Berliner Math. Ges.</pubtitle> Bd. 8, S. 27<ndash/>30.</fn> Es ist bemerkenswert, daß sich der Gedankengang ohne weiteres auf alle Bertrandschen Kurven ausdehnen läßt, deren zweite rektifizierende Fläche ein Zylinder ist; es sind diejenigen Raumkurven, in welche die Achsen der Parallelkurven der Astroide sich verwandeln, wenn ihre Ebene so tordiert wird, daß die Tangenten geradlinig bleiben und die Kurve in eine Schraubenlinie übergeht.
+        </p>
+        <p>
+            Dieselbe Untersuchungsmethode läßt sich mit Nutzen auch auf diejenigen Bertrandschen Kurven anwenden, deren zweite rektifizierende Fläche ein Kegel ist. An die Untersuchung der Bertrandschen Kurven selbst knüpft sich dann sofort und naturgemäß das Studium der mit ihnen zusammenhängenden Kurven und Flächen, unter denen die Biegungsflächen des Rotationshyperboloids eine besonders wichtige Rolle spielen.
+        </p>
+    </introduction>
+
+    <!-- Original: I. -->
+    <section xml:id="salkowski-1910-s1">
+        <title>Bertrandsche Kurven, deren zweite rektifizierende Fläche ein Zylinder ist</title>
+        <p>
+            Bezeichnet man zwei Raumkurven mit gemeinsamen Hauptnormalen als <em>zugeordnete</em> Bertrandsche Kurven, so gilt der Satz:
+        </p>
+        <!-- Original: unnumbered indented statement, PDF 565 -->
+        <theorem xml:id="salkowski-1910-thm-gratlinien">
+            <statement>
+                <p>
+                    Die rektifizierenden Gratlinien zweier zugeordneten Bertrandschen Kurven sind parallel und besitzen dieselbe rektifizierende Fläche.<!-- Original: footnote **) (PDF 565) --><fn xml:id="salkowski-1910-fn-4"><pubtitle>Sitzungsber. Berliner Math. Ges.</pubtitle> Bd. 8, S. 29.</fn>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Ist also (<xref ref="salkowski-1910-fig-1" text="custom">Fig. 1</xref>) die Kurve <m>(P)</m> eine solche Bertrandsche Kurve, deren rektifizierende Gratlinie <m>(R)</m> eine Schraubenlinie ist, so besitzt die zugeordnete Bertrandsche Kurve <m>(Q)</m> eine zu <m>(R)</m> parallele Schraubenlinie <m>(T)</m> als rektifizierende Kurve, die demselben Zylinder angehört wie <m>(R)</m>. Diese Kurven <m>(R)</m> und <m>(T)</m> sind als parallele geodätische Linien desselben Zylinders kongruent, und man kann daher auf der Tangentenfläche von <m>(R)</m>, die ja zu der von <m>(T)</m> kongruent ist, eine zu <m>(Q)</m> parallele und kongruente geodätische Linie <m>(S)</m> konstruieren. Sind dann <m>P_i</m>, <m>Q_i</m>, <m>R_i</m>, <m>T_i</m>, <m>S_i</m> entsprechende Punkte der Kurven <m>(P)</m>, <m>(Q)</m>, <m>(R)</m>, <m>(T)</m>, <m>(S)</m>, so ist immer
+            <!-- page 562 (PDF 566) -->
+            <md>
+                <mrow>Q_iS_i \mathrel{\#} T_iR_i.</mrow>
+            </md>
+            Die Kurven <m>(R)</m> und <m>(T)</m> schneiden nun als Schraubenlinien die Mantellinien <m>R_iT_i</m> ihres rektifizierenden Zylinders unter dem konstanten Winkel <m>\beta</m>. Das bei <m>P_i</m> rechtwinklige Dreieck <m>P_iQ_iS_i</m> bleibt also in Form und Größe unverändert und es wird
+            <md>
+                <mrow>P_iS_i = l \operatorname{ctg} \beta,</mrow>
+            </md>
+            wenn man mit <m>l</m> den konstanten Abstand <m>P_iQ_i</m> entsprechender Punkte der beiden zugeordneten Bertrandschen Kurven bezeichnet.
+        </p>
+        <!-- Original: Fig. 1, PDF 565, set beside the text -->
+        <figure xml:id="salkowski-1910-fig-1">
+            <caption></caption>
+            <image source="salkowski-1910-figure-1" width="40%">
+                <description>
+                    <p>
+                        A perspective drawing of three parallel horizontal segments joining points on two vertical lines. At the upper left are the points <m>Q_3</m>, <m>Q_2</m> and, a little lower and to the right, <m>Q_1</m>; at the upper right <m>S_3</m>, <m>S_2</m>, <m>S_1</m>; the segments <m>Q_3S_3</m>, <m>Q_2S_2</m>, <m>Q_1S_1</m> are drawn. Below on the left are <m>T_2</m> and <m>T_1</m>, joined by horizontal segments to <m>R_2</m> and <m>R_1</m> on the right; <m>T_1</m> and <m>T_2</m> are joined to the points <m>Q</m>, and <m>R_1</m>, <m>R_2</m> lie below <m>S_3</m>. From the points <m>Q</m> long lines run down to the points <m>P_1</m>, <m>P_2</m>, <m>P_3</m> at the bottom right; <m>P_1</m> is also joined to <m>R_1</m>, where the angle <m>\beta</m> is marked, and an angle <m>\vartheta</m> is marked at <m>P_1</m> between <m>P_1P_2</m> and <m>P_1R_1</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Wickelt man jetzt die Tangentenfläche von <m>(R)</m> in die Ebene ab, so gehen die auf dieser Fläche geodätischen Linien <m>(P)</m> und <m>(S)</m> in zwei Geraden <m>(\mathfrak{P})</m> und <m>(\mathfrak{S})</m> über, die sich unter dem für das betrachtete Paar Bertrandscher Kurven charakteristischen konstanten Kreuzungswinkel der Tangenten <m>\alpha</m> schneiden. Die Verbindungslinien <m>\mathfrak{P}_i\mathfrak{S}_i</m> entsprechender Punkte umhüllen die Verwandelte <m>(\mathfrak{R})</m> der Kurve <m>(R)</m>; da <m>\mathfrak{P}_i\mathfrak{S}_i = l \operatorname{ctg} \beta</m> konstant ist, so ist die Hüllkurve <m>(\mathfrak{R})</m> dieser Strecken eine Astroide, deren Achsen die festen Geraden sind. Für <m>\alpha = 90^{\circ}</m> wird die Astroide<!-- The A is broken in the print; the word is clear. --> rechtwinklig, und man erhält so die schon bekannten Kurven konstanter Krümmung. Da die schiefe Astroide eine Parallelkurve der regulären ist, so kann man das Ergebnis in folgenden Sätzen zusammenfassen:
+        </p>
+        <!-- Original: unnumbered italic statement, PDF 566 -->
+        <theorem xml:id="salkowski-1910-thm-astroide">
+            <statement>
+                <p>
+                    Betrachtet man die Ebene einer regulären Astroide als ihre Tangentenfläche und tordiert sie so, daß die Astroide in eine Schraubenlinie übergeht, so verwandeln sich die Achsen der Astroide in zwei Kurven konstanter Krümmung, von denen jede durch Parallelverschiebung in die zugeordnete der andern übergeht. Legt man derselben Konstruktion eine Parallelkurve der regulären Astroide zugrunde, so werden die Achsen Bertrandsche Kurven, von denen ebenfalls jede durch Parallelverschiebung sich in die zugeordnete der andern überführen läßt.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Die Größe dieser Parallelverschiebung ist
+            <md>
+                <mrow>Q_iS_i = R_iT_i = \frac{l}{\sin \beta}.</mrow>
+            </md>
+            Ist die Parallelkurve eine Astroide, so sind ihre Achsen und damit auch die zugehörigen Bertrandschen Kurven reell und verschieden; ist sie eine Parastroide, so sind sie imaginär. Im Grenzfall der Astroide mit zusammenfallenden Achsen erhält man bei der Biegung der Ebene eine Kurve konstanter Torsion, die somit den Übergang von reellen zu imaginären Bertrandschen Kurven vermittelt. Es erscheint daher wohl berechtigt, diese Kurven zur Klasse
+            <!-- page 563 (PDF 567) -->
+            der Bertrandschen Kurven zu zählen, mit denen sie ja eine große Anzahl von Eigenschaften gemein haben.<!-- Original: footnote *) (PDF 567) --><fn xml:id="salkowski-1910-fn-5">Vgl. dagegen R. v. Lilienthal, <pubtitle>Vorlesungen über Kurventheorie</pubtitle>, Leipzig 1908, S. 289.</fn>
+        </p>
+        <!-- Original: Fig. 2, PDF 566, set beside the text -->
+        <figure xml:id="salkowski-1910-fig-2">
+            <caption></caption>
+            <image source="salkowski-1910-figure-2" width="30%">
+                <description>
+                    <p>
+                        A triangle. From the point <m>O</m> at the left a horizontal line runs to the right through the point <m>\mathfrak{P}_i</m>; the segment <m>O\mathfrak{P}_i</m> is marked <m>s</m>. A second line rises from <m>O</m> at the angle <m>\alpha</m> to the point <m>\mathfrak{S}_i</m> at the upper right, and <m>\mathfrak{S}_i</m> is joined to <m>\mathfrak{P}_i</m> by a segment marked <m>l \operatorname{ctg} \beta</m>; the angle <m>\vartheta</m> is marked at <m>\mathfrak{P}_i</m> between this segment and the horizontal line beyond <m>\mathfrak{P}_i</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Die Bestimmung der <em>natürlichen Gleichungen</em> unserer Kurven geschieht durch einfache geometrische Betrachtungen.
+        </p>
+        <p>
+            Bezeichnet man den Winkel, den die Tangente der Kurve <m>(P)</m> mit ihrer rektifizierenden Geraden <m>P_iR_i</m> bildet, mit <m>\vartheta</m>, so ist bekannt<!-- Original: footnote **) (PDF 567) --><fn xml:id="salkowski-1910-fn-6">W. Schell, <pubtitle>Allgemeine Theorie der Kurven doppelter Krümmung</pubtitle>. Leipzig 1898, S. 74.</fn>, daß
+            <md>
+                <mrow xml:id="salkowski-1910-eq-s1-1">\operatorname{tg} \vartheta = \frac{\varkappa}{\tau} \tag{1}</mrow>
+            </md>
+            ist, wenn <m>\varkappa</m> die erste, <m>\tau</m> die zweite Krümmung bedeutet. Andererseits ergibt sich aus der Abwickelung der rektifizierenden Fläche, in welcher der Schnittpunkt <m>O</m> der Achsen als Ausgangspunkt für die Messung der Bogenlänge gewählt sei:
+            <md>
+                <mrow>OP_i = s, \quad P_iS_i = l \operatorname{ctg} \beta, \quad \sphericalangle OP_iS_i = \pi - \vartheta</mrow>
+            </md>
+            und daraus
+            <md>
+                <mrow xml:id="salkowski-1910-eq-s1-2">s = l \operatorname{ctg} \beta \, \frac{\sin (\vartheta - \alpha)}{\sin \alpha}, \tag{2}</mrow>
+            </md>
+            eine Gleichung, die sich unter Berücksichtigung von <xref ref="salkowski-1910-eq-s1-1" text="custom">(1)</xref> in der Form
+            <md>
+                <mrow xml:id="salkowski-1910-eq-s1-I">s = \frac{l \operatorname{ctg} \beta}{\sin \alpha} \, \frac{\varkappa \cos \alpha - \tau \sin \alpha}{\sqrt{\varkappa^2 + \tau^2}} \tag{I}</mrow>
+            </md>
+            schreiben läßt. Diese und die charakteristische Gleichung der Bertrandschen Kurven
+            <md>
+                <mrow xml:id="salkowski-1910-eq-s1-II">\frac{l}{\sin \alpha} (\varkappa \sin \alpha + \tau \cos \alpha) = 1 \tag{II}</mrow>
+            </md>
+            stellen die gesuchten natürlichen Gleichungen dar.
+        </p>
+    </section>
+
+    <!-- Original: II. -->
+    <section xml:id="salkowski-1910-s2">
+        <title>Analytische Darstellung der betrachteten Kurvenklasse</title>
+        <p>
+            Ehe wir in der Untersuchung fortfahren, seien zum späteren Gebrauch die nötigen Formelentwicklungen gegeben.
+        </p>
+        <p>
+            Wir bezeichnen mit <m>(xyz)</m> die Koordinaten eines Punktes der Kurve <m>(P)</m> mit <m>(x_1y_1z_1)</m> die Koordinaten des entsprechenden Punktes von <m>(R)</m>. Ferner sei <m>Q \equiv (x'y'z')</m> und <m>S \equiv (\xi, \eta, \zeta)</m>.
+        </p>
+        <p>
+            Die Kurve <m>(R)</m> kann wie jede Schraubenlinie parallel zu einer gewöhnlichen Schraubenlinie orientiert werden, deren Achse die <m>z</m>-Achse des Koordinatensystems ist, und für die die Richtungskosinus der Tangente, Binormale und Hauptnormale der Reihe nach die Werte haben:
+            <!-- page 564 (PDF 568) -->
+            <md>
+                <mrow xml:id="salkowski-1910-eq-s2-1">\left\{\begin{aligned} a_1 \amp = -\frac{\sin v}{\sqrt{1+m^2}}, \amp b_1 \amp = \frac{\cos v}{\sqrt{1+m^2}}, \amp c_1 \amp = \frac{m}{\sqrt{1+m^2}},\\ a_1' \amp = -\frac{m \sin v}{\sqrt{1+m^2}}, \amp b_1' \amp = \frac{m \cos v}{\sqrt{1+m^2}}, \amp c_1' \amp = \frac{-1}{\sqrt{1+m^2}},\\ a_1'' \amp = -\cos v, \amp b_1'' \amp = -\sin v, \amp c_1'' \amp = 0. \end{aligned}\right. \tag{1}</mrow>
+            </md>
+            Dabei ist
+            <md>
+                <mrow>m = \operatorname{ctg} \beta = \frac{\tau_1}{\varkappa_1}</mrow>
+            </md>
+            das konstante Steigungsverhältnis der Schraubenlinie. Ist <m>dw_1</m> der Winkel benachbarter Tangenten, <m>dw_1' = m\,dw_1</m> der Winkel benachbarter Schmiegungsebenen, so ergibt sich aus den obigen Gleichungen
+            <md>
+                <mrow xml:id="salkowski-1910-eq-s2-2">dw_1 = \sqrt{da_1^2 + db_1^2 + dc_1^2} = \frac{dv}{\sqrt{1+m^2}} = n\,dv, \tag{2}</mrow>
+            </md>
+            wobei <m>n = \sin \beta</m> gesetzt ist.
+        </p>
+        <p>
+            Die Kurve <m>(P) \equiv (x, y, z)</m> ist geodätische Linie auf der Tangentenfläche von <m>(R)</m>; ihre Hauptnormalen sind also immer den Binormalen von <m>(R)</m> parallel, sodaß die Relationen
+            <md>
+                <mrow>a'' = a_1', \quad b'' = b_1', \quad c'' = c_1'</mrow>
+            </md>
+            bestehen, aus denen die Richtungskosinus der Tangenten und Binormalen sich dann durch die Formeln
+            <md>
+                <mrow xml:id="salkowski-1910-eq-s2-3">\left\{\begin{aligned} \amp a = a_1 \cos \vartheta - a_1'' \sin \vartheta, \qquad a' = -(a_1 \sin \vartheta + a_1'' \cos \vartheta)\\ \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot\\ \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \end{aligned}\right. \tag{3}</mrow>
+            </md>
+            ergeben. In diesen Gleichungen bedeutet <m>\vartheta</m> wie früher den Winkel der Tangente von <m>(P)</m> mit der rektifizierenden Geraden, einen Winkel, der durch die Gleichungen
+            <md>
+                <mrow xml:id="salkowski-1910-eq-s2-4">\operatorname{tg} \vartheta = \frac{\varkappa}{\tau}, \quad d\vartheta = dw_1 \tag{4}</mrow>
+            </md>
+            gekennzeichnet ist.
+        </p>
+        <p>
+            Aus den Gleichungen <xref ref="salkowski-1910-eq-s2-3" text="custom">(3)</xref> folgt dann durch Differentiation
+            <md>
+                <mrow xml:id="salkowski-1910-eq-s2-5">\left\{\begin{aligned} dw \amp = \sin \vartheta \, dw_1' = m \sin \vartheta \, d\vartheta,\\ dw' \amp = \cos \vartheta \, dw_1' = m \cos \vartheta \, d\vartheta. \end{aligned}\right. \tag{5}</mrow>
+            </md>
+        </p>
+        <p>
+            Diese Gleichungen gelten für alle Geodätischen auf den Tangentenflächen von Schraubenlinien; die Bertrandschen Kurven unter ihnen
+            <md>
+                <mrow>A\varkappa + B\tau = 1</mrow>
+            </md>
+            erhält man, wenn man aus der Gleichung
+            <md>
+                <mrow xml:id="salkowski-1910-eq-s2-6">A\,dw + B\,dw' = ds \tag{6}</mrow>
+            </md>
+            <!-- page 565 (PDF 569) -->
+            den Wert des Bogenelements entnimmt und in die Bestimmungsgleichungen
+            <md>
+                <mrow xml:id="salkowski-1910-eq-s2-7">x = \int a\,ds, \quad y = \int b\,ds, \quad z = \int c\,ds \tag{7}</mrow>
+            </md>
+            einsetzt. Dabei hat man, um mit den Bezeichnungen des vorigen Abschnitts in Einklang zu bleiben, den Konstanten <m>A</m> und <m>B</m> die Werte
+            <md>
+                <mrow>A = l \qquad B = l \operatorname{ctg} \alpha</mrow>
+            </md>
+            zuzuschreiben.
+        </p>
+        <p>
+            Man findet so das Formelsystem
+            <md>
+                <mrow>x = A \int a\,dw + B \int a\,dw',</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+            </md>
+            für die Darstellung der Bertrandschen Kurven.
+        </p>
+        <p>
+            Nun repräsentieren die Gleichungen
+            <md>
+                <mrow>\xi_1 = \varrho \int a\,dw, \quad \eta_1 = \varrho \int b\,dw, \quad \zeta_1 = \varrho \int c\,dw,</mrow>
+            </md>
+            in denen <m>\varrho</m> eine beliebige konstante Strecke bedeutet, eine Kurve konstanter erster Krümmung <m>\frac{1}{\varrho}</m> und ebenso die Gleichungen
+            <md>
+                <mrow>\xi_2 = r \int a\,dw', \quad \eta_2 = r \int b\,dw', \quad \zeta_2 = r \int c\,dw'</mrow>
+            </md>
+            eine Kurve konstanter Torsion <m>\frac{1}{r}</m>; hieraus ergibt sich, daß die allgemeine Bertrandsche Kurve, die auf Böschungsflächen geodätisch ist, aus den Geodätischen konstanter Krümmung <m>(\xi_1, \eta_1, \zeta_1)</m> und konstanter Torsion <m>(\xi_2, \eta_2, \zeta_2)</m> durch die Gleichungen
+            <md>
+                <mrow>x \amp = \lambda_1 \xi_1 + \lambda_2 \xi_2,</mrow>
+                <mrow>y \amp = \lambda_1 \eta_1 + \lambda_2 \eta_2,</mrow>
+                <mrow>z \amp = \lambda_1 \zeta_1 + \lambda_2 \zeta_2</mrow>
+            </md>
+            erhalten wird, d. h.:
+        </p>
+        <!-- Original: unnumbered italic statement, PDF 569 -->
+        <theorem xml:id="salkowski-1910-thm-teilpunkte">
+            <statement>
+                <p>
+                    Wenn man eine Kurve konstanter Krümmung und eine Kurve konstanter Torsion, deren rektifizierende Gratlinien Schraubenlinien sind, punktweise parallel aufeinander bezieht und die Verbindungsstrecken entsprechender Punkte in einem beliebigen konstanten Verhältnis teilt, so liegen die Teilpunkte auf einer Bertrandschen Kurve, deren rektifizierende Gratlinie wieder eine Schraubenlinie ist.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Das letzte ergibt sich übrigens auch aus einem bekannten Satze durch die Überlegung, daß Kurven mit parallelen Linienelementen notwendig auch parallele rektifizierende Gratlinien haben; die Parallelkurven einer Schraubenlinie sind aber immer wieder Schraubenlinien.
+        </p>
+        <!-- page 566 (PDF 570) -->
+        <p>
+            Wenn unter den unendlich vielen parallel zugeordneten Bertrandschen Kurven zwei algebraische existierten, so würden alle algebraisch sein, da sich ja die Koordinaten jeder dieser Kurven linear durch zwei von ihnen darstellen lassen. Insbesondere müßte dann auch die Kurve konstanter Torsion algebraisch sein. Aus der sofort anzugebenden expliziten Form der Gleichungen ergibt sich aber, daß alle Kurven konstanter Torsion der betrachteten Klasse transzendent sind. Algebraische Kurven konstanter Krümmung dagegen sind schon bekannt. Daher ergibt sich der Satz:
+        </p>
+        <!-- Original: unnumbered indented statement, PDF 570 -->
+        <theorem xml:id="salkowski-1910-thm-algebraisch">
+            <statement>
+                <p>
+                    Unter den Bertrandschen geodätischen Linien auf Böschungsflächen sind gewisse Kurven konstanter Krümmung die einzigen algebraischen Kurven.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Setzt man in die Gleichungen <xref ref="salkowski-1910-eq-s2-7" text="custom">(7)</xref> die Werte von <m>a, b, c, s</m> aus <xref ref="salkowski-1910-eq-s2-1" text="custom">(1)</xref><m>\cdots</m><xref ref="salkowski-1910-eq-s2-6" text="custom">(6)</xref> ein, so ergibt sich
+            <md>
+                <mrow>x = \frac{lm}{\sin \alpha} \int \cos (\vartheta - \alpha) (a_1 \cos \vartheta - a_1'' \sin \vartheta) \, d\vartheta,</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+            </md>
+        </p>
+        <p>
+            Die Ausführung der elementaren Quadraturen ergibt die Gleichungen der betrachteten Bertrandschen Kurven in der Form:
+            <md>
+                <mrow xml:id="salkowski-1910-eq-s2-8">\left\{\begin{aligned} x \amp = \frac{lmn}{\sin \alpha} \Bigl\{ \frac{1+n}{4(1-2n)} \cos ((1-2n)v + \alpha) - \frac{1-n}{4(1-2n)} \cos ((1+2n)v - \alpha)\\ \amp \qquad - \frac{1-n}{4} \cos (v + \alpha) + \frac{1+n}{4} \cos (v - \alpha) \Bigr\},\\ y \amp = \frac{lmn}{\sin \alpha} \Bigl\{ \frac{1+n}{4(1-2n)} \sin ((1-2n)v + \alpha) - \frac{1-n}{4(1+2n)} \sin ((1+2n)v - \alpha)\\ \amp \qquad + \frac{1+n}{4} \sin (v - \alpha) - \frac{1-n}{4} \sin (v + \alpha) \Bigr\},\\ z \amp = \frac{lm^2n}{4 \sin \alpha} \{ \sin (2nv - \alpha) + 2nv \cdot \cos \alpha \}. \end{aligned}\right. \tag{8}</mrow>
+            </md>
+            <!-- In the x line the second denominator is printed 4(1-2n), in the y line 4(1+2n); both kept as printed. -->
+        </p>
+        <p>
+            Gleichzeitig erhält man durch Integration der Gleichung <xref ref="salkowski-1910-eq-s2-6" text="custom">(6)</xref> die Bogenlänge
+            <md>
+                <mrow xml:id="salkowski-1910-eq-s2-9">s = lm \frac{\sin (\vartheta - \alpha)}{\sin \alpha} \tag{9}</mrow>
+            </md>
+            und aus den Gleichungen <xref ref="salkowski-1910-eq-s2-5" text="custom">(5)</xref> den Krümmungsradius
+            <md>
+                <mrow xml:id="salkowski-1910-eq-s2-10">\varrho = \frac{ds}{dw} = l \frac{\cos (\vartheta - \alpha)}{\sin \vartheta \sin \alpha} \tag{10}</mrow>
+            </md>
+            und den Torsionsradius
+            <md>
+                <mrow xml:id="salkowski-1910-eq-s2-11">r = \frac{ds}{dw'} = l \frac{\cos (\vartheta - \alpha)}{\cos \vartheta \sin \alpha}, \tag{11}</mrow>
+            </md>
+            Gleichungen, die inhaltlich mit den entsprechenden des ersten Abschnitts
+            <!-- page 567 (PDF 571) -->
+            übereinstimmen. Aus ihnen ergibt sich übrigens noch eine besonders einfache Form der Beziehung zwischen <m>s</m>, <m>\varkappa</m>, <m>\tau</m>, nämlich
+            <md>
+                <mrow xml:id="salkowski-1910-eq-s2-12">s^2 + \frac{m^2}{\varkappa^2 + \tau^2} = \frac{l^2}{\sin^2 \alpha}, \tag{12}</mrow>
+            </md>
+            die naturgemäß auch aus den Gleichungen <xref ref="salkowski-1910-eq-s1-I" text="custom">(I)</xref> und <xref ref="salkowski-1910-eq-s1-II" text="custom">(II)</xref> am Schluß des ersten Abschnitts hätte gewonnen werden können.
+        </p>
+        <p>
+            Ist <m>\alpha = \frac{\pi}{2}</m>, so ergeben die Gleichungen <xref ref="salkowski-1910-eq-s2-8" text="custom">(8)</xref>, bezw. <xref ref="salkowski-1910-eq-s2-9" text="custom">(9)</xref><ndash/><xref ref="salkowski-1910-eq-s2-12" text="custom">(12)</xref> Kurven konstanter Krümmung, welche für rationale Werte von <m>n</m> algebraisch sind. Ist dagegen <m>\alpha = 0</m> und gleichzeitig <m>\lim \frac{l}{\sin \alpha} = l_0</m> konstant, so erhält man die Kurven konstanter Torsion, die zu der betrachteten Kurvenklasse gehören.
+        </p>
+        <p>
+            Bei der Herleitung der Formeln <xref ref="salkowski-1910-eq-s2-8" text="custom">(8)</xref> war <m>n \neq \frac{1}{2}</m><!-- The sign is printed like a plus; read as \neq (conventions: ≠ / +). --> anzunehmen; für <m>n = \frac{1}{2}</m> erhält man durch eine etwas modifizierte Rechnung die Gleichungen
+            <md>
+                <mrow xml:id="salkowski-1910-eq-s2-8a">\left\{\begin{aligned} x \amp = \frac{l\sqrt{3}}{32 \sin \alpha} (-\cos (2v - \alpha) - 2 \cos (v + \alpha) + 6 \cos (v - \alpha) - 6 \sin \alpha \cdot v),\\ y \amp = \frac{l\sqrt{3}}{32 \sin \alpha} (-\sin (2v - \alpha) - 2 \sin (v + \alpha) + 6 \sin (v - \alpha) + 6 \cos \alpha \cdot v),\\ z \amp = \frac{3l}{8 \sin \alpha} [\sin (v - \alpha) + \cos \alpha \cdot v]. \end{aligned}\right. \tag{8a}</mrow>
+            </md>
+            <!-- The v in "2v" of the x line is damaged in the print; read as v, as in the y line. -->
+        </p>
+        <p>
+            Diese Kurven sind stets transzendent, da sie von der Ebene
+            <md>
+                <mrow>x \amp = \frac{l\sqrt{3}}{32 \sin \alpha} (3 \cos \alpha - 6 \sin \alpha \cdot v),</mrow>
+                <mrow>y \amp = \frac{l\sqrt{3}}{32 \sin \alpha} (-7 \sin \alpha + 6 \cos \alpha \cdot v),</mrow>
+                <mrow>z \amp = \frac{3l}{8 \sin \alpha} (-\sin \alpha + \cos \alpha \cdot v)</mrow>
+            </md>
+            in den unendlich vielen Punkten geschnitten wird, die den Parameterwerten <m>v = 2k\pi</m> <m>(k = 1, 2, 3, \cdots)</m> entsprechen.
+        </p>
+        <p>
+            Die Gleichungen der rektifizierenden Gratlinie <m>(R)</m> der Kurve <m>(P)</m> ergeben sich am einfachsten durch die Überlegung, daß die rektifizierenden Geraden <m>P_iR_i</m> die Richtungskosinus <m>a_1</m>, <m>b_1</m>, <m>c_1</m> besitzen und die Kurve <m>(R)</m> berühren müssen. Bezeichnet man daher den Abstand entsprechender Punkte <m>P_iR_i</m> mit <m>u</m>, so wird
+            <md>
+                <mrow>x_1 = x + a_1u, \quad y_1 = y + b_1u, \quad z_1 = z + c_1u.</mrow>
+            </md>
+            <!-- page 568 (PDF 572) -->
+            Hieraus folgt
+            <md>
+                <mrow>dx_1 = a\,ds + a_1\,du + u\,da_1,</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot,</mrow>
+            </md>
+            also:
+            <md>
+                <mrow>a_1\,ds_1 = a_1(\cos \vartheta \, ds + du) + a_1''(u\,dw_1 - \sin \vartheta \, ds),</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+            </md>
+            Multipliziert man diese Gleichungen der Reihe nach mit <m>a_1''</m>, <m>b_1''</m>, <m>c_1''</m> und addiert sie, so findet man
+            <md>
+                <mrow>u = \sin \vartheta \, \frac{ds}{dw_1} = \sin \vartheta \, \frac{ds}{d\vartheta},</mrow>
+            </md>
+            sowie
+            <md>
+                <mrow>ds_1 = du + \cos \vartheta \, ds.</mrow>
+            </md>
+        </p>
+        <p>
+            Die Gleichung <xref ref="salkowski-1910-eq-s2-9" text="custom">(9)</xref> ergibt dann
+            <md>
+                <mrow>u = lm \frac{\sin \vartheta \cos (\vartheta - \alpha)}{\sin \alpha} = \frac{lm}{2} \, \frac{\sin (2\vartheta - \alpha) + \sin \alpha}{\sin \alpha}</mrow>
+            </md>
+            und
+            <md>
+                <mrow>ds_1 = \frac{lm}{2 \sin \alpha} (3 \cos (2\vartheta - \alpha) + \cos \alpha) \, d\vartheta.</mrow>
+            </md>
+        </p>
+        <p>
+            Damit wird
+            <md>
+                <mrow>s_1 = \frac{lm}{4 \sin \alpha} (3 \sin (2\vartheta - \alpha) + 2 \cos \alpha \cdot \vartheta)</mrow>
+            </md>
+            und
+            <md>
+                <mrow>\varrho_1 = \frac{ds_1}{dw_1} = \frac{ds_1}{d\vartheta} = \frac{lm}{2 \sin \alpha} (3 \cos (2\vartheta - \alpha) + \cos \alpha).</mrow>
+            </md>
+        </p>
+        <p>
+            Wir haben somit sowohl die kartesischen als auch die natürlichen Gleichungen unserer Kurvenklasse. Die letzten beiden Gleichungen stellen, für ebene Kurven interpretiert, eine allgemeine Astroide dar, geben also den analytischen Nachweis des grundlegenden Satzes des ersten Abschnitts. Die Herleitung der Formeln ist unabhängig von dem Werte des Winkels <m>\beta</m>, gilt also auch für <m>n = \frac{1}{2}</m>. In diesem Falle zeigt die Form von <m>\varrho</m>, daß die Schraubenlinie zu den Aoustschen Kurven gehört<!-- Original: footnote *) (PDF 572) --><fn xml:id="salkowski-1910-fn-7">Zur Theorie der Aoustschen Kurven, vgl. <pubtitle>Sitzungsberichte der Berliner Math. Ges.</pubtitle> Bd. 6, S. 54<ndash/>59.</fn>, d. h. zu denjenigen, die zu ihrer zweiten Polarkurve kongruent sind.
+        </p>
+        <p>
+            Die zu <m>(P)</m> zugeordnete Bertrandsche Kurve <m>(Q)</m> hat die Gleichungen
+            <md>
+                <mrow>x' = x + la'', \quad y' = y + lb'', \quad z' = z + lc'',</mrow>
+            </md>
+            während die Kurve <m>(S)</m> durch
+            <md>
+                <mrow>\xi = x + lm\,a_1, \quad \eta = y + lm\,b_1, \quad \zeta = z + lm\,c_1</mrow>
+            </md>
+            <!-- page 569 (PDF 573) -->
+            charakterisiert ist. Beachtet man die bekannten Werte für <m>a'', \cdots, c_1</m>, so ergibt sich
+            <md>
+                <mrow>x' = \xi, \quad y' = \eta, \quad z' - \zeta = \frac{l}{\sin \beta},</mrow>
+            </md>
+            sodaß also <m>(S)</m> in der Tat durch eine Parallelverschiebung in der Richtung der <m>z</m>-Achse um <m>\frac{l}{\sin \beta}</m> aus <m>(Q)</m> hervorgeht.
+        </p>
+    </section>
+
+    <!-- Original: III. -->
+    <section xml:id="salkowski-1910-s3">
+        <title>Mit der Bewegung verbundene Kurven und Flächen</title>
+        <p>
+            Die in den beiden ersten Abschnitten betrachteten Kurven besitzen eine einfache kinematische Erzeugung, die schon an früherer Stelle kurz berührt wurde, und die naturgemäß auf eine ganze Reihe von bei dieser Bewegung ausgezeichneten Kurven und Flächen führt. Sie läßt sich, etwas anders wie vorher, für die weiteren Zwecke der Untersuchung folgendermaßen formulieren:
+        </p>
+        <p>
+            Die Ebene einer schiefen Astroide mit dem Mittelpunkt <m>O</m> und dem Achsenwinkel <m>\alpha</m> rollt ohne zu gleiten auf einer Böschungsfläche so ab, daß die Astroide punktweise mit der Gratlinie der Böschungsfläche zusammenfällt. Die Schnittpunkte <m>P</m>, <m>S</m> der Tangenten mit den Achsen beschreiben dabei zwei Bertrandsche Kurven, von denen jede durch passende Parallelverschiebung in die zugeordnete der anderen übergeht.
+        </p>
+        <!-- Original: Fig. 3, PDF 573, set beside the text -->
+        <figure xml:id="salkowski-1910-fig-3">
+            <caption></caption>
+            <image source="salkowski-1910-figure-3" width="35%">
+                <description>
+                    <p>
+                        Two lines from the point <m>O</m> at the lower left: a horizontal one and one rising at the angle <m>\alpha</m>. The point <m>P_i</m> lies on the horizontal line and the point <m>S_i</m> on the rising one; the segment <m>P_iS_i</m> carries the point <m>R</m> and the point <m>O'</m>, and the angle <m>\vartheta</m> is marked at <m>P_i</m> outside the triangle. The three altitudes of the triangle <m>OP_iS_i</m> are drawn: from <m>S_i</m> to the foot <m>S_i</m> on the horizontal line, from <m>P_i</m> to the foot <m>P_i'</m> on the rising line, and from <m>O</m> to <m>O'</m>; they meet in the point <m>H</m>, drawn as a small circle.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Wir fragen zunächst nach dem Ort, den der Nullpunkt <m>O</m> der Astroide bei dieser Bewegung beschreibt.
+        </p>
+        <p>
+            Jedenfalls ist die Kurve <m>(O)</m> eine gemeinsame Filarevolvente der Kurven <m>(P)</m> und <m>(S)</m>, sie ist also eine Planevolvente der rektifizierenden Gratlinie beider Kurven, d. h. der Kurve der <m>(R)</m>; diese ist demnach die Polarkurve (Ort der Schmiegungskugelmittelpunkte) der Kurve <m>(O)</m>. Die Planevolvente einer Schraubenlinie ist nun immer wieder eine Schraubenlinie, da für beide Kurven das Verhältnis von Krümmung und Torsion reziproke Werte besitzt, also für die Planevolvente konstant sein muß, wenn dies für ihre Polarkurve der Fall ist.
+        </p>
+        <p>
+            Aus der Beziehung der Kurven <m>(O)</m> und <m>(R)</m> folgt ohne weiteres die Parallelität ihrer Hauptnormalen in entsprechenden Punkten, und da die Hauptnormale von <m>(R)</m> durch das Lot auf der Tangente <m>PS</m> in der
+            <!-- page 570 (PDF 574) -->
+            Schmiegungsebene <m>OPS</m> gegeben ist, so ist die Hauptnormale der Kurve <m>(O)</m> durch die Höhe <m>OO'</m><!-- The first O is damaged in the print; read as in the following lines. --> des Dreiecks <m>OPS</m> gegeben. Der Ort der Fußpunkte dieser Lote ist die Krümmungsmittelpunktskurve von <m>(O)</m>. Da die Hauptnormalen einer Schraubenlinie alle parallel derselben Ebene sind, nämlich zu der Ebene, die die erzeugenden Geraden ihres rektifizierenden Zylinders senkrecht schneidet, so folgt, daß bei der betrachteten Bewegung <em>die Höhe <m>OO'</m> des Dreiecks <m>OPS</m> eine Regelfläche mit Richtebene beschreibt.</em>
+        </p>
+        <p>
+            Wir betrachten ebenso die von den übrigen Höhen <m>PP'</m> und <m>SS'</m> beschriebenen Flächen.
+        </p>
+        <p>
+            Da die Ebene <m>OPS</m> die rektifizierende Ebene der Kurven <m>(P)</m> und <m>(S)</m> ist, so sind die auf den Tangenten <m>OP</m>, bezw. <m>OS</m> errichteten Lote in diesen Ebenen die Binormalen der Bertrandschen Kurven, also <m>PP'</m> parallel zur Binormalen der zugeordneten Kurve <m>(S)</m>. Wenn man aber in den Punkten einer Bertrandschen Kurve die Parallelen zu den Binormalen der zugeordneten Bertrandschen Kurve in den entsprechenden Punkten konstruiert, so erfüllen diese nach dem von Laguerre und Bioche gefundenen Satze eine Biegungsregelfläche des Rotationshyperboloids. <em>Die Höhen <m>PP'</m>, <m>SS'</m> beschreiben also im Verlaufe der Bewegung zwei Biegungsflächen des Rotationshyperboloids.</em>
+        </p>
+        <p>
+            Sie schneiden sich in einer Kurve, die von dem Höhenschnitt <m>H</m> des Dreiecks <m>OPS</m> beschrieben wird und die auch auf der von der Höhe <m>OO'</m> beschriebenen Regelfläche liegt. Aus elementaren Sätzen ergibt sich, daß der Abstand
+            <md>
+                <mrow>OH = SP \operatorname{ctg} \alpha = l \operatorname{ctg} \beta \operatorname{ctg} \alpha</mrow>
+            </md>
+            wird, sodaß also <m>(H)</m> eine Kurve ist, welche erhalten wird, wenn man auf den Hauptnormalen der Kurve <m>(O)</m> die konstante Strecke <m>l \operatorname{ctg} \beta \operatorname{ctg} \alpha</m> abträgt.
+        </p>
+        <p>
+            Um weitere Folgerungen zu ziehen, bedarf es der analytischen Darstellung der neu betrachteten Kurven und Flächen.
+        </p>
+        <p>
+            Die Kurve <m>(O) \equiv (\xi, \eta, \zeta)</m><!-- The sign is printed heavy and its bars run together; read as \equiv, as in the like places on PDF 567 and 568. --> ergibt sich sofort als diejenige Filarevolvente von <m>(P)</m>, welche diese Kurve im Nullpunkte der Zählung des Bogens trifft. Es ist demnach
+            <md>
+                <mrow>\xi = x - sa, \qquad \eta = y - bs, \qquad \zeta = z - cs,</mrow>
+                <mrow>\frac{d\xi}{d\sigma} = -a'' = -a_1', \quad \frac{d\eta}{d\sigma} = -b'' = -b_1', \quad \frac{d\zeta}{d\sigma} = -c'' = -c_1',</mrow>
+                <mrow>d\sigma = s\,dw = lm^2 \frac{\sin (\vartheta - \alpha) \sin \vartheta}{\sin \alpha} \, d\vartheta.</mrow>
+            </md>
+            Ihre Bogenlänge ist demnach
+            <md>
+                <mrow>\sigma = \frac{lm^2}{2 \sin \alpha} \Bigl( \vartheta \cdot \cos \alpha - \frac{1}{2} \sin (2\vartheta - \alpha) \Bigr).</mrow>
+            </md>
+            <!-- page 571 (PDF 575) -->
+            Ihr Kontingenzwinkel ist
+            <md>
+                <mrow>d\bar{w} = dw_1' = m\,d\vartheta,</mrow>
+            </md>
+            ihr Schmiegungswinkel
+            <md>
+                <mrow>d\bar{w}' = dw_1 = d\vartheta,</mrow>
+            </md>
+            woraus sich der Krümmungsradius
+            <md>
+                <mrow>\tilde{\varrho} = \frac{ds}{d\bar{w}} = \frac{lm}{2 \sin \alpha} (\cos \alpha - \cos (2\vartheta - \alpha))</mrow>
+            </md>
+            und der Torsionsradius
+            <md>
+                <mrow>\tilde{r} = \frac{ds}{d\bar{w}'} = m \tilde{\varrho}</mrow>
+            </md>
+            ergibt. Ist <m>\vartheta = \frac{1}{2} v</m>, d. h. <m>\beta = \frac{\pi}{6}</m>, so ist die Kurve <m>(O)</m> eine Aoustsche Kurve, d. h. ihre zweite Polarkurve ihr selbst kongruent.
+        </p>
+        <p>
+            Wir gehen jetzt über zur Biegungsfläche des Rotationshyperboloids, die durch <m>(PP')</m> beschrieben wird. Es wird:
+            <md>
+                <mrow>X = x + u(a \sin \alpha + a' \cos \alpha) = x - u(a_1 \sin (\vartheta - \alpha) + a_1'' \cos (\vartheta - \alpha)),</mrow>
+                <mrow>Y = y + u(b \sin \alpha + b' \cos \alpha) = y - u(b_1 \sin (\vartheta - \alpha) + b_1'' \cos (\vartheta - \alpha)),</mrow>
+                <mrow>Z = z + u(c \sin \alpha + c' \cos \alpha) = z - u(c_1 \sin (\vartheta - \alpha) + c_1'' \cos (\vartheta - \alpha)).</mrow>
+            </md>
+            Beachtet man, daß
+            <md>
+                <mrow>\varkappa \sin \alpha + \tau \cos \alpha = \frac{\sin \alpha}{l}</mrow>
+            </md>
+            wird, so ergibt sich:
+            <md>
+                <mrow>\frac{\partial X}{\partial s} \amp = a + u \frac{\sin \alpha}{l} a'', \amp \frac{\partial X}{\partial u} \amp = a \sin \alpha + a' \cos \alpha,</mrow>
+                <mrow>\frac{\partial^2 X}{\partial u^2} \amp = 0, \amp \frac{\partial^2 X}{\partial u \, \partial s} \amp = \frac{\sin \alpha}{l} a'',</mrow>
+                <mrow>\frac{\partial^2 X}{\partial s^2} \amp = \varkappa a'' - (\varkappa a + \tau) \frac{\sin \alpha}{l} u</mrow>
+            </md>
+            und die analogen Ausdrücke für die Ableitungen von <m>Y</m> und <m>Z</m>.
+        </p>
+        <p>
+            Bezeichnet man mit <m>E</m>, <m>F</m>, <m>G</m> die ersten, mit <m>L</m>, <m>M</m>, <m>N</m> die zweiten Gaußschen Fundamentalgrößen, so ergibt sich
+            <md>
+                <mrow>E = 1, \quad F = \sin \alpha, \quad G = 1 + \frac{u^2 \sin^2 \alpha}{l^2},</mrow>
+                <mrow>T = \sqrt{EG - F^2} = \frac{1}{l} \sqrt{l^2 \cos^2 \alpha + u^2 \sin^2 \alpha},</mrow>
+                <mrow>L = 0, \quad M = -\frac{\sin \alpha \cos \alpha}{lT}, \quad N = -\frac{1}{T} \Bigl\{ \varkappa \cos \alpha + \Bigl( \frac{u \sin \alpha}{l} \Bigr)^2 (\varkappa \cos \alpha - \tau \sin \alpha) \Bigr\}</mrow>
+            </md>
+            und das Krümmungsmaß der Fläche
+            <md>
+                <mrow>K = -\frac{l^2 \sin^2 \alpha \cos^2 \alpha}{(l^2 \cos^2 \alpha + u^2 \sin^2 \alpha)^2}.</mrow>
+            </md>
+        </p>
+        <!-- page 572 (PDF 576) -->
+        <p>
+            Diese ist auf das Rotationshyperboloid
+            <md>
+                <mrow xml:id="salkowski-1910-hyperboloid">X \amp = u \sin \alpha \cos \frac{s}{l} + l \sin \frac{s}{l},</mrow>
+                <mrow>Y \amp = u \sin \alpha \sin \frac{s}{l} - l \cos \frac{s}{l},</mrow>
+                <mrow>Z \amp = u \cos \alpha</mrow>
+            </md>
+            abwickelbar, da beide Flächen dasselbe Flächenelement besitzen.
+        </p>
+        <p>
+            An die Darstellung der Biegungsflächen knüpft sich leicht ihre Diskussion im Sinne der allgemeinen Flächentheorie. Ohne auf diese einfachen Rechnungen einzugehen, die keine bemerkenswerten Ergebnisse versprechen, seien nur die Biegungskurven der Erzeugenden des Hyperboloids gegeben. Sie sind durch die Gleichungen
+            <md>
+                <mrow>s = \text{konst.}</mrow>
+            </md>
+            und
+            <md>
+                <mrow>u = \frac{l \operatorname{tg} \bigl( \varepsilon - \frac{s}{2l} \bigr)}{\sin \alpha \cos \bigl( \frac{s}{l} - \varepsilon \bigr)}</mrow>
+            </md>
+            charakterisiert, Gleichungen, in denen <m>\varepsilon</m> eine beliebige konstante Größe bedeutet, und man erhält die gesuchten Kurven, wenn man diesen Parameterwert in die Flächengleichungen einsetzt.
+        </p>
+        <p>
+            Die Kurven <m>u = \text{konst.}</m> sind die Biegungskurven der Parallelkreise des Hyperboloids, Kurven, die in mancher Hinsicht eine ausgezeichnete Rolle spielen. So hat Herr Darboux erst kürzlich darauf aufmerksam gemacht, daß diese Kurven die einzigen sind, welche untereinander invariabel verbunden sind; d. h. bei denen die Tangenten mit der Verbindungsstrecke zweier entsprechender Punkte ein starres System bilden, ohne daß diese Verbindungsstrecke senkrecht zu den Tangenten der beiden Kurven ist.
+        </p>
+        <p>
+            Sie sind ferner diejenigen <m>\infty^1</m> Kurven, deren Tangenten mit dem Fundamentaltrieder der Bertrandschen Kurven fest verbunden sind und ein hyperbolisches Paraboloid erfüllen (Cesàro, <pubtitle>Vorlesungen über natürliche Geometrie</pubtitle>, S. 191). In der Tat bilden die Tangenten dieser Kurven längs einer und derselben Erzeugenden ein hyperbolisches Paraboloid, dessen Geraden parallel der Schmiegungsebene der Bertrandschen Kurve sind, und das die Biegungsfläche des Hyperboloids längs der betrachteten Erzeugenden berührt. Damit ist die Art der von Cesàro a. a. O. nur als existierend nachgewiesenen Kurven und die geometrische Bedeutung des Paraboloids festgestellt. Die letzte Überlegung gilt naturgemäß für die allgemeine Bertrandsche Kurve.
+        </p>
+        <p>
+            Aus der Form des Linienelements der Fläche ist ersichtlich, daß alle
+            <!-- page 573 (PDF 577) -->
+            Flächen aufeinander abwickelbar sind, die für <m>l</m> und <m>\alpha</m> dieselben Werte besitzen. Wir werden also durch eine stetige Biegung eine ganze Klasse aufeinander abwickelbarer Flächen erhalten, wenn man der Konstanten <m>\beta</m> stetig sich ändernde Werte zuschreibt. Bei dieser stetigen Biegung, die so vorgenommen werde, daß die <m>z</m>-Achse ihre Bedeutung für die rektifizierenden Schraubenlinien ein für allemal beibehält, werden dann alle Punkte der Fläche Kurven beschreiben, deren Gleichung man erhält, wenn man in den Flächengleichungen bei konstant gehaltenem <m>s</m> bezw. <m>\vartheta</m> und <m>u</m> die Konstanten
+            <md>
+                <mrow>m = \operatorname{ctg} \beta \quad \text{und} \quad n = \sin \beta</mrow>
+            </md>
+            mit <m>\beta</m> stetig sich ändern läßt. Die Bahnkurven der einzelnen Punkte sind bei dieser Bewegung transzendente Kurven, deren Gleichungen aus denen der Flächen leicht abgelesen werden können. Die erzeugenden Geraden der Regelfläche bleiben offenbar erhalten und erzeugen im Verlaufe der Bewegung eine Schar transzendenter Regelflächen.
+        </p>
+        <p>
+            Aus der Form der Flächendarstellung ist nicht ersichtlich, ob unter dieser Schar von Biegungsflächen auch das Hyperboloid selbst enthalten ist, oder die schiefe Schraubenregelfläche, auf die sich das Rotationshyperboloid abwickeln läßt. In der Tat bedürfen auch die Grenzfälle <m>\beta = 0</m> und <m>\beta = \frac{\pi}{2}</m> einer gesonderten Untersuchung, da für sie die allgemein hergeleiteten Formeln ihre Geltung verlieren.
+        </p>
+        <p>
+            Ist <m>\beta = \frac{\pi}{2}</m>, so wird <m>\operatorname{ctg} \beta = m = 0</m>, <m>n = 1</m> und damit
+            <md>
+                <mrow>a'' = a_1' = 0, \quad b'' = b_1' = 0, \quad c'' = -1.</mrow>
+            </md>
+            Es wird also der Winkel der ganzen Krümmung <m>dw'' = 0</m>, also auch <m>dw = 0</m> und <m>dw' = 0</m>, d. h. die Bertrandsche Kurve reduziert sich auf eine Gerade. Gleichzeitig aber wird der Abstand <m>lm</m> entsprechender Punkte der Kurven <m>(P)</m> und <m>(S)</m> gleich Null, so daß die zugehörige rektifizierende Schraubenlinie auf den Nullpunkt zusammenschrumpft. In diesem Grenzfalle sind daher alle früher angestellten Überlegungen illusorisch, und es entspricht ihm keine eigentliche Biegungsfläche des Rotationshyperboloids.
+        </p>
+        <p>
+            Für den Fall, daß <m>\beta = 0</m> ist, daß also die rektifizierenden Geraden der Bertrandschen Kurve sämtlich der <m>Z</m>-Achse parallel sind, wird allerdings auch die rektifizierende Kurve <m>(R)</m> illusorisch, indem sie sich auf den unendlich fernen Punkt der <m>Z</m>-Achse reduziert, und damit also auch die im ersten Abschnitt dargelegte geometrische Konstruktion. Trotzdem aber erhält man hier eine Schar von Biegungsflächen. Da hier die rektifizierende Fläche der Kurve <m>(P)</m> ein Zylinder ist, der zur <m>Z</m>-Achse parallel steht, so wird <m>(P)</m> selbst eine Schraubenlinie; die einzige Schraubenlinie, die aber als Bertrandsche Kurve betrachtet werden kann, ist die gewöhnliche
+            <!-- page 574 (PDF 578) -->
+            Helix. Es ergeben sich hier also <em>alle Regelschraubenflächen, die auf das Rotationshyperboloid abwickelbar sind.</em> Ihre Bestimmung und Untersuchung sei im nächsten Abschnitt durchgeführt.
+        </p>
+    </section>
+
+    <!-- Original: IV. -->
+    <section xml:id="salkowski-1910-s4">
+        <title>Die Regelschraubenflächen, die auf das Rotationshyperboloid abwickelbar sind</title>
+        <p>
+            Für die Annahme, daß
+            <md>
+                <mrow>\beta = 0</mrow>
+            </md>
+            ist, die den nächsten Untersuchungen zugrunde gelegt werden sollte, wird
+            <md>
+                <mrow>m = \infty \quad \text{und} \quad n = 0,</mrow>
+            </md>
+            also
+            <md>
+                <mrow>a_1 \amp = b_1 = 0, \amp c_1 \amp = 1,</mrow>
+                <mrow>a_1' \amp = -\sin v, \quad b_1' = \cos v, \amp c_1' \amp = 0,</mrow>
+                <mrow>a_1'' \amp = -\cos v, \quad b_1'' = -\sin v, \amp c_1'' \amp = 0.</mrow>
+            </md>
+            Hieraus folgt:
+            <md>
+                <mrow>a \amp = \cos v \sin \vartheta, \amp a' \amp = \cos v \cos \vartheta, \amp a'' \amp = a_1',</mrow>
+                <mrow>b \amp = \sin v \sin \vartheta, \amp b' \amp = \sin v \cos \vartheta, \amp b'' \amp = b_1',</mrow>
+                <mrow>c \amp = \cos \vartheta, \amp c' \amp = -\sin \vartheta, \amp c'' \amp = c_1'.</mrow>
+            </md>
+        </p>
+        <p>
+            Da nun
+            <md>
+                <mrow>dc = c''\,dw = 0,</mrow>
+            </md>
+            andererseits
+            <md>
+                <mrow>dc = -\sin \vartheta \, d\vartheta</mrow>
+            </md>
+            ist, so muß jedenfalls
+            <md>
+                <mrow>d\vartheta = 0, \quad \vartheta = \text{konst.}</mrow>
+            </md>
+            sein.
+        </p>
+        <p>
+            Dann wird
+            <md>
+                <mrow>dw \amp = \sin \vartheta \, dv,</mrow>
+                <mrow>dw' \amp = \cos \vartheta \, dv,</mrow>
+            </md>
+            also
+            <md>
+                <mrow>\frac{\tau}{\varkappa} = \operatorname{ctg} \vartheta = \text{konst.}</mrow>
+            </md>
+            Die Kurven sind also tatsächlich Schraubenlinien.
+        </p>
+        <p>
+            Da für sie die Gleichung
+            <md>
+                <mrow>l(\varkappa + \operatorname{ctg} \alpha \cdot \tau) = 1</mrow>
+            </md>
+            bestehen soll, so wird
+            <md>
+                <mrow>ds = l(dw + \operatorname{ctg} \alpha \, dw') = \frac{l \cos (\vartheta - \alpha)}{\sin \alpha} \, dv.</mrow>
+            </md>
+            Hieraus ergeben sich dann die natürlichen Gleichungen
+            <!-- page 575 (PDF 579) -->
+            <md>
+                <mrow>s \amp = \frac{l \cos (\vartheta - \alpha)}{\sin \alpha} v,</mrow>
+                <mrow>\varrho \amp = \frac{ds}{dw} = \frac{l \cos (\vartheta - \alpha)}{\sin \alpha \sin \vartheta},</mrow>
+                <mrow>\frac{1}{\tau} \amp = \frac{ds}{dw'} = \frac{l \cos (\vartheta - \alpha)}{\sin \alpha \cos \vartheta},</mrow>
+            </md>
+            sowie die kartesischen Gleichungen
+            <md>
+                <mrow xml:id="salkowski-1910-eq-s4-1">\left\{\begin{aligned} x \amp = \frac{l \sin \vartheta \cos (\vartheta - \alpha)}{\sin \alpha} \sin v,\\ y \amp = -\frac{l \sin \vartheta \cos (\vartheta - \alpha)}{\sin \alpha} \cos v,\\ z \amp = \frac{l \cos \vartheta \cos (\vartheta - \alpha)}{\sin \alpha} v, \end{aligned}\right. \tag{1}</mrow>
+            </md>
+            die offenbar eine gewöhnliche Schraubenlinie darstellen.
+        </p>
+        <p>
+            Konstruiert man wie im allgemeinen Falle zur Kurve diejenige Regelfläche, deren erzeugende Geraden der rektifizierenden Ebene angehören und mit der Tangente den konstanten Winkel <m>\bigl( \frac{\pi}{2} - \alpha \bigr)</m> einschließen, so zeigt sich, daß auch diese Fläche
+            <md>
+                <mrow xml:id="salkowski-1910-eq-s4-2">\left\{\begin{aligned} X \amp = x + u \cos (\vartheta - \alpha) \cos v,\\ Y \amp = y + u \cos (\vartheta - \alpha) \sin v,\\ Z \amp = z - u \sin (\vartheta - \alpha) \end{aligned}\right. \tag{2}</mrow>
+            </md>
+            auf das Rotationshyperboloid abwickelbar ist. Die Gleichungen <xref ref="salkowski-1910-eq-s4-2" text="custom">(2)</xref> stellen eine einfach unendliche, sich mit dem Parameter <m>\vartheta</m> stetig ändernde Schar von Schraubenregelflächen dar, deren Striktionskurven durch die Gleichungen <xref ref="salkowski-1910-eq-s4-1" text="custom">(1)</xref> gegeben sind. Unter ihnen ist das Hyperboloid selbst enthalten, das dem Werte
+            <md>
+                <mrow>\vartheta = \frac{\pi}{2}</mrow>
+            </md>
+            entspricht. In der Tat stimmen in diesem Falle die Gleichungen <xref ref="salkowski-1910-eq-s4-2" text="custom">(2)</xref> bis auf das Vorzeichen von <m>z</m>, auf das es bei der Symmetrie der Fläche in bezug auf die <m>Z</m>-Achse nicht ankommt, vollkommen mit den im vorigen Abschnitte (<xref ref="salkowski-1910-hyperboloid" text="custom">S. 572</xref>) gegebenen Gleichungen des Rotationshyperboloids überein.
+        </p>
+        <p>
+            Für <m>\vartheta = 0</m> reduziert sich die Schraubenlinie <xref ref="salkowski-1910-eq-s4-1" text="custom">(1)</xref> auf die <m>Z</m>-Achse, die Fläche <xref ref="salkowski-1910-eq-s4-2" text="custom">(2)</xref> bleibt aber auch in diesem Falle eine Biegungsfläche des Hyperboloids, und zwar erhält man so die geschlossene schiefe Schraubenregelfläche.
+        </p>
+        <p>
+            Ist endlich <m>\vartheta = \alpha</m>, so erhält man das Helicoid mit Richtebene, dessen Gleichungen lauten:
+            <md>
+                <mrow xml:id="salkowski-1910-eq-s4-3">\left\{\begin{aligned} X \amp = l \sin v + u \cos v,\\ Y \amp = -l \cos v + u \sin v,\\ Z \amp = l \operatorname{ctg} \alpha \cdot v. \end{aligned}\right. \tag{3}</mrow>
+            </md>
+        </p>
+        <!-- page 576 (PDF 580) -->
+        <p>
+            Wenn man ein Rotationshyperboloid über seine Biegungsfläche abrollen läßt, so beschreibt seine Achse ebenfalls eine Biegungsfläche desselben Hyperboloids und der Mittelpunkt die zur Striktionslinie <m>(P)</m> der ersten Fläche zugeordnete Bertrandsche Kurve <m>(Q)</m>. Ist <m>(P)</m> in eine gewöhnliche Schraubenlinie degeneriert, so beschreibt <m>(Q)</m> gleichfalls eine Schraubenlinie, deren Punkte von den entsprechenden Punkten von <m>(P)</m> um <m>PQ = l</m> entfernt sind.
+        </p>
+        <p>
+            Für <m>\vartheta = \alpha</m> reduziert sich <m>Q</m> auf die <m>Z</m>-Achse, und die Achsenfläche des Hyperboloids ist demgemäß die geschlossene Schraubenregelfläche. Diese ist also mit der Fläche <xref ref="salkowski-1910-eq-s4-3" text="custom">(3)</xref> durch die eben beschriebene, der Natur der Sache nach auch umkehrbare kinematische Beziehung verknüpft.<!-- Original: footnote *) (PDF 580) --><fn xml:id="salkowski-1910-fn-8">Für <m>\vartheta = 2\alpha - \frac{1}{2}\pi</m> ergibt sich das Helicoid, bei welchem jede Gerade der entsprechenden Erzeugenden des Hyperboloids parallel ist (Darboux, <pubtitle>Surfaces</pubtitle> III, S. 298<ndash/>299).</fn>
+        </p>
+        <p>
+            Man kann, indem man <m>\vartheta</m> von <m>\frac{\pi}{2}</m> bis Null abnehmen läßt, das Rotationshyperboloid durch stetige Biegung in die geschlossene Schraubenregelfläche so überführen, daß dabei jede der Flächen <xref ref="salkowski-1910-eq-s4-2" text="custom">(2)</xref> als Durchgangsstadium auftritt.
+        </p>
+        <p>
+            Halten wir<!-- The r of "wir" is broken in the print. -->, wie es in den Gleichungen <xref ref="salkowski-1910-eq-s4-2" text="custom">(2)</xref> schon von vornherein geschehen ist, im ganzen Verlauf der Bewegung die <m>Z</m>-Achse als Achse der Kehlschraubenlinie fest, so beschreibt ein beliebiger Punkt <m>(u, v)</m> des Hyperboloids eine Kurve, die die Gleichungen
+            <md>
+                <mrow>\xi \amp = \Bigl( \frac{l \sin v}{\sin \alpha} \sin \vartheta + u \cos v \Bigr) \cos (\vartheta - \alpha),</mrow>
+                <mrow>\eta \amp = \Bigl( -\frac{l \cos v}{\sin \alpha} \sin \vartheta + u \sin v \Bigr) \cos (\vartheta - \alpha),</mrow>
+                <mrow>\zeta \amp = \frac{lv}{\sin \alpha} \cos \vartheta \cos (\vartheta - \alpha) - u \sin (\vartheta - \alpha)</mrow>
+            </md>
+            besitzt. Diese in <m>\cos \vartheta</m> und <m>\sin \vartheta</m> quadratischen Gleichungen stellen also im allgemeinen eine rationale Raumkurve vierter Ordnung dar.
+        </p>
+    </section>
+
+    <!-- Original: V. -->
+    <section xml:id="salkowski-1910-s5">
+        <title>Bertrandsche Kurven, deren zweite rektifizierende Fläche ein Kegel ist</title>
+        <p>
+            Wir hatten bisher ausschließlich die Klasse derjenigen Bertrandschen Kurven betrachtet, deren zweite rektifizierende Fläche ein Zylinder ist. Die Untersuchung läßt sich aber mit infinitesimalgeometrischen Hilfsmitteln auch für den Fall führen, daß diese Fläche ein Kegel ist.
+        </p>
+        <p>
+            Wir kehren zu dem Ausgangspunkt unserer Betrachtungen zurück,
+            <!-- page 577 (PDF 581) -->
+            zu dem Satze, daß zwei zugeordnete Bertrandsche Kurven dieselbe zweite rektifizierende Fläche besitzen.
+        </p>
+        <p>
+            Es seien (<xref ref="salkowski-1910-fig-4" text="custom">Fig. 4</xref>) wie früher <m>(P)</m> und <m>(Q)</m> zwei zugeordnete Bertrandsche Kurven, <m>(R)</m> und <m>(T)</m> ihre rektifizierenden Gratlinien, und die Linien <m>RT</m>, welche die gemeinsame rektifizierende Fläche von <m>(R)</m> und <m>(T)</m> erfüllen, schneiden sich alle im Punkte <m>C</m>, der Spitze des zweiten rektifizierenden Kegels der Kurven <m>(P)</m> und <m>(R)</m>. Ist eine der Kurven <m>(P)</m> oder <m>(Q)</m> selbst eine geodätische Linie eines Kegels, so reduziert sich die zugehörige rektifizierende Gratlinie <m>(R)</m> bezw. <m>(T)</m> auf einen Punkt, der mit <m>C</m> zusammenfällt. Dieser Fall bedarf besonderer Untersuchung und sei vorläufig ausgeschlossen.
+        </p>
+        <!-- Original: Fig. 4, PDF 581, set beside the text -->
+        <figure xml:id="salkowski-1910-fig-4">
+            <caption></caption>
+            <image source="salkowski-1910-figure-4" width="45%">
+                <description>
+                    <p>
+                        From the point <m>C</m> at the left, lines fan out to the right. The top one runs to <m>R_1</m> at the upper right through <m>T_1</m>. Below it, <m>C</m> is joined to <m>Q_1</m> and on to <m>S_1</m>, to <m>Q_2</m> and on to <m>S_2</m>, and to <m>P_1</m> and <m>P_2</m>; the segment <m>Q_1P_1</m> is marked <m>l</m>, and <m>O_1</m> lies to the right of <m>P_2</m>, where the tangents <m>P_1P_2</m> and <m>S_1S_2</m> meet. A line from <m>C</m> down to the lower left passes through <m>V_1</m> to <m>U_1</m>, the segment <m>V_1U_1</m> being marked <m>l</m>; further points <m>V_2</m> and <m>U_2</m> lie inside. <m>T_1</m> is joined to <m>V_1</m> and <m>V_2</m>, and <m>R_1</m> to <m>U_1</m> and <m>U_2</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Es sei wieder <m>QP = l</m> der konstante Abstand entsprechender Punkte der zugeordneten Bertrandschen Kurven <m>(P)</m> und <m>(Q)</m>. Ihre rektifizierenden Geraden <m>PR</m>, bezw. <m>QT</m> haben bekanntlich von der Kegelspitze <m>C</m> den konstanten Abstand <m>CU = k</m> und <m>CV = k - l</m>, und es ist offenbar ihr gemeinsames Lot <m>CVU</m> parallel der entsprechenden Verbindungslinie <m>PQ</m>.
+        </p>
+        <p>
+            Die Kurven <m>(R)</m> und <m>(T)</m> sind als parallele geodätische Linien des Kegels <m>(C)</m> ähnlich; dasselbe gilt dann von ihren Tangentenflächen. Projiziert man daher von <m>C</m> aus die Punkte <m>Q_1</m>, <m>Q_2</m>, <m>\cdots</m> der Kurve <m>Q</m> auf die Tangentenfläche von <m>(R)</m>, so schneiden die Strahlen <m>CQ_1</m>, <m>CQ_2</m>, <m>\cdots</m> die Erzeugenden dieser Fläche in Punkten <m>S_1</m>, <m>S_2</m>, <m>\cdots</m>, deren Gesamtheit eine zur Kurve <m>(Q)</m> parallele Kurve <m>(S)</m> erfüllt, welche zu <m>Q</m> ähnlich und bez. des Mittelpunkts <m>C</m> ähnlich gelegen ist. <em>Die Kurve <m>(S)</m> ist also auch eine Bertrandsche Kurve.</em>
+        </p>
+        <p>
+            Wir haben also auch hier auf der rektifizierenden Fläche der Kurve <m>(P)</m> eine zweite Bertrandsche Kurve <m>(S)</m>, welche diesmal der zugeordneten Kurve <m>(P)</m> nicht kongruent, aber doch ähnlich ist. Die entsprechenden Tangenten von <m>(P)</m> und <m>(S)</m>, <m>P_1P_2</m> und <m>S_1S_2</m> schneiden sich dann in einem Punkte <m>O_1</m> unter dem Winkel <m>\alpha</m>, der für die Kurven <m>(P)</m> und <m>(Q)</m> charakteristisch war. Ferner zeigt die Figur unmittelbar, daß
+            <md>
+                <mrow>\frac{S_1P_1}{S_1U_1} = \frac{l}{k} = \text{konst.}</mrow>
+            </md>
+            <!-- page 578 (PDF 582) -->
+            ist. Da ferner <m>R_1U_1 = R_1U_2</m> ist, so muß die Kurve <m>(U)</m> eine Filarevolvente von <m>(R)</m> sein.
+        </p>
+        <p>
+            Wickelt man nun die Tangentenfläche von <m>(R)</m> in die Ebene ab, so geht <m>(R)</m> in eine ebene Kurve <m>(\mathfrak{R})</m> über, <m>(U)</m> in eine Evolvente <m>(\mathfrak{U})</m> von <m>(\mathfrak{R})</m>, während <m>(P)</m> und <m>(S)</m> sich in zwei unter dem Winkel <m>\alpha</m> sich in einem Punkte <m>\mathfrak{O}</m> schneidende Geraden <m>(\mathfrak{P})</m> und <m>(\mathfrak{S})</m> verwandeln. Da bei der Abwickelung sich die Streckenlängen auf der Fläche nicht ändern, so ist auch
+            <md>
+                <mrow>\frac{\mathfrak{S}_1\mathfrak{P}_1}{\mathfrak{S}_1\mathfrak{U}_1} = \frac{l}{k} = \text{konst};</mrow>
+            </md>
+            d. h. <m>\mathfrak{U}</m> ist eine Kurve, für welche das Verhältnis der Strecken, die zwei feste Geraden auf den Normalen abschneiden, konstant ist. Stehen die festen Geraden aufeinander senkrecht, so ist <m>\mathfrak{U}</m> bekanntlich ein Kegelschnitt, dessen Achsen die orthogonalen Geraden sind. Seine Gleichung lautet
+            <md>
+                <mrow>(l - k)x^2 - ky^2 = C,</mrow>
+            </md>
+            wobei <m>C</m> eine willkürliche Konstante bedeutet.
+        </p>
+        <!-- Original: Fig. 5, PDF 582, set beside the text -->
+        <figure xml:id="salkowski-1910-fig-5">
+            <caption></caption>
+            <image source="salkowski-1910-figure-5" width="35%">
+                <description>
+                    <p>
+                        From the point <m>\mathfrak{O}</m> at the lower left a horizontal line runs to the right through the point <m>\mathfrak{P}</m>, and a second line rises at the angle <m>\alpha</m> through the point <m>\mathfrak{S}</m>. The segment <m>\mathfrak{S}\mathfrak{P}</m> is drawn, and on it lies the point <m>\mathfrak{U}</m>, through which an arc of a curve passes. Vertical segments drop to the horizontal line from <m>\mathfrak{S}</m> (marked <m>y_1</m>) and from <m>\mathfrak{U}</m> (marked <m>y</m>).
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Im allgemeinen Falle ist, wenn <m>\mathfrak{O}\mathfrak{P}</m> als X-Achse eines rechtwinkligen Koordinatensystems gewählt wird,
+            <md>
+                <mrow>\frac{\mathfrak{S}\mathfrak{P}}{\mathfrak{U}\mathfrak{P}} = \frac{y_1}{y} = \frac{l}{l - k}.</mrow>
+            </md>
+        </p>
+        <p>
+            Durch einfache Überlegungen findet man, daß
+            <md>
+                <mrow>y_1 \Bigl( \operatorname{ctg} \alpha + \frac{dy}{dx} \Bigr) = x + y \frac{dy}{dx}</mrow>
+            </md>
+            ist, und daraus folgt die Differentialgleichung der gesuchten Kurven in der Form
+            <md>
+                <mrow>k \frac{dy}{dx} + l \operatorname{ctg} \alpha = (l - k) \frac{x}{y}.</mrow>
+            </md>
+        </p>
+        <p>
+            Daraus ergibt sich der Satz:
+        </p>
+        <!-- Original: unnumbered italic statement, PDF 582 -->
+        <theorem xml:id="salkowski-1910-thm-kegelschnittevolute">
+            <statement>
+                <p>
+                    Verbiegt man durch Torsion ihrer Ebene eine Kegelschnittevolute so, daß die Tangenten geradlinig bleiben, zu einer geodätischen Linie einer Kegelfläche, so gehen die Achsen der Evolute in zwei Kurven konstanter Krümmung über, von denen jede durch eine bestimmte Ähnlichkeitstransformation in die zugeordnete der anderen übergeht.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Wir erhalten so eine große Klasse von Kurven konstanter Krümmung, zu denen die früher durch Torsion der regulären Astroide konstruierten als Grenzfälle zu rechnen sind.
+        </p>
+        <!-- page 579 (PDF 583) -->
+        <p>
+            Es war bisher immer ausgeschlossen, daß eine der Kurven <m>(R)</m> oder <m>(T)</m> sich auf einen Punkt reduziert, m. a. W. daß eine der Kurven <m>(P)</m> oder <m>(Q)</m> selbst eine geodätische Linie eines Kegels ist. Wir gehen jetzt zur Untersuchung dieses Falls.
+        </p>
+        <p>
+            Ist die rektifizierende Fläche etwa von <m>(Q)</m> ein Kegel mit der Spitze <m>C</m> so gehen alle rektifizierenden Ebenen der Kurve <m>(R)</m> durch diesen Punkt, und da die Ebene <m>P_1Q_1R_1</m> auf <m>Q_1Q_2C</m> senkrecht steht, liegt <m>(R)</m> als Geodätische auf einem Kegel, dessen Tangentialebenen auf den entsprechenden des rektifizierenden Kegels von <m>(Q)</m> senkrecht stehen; d. h.
+        </p>
+        <!-- Original: unnumbered italic statement, PDF 583 -->
+        <theorem xml:id="salkowski-1910-thm-kegelgeodaetische">
+            <statement>
+                <p>
+                    Die Zugeordnete zu einer Bertrandschen Kurve, welche auf einem Kegel Geodätische ist, besitzt als zweite rektifizierende Fläche einen Kegel, dessen Spitze mit dem ersten zusammenfällt und dessen Berührungsebenen auf den entsprechenden des ersten Kegels senkrecht stehen.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: Fig. 6, PDF 583, set beside the text -->
+        <figure xml:id="salkowski-1910-fig-6">
+            <caption></caption>
+            <image source="salkowski-1910-figure-6" width="30%">
+                <description>
+                    <p>
+                        A perspective drawing. At the left the apex <m>C</m> is joined to the points <m>Q_1</m>, <m>Q_2</m>, <m>Q_3</m> below it. The segment <m>Q_1P_1</m> along the bottom is marked <m>l</m>; <m>Q_2</m> and <m>Q_3</m> are joined by nearly horizontal segments to points on the right, among them <m>W_1</m> and <m>P_2</m>, and the angle <m>\alpha</m> is marked at <m>P_1</m>. From <m>C</m> a segment runs to the right to <m>U_1</m>. At the upper right three lines converge upward through <m>U_1</m>, <m>U_2</m>, <m>U_3</m> to the points <m>R_1</m> and <m>R_2</m>, with the angle <m>dw_1</m> marked at <m>R_1</m> and a label <m>l3</m> beside them; vertical segments join <m>U_1</m> to <m>W_1</m> and <m>U_2</m> to <m>P_2</m>, and an angle <m>w_1</m> is marked at <m>P_2</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Fällt man von <m>C</m> auf die Tangenten von <m>(R)</m> die Lote <m>CU_1</m>, <m>CU_2</m>, <m>CU_3</m>, <m>\cdots</m>, so erfüllen die Fußpunkte eine Filarevolvente der Kurve <m>(R)</m>, während
+            <md>
+                <mrow>P_1U_1 = CQ_1, \quad P_2U_2 = CQ_2, \cdots</mrow>
+            </md>
+            ist. Fällt man andererseits von <m>Q_2</m> auf die Ebene <m>P_1P_2R_1</m> das Lot <m>Q_2W_1</m>, so ist
+            <md>
+                <mrow>Q_2W_1 \mathrel{\#} Q_1P_1 = l,</mrow>
+            </md>
+            und
+            <md>
+                <mrow>P_1W_1 \mathrel{\#} Q_1Q_2, \quad U_1W_1 \mathrel{\#} CQ_2, \quad U_1U_2 \mathrel{\#} W_1P_2.</mrow>
+            </md>
+            Wickelt man die Tangentenfläche von <m>(R)</m> in eine Ebene ab, so bleiben alle eben aufgestellten Beziehungen erhalten; man erhält daher die Relation zwischen der Bogenlänge <m>s_1</m> und dem Krümmungsradius <m>\varrho_1 = \frac{ds_1}{dw_1}</m> der Kurve <m>(R)</m> mit Hilfe des Dreiecks <m>P_1P_2W</m>:
+            <md>
+                <mrow>\frac{s_1\,dw_1}{\sin \alpha} = \frac{ds}{\cos (w_1 - \alpha)},</mrow>
+            </md>
+            wenn man beachtet, daß, <m>R_1P_1 = u</m> gesetzt, die Gleichungen
+            <md>
+                <mrow>u\,dw_1 \amp = ds \sin w_1,</mrow>
+                <mrow>ds_1 - du \amp = ds \cos w_1</mrow>
+            </md>
+            bestehen.
+        </p>
+        <p>
+            Damit ist die Grundlage für eine geometrische Theorie der Bertrandschen Kurven gewonnen, die Kegelgeodätische sind. Analytisch fordert das Problem bekanntlich die Lösung einer Riccatischen Differentialgleichung von einfachem Typus.
+        </p>
+    </section>
 </chapter>
