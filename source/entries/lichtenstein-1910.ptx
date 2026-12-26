@@ -2,7 +2,110 @@
 <chapter xml:id="lichtenstein-1910" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über das Verschwinden der ersten Variation bei zweidimensionalen Variationsproblemen.</title>
     <author>Leon Lichtenstein</author>
+    <!-- Byline as printed: "Von Leon Lichtenstein in Charlottenburg." (name in small capitals) -->
+
+    <!-- page 514 (PDF 518) -->
+    <p xml:id="lichtenstein-1910-p-1">
+        Herr Hadamard hat vor einiger Zeit an einem Beispiele gezeigt, daß die erste Variation eines Doppelintegrals verschwinden kann, ohne daß die Lagrangesche Bedingung erfüllt ist.<!-- Original: footnote *) (PDF 518) --><fn xml:id="lichtenstein-1910-fn-1">Vgl. Hadamard, <pubtitle>Comptes Rendus</pubtitle> Bd. CXLIV (1907), S. 1092.</fn>
+    </p>
     <p>
-        Not yet transcribed (printed pages 514-516).
+        Das von Herrn Hadamard betrachtete Integral
+        <!-- Original: (1) -->
+        <md xml:id="lichtenstein-1910-eq-1" number="yes">
+            J_0 = \iint \Bigl[\Bigl(\frac{\partial u_0}{\partial x}\Bigr)^2 - \Bigl(\frac{\partial u_0}{\partial y}\Bigr)^2\Bigr] dx\, dy
+        </md>
+        führt auf eine partielle Differentialgleichung zweiter Ordnung des hyperbolischen Typus.
+    </p>
+    <p>
+        Es ist nun leicht zu zeigen, daß die von Herrn Hadamard bemerkte Eigentümlichkeit auch bei <em>regulären</em> Variationsproblemen eintreten kann, bei denen bekanntlich die Lagrangesche partielle Differentialgleichung dem <em>elliptischen</em> Typus angehört.
+    </p>
+    <p>
+        Es sei <m>T</m> irgend ein von einer stetig gekrümmten Kurve <m>S</m> begrenztes Gebiet, <m>p(x, y)</m> eine in <m>T</m> und auf <m>S</m> stetige Funktion. Wir betrachten das folgende Variationsproblem: Es ist diejenige in <m>T</m> und auf <m>S</m> mit ihren partiellen Ableitungen erster Ordnung stetige, am Rande verschwindende Funktion <m>u(x, y)</m> zu bestimmen, für die das Integral
+        <!-- Original: (2) -->
+        <md xml:id="lichtenstein-1910-eq-2" number="yes">
+            J = \frac{1}{2} \iint\limits_T \Bigl[\Bigl(\frac{\partial u}{\partial x}\Bigr)^2 + \Bigl(\frac{\partial u}{\partial y}\Bigr)^2 + 2pu\Bigr] dx\, dy
+        </md>
+        seinen kleinsten Wert erhält. Als Vergleichsfunktionen sind alle Funktionen <m>u(x, y) + v(x, y)</m> zu betrachten, die in <m>T</m> und auf <m>S</m> stetig sind, am Rande verschwinden und deren partielle Ableitungen erster Ordnung in <m>T</m> und auf <m>S</m> abteilungsweise stetig sind.
+    </p>
+
+    <!-- page 515 (PDF 519) -->
+    <p>
+        Die Lagrangesche Differentialgleichung ist jetzt vom elliptischen Typus und lautet
+        <!-- Original: (3) -->
+        <md xml:id="lichtenstein-1910-eq-3" number="yes">
+            \frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = p(x, y).
+        </md>
+        Betrachten wir das Doppelintegral
+        <!-- Original: (4) -->
+        <md xml:id="lichtenstein-1910-eq-4" number="yes">
+            u(x, y) = -\frac{1}{2\pi} \iint\limits_T G(x, y;\, \xi, \eta)\, p(\xi, \eta)\, d\xi\, d\eta,
+        </md>
+        worin <m>G(x, y;\, \xi, \eta)</m> die zu <m>T</m> gehörige klassische Greensche Funktion bedeutet. Wie aus den neueren Untersuchungen von Herrn H. Petrini hervorgeht, sind die zweiten partiellen Ableitungen des Integrals <xref ref="lichtenstein-1910-eq-4"/>, wenn die Funktion <m>p(x, y)</m> schlechthin stetig ist, im allgemeinen nicht endlich oder nicht vorhanden.<!-- Original: footnote *) (PDF 519) --><fn xml:id="lichtenstein-1910-fn-2">Vgl. H. Petrini, <articletitle>Les dérivées premières et secondes du potentiel logarithmique</articletitle>, <pubtitle>Journal de Mathématiques</pubtitle> 1909 [S. 127<ndash/>223], S. 133.<!-- The page numbers read "127—223" and "133" at 600 dpi; the OCR has "1228" and "138" (PDF 519) --></fn> Die Differentialgleichung <xref ref="lichtenstein-1910-eq-3"/> ist somit im allgemeinen nicht erfüllt. Nichtsdestoweniger ist, wie sich gleich zeigen wird,
+        <!-- Original: (5) -->
+        <md xml:id="lichtenstein-1910-eq-5" number="yes">
+            \delta J = \iint\limits_T \Bigl[\frac{\partial u}{\partial x}\, \frac{\partial v}{\partial x} + \frac{\partial u}{\partial y}\, \frac{\partial v}{\partial y} + pv\Bigr] dx\, dy = 0.
+        </md>
+    </p>
+    <p>
+        Nach einem Fundamentalsatze von Weierstraß kann man ein Polynom <m>P(x, y)</m> angeben, sodaß in allen Punkten im Innern und auf dem Rande des Gebietes <m>T</m>, wenn <m>\varepsilon</m> eine beliebig kleine positive Größe bedeutet,
+        <!-- Original: (6) -->
+        <md xml:id="lichtenstein-1910-eq-6" number="yes">
+            |p(x, y) - P(x, y)| \lt \varepsilon
+        </md>
+        wird. Es sei
+        <!-- Original: (7) -->
+        <md xml:id="lichtenstein-1910-eq-7" number="yes">
+            U(x, y) = -\frac{1}{2\pi} \iint\limits_T G(x, y;\, \xi, \eta)\, P(\xi, \eta)\, d\xi\, d\eta
+        </md>
+        und
+        <!-- Original: (8) -->
+        <md xml:id="lichtenstein-1910-eq-8" number="yes">
+            J_1 = \frac{1}{2} \iint\limits_T \Bigl[\Bigl(\frac{\partial U}{\partial x}\Bigr)^2 + \Bigl(\frac{\partial U}{\partial y}\Bigr)^2 + 2PU\Bigr] dx\, dy.
+        </md>
+        Offenbar ist
+        <!-- Original: (9) -->
+        <md xml:id="lichtenstein-1910-eq-9" number="yes">
+            \delta J_1 = \iint\limits_T \Bigl[\frac{\partial U}{\partial x}\, \frac{\partial v}{\partial x} + \frac{\partial U}{\partial y}\, \frac{\partial v}{\partial y} + Pv\Bigr] dx\, dy = 0.
+        </md>
+        Es mögen nun <m>N_1</m> und <m>N_2</m> entsprechend die oberen Grenzen der Ausdrücke
+        <md>
+            \frac{1}{2\pi} \iint\limits_T \left|\frac{\partial G(x, y;\, \xi, \eta)}{\partial x}\right| d\xi\, d\eta, \qquad \frac{1}{2\pi} \iint\limits_T \left|\frac{\partial G(x, y;\, \xi, \eta)}{\partial y}\right| d\xi\, d\eta
+        </md>
+        bedeuten. Wir schreiben
+    </p>
+
+    <!-- page 516 (PDF 520) -->
+    <p>
+        <!-- Original: (10), two lines in a brace with one number -->
+        <md xml:id="lichtenstein-1910-eq-10" number="yes">
+            \left\{ \begin{aligned} \frac{\partial U(x, y)}{\partial x} \amp = -\frac{1}{2\pi} \iint\limits_T \frac{\partial G(x, y;\, \xi, \eta)}{\partial x}\, P(\xi, \eta)\, d\xi\, d\eta, \\ \frac{\partial U(x, y)}{\partial y} \amp = -\frac{1}{2\pi} \iint\limits_T \frac{\partial G(x, y;\, \xi, \eta)}{\partial y}\, P(\xi, \eta)\, d\xi\, d\eta, \end{aligned} \right.
+        </md>
+        <!-- Original: (11), two lines in a brace with one number -->
+        <md xml:id="lichtenstein-1910-eq-11" number="yes">
+            \left\{ \begin{aligned} \left|\frac{\partial u(x, y)}{\partial x} - \frac{\partial U(x, y)}{\partial x}\right| \amp \lt \frac{1}{2\pi} \iint\limits_T \left|\frac{\partial G(x, y;\, \xi, \eta)}{\partial x}\right| \bigl|p(\xi, \eta) - P(\xi, \eta)\bigr|\, d\xi\, d\eta \lt \varepsilon N_1, \\ \left|\frac{\partial u(x, y)}{\partial y} - \frac{\partial U(x, y)}{\partial y}\right| \amp \lt \frac{1}{2\pi} \iint\limits_T \left|\frac{\partial G(x, y;\, \xi, \eta)}{\partial y}\right| \bigl|p(\xi, \eta) - P(\xi, \eta)\bigr|\, d\xi\, d\eta \lt \varepsilon N_2. \end{aligned} \right.
+        </md>
+    </p>
+    <p>
+        Aus den Relationen <xref ref="lichtenstein-1910-eq-9"/> und <xref ref="lichtenstein-1910-eq-11"/> ergibt sich die Ungleichheitsbedingung
+        <!-- Original: (12) -->
+        <md xml:id="lichtenstein-1910-eq-12" number="yes">
+            |\delta J - \delta J_1| = |\delta J| \lt \varepsilon \Bigl[N_1 \iint\limits_T \left|\frac{\partial v}{\partial x}\right| dx\, dy + N_2 \iint\limits_T \left|\frac{\partial v}{\partial y}\right| dx\, dy + \iint\limits_T |v|\, dx\, dy\Bigr].
+        </md>
+        Da nun die Größe <m>\varepsilon</m> beliebig klein gemacht werden kann, so finden wir schließlich
+        <md>
+            \delta J = 0.
+        </md>
+    </p>
+    <p>
+        Im übrigen ist es leicht zu zeigen, daß starkes Minimum vorliegt. Es sei nämlich, wie oben, <m>u(x, y) + v(x, y)</m> irgend eine zulässige Vergleichsfunktion. Wir finden
+        <md>
+            <mrow>\amp \frac{1}{2} \iint\limits_T \Bigl[\Bigl(\frac{\partial (u + v)}{\partial x}\Bigr)^2 + \Bigl(\frac{\partial (u + v)}{\partial y}\Bigr)^2 + 2p(u + v)\Bigr] dx\, dy - \frac{1}{2} \iint\limits_T \Bigl[\Bigl(\frac{\partial u}{\partial x}\Bigr)^2 + \Bigl(\frac{\partial u}{\partial y}\Bigr)^2 + 2pu\Bigr] dx\, dy</mrow>
+            <!-- The sign opening this line prints as one thick bar, as tall as the "=" signs of (10) and of the next line and much thicker than a minus; read as "=" with its gap filled (PDF 520) -->
+            <mrow>\amp \qquad = \iint\limits_T \Bigl[\frac{\partial u}{\partial x}\, \frac{\partial v}{\partial x} + \frac{\partial u}{\partial y}\, \frac{\partial v}{\partial y} + pv\Bigr] dx\, dy + \frac{1}{2} \iint\limits_T \Bigl[\Bigl(\frac{\partial v}{\partial x}\Bigr)^2 + \Bigl(\frac{\partial v}{\partial y}\Bigr)^2\Bigr] dx\, dy</mrow>
+            <mrow>\amp \qquad = \frac{1}{2} \iint\limits_T \Bigl[\Bigl(\frac{\partial v}{\partial x}\Bigr)^2 + \Bigl(\frac{\partial v}{\partial y}\Bigr)^2\Bigr] dx\, dy \gt 0.</mrow>
+        </md>
+    </p>
+    <p>
+        Charlottenburg, den 13. Mai 1910.
     </p>
 </chapter>
