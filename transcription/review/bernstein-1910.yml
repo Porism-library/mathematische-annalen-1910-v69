@@ -1,0 +1,71 @@
+entry: bernstein-1910
+decisions:
+  - pdf_page: 86
+    where: "introduction, the word \"ans\" (\"il y a quatre ans\")"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints \"quatre ans\" (years); \"aus\" would be wrong"
+  - pdf_page: 86
+    pdf_pages: [86, 137, 140]
+    where: "the word \"principes\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "correct French; \"prineipes\" is OCR damage in the text layer, not on the page"
+  - pdf_page: 89
+    pdf_pages: [89, 122, 137]
+    where: "the word \"arc\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "correct French word (arc of the contour); \"are\" is the OCR form"
+  - pdf_page: 90
+    pdf_pages: [90, 105, 136]
+    where: "the word \"calculer\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints \"calculer\"; \"caleuler\" is OCR damage"
+  - pdf_page: 90
+    where: "§ 2, display giving P, numerator (printed p. 86)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "zoomed, the last term of the numerator is printed e₁d² (closed loop like the e of e²), not c₁ as in the denominator; kept as printed with an 'As printed' comment"
+  - pdf_page: 90
+    where: "§ 2, last display of the page, Z = −n − α + α log 1/(1 − u′) (printed p. 86)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["u", "u'"]
+    note: "the page clearly shows the prime on u (the new function u′); prime restored"
+  - pdf_page: 120
+    where: "§ 14, definition of φ(v, α), first line (printed p. 116)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the page prints α]^{(0,1)} with no closing parenthesis; the added ) removed and an 'As printed' comment added"
+  - pdf_page: 131
+    where: "§ 18, the word \"distincts\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "correct French (\"trois points distincts ou confondus\"); \"distinets\" is OCR damage"
+  - pdf_page: 133
+    where: "§ 19, display after 'par le changement de fonction' (printed p. 129)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["u", "u'"]
+    note: "the page shows 1 − u′ with a prime; prime restored. (The similar display on PDF 128, z₁ = −M − α + α log 1/(1 − u), has no prime on the page and was left alone.)"
+summary: "All four of the reviewer's findings were confirmed and fixed: two primes on u′ restored (PDF 90, 133), and two silent repairs undone and marked as printed (e₁ in the numerator on PDF 90, the missing parenthesis on PDF 120). The five word checks were all false alarms: the transcription has the correct French words and the suggested forms are OCR damage."
