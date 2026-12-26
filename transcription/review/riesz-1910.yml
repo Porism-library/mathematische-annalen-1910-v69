@@ -1,0 +1,9 @@
+entry: riesz-1910
+decisions:
+  - pdf_page: 464
+    where: "§ 4, display (11)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "At the largest zoom the left absolute-value bar shows only as a very faint stroke between the integral sign and f(x). It is a weak impression, not a missing bar, and the closing bar and displays (12) and (13) need it. The bar is kept. An XML comment now says what the page shows. The mathematics is unchanged."
+summary: "There was one finding: the faint left bar in display (11) on PDF 464. The bar is kept, with a comment saying it is printed faintly. Nothing else needed changing."
