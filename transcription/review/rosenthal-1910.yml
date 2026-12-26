@@ -1,0 +1,10 @@
+entry: rosenthal-1910
+decisions:
+  - pdf_page: 227
+    where: "Byline below the title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page does print 'Von Artur Rosenthal in München.', but a chapter's author element in PreTeXt holds only the name and has no affiliation child. Putting 'in München' into the name would make the place part of the author's name. The full byline is kept in the source comment, as in the book's other entries (field-1910, knopp-1910)."
+summary: "One finding from two reviewers, and the claude reviewer found nothing. The codex finding about the place in the byline is rejected: PreTeXt cannot express an affiliation for a chapter author, and the place is kept in a comment as elsewhere in the book. The transcription is unchanged."

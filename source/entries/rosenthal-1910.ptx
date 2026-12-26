@@ -1,8 +1,232 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="rosenthal-1910" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 223 (PDF 227): the article begins at the top of the page -->
     <title>Über das dritte Hilbertsche Axiom der Verknüpfung.</title>
+    <!-- Byline as printed: "Von Artur Rosenthal in München." (name in small capitals) -->
     <author>Artur Rosenthal</author>
-    <p>
-        Not yet transcribed (printed pages 223-226).
-    </p>
+    <!-- Throughout, "I 1" ... "I 8", "II 1" ... "II 4", "I 3a", "I 3b" are Hilbert's axioms as numbered in his Grundlagen der Geometrie, 3rd ed. (footnote 1): outside this book. -->
+
+    <introduction>
+        <p>
+            Das dritte Hilbertsche Axiom der Verknüpfung<!-- Original: footnote *) (PDF 227) --><fn xml:id="rosenthal-1910-fn-1">Hilbert, <pubtitle>Grundlagen der Geometrie</pubtitle>, 3. Aufl., Leipzig 1909 S. 3.<!-- XREF: Hilbert, Grundlagen der Geometrie, 3. Aufl. (1909), p. 3, not in this book --> <mdash/> Im folgenden wird stets auf diese (neueste) Auflage Bezug genommen.</fn> lautet:
+        </p>
+        <p>
+            <q>Auf einer Geraden gibt es stets wenigstens zwei Punkte, in einer
+            Ebene gibt es stets wenigstens drei nicht auf einer Geraden gelegene
+            Punkte.</q>
+        </p>
+    </introduction>
+
+    <!-- Original: I. (Roman numeral; PreTeXt numbers it 1) -->
+    <section xml:id="rosenthal-1910-section-1">
+        <title/>
+        <p>
+            Im folgenden soll gezeigt werden, daß man dieses Axiom <em>durch das
+            sehr viel weniger fordernde Axiom ersetzen</em> kann:
+        </p>
+        <p>
+            <em><q>Auf einer Geraden gibt es stets wenigstens zwei Punkte, in einer
+            Ebene gibt es stets wenigstens einen Punkt.</q></em>
+        </p>
+        <p>
+            Es läßt sich nämlich mit Hilfe der räumlichen Axiome der Verknüpfung
+            (I 4, 5, 6, 7, 8) in aller Strenge beweisen, daß der folgende
+            Satz gilt:
+        </p>
+
+        <!-- Original: unnumbered "Satz:" (letter-spaced run-in), page 223 (PDF 227) -->
+        <theorem xml:id="rosenthal-1910-theorem-plane-three-points">
+            <statement>
+                <!-- In the italic statement, "ein" and "drei nicht in einer Geraden gelegene" are also letter-spaced (PDF 227). -->
+                <p>
+                    Wenn in einer Ebene ein Punkt existiert, so gibt es in dieser
+                    Ebene wenigstens drei nicht in einer Geraden gelegene Punkte.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: "Beweis:" (letter-spaced run-in) -->
+        <proof>
+            <p>
+                In der gegebenen Ebene <m>\varepsilon</m> liege der gegebene Punkt <m>A</m>.<!-- Original: footnote **) (PDF 227) --><fn xml:id="rosenthal-1910-fn-2">Vgl. <xref ref="rosenthal-1910-figure-1" text="custom">Fig. 1</xref>.</fn>
+                Nach I 8 existieren wenigstens vier nicht in einer Ebene gelegene Punkte
+                (darunter also <m>A</m>). Nun sind folgende <em>drei Fälle möglich</em>:
+            </p>
+            <p>
+                a) Es liegen an sich schon drei von den vier Punkten in <m>\varepsilon</m>, nämlich
+                <m>A, B, C</m>.
+            </p>
+            <p>
+                <m>\alpha</m>) Wenn diese drei Punkte <em>nicht</em> in einer Geraden liegen, dann ist
+                alles schon in Ordnung.
+            </p>
+            <p>
+                <m>\beta</m>) Wenn jedoch diese drei Punkte in einer Geraden <m>a</m> liegen, dann
+                gilt der folgende Schluß: Es existiert ein nicht in <m>\varepsilon</m> (I 8), also auch nicht
+                in <m>a</m> (I 6) gelegener Punkt <m>D</m>; es gibt eine von <m>\varepsilon</m> verschiedene Ebene
+                <m>\eta \equiv (ABD)</m> (I 4); in <m>\eta</m> liegt auch <m>C</m> (I 6). Dann gibt es sicher einen
+                <!-- page 224 (PDF 228) -->
+                nicht in <m>\eta</m> (I 8), also auch nicht auf <m>a</m> (I 6) gelegenen Punkt <m>E</m>. Wenn
+                dieser Punkt <m>E</m> in <m>\varepsilon</m> gelegen wäre, dann wäre alles in Ordnung. <m>E</m> liege
+                nun außerhalb <m>\varepsilon</m>; es existiert dann eine von <m>\varepsilon</m> und <m>\eta</m> verschiedene Ebene
+                <m>\zeta \equiv (ADE)</m> (I 6 u. I 4). Da <m>D</m> und
+                <m>E</m> nicht in <m>\varepsilon</m> liegen, so muß außer
+                <m>A</m> noch ein zweiter Punkt <m>F</m> den
+                Ebenen <m>\varepsilon</m> und <m>\zeta</m> gemeinsam sein (I 7).<!-- The full stop after "(I 7)" is printed as a raised dot (PDF 228). -->
+                Nun kann aber <m>F</m> nicht mit <m>A</m> und
+                <m>B</m> auf einer Geraden liegen; denn
+                sonst würde <m>F</m> in <m>\eta</m> liegen (I 6);
+                dann würden <m>\eta</m> und <m>\zeta</m> zusammenfallen
+                (I 5), was nach dem obigen ausgeschlossen ist. <mdash/> Also gibt es in
+                diesem Fall in <m>\varepsilon</m> sicherlich drei nicht
+                in einer Geraden liegende Punkte
+                (<m>A, B, F</m>).
+            </p>
+            <!-- Original: Fig. 1, set beside the text at the top of page 224 (PDF 228) -->
+            <figure xml:id="rosenthal-1910-figure-1">
+                <caption/>
+                <image source="rosenthal-1910-figure-1" width="45%">
+                    <description><p>
+                        Three planes drawn as parallelograms, hidden edges dashed: a horizontal
+                        plane epsilon, an upright plane zeta seen face on, and an upright plane eta
+                        set obliquely, all crossing one another. In epsilon a line a runs through
+                        the points A, C, B; the point F is marked in epsilon to the right of A. The
+                        point E is marked on zeta, and the point D lies on a vertical dashed line
+                        below epsilon.
+                    </p></description>
+                </image>
+            </figure>
+            <p>
+                b) Von den vier (nach I 8) existierenden Punkten sollen zwei (<m>D</m>
+                und <m>E</m>) außerhalb, zwei (<m>A</m> und <m>B</m>) innerhalb der Ebene <m>\varepsilon</m> liegen. <m>D</m>
+                bzw. <m>E</m> können dann nicht mit <m>A</m> und <m>B</m> auf einer Geraden (<m>a</m>) liegen
+                (I 6). Es gibt also eine von <m>\varepsilon</m> verschiedene Ebene <m>\eta \equiv (ABD)</m> (I 4).
+            </p>
+            <p>
+                <m>\alpha</m>) Wenn nun <m>E</m> in <m>\eta</m> läge, so gäbe es einen außerhalb <m>\eta</m>
+                gelegenen Punkt <m>E'</m> (I 8), der auch nicht mit <m>A</m> und <m>B</m> in einer Geraden
+                liegen kann (I 6). Wenn nun <m>E'</m> in <m>\varepsilon</m> läge, so wäre unser Ziel schon
+                erreicht. Wenn aber <m>E'</m> auch außerhalb <m>\varepsilon</m> liegt, dann reduziert sich
+                dies, indem man Punkt <m>E</m> des Falles <m>\alpha</m>) nicht mehr berücksichtigt und
+                statt <m>E'</m> nunmehr <m>E</m> schreibt, auf:
+            </p>
+            <p>
+                <m>\beta</m>) <m>E</m> liegt außerhalb <m>\eta</m>. Dann existiert eine nicht mit <m>\varepsilon</m> oder <m>\eta</m>
+                zusammenfallende Ebene <m>\zeta \equiv (ADE)</m> (I 6 u. I 4). Von hier ab ist die
+                Schlußweise wörtlich genau so wie im Fall a).
+            </p>
+            <p>
+                c) Es liegen drei (<m>D, E, G</m>) der vier Punkte außerhalb, einer (nämlich
+                <m>A</m>) innerhalb der Ebene <m>\varepsilon</m>.
+            </p>
+            <p>
+                <m>\alpha</m>) <m>A, D, E, G</m> liegen <em>nicht</em> auf einer Geraden. Dann gibt es also
+                sicher einen Punkt (z. B. <m>G</m>), der nicht mit <m>A</m> und <m>D</m> auf einer Geraden
+                liegt; daher existiert die von <m>\varepsilon</m> verschiedene Ebene <m>\eta \equiv (ADG)</m> (I 4).
+                Nun müssen <m>\varepsilon</m> und <m>\eta</m> außer <m>A</m> noch einen zweiten Punkt <m>B</m> gemeinsam
+                haben (I 7). Also sind wir auf den Fall b) zurückgeführt.
+            </p>
+            <p>
+                <m>\beta</m>) <m>A, D, E, G</m> liegen auf einer Geraden. Das Axiom I 4 sagt aus:
+                <q>Drei nicht auf ein und derselben Geraden liegende Punkte <m>A, B, C</m>
+                bestimmen stets eine Ebene <m>\alpha</m>.</q> Dieses Axiom würde sinnlos werden, wenn
+                es nicht mindestens <em>einen</em> Fall gäbe, in dem es realisierbar wäre, d. h.
+                wenn es nicht wenigstens drei nicht auf einer Geraden gelegene Punkte
+                <!-- page 225 (PDF 229) -->
+                gäbe. Also können nicht alle überhaupt existierenden Punkte auf <em>einer</em>
+                Geraden liegen; deshalb muß es, in unserem Falle, mindestens einen
+                Punkt (<m>X</m>) geben, der <em>nicht</em> mit <m>A, D, E, G</m> auf einer Geraden liegt.<!-- Original: footnote *) (PDF 229) --><fn xml:id="rosenthal-1910-fn-3">Wollte man diesen Schluß <em>nicht</em> machen, so müßte man für unseren Beweis noch besonders voraussetzen, daß es mindestens in einer einzigen Ebene wenigstens zwei Punkte gibt.</fn>
+                Es existiert also die von <m>\varepsilon</m> verschiedene Ebene <m>\eta \equiv (ADX)</m> (I 4).
+                Demnach haben <m>\varepsilon</m> und <m>\eta</m> außer <m>A</m> noch einen zweiten Punkt<!-- Original: footnote **) (PDF 229) --><fn xml:id="rosenthal-1910-fn-4">Dieser Punkt kann ev. mit <m>X</m> zusammenfallen; das macht nichts aus.</fn> gemeinsam
+                (I 7). Also sind wir auch hier auf den Fall b) zurückgeführt.
+            </p>
+            <p>
+                Hiermit ist unser Satz vollständig bewiesen.
+            </p>
+        </proof>
+
+        <p>
+            Der <em>erste</em> Teil von I 3 könnte nur dann durch das weniger fordernde
+            Axiom: <q>Auf einer Geraden gibt es stets wenigstens <em>einen</em> Punkt</q> ersetzt
+            werden, wenn man als neues Axiom hinzufügen würde: <q>Durch eine Gerade
+            geht stets wenigstens <em>eine</em> Ebene</q>. Zur Beweisführung würde man
+            dann die ebenen Axiome der Verknüpfung <em>und</em> die (ebenen und linearen)
+            Axiome der Anordnung<!-- Original: footnote ***) (PDF 229) --><fn xml:id="rosenthal-1910-fn-5">Da ein dem Verknüpfungsaxiom zweier Ebenen [I 7] analoges Axiom der Verknüpfung zweier Geraden <em>nicht</em> existiert, so muß man die Axiome der Anordnung verwenden, deren letztes ja in der Tat zugleich die Geraden einer Ebene miteinander verknüpft.</fn> benötigen (vgl. das weiter unten Ausgeführte).
+        </p>
+    </section>
+
+    <!-- Original: II. (Roman numeral; PreTeXt numbers it 2) -->
+    <section xml:id="rosenthal-1910-section-2">
+        <title/>
+        <p>
+            Wenn es sich um die axiomatische Begründung der <em>Planimetrie</em>
+            handelt, so wird man auf eine Herbeiziehung räumlicher Axiome
+            verzichten müssen. Aus diesem Grunde verliert der unter <xref ref="rosenthal-1910-section-1" text="custom">I</xref> bewiesene Satz
+            im Rahmen der <em>Planimetrie</em> seine Geltung. Man muß also beim
+            axiomatischen Aufbau der <em>Planimetrie</em> zur Hilbertschen Fassung des <em>zweiten</em>
+            Teiles von I 3 zurückkehren. Dagegen kann man <em>hier</em>, im Bereiche der
+            <em>ebenen</em> Geometrie, nunmehr den <em>ersten</em><!-- letter-spaced in the original --> Teil von I 3 (<q>Auf einer Geraden
+            gibt es stets wenigstens zwei Punkte</q>) <em>durch das sehr viel weniger fordernde
+            Axiom ersetzen</em>:
+        </p>
+        <p>
+            <!-- "einen" is also letter-spaced inside the italic line (PDF 229). -->
+            <em>Auf einer Geraden gibt es stets wenigstens einen Punkt.</em>
+        </p>
+        <p>
+            Die ganze ebene Geometrie nämlich bezieht sich nur auf solche
+            Gebilde, die in der gegebenen Ebene liegen; speziell liegen alle zu betrachtenden
+            Geraden in der gegebenen Ebene. Deshalb gelingt <em>hier</em> auf Grund
+            der ebenen und linearen Axiome der Verknüpfung und Anordnung<!-- Original: footnote †) (PDF 229) --><fn xml:id="rosenthal-1910-fn-6">Es werden zum Beweise die Axiome I 1, 2, 3b; II 1, 2, 4 benötigt.</fn>, wie
+            schon oben angedeutet, und zwar ohne Zuhilfenahme eines neuen (fremden)
+            Axioms, der Beweis des folgenden <em>Satzes</em><!-- letter-spaced in the original -->:
+        </p>
+
+        <!-- Original: unnumbered statement in italics, introduced as "des folgenden Satzes", page 225 (PDF 229) -->
+        <theorem xml:id="rosenthal-1910-theorem-line-two-points">
+            <statement>
+                <!-- In the italic statement, "ein" and "zwei" are also letter-spaced (PDF 229). -->
+                <p>
+                    Wenn auf einer Geraden ein Punkt existiert, so gibt es auf dieser
+                    Geraden wenigstens zwei Punkte.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 226 (PDF 230) -->
+        <!-- Original: "Beweis:" (letter-spaced run-in) -->
+        <proof>
+            <p>
+                Nach I 3b gibt es in der Ebene drei nicht auf einer
+                Geraden gelegene Punkte: <m>A, B, C</m>.<!-- Original: footnote *) (PDF 230) --><fn xml:id="rosenthal-1910-fn-7">I 3b ist unabhängig von der oben gegebenen Fassung von 1 3a!<!-- As printed: "1 3a" with the digit 1 (zoomed at 600 dpi, PDF 230), where the axiom group is elsewhere the Roman numeral I --></fn> Davon sei <m>A</m> der nach Voraussetzung
+                auf unserer gegebenen Geraden <m>a</m> gelegene Punkt.<!-- Original: footnote **) (PDF 230) --><fn xml:id="rosenthal-1910-fn-8">Vgl. <xref ref="rosenthal-1910-figure-2" text="custom">Fig. 2</xref>.</fn> Wenn einer der
+                beiden anderen Punkte ebenfalls auf <m>a</m> läge, so hätten
+                wir unser Ziel erreicht. Es
+                mögen nun also <m>B</m> und <m>C</m>
+                <em>nicht</em> auf <m>a</m> liegen. Es existieren demnach drei voneinander
+                und von <m>a</m> verschiedene
+                Gerade: <m>\overline{AB}</m>, <m>\overline{BC}</m> und <m>\overline{CA}</m>
+                (I 1). Nach II 2 und II 1
+                gibt es dann sicher auf der Geraden <m>\overline{AC}</m> einen (von <m>B</m> verschiedenen)
+                Punkt <m>D</m>, sodaß <m>A</m> zwischen <m>D</m> und <m>C</m> liegt. Es existiert also die von
+                <m>a</m>, <m>\overline{AB}</m>, <m>\overline{AC}</m> und <m>\overline{BC}</m> verschiedene Gerade <m>\overline{BD}</m> (I 1 u. I 2). Wenn wir also
+                II 4 auf das Dreieck (<m>DBC</m>) anwenden, so ergibt sich, daß <m>a</m> (da nicht
+                durch <m>B</m> gehend) durch einen Punkt (<m>E</m>) entweder der Strecke <m>\overline{DB}</m> oder
+                der Strecke <m>\overline{BC}</m> hindurchgeht. Also liegen auf <m>a</m> die beiden Punkte <m>A</m>
+                und <m>E</m>, q. e. d.
+            </p>
+            <!-- Original: Fig. 2, set beside the text at the top of page 226 (PDF 230) -->
+            <figure xml:id="rosenthal-1910-figure-2">
+                <caption/>
+                <image source="rosenthal-1910-figure-2" width="55%">
+                    <description><p>
+                        A horizontal line through the points D, A, C, with A between D and C. A
+                        second line a passes through A and rises to the upper right. The point B
+                        lies above, to the right; segments join B to A and B to C, and a line
+                        through D and B crosses the line a at the point E.
+                    </p></description>
+                </image>
+            </figure>
+        </proof>
+    </section>
 </chapter>
