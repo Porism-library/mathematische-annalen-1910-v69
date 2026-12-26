@@ -2,7 +2,147 @@
 <chapter xml:id="brouwer-1910-2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über eineindeutige, stetige Transformationen von Flächen in sich.</title>
     <author>L. E. J. Brouwer</author>
+    <!-- Byline as printed: "Von L. E. J. Brouwer in Amsterdam." -->
+
+    <!-- page 176 (PDF 180) -->
+    <p xml:id="brouwer-1910-2-p-1">
+        Einer freundlichen Anregung von Herrn Hilbert folgend referiere ich hier kurz über Untersuchungen, welche ich in den Amsterdamer Berichten<!-- Original: footnote *) (PDF 180) --><fn xml:id="brouwer-1910-2-fn-1"><pubtitle>Amsterdamer Berichte</pubtitle>, holländische Ausgabe XVII 2, S. 741; XVIII 1, S. 106; englische Ausgabe XI 2, S. 788; XII 1, S. 286; und weitere demnächst erscheinende Fortsetzungen.</fn> veröffentliche, und welche darauf abzielen, daß eine willkürliche eineindeutige, stetige, und ohne Verrückung der Fixpunkte stetig erreichbare Transformation einer zweiseitigen Fläche in sich in eine Translation umgesetzt wird, nachdem man die Fläche in Teilgebiete zerlegt und diese Teilgebiete nötigenfalls durch Abwickelung erweitert hat.
+    </p>
     <p>
-        Not yet transcribed (printed pages 176-180).
+        Die Untersuchungen stützen sich in ausgiebigster Weise auf die Schoenfliessche Theorie der Analysis Situs, erfordern aber eine eingehendere Analyse der Begriffe der <em>geschlossenen Kurve</em> und des <em>Kurvenbogens</em>, welche den eigentümlichen Gestalten, auf welche ich in meiner Note zur Analysis Situs (<pubtitle>Math. Ann.</pubtitle>, Bd. 68, S. 422)<!-- XREF: Math. Ann. Bd. 68, not in this book --> hingewiesen habe, Rechnung trägt.
+    </p>
+    <p>
+        Unter einer <em>geschlossenen Kurve</em> auf einer im Sinne der Analysis Situs willkürlichen Fläche verstehen wir eine geschränkte, perfekte, zusammenhängende Menge, welche die Punkte einer sie approximierenden Umgebung so in zwei Gebiete zerlegt, daß jeder Punkt der Menge gemeinsamer Grenzpunkt dieser beiden Gebiete ist.
+    </p>
+    <p>
+        M. a. W. die geschlossene Kurve besitzt zwei <em>Konturen</em> von erreichbaren Punkten; auf jeder von diesen kann man den zyklischen Ordnungstypus <m>\eta</m> der erreichbaren Punkte konstruieren. Durch zwei Schnitte wird dieser Ordnungstypus in zwei Teilmengen zerlegt; die Ableitung einer solchen Teilmenge nennen wir, wenn sie nicht mit der ganzen geschlossenen Kurve identisch ist, einen <em>eigentlichen Kurvenbogen</em>.
+    </p>
+
+    <!-- page 177 (PDF 181) -->
+    <p>
+        Ein eigentlicher Kurvenbogen, oder kurzweg Kurvenbogen, bewirkt weder für die ganze Fläche, noch für die Punkte einer sie approximierenden Umgebung eine Gebietsteilung, m. a. W. besitzt nur <em>eine einzige Kontur</em>; es fragt sich nun, wann ein geschränktes, abgeschlossenes, nirgends dichtes Kontinuum <m>K</m> mit einer einzigen Kontur als Kurvenbogen zu betrachten ist. Die Antwort lautet folgendermaßen:
+    </p>
+    <p>
+        Man konstruiere auf der Kontur den zyklischen Ordnungstypus <m>\eta_e</m> der erreichbaren Punkte. Es kann nun vorkommen, daß ein zwischen einem nach rechts und einem nach links gerichteten Schnitte enthaltenes Teilsegment von <m>\eta_e</m> die ganze Menge <m>K</m> als Ableitung besitzt. Ein solches Teilsegment heiße eine <q><em>vollständige Teilkontur</em></q>. <m>K</m> ist nun dann und nur dann ein Kurvenbogen, wenn man in ihm zwei vollständige Teilkonturen bestimmen kann, welche entweder völlig getrennt sind, oder höchstens zwei sich unbeschränkt zusammenziehende Teilsegmente gemeinschaftlich haben.<!-- Original: footnote *) (PDF 181) --><fn xml:id="brouwer-1910-2-fn-2">Es kommt auf dasselbe hinaus, einer gewissen vollständigen Teilkontur <m>k</m> die Bedingung aufzuerlegen, daß keine abgeschlossene zusammenhängende <em>Teil</em>menge von <m>K</m> existiert, welche von <m>k</m> sowohl ein Anfangs-, wie ein Endsegment besitzt.</fn>
+    </p>
+    <p>
+        Die Kurvenbogen lassen sich unterscheiden in <em>singuläre</em> und <em>nichtsinguläre</em>.
+    </p>
+    <p>
+        Letztere besitzen zwei <em>Enden</em> <m>E_1</m> und <m>E_2</m>, welche voneinander getrennt sind und die Kontur außerhalb der Enden in zwei vollständige Teilkonturen zerlegen. Weiter kann man sie nach Tilgung der Enden in mannigfacher Weise zerlegen in einen Ordnungstypus <m>{}^{*}\omega + \omega</m> von ebenfalls nichtsingulären Teilkurvenbogen, welche auf jeder Seite gegen ein Ende konvergieren, während jeder von ihnen wenigstens einen Punkt besitzt, welcher außerhalb aller der übrigen liegt.
+    </p>
+    <p>
+        Jede auf einer der beiden vollständigen Teilkonturen gegen ein Ende konvergierende Fundamentalreihe von erreichbaren Punkten bestimmt durch eine Teilreihe eine Fundamentalreihe von Teilkurvenbogen der eben<!-- The n of "eben" is damaged in the print (PDF 181) --> genannten Art; jeder Teilkurvenbogen enthält sodann einen Punkt der Teilreihe, und jeder Punkt der Teilreihe liegt in einem und nur in einem der Teilkurvenbogen; weiter kann man mittels dieser Teilkurvenbogen leicht eine mit der ersten <em>zusammengehörige</em> Fundamentalreihe von erreichbaren Punkten auf der anderen vollständigen Teilkontur konstruieren.
+    </p>
+    <p>
+        Jede vollständige Teilkontur eines singulären Kurvenbogens enthält wenigstens einen nach rechts bzw. nach links gerichteten <em>singulären Schnitt</em>, d. h. einen Schnitt, der ein gewisses ihm beim Umlaufe rechts bzw. links herum unmittelbar vorangehendes Segment des Ordnungstypus <m>\eta_e</m> ganz enthält. Der singuläre Schnitt ist ein <em>spezieller singulärer Kurvenbogen</em> d. h. ein solcher, <em>der sich nicht in zwei Teilkurvenbogen zerlegen läßt</em>.
+    </p>
+
+    <!-- page 178 (PDF 182) -->
+    <p>
+        Auf der Kontur eines <em>speziellen singulären Kurvenbogens</em> kann es mehr als zwei voneinander getrennte vollständige Teilkonturen geben. In meiner Note zur Analysis Situs finden sich Beispiele mit drei und mit vier vollständigen Teilkonturen. Eine solche vollständige Teilkontur enthält sodann immer einen Schnitt, welcher mit dem ganzen Kurvenbogen identisch ist.
+    </p>
+    <p>
+        Zu einer Fundamentalreihe von erreichbaren Punkten, welche auf einer vollständigen Teilkontur gegen einen singulären Schnitt konvergieren, gibt es niemals eine mit ihr zusammengehörige Fundamentalreihe von erreichbaren Punkten auf einer anderen vollständigen Teilkontur.
+    </p>
+
+    <!-- A wider space separates this paragraph from the one before (PDF 182) -->
+    <p>
+        Diese vorangehenden Begriffe werden benutzt bei der Untersuchung der eineindeutigen, stetigen, und ohne Verrückung der Fixpunkte stetig erreichbaren Transformationen einer zweiseitigen Fläche in sich; mit ihrer Hilfe wird nämlich zunächst folgender Hilfssatz bewiesen:
+    </p>
+    <!-- Original: unnumbered, unheaded statement in italics within quotation marks, introduced in the text as "folgender Hilfssatz" -->
+    <lemma xml:id="brouwer-1910-2-hilfssatz">
+        <statement>
+            <p>
+                <q>Tritt bei einer Transformation der genannten Art ein invariantes Kontinuum mit einer einzigen Kontur auf, so enthält es dann wenigstens einen invarianten Punkt, wenn es entweder in einer Kreisfläche enthalten, oder nirgends dicht und in einer Parabelfläche enthalten ist.</q><!-- Original: footnote *) (PDF 182) --><fn xml:id="brouwer-1910-2-fn-3">Die Forderung, daß die Transformation ohne Verrückung der Fixpunkte stetig erreichbar sein muß, ist übrigens für diesen Satz nicht notwendig.</fn>
+            </p>
+        </statement>
+    </lemma>
+    <p>
+        Sodann konstruieren wir zu einem willkürlichen nicht invarianten Punkt der Fläche ein diesen Punkt enthaltendes <em>Transformationsfeld <m>D</m></em>, d. h. ein Gebiet, das ganz außerhalb seines Bildgebietes liegt, aber diese Eigenschaft verliert durch jede Ausdehnung, welche entweder direkt oder nach unendlich kleiner Abänderung der Grenze mit ihm vorgenommen wird.
+    </p>
+    <p>
+        Wenn wir nun unter einer <em><m>J</m>-Menge</em> eine nur invariante Punkte enthaltende Kontur verstehen (welche sich auch auf einen einzigen Punkt zusammenziehen kann), so ist unser wieder mittels der Theorie des Kurvenbogens erreichtes Endresultat, daß wir das Transformationsfeld immer in einer der folgenden Gestalten erhalten können:
+    </p>
+    <!-- "Erster Fall." and "Zweiter Fall." are letter-spaced (gesperrt) run-in words in the original, kept as emphasized words of their paragraphs -->
+    <p xml:id="brouwer-1910-2-erster-fall">
+        <em>Erster Fall.</em> Es bestimmt ein Restgebiet <m>R</m>, welches den Zusammenhang des Restgebietes eines Loches besitzt.<!-- Original: footnote **) (PDF 182) --><fn xml:id="brouwer-1910-2-fn-4">Das Loch kann auch an einen Rand grenzen, und dementsprechend das Restgebiet den Zusammenhang der Fläche selbst besitzen.</fn>
+    </p>
+    <p>
+        Ist dann die Grenze von <m>R</m> die volle Grenze von <m>D</m>, so wird diese gebildet von zwei, zwischen denselben beiden <m>J</m>-Mengen als Enden oder zwischen einer und derselben <m>J</m>-Menge als Ende und einem und demselben Rande verlaufenden, außerhalb dieser Enden einfachen Kurvenbogen, deren einer das Bild des anderen ist.
+    </p>
+    <p>
+        Ist aber die Grenze von <m>R</m> nicht die volle Grenze von <m>D</m>, so wird
+        <!-- page 179 (PDF 183) -->
+        diese gebildet entweder von zwei zusammenziehbaren, einfachen, geschlossenen Kurven, deren eine das Bild der anderen ist, oder von zwei sich schließenden einfachen Kurvenbogen, deren einer das Bild des anderen ist.
+    </p>
+    <p>
+        Diese beiden sich schließenden Kurvenbogen verlaufen entweder zwischen denselben beiden miteinander zusammenhängenden <m>J</m>-Mengen als Enden, oder zwischen demselben Rande und derselben mit diesem Rande zusammenhängenden <m>J</m>-Menge, oder schließlich rücken beide auf beiden Seiten in einen und denselben Rand. Ihre Konturen sind zusammenziehbar.
+    </p>
+    <p xml:id="brouwer-1910-2-zweiter-fall">
+        <em>Zweiter Fall.</em> Es bestimmt kein Restgebiet, welches den Zusammenhang des Restgebietes eines Loches besitzt. Es besitzt also wenigstens eine nicht zusammenziehbare Kontur.
+    </p>
+    <p>
+        Die Grenze von <m>D</m> wird dann gebildet entweder von zwei nicht zusammenziehbaren, einfachen, geschlossenen Kurven, deren eine das Bild der anderen ist, oder wieder von zwei sich schließenden einfachen Kurvenbogen, deren einer das Bild des anderen ist.
+    </p>
+    <p>
+        Diese beiden sich schließenden Kurvenbogen verlaufen hier entweder zwischen denselben beiden miteinander zusammenhängenden <m>J</m>-Mengen, oder zwischen demselben Rande und derselben mit einem Rande zusammenhängenden <m>J</m>-Menge, oder schließlich zwischen denselben beiden Rändern (welche auch identisch sein können). Ihre Konturen sind nicht zusammenziehbar.
+    </p>
+
+    <!-- A wider space separates this paragraph from the one before (PDF 183) -->
+    <p>
+        Unterziehen wir nun das Feld <m>D</m> unbeschränkt immer wieder der Transformation selbst, sowie ihrer inversen, so konstruieren wir, indem wir eventuell die Fläche durch Abwickelung erweitern, einen Ordnungstypus <m>{}^{*}\omega + \omega</m> von Bildern von <m>D</m>, welche außerhalb voneinander liegen, und zusammen ein Gebiet <m>B</m> ausfüllen, in dem außerhalb der Grenze die Transformation eineindeutiges und für jede abgeschlossene Teilmenge gleichmäßig stetiges Bild ist einer <em>Translation</em> der Cartesischen Ebene in sich oder des Kreiszylinders in sich.
+    </p>
+    <p>
+        Und die ganze Fläche läßt sich in solche Gebiete zerlegen.
+    </p>
+
+    <!-- A wider space separates this paragraph from the one before (PDF 183) -->
+    <p>
+        Als Nebenresultate kommen bei dieser Analyse folgende, in meiner zweiten Mitteilung über endliche kontinuierliche Gruppen<!-- Original: footnote *) (PDF 183) --><fn xml:id="brouwer-1910-2-fn-5">Dieser Band, <xref ref="brouwer-1910-4" text="custom">nächster Aufsatz</xref>.</fn> zur Anwendung gelangende Sätze heraus:
+    </p>
+    <!-- Original: unnumbered, unheaded statement in italics within quotation marks (the first of four "Sätze") -->
+    <theorem xml:id="brouwer-1910-2-satz-1">
+        <statement>
+            <p>
+                <q>Jede eineindeutige, stetige Transformation der Cartesischen Ebene in sich, welche den Umlaufssinn nicht ändert, ist entweder über die ganze
+                <!-- page 180 (PDF 184) -->
+                Ebene eineindeutiges, stetiges Bild einer Translation, oder läßt wenigstens einen Punkt invariant.</q>
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: unnumbered, unheaded statement in italics within quotation marks -->
+    <theorem xml:id="brouwer-1910-2-satz-2">
+        <statement>
+            <p>
+                <q>Jede eineindeutige, stetige Transformation der Kugel in sich, welche den Umlaufssinn nicht ändert, läßt wenigstens einen Punkt invariant.</q>
+            </p>
+        </statement>
+    </theorem>
+    <!-- Original: unnumbered, unheaded statement in italics within quotation marks -->
+    <theorem xml:id="brouwer-1910-2-satz-3">
+        <statement>
+            <p>
+                <q>Jede eineindeutige, stetige Transformation der projektiven Ebene in sich läßt wenigstens einen Punkt invariant.</q>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Die Sätze gelten <em>nicht</em> für Transformationen, welche den Umlaufssinn ändern; Beispiele davon sind leicht beizubringen.
+    </p>
+    <p>
+        Der die Kugel betreffende Satz läßt sich in folgender Weise erweitern:
+    </p>
+    <!-- Original: unnumbered, unheaded statement in italics within quotation marks -->
+    <theorem xml:id="brouwer-1910-2-satz-4">
+        <statement>
+            <p>
+                <q>Jede eineindeutige, stetige Transformation einer Kugel gerader Dimensionenzahl in sich, welche den Sinn der Indikatrix nicht ändert, oder einer Kugel ungerader Dimensionenzahl in sich, welche den Sinn der Indikatrix umkehrt, läßt wenigstens einen Punkt invariant.</q>
+            </p>
+        </statement>
+    </theorem>
+    <!-- Place and date at the end of the article, letter-spaced (gesperrt) in the original -->
+    <p>
+        Amsterdam, August 1909.
     </p>
 </chapter>
