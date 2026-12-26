@@ -1,0 +1,10 @@
+entry: hafen-1910
+decisions:
+  - pdf_page: 525
+    where: "§ 2, first line of the page: \"wenn ξ² ≷ a² ist\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed at 300 dpi (the largest zoom allows): the sign is two strokes, a compressed > over a <, the same height as the neighbouring letters. That is how this type sets ≷. A ⋛ would be visibly taller, with a separate = bar between the two parts, and there is none. Either sign gives the same sense here (Ψ satisfies I–III on both sides of a²), so the transcription keeps \\gtrless."
+summary: "Codex found nothing. Claude's single low-confidence finding (≷ against ⋛ on PDF 525) was checked on the scan and rejected: the glyph is a two-part ≷. The transcription is unchanged."
