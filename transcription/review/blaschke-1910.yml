@@ -1,0 +1,10 @@
+entry: blaschke-1910
+decisions:
+  - pdf_page: 212
+    where: "p. 208, line 9, 'daß gleichen Strecken ... wieder gleiche', left side of the first equation"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed at 300 dpi, the first m_1' carries a short bar under the m only. It has the same length, weight and height as the printed underbars under the right-hand pair. It is not part of the long pencil strokes elsewhere on the page ('bezogen sind', 'eineindeutig und stetig'). So the page prints m' m̲_1'. Three lines earlier the same segment is printed m'm_1' with no bar, so this is a misprint, and the misprint rule keeps it as printed. The transcription already does that and has a comment; the context makes the intended segment clear."
+summary: "There was one finding, on PDF 212. The underbar under the first m_1' is printed, not a pencil mark. It is a probable misprint and is already kept as printed with a comment, so the finding is rejected. The transcription is unchanged."
