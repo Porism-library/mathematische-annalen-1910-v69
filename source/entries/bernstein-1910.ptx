@@ -140,7 +140,8 @@
                 Il en résulte que le second membre <m>Q</m> de l'équation ne peut pour aucunes valeurs de <m>\frac{\partial u}{\partial x}</m>, <m>\frac{\partial u}{\partial y}</m> devenir <em>inférieur</em> à un nombre négatif <m>-P</m>. La géometrie<!-- As printed: "géometrie" --> analytique nous apprend à calculer ce nombre <m>P</m>; c'est le maximum de l'expression
                 <md>
                     <!-- The page shows a stray mark, like a small raised ζ, after the first a_1 of the numerator (PDF 90); read as a_1 e^2. -->
-                    <mrow>\frac{a_1 e^2 - 2b_1 de + c_1 d^2}{a_1 c_1 - b_1^2} + 8Mgu.</mrow>
+                    <!-- As printed: "e_1 d^2" in the numerator, for c_1 d^2 (PDF 90). -->
+                    <mrow>\frac{a_1 e^2 - 2b_1 de + e_1 d^2}{a_1 c_1 - b_1^2} + 8Mgu.</mrow>
                 </md>
                 On a donc <m>Q \geqq -P</m>.
             </p>
@@ -167,7 +168,7 @@
                 </md>
                 Ainsi nous avons trouvé la limite extrême négative de <m>\frac{\partial Z}{\partial \varrho}</m>; en employant le même procédé nous obtiendrons la limite supérieure positive. En effet, posons
                 <md>
-                    <mrow>Z = -n - \alpha + \alpha \log \frac{1}{1 - u},</mrow>
+                    <mrow>Z = -n - \alpha + \alpha \log \frac{1}{1 - u'},</mrow>
                 </md>
             </p>
             <p>
@@ -1402,7 +1403,8 @@
                 </md>
                 où
                 <md>
-                    <mrow>\varphi(v, \alpha) = \amp [F(r_0 + v, s_0 + v, t_0 + v, p_0 + v, q_0 + v, x, y, \alpha)]_{R_1' r_1'}^{(0,1)}</mrow>
+                    <!-- As printed: no closing parenthesis after α before the bracket (PDF 120). -->
+                    <mrow>\varphi(v, \alpha) = \amp [F(r_0 + v, s_0 + v, t_0 + v, p_0 + v, q_0 + v, x, y, \alpha]_{R_1' r_1'}^{(0,1)}</mrow>
                     <mrow>\amp - [F(r_0, s_0, t_0, p_0, q_0, x, y, \alpha_0)]_{R_1' r_1'}^{(0,1)} - v \Bigl\{[F'_{r_0}]_{R_1' r_1'}^{(0,1)} + [F'_{s_0}]_{R_1' r_1'}^{(0,1)} + [F'_{t_0}]_{R_1' r_1'}^{(0,1)}</mrow>
                     <mrow>\amp + [F'_{p_0}]_{R_1' r_1'}^{(0,1)} + [F'_{q_0}]_{R_1' r_1'}^{(0,1)} + [F'_{z_0}]_{R_1' r_1'}^{(0,1)}\Bigr\},</mrow>
                 </md>
@@ -1894,7 +1896,7 @@
                 <!-- page 129 (PDF 133) -->
                 Comme au <xref ref="bernstein-1910-art-16" text="custom">§ 16</xref>, on tire de là une limite supérieure de <m>-\frac{\partial z}{\partial \varrho}</m> sur le contour, et de la même façon, par le changement de fonction
                 <md>
-                    <mrow>z = -n - \alpha + \alpha \log \frac{1}{1 - u},</mrow>
+                    <mrow>z = -n - \alpha + \alpha \log \frac{1}{1 - u'},</mrow>
                 </md>
                 on trouve une limite supérieure de <m>+\frac{\partial z}{\partial \varrho}</m>.
             </p>
