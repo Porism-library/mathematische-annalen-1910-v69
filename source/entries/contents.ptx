@@ -1,7 +1,151 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="contents" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page [III] (PDF 3) -->
     <title>Inhalt des neunundsechzigsten Bandes</title>
-    <p>
-        Not yet transcribed (printed pages III-IV).
+    <!-- Layout: authors' names in bold (alert); dotted leaders to the page numbers are typography and left out; the short rule under the subtitle is ornament. Each page number is a link to the article it names. -->
+    <p xml:id="contents-subtitle">
+        (In alphabetischer Ordnung.)
     </p>
+    <tabular>
+        <col width="88%"/>
+        <col width="12%" halign="right"/>
+        <row header="yes">
+            <cell/>
+            <cell>Seite</cell>
+        </row>
+        <row>
+            <cell><alert>Bernstein, Serge,</alert> à Charkow (Russie). Sur la généralisation du problème de Dirichlet. (Deuxième partie)</cell>
+            <cell><xref ref="bernstein-1910" text="custom">82</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Bilimowitsch, A.,</alert> in Kiew. Die Bewegungsgleichungen konservativer Systeme mit linearen Bewegungsintegralen</cell>
+            <cell><xref ref="bilimowitsch-1910" text="custom">586</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Blaschke, W.,</alert> in Bonn. Über einige unendliche Gruppen von orientierten Berührungstransformationen in der Ebene. (Mit 6 Figuren im Text)</cell>
+            <cell><xref ref="blaschke-1910" text="custom">204</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Brill, A.,</alert> in Tübingen. Über den Weierstraßschen Vorbereitungssatz</cell>
+            <cell><xref ref="brill-1910" text="custom">538</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Brouwer, L. E. J.,</alert> in Amsterdam. Beweis des Jordanschen Kurvensatzes. (Mit 5 Figuren im Text)</cell>
+            <cell><xref ref="brouwer-1910" text="custom">169</xref></cell>
+        </row>
+        <!-- The next three rows begin with a long rule standing for the author's name (Brouwer). -->
+        <row>
+            <!-- "Über": the page prints the r broken, so that it reads "Übei". "eindeutige" is as printed (the article's own title has "eineindeutige"). -->
+            <cell><mdash/><mdash/><mdash/> Über eindeutige, stetige Transformationen von Flächen in sich</cell>
+            <cell><xref ref="brouwer-1910-2" text="custom">176</xref></cell>
+        </row>
+        <row>
+            <cell><mdash/><mdash/><mdash/> Berichtigung dazu</cell>
+            <cell><xref ref="brouwer-1910-5" text="custom">592</xref></cell>
+        </row>
+        <row>
+            <cell><mdash/><mdash/><mdash/> Die Theorie der endlichen kontinuierlichen Gruppen, unabhängig von den Axiomen von Lie. (Zweite Mitteilung)</cell>
+            <cell><xref ref="brouwer-1910-4" text="custom">181</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Dehn, M.,</alert> in Münster i/W. Über die Topologie des dreidimensionalen Raumes. (Mit 16 Figuren im Text)</cell>
+            <cell><xref ref="dehn-1910" text="custom">137</xref></cell>
+        </row>
+        <row>
+            <!-- "in": a speck above the n makes it look like "iñ". -->
+            <cell><alert>Faber, G.,</alert> in Stuttgart. Über stetige Funktionen. (Zweite Abhandlung.) (Mit 3 Figuren im Text)</cell>
+            <cell><xref ref="faber-1910" text="custom">372</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Field, P.,</alert> of Ann Arbor (U. S. A.). On the Circuits of a plane Curve. II. (Mit 5 Figuren im Text)</cell>
+            <cell><xref ref="field-1910" text="custom">218</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Haar, A.,</alert> in Göttingen. Zur Theorie der orthogonalen Funktionensysteme. (Erste Mitteilung)</cell>
+            <cell><xref ref="haar-1910" text="custom">331</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Hafen, M.,</alert> in Wien. Studien über einige Probleme der Potentialtheorie. (Mit 3 Figuren im Text)</cell>
+            <cell><xref ref="hafen-1910" text="custom">517</xref></cell>
+        </row>
+        <row>
+            <!-- "Grundlagen": hyphenated at the line end ("Grund-" / "lagen"); the entry under Toeplitz prints "Grundlagen". -->
+            <cell><alert>Hellinger, E.,</alert> in Marburg a. d. L. und <alert>Toeplitz, O.,</alert> in Göttingen. Grundlagen für eine Theorie der unendlichen Matrizen</cell>
+            <cell><xref ref="hellinger-1910" text="custom">289</xref></cell>
+        </row>
+        <row>
+            <!-- "Dirichletsche": a speck below the i. -->
+            <cell><alert>Holmgren, E.,</alert> in Upsala. Das Dirichletsche Prinzip und die Theorie der linearen Integralgleichungen</cell>
+            <cell><xref ref="holmgren-1910" text="custom">498</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Klein, F.,</alert> in Göttingen. Bericht über den Stand der Herausgabe von Gauß' Werken. Achter Bericht</cell>
+            <cell><xref ref="klein-1910" text="custom">444</xref></cell>
+        </row>
+        <!-- page IV (PDF 4) -->
+        <!-- The column head "Seite" is repeated at the top of page IV; it is printed once here. -->
+        <row>
+            <cell><alert>Knopp, K.,</alert> in Tsingtau. Nichtfortsetzbare Dirichletsche Reihen</cell>
+            <cell><xref ref="knopp-1910" text="custom">284</xref></cell>
+        </row>
+        <row>
+            <!-- "Hilbert": stray marks over the e and among the leaders after the word. -->
+            <cell><alert>Koch von, H.,</alert> à Stockholm. Sur un théorème de M. Hilbert</cell>
+            <cell><xref ref="koch-1910" text="custom">266</xref></cell>
+        </row>
+        <row>
+            <!-- Stray marks (a reader's?) around "Uniformisierung" and "(Mit 18 Figuren im Text)"; the digits 18 are legible under them. -->
+            <cell><alert>Koebe, P.,</alert> in Göttingen. Über die Uniformisierung der algebraischen Kurven. II. (Mit 18 Figuren im Text)</cell>
+            <cell><xref ref="koebe-1910" text="custom">1</xref></cell>
+        </row>
+        <row>
+            <!-- "Integralgleichungen": hyphenated at the line end ("Integral-" / "gleichungen"); the entry under Holmgren prints "Integralgleichungen". -->
+            <cell><alert>Landsberg, G.,</alert> in Kiel. Theorie der Elementarteiler linearer Integralgleichungen. (Mit 1 Figur im Text)</cell>
+            <cell><xref ref="landsberg-1910" text="custom">227</xref></cell>
+        </row>
+        <row>
+            <!-- "Charlottenburg", "zweidimensionalen": specks over the C and the i. -->
+            <cell><alert>Lichtenstein, L.,</alert> in Charlottenburg. Über das Verschwinden der ersten Variation bei zweidimensionalen Variationsproblemen</cell>
+            <cell><xref ref="lichtenstein-1910" text="custom">514</xref></cell>
+        </row>
+        <row>
+            <!-- "i. E.": the period after the i is faint and low, but present. -->
+            <cell><alert>Reye, Th.,</alert> in Straßburg i. E. Über die Kongruenz der Hauptachsen eines Komplexbündels</cell>
+            <cell><xref ref="reye-1910" text="custom">550</xref></cell>
+        </row>
+        <row>
+            <!-- "Untersuchungen": a speck below the h. -->
+            <cell><alert>Riesz, Friedrich,</alert> in Budapest. Untersuchungen über Systeme integrierbarer Funktionen</cell>
+            <cell><xref ref="riesz-1910" text="custom">449</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Rosenthal, A.,</alert> in München. Über das dritte Hilbertsche Axiom der Verknüpfung. (Mit 2 Figuren im Text)</cell>
+            <cell><xref ref="rosenthal-1910" text="custom">223</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Salkowski, E.,</alert> in Charlottenburg. Beiträge zur Kenntnis der Bertrandschen Kurven. (Mit 6 Figuren im Text)</cell>
+            <cell><xref ref="salkowski-1910" text="custom">560</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Schweitzer, A. R.,</alert> of Chicago (U. S. A.). On the Genesis of the Middle Product in Grassmann's Extensive Algebra</cell>
+            <cell><xref ref="schweitzer-1910" text="custom">580</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Toeplitz, O.,</alert> in Göttingen und <alert>Hellinger, E.,</alert> in Marburg a. d. L. Grundlagen für eine Theorie der unendlichen Matrizen</cell>
+            <cell><xref ref="hellinger-1910" text="custom">289</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Zindler, K.,</alert> in Innsbruck. Bemerkungen zum Berichte des Herrn Sannia über seine Arbeiten zur differentiellen Liniengeometrie</cell>
+            <cell><xref ref="zindler-1910" text="custom">446</xref></cell>
+        </row>
+        <row>
+            <!-- The names are letter-spaced (gesperrt) on the page. -->
+            <cell>Berichtigung von <em>Paul Koebe</em></cell>
+            <cell><xref ref="koebe-1910-2" text="custom">81</xref></cell>
+        </row>
+        <row>
+            <cell>Berichtigung von <em>L. E. J. Brouwer</em></cell>
+            <cell><xref ref="brouwer-1910-3" text="custom">180</xref></cell>
+        </row>
+    </tabular>
 </preface>
