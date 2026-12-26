@@ -1,8 +1,280 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="schweitzer-1910" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 580 (PDF 584) -->
     <title>On the Genesis of the Middle Product in Grassmann's Extensive Algebra.</title>
+    <!-- Byline as printed: "By A. R. Schweitzer of Chicago (U. S. A.)." (name in small capitals) -->
     <author>A. R. Schweitzer</author>
-    <p>
-        Not yet transcribed (printed pages 580-585).
-    </p>
+
+    <!-- Original: § 1. -->
+    <section xml:id="schweitzer-1910-sec-1">
+        <title/>
+
+        <p>
+            In the <pubtitle>Mathematische Annalen</pubtitle>, vol. 12 (1877), p. 375<!-- XREF: Mathematische Annalen, Band 12, not in this book -->, Grassmann
+            defines the middle product of two vectors as a <sq>formal</sq> sum of their outer
+            and inner products, viz.
+            <md>
+                <mrow>ab = \lambda[a \cdot b] + \mu'[a \mid b],</mrow>
+            </md>
+            and by the suitable selection of constants in this definition he defines
+            the quaternion as a middle product of two three-dimensional vectors.
+            Grassmann's middle product has been recently brought into prominence
+            by H. E. Timerding.<!-- Original: footnote *) (PDF 584) --><fn xml:id="schweitzer-1910-fn-1">See his <q><pubtitle>Geometrie der Kräfte</pubtitle></q> Leipzig (1908), p. 18, note. Timerding calls the middle product <q>allgemeines geometrisches Produkt</q>.</fn>
+        </p>
+
+        <p>
+            With reference to the Ausdehnungslehre proper, Grassmann's definition
+            of the middle product must be considered empirical, since the laws
+            governing the formal combination of outer and inner products are not
+            derived. A genetic determination of Grassmann's middle product on the
+            basis of his calculus we have not seen. An attempt at such determination
+            with special reference to the quaternions is outlined in this note<!-- Original: footnote **) (PDF 584); its two paragraphs are joined, since a fn holds no p. The words "first place" and "products" in the quotation are faded on the scan; their traces fit these words. --><fn xml:id="schweitzer-1910-fn-2">Our determination verifies the following remark of Clifford's (Cf. <pubtitle>Collected Works</pubtitle>, London 1882, p. 268<!-- XREF: Clifford, Mathematical Papers, London 1882, not in this book -->): <sq>The quaternion symbols do not in the first place answer to the <q>Elementargrößen</q> of the Ausdehnungslehre, but to binary products of them.</sq> Clifford's attempt to locate the quaternions in the Ausdehnungslehre was, nevertheless, unsuccessful; compare remark of the editor of his <pubtitle>Collected Works</pubtitle>, l. c., p. LXIII. We may remark here that we regard in this paper the quaternion units as expressed by four units (<m>1, i, j, k</m>); cf. Clifford, l. c., p. 273 and Lipschitz, <q><pubtitle>Untersuchungen über die Summe von Quadraten</pubtitle></q>, Bonn (1886), pp. 2, 23.</fn>.
+            Using conceptions which are current fundamentally in the Ausdehnungslehre,
+            <!-- page 581 (PDF 585): "Ausdehnungs-" / "lehre" is divided across the page turn -->
+            we show that a middle product of two four-dimensional vectors
+            arises as the result of a non-scalar solution of certain quadratic relations;<!-- Original: footnote *) (PDF 585) --><fn xml:id="schweitzer-1910-fn-3">That is, the admissibility of the middle product in question to the Ausdehnungslehre is here shown to depend on the adjunction of a certain non-scalar to the usual (real) domain of the coefficients of vectors.</fn>
+            by the proper reduction of these vectors to three dimensions, the
+            middle product obtained is a quaternion.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="schweitzer-1910-sec-2">
+        <title/>
+
+        <p>
+            <!-- "he" for "be" as printed (PDF 585) -->
+            In two dimensions, let <m>E_1, E_2</m> he perpendicular unit vectors; then
+            we define the vectors
+            <md>
+                <mrow number="yes" xml:id="schweitzer-1910-eq-1">\left\{\begin{aligned} X \amp = x_1 E_1 + x_2 E_2, \\ i' X \amp = \lambda x_a E_1 + \mu x_b E_2, \end{aligned}\right.</mrow>
+            </md>
+            where <m>\lambda, \mu</m> are constants and the indices <m>a, b</m> each have some one of the
+            values 1, 2. Then the outer product <m>[X \cdot i' X]</m> will reduce identically to
+            the form
+            <md>
+                <mrow>\varrho(x_1^2 + x_2^2) E_1 E_2 \qquad\qquad \varrho = \text{constant}</mrow>
+            </md>
+            if
+            <md>
+                <mrow>-\lambda = \mu = \varrho, \quad a = 2, \quad b = 1.</mrow>
+            </md>
+            Substituting these values in <xref ref="schweitzer-1910-eq-1"/> we find that as operators on <m>X</m>, <m>\frac{i'}{\lambda}</m> and
+            Grassmann's planar complement are equivalent. Grassmann generalizes
+            the planar complement very simply in the Ausdehnungslehre of 1862.
+        </p>
+
+        <p>
+            Another generalization of the planar complement we proceed to
+            indicate; it is suggested by the method of the preceding paragraph. Instead
+            of taking the square of the length of a two-dimensional vector as the
+            basis of our argument, we now consider the fourth power of the length
+            of a four-dimensional vector. Let <m>E_1, E_2, E_3, E_4</m> be mutually perpendicular
+            unit vectors; then as linear, monomial transformations of the vector
+            <md>
+                <mrow>X = x_1 E_1 + x_2 E_2 + x_3 E_3 + x_4 E_4</mrow>
+            </md>
+            we define<!-- Original: footnote **) (PDF 585); "fonction" as printed --><fn xml:id="schweitzer-1910-fn-4">In connection with this definition the determination of the quaternions on the basis of the general linear vector function of <m>X</m> seems interesting; possibly such a determination may be based upon the invariance of the fonction <m>(x_1^2 + x_2^2 + x_3^2 + x_4^2)^2</m>; compare Lipschitz, l. c.</fn>
+            <md>
+                <mrow number="yes" xml:id="schweitzer-1910-eq-2">\left\{\begin{aligned} i' X \amp = \lambda\ x_{a^{(1)}} E_1 + \mu\ x_{b^{(1)}} E_2 + \nu\ x_{c^{(1)}} E_3 + \omega\ x_{d^{(1)}} E_4, \\ j' X \amp = \lambda'\, x_{a^{(2)}} E_1 + \mu'\, x_{b^{(2)}} E_2 + \nu'\, x_{c^{(2)}} E_3 + \omega'\, x_{d^{(2)}} E_4, \\ k' X \amp = \lambda'' x_{a^{(3)}} E_1 + \mu'' x_{b^{(3)}} E_2 + \nu'' x_{c^{(3)}} E_3 + \omega'' x_{d^{(3)}} E_4 \end{aligned}\right.</mrow>
+            </md>
+            where <m>\lambda, \lambda', \lambda'', \mu, \mu', \mu'', \nu, \nu', \nu'', \omega, \omega', \omega''</m> are constants and the indices
+            <!-- page 582 (PDF 586) -->
+            <m>a^{(i)}, b^{(i)}, c^{(i)}, d^{(i)}</m> (<m>i = 1, 2, 3, 4</m>), each have some one of the values <m>1, 2, 3, 4</m>;
+            also the operators <m>i', j', k'</m> represent matrices.<!-- Original: footnote *) (PDF 586); "Grassman" as printed --><fn xml:id="schweitzer-1910-fn-5">Cf. Grassman, <pubtitle>Gesammelte Werke</pubtitle>, Ausdehnungslehre 1862, p. 240.<!-- XREF: Grassmann, Gesammelte mathematische und physikalische Werke, not in this book --></fn>
+        </p>
+
+        <p>
+            With reference to the determinant
+            <md>
+                <mrow>\Delta = \frac{[X \cdot i' X \cdot j' X \cdot k' X]}{[E_1 \cdot E_2 \cdot E_3 \cdot E_4]}</mrow>
+            </md>
+            the following lemmas are valid.
+        </p>
+
+        <!-- Original: Lemma I. -->
+        <lemma xml:id="schweitzer-1910-lemma-1">
+            <title>I</title>
+            <statement>
+                <p>
+                    In order that the expansion of the determinant <m>\Delta</m> contain
+                    all the fourth powers of the variables <m>x_1, x_2, x_3, x_4</m> it is necessary that
+                    the corresponding indicial matrix
+                    <md>
+                        <mrow>\begin{pmatrix} 1 \amp 2 \amp 3 \amp 4 \\ a^{(1)} \amp b^{(1)} \amp c^{(1)} \amp d^{(1)} \\ a^{(2)} \amp b^{(2)} \amp c^{(2)} \amp d^{(2)} \\ a^{(3)} \amp b^{(3)} \amp c^{(3)} \amp d^{(3)} \end{pmatrix}</mrow>
+                    </md>
+                    have distinct elements in every row and column.
+                </p>
+            </statement>
+        </lemma>
+
+        <p>
+            Hence the preceding indicial matrix is essentially of one of the
+            following types:
+            <!-- The labels I, II_1, II_2, II_3 are printed above the matrices. The mark after the last matrix is read as a full stop. -->
+            <md>
+                <mrow>\begin{array}{c} \mathrm{I} \\ \begin{pmatrix} 1 \amp 2 \amp 3 \amp 4 \\ 2 \amp 1 \amp 4 \amp 3 \\ 3 \amp 4 \amp 1 \amp 2 \\ 4 \amp 3 \amp 2 \amp 1 \end{pmatrix} \end{array}</mrow>
+                <mrow>\begin{array}{c} \mathrm{II}_1 \\ \begin{pmatrix} 1 \amp 2 \amp 3 \amp 4 \\ 2 \amp 1 \amp 4 \amp 3 \\ 3 \amp 4 \amp 2 \amp 1 \\ 4 \amp 3 \amp 1 \amp 2 \end{pmatrix} \end{array} \qquad \begin{array}{c} \mathrm{II}_2 \\ \begin{pmatrix} 1 \amp 2 \amp 3 \amp 4 \\ 2 \amp 3 \amp 4 \amp 1 \\ 3 \amp 4 \amp 1 \amp 2 \\ 4 \amp 1 \amp 2 \amp 3 \end{pmatrix} \end{array} \qquad \begin{array}{c} \mathrm{II}_3 \\ \begin{pmatrix} 1 \amp 2 \amp 3 \amp 4 \\ 2 \amp 4 \amp 1 \amp 3 \\ 3 \amp 1 \amp 4 \amp 2 \\ 4 \amp 3 \amp 2 \amp 1 \end{pmatrix} \end{array}.</mrow>
+            </md>
+            The corresponding determinants <m>\Delta(\mathrm{I})</m>, <m>\Delta(\mathrm{II}_1)</m>, <m>\Delta(\mathrm{II}_2)</m>, <m>\Delta(\mathrm{II}_3)</m> yield polynomials
+            of only two distinct types; for determinants equal to <m>\Delta(\mathrm{II}_2)</m> and
+            <m>\Delta(\mathrm{II}_3)</m> are obtained by applying to the matrix of <m>\Delta(\mathrm{II}_1)</m> the substitutions
+            <m>(1)\,(2\,3)\,(4)</m> and <m>(1)\,(2\,4\,3)</m> respectively. Matrices of type II are excluded
+            by means of the following
+        </p>
+
+        <!-- Original: Lemma II. -->
+        <lemma xml:id="schweitzer-1910-lemma-2">
+            <title>II</title>
+            <statement>
+                <p>
+                    In order that the determinant <m>\Delta</m> contain in its expansion,
+                    in addition to all the fourth powers of the variables <m>x_1, x_2, x_3, x_4</m>, all the
+                    binary products of their squares, it is necessary that the corresponding
+                    indicial matrix be of type I.
+                </p>
+            </statement>
+        </lemma>
+
+        <!-- page 583 (PDF 587) -->
+        <p>
+            On the basis of the preceding lemmas we now impose the condition
+            that
+            <md>
+                <mrow>\Delta = \varrho(x_1^2 + x_2^2 + x_3^2 + x_4^2)^2 \qquad\qquad \varrho = \text{constant}</mrow>
+            </md>
+            identically; then we may put,
+            <md>
+                <mrow>a^{(1)} \amp = 2 \amp b^{(1)} \amp = 1 \amp c^{(1)} \amp = 4 \amp d^{(1)} \amp = 3</mrow>
+                <mrow>a^{(2)} \amp = 3 \amp b^{(2)} \amp = 4 \amp c^{(2)} \amp = 1 \amp d^{(2)} \amp = 2</mrow>
+                <mrow>a^{(3)} \amp = 4 \amp b^{(3)} \amp = 3 \amp c^{(3)} \amp = 2 \amp d^{(3)} \amp = 1</mrow>
+            </md>
+            and we obtain the relations
+            <md>
+                <mrow number="yes" xml:id="schweitzer-1910-eq-3">\left\{\begin{aligned} \mu \nu' \omega'' \amp = \varrho \\ \lambda \nu'' \omega' \amp = \varrho \\ \lambda' \mu'' \omega \amp = \varrho \\ \lambda'' \mu' \nu \amp = \varrho \end{aligned}\right.</mrow>
+            </md>
+            <md>
+                <mrow number="yes" xml:id="schweitzer-1910-eq-4">\left\{\begin{aligned} \mu \nu'' \omega' + \lambda \nu' \omega'' \amp = -2\varrho \\ \mu'' \nu' \omega + \lambda' \mu \omega'' \amp = -2\varrho \\ \mu' \nu \omega'' + \lambda'' \mu \nu' \amp = -2\varrho \\ \lambda' \nu'' \omega + \lambda \mu'' \omega' \amp = -2\varrho \\ \lambda'' \nu \omega' + \lambda \mu' \nu'' \amp = -2\varrho \\ \lambda'' \mu' \omega + \lambda' \mu'' \nu \amp = -2\varrho \end{aligned}\right.</mrow>
+            </md>
+            <md>
+                <mrow number="yes" xml:id="schweitzer-1910-eq-5">\lambda(\mu' \omega'' + \mu'' \nu') + \mu(\lambda'' \omega' + \lambda' \nu'') + \nu(\mu'' \omega' + \lambda' \omega'') + \omega(\lambda'' \nu' + \mu' \nu'') = 0.</mrow>
+            </md>
+            Relation <xref ref="schweitzer-1910-eq-5"/> is a consequence of <xref ref="schweitzer-1910-eq-3"/> and <xref ref="schweitzer-1910-eq-4"/>; from the latter we obtain
+            the solution:
+            <md>
+                <mrow number="yes" xml:id="schweitzer-1910-eq-6">\left\{\begin{aligned} \lambda \amp = -\mu = \varepsilon \nu = -\varepsilon \omega, \\ \lambda' \amp = -\varepsilon \mu' = -\nu' = \varepsilon \omega', \\ \lambda'' \amp = \varepsilon \mu'' = -\varepsilon \nu'' = -\omega'', \end{aligned}\right. \qquad\qquad \varepsilon^2 = 1</mrow>
+            </md>
+            where <m>\lambda \lambda' \lambda'' = -\varrho</m>. Substituting the values <xref ref="schweitzer-1910-eq-6"/> in terms of <m>\mu'', \nu, \omega'</m> in
+            the preceding expressions <xref ref="schweitzer-1910-eq-2"/> for <m>i' X, j' X, k' X</m>, we obtain
+            <md>
+                <mrow number="yes" xml:id="schweitzer-1910-eq-7">\left\{\begin{aligned} \frac{i'}{\nu} \cdot X \amp = \varepsilon x_2 E_1 - \varepsilon x_1 E_2 + x_4 E_3 - x_3 E_4, \\ \frac{j'}{\omega'} \cdot X \amp = \varepsilon x_3 E_1 - x_4 E_2 - \varepsilon x_1 E_3 + x_2 E_4, \\ \frac{k'}{\mu''} \cdot X \amp = \varepsilon x_4 E_1 + x_3 E_2 - x_2 E_3 - \varepsilon x_1 E_4. \end{aligned}\right.</mrow>
+            </md>
+            Hence if we put
+            <md>
+                <mrow>\frac{i'}{\nu} = i, \quad \frac{j'}{\omega'} = j, \quad \frac{k'}{\mu''} = k,</mrow>
+            </md>
+            then, as operators on <m>X</m>, the units <m>1, i, j, k</m> have the same multiplication as
+            <!-- page 584 (PDF 588) -->
+            a <sq>right-handed</sq> system of quaternion units.<!-- Original: footnote *) (PDF 588) --><fn xml:id="schweitzer-1910-fn-6">If <m>\varepsilon</m> is scalar and equal to <m>+1</m> then <m>i, j, k</m> are equivalent to the well known matrices of Frobenius, <pubtitle>Crelle's Journal</pubtitle>, vol. 84 (1878), p. 62.<!-- XREF: Journal für die reine und angewandte Mathematik, Band 84, not in this book --></fn>
+            Likewise, <m>1, \frac{i'}{\omega}, \frac{j'}{\mu'}, \frac{k'}{\nu''}</m> are
+            a <sq>left-handed</sq> hamiltonian system of units; and the set <m>1, \frac{i'}{\lambda}, \frac{j'}{\lambda'}, \frac{k'}{\lambda''}</m> is
+            <sq>right-handed</sq> or <sq>left-handed</sq> according as <m>\varepsilon = +1</m> or <m>-1</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="schweitzer-1910-sec-3">
+        <title/>
+
+        <p>
+            On the basis of the vectors <m>X, iX, jX, kX</m> of <xref ref="schweitzer-1910-sec-2" text="custom">§ 2</xref> we define the
+            symbol <m>Q(Y_I X)</m> to be an operator on <m>X</m> which transforms the vector
+            <m>X</m> into the vector
+            <md>
+                <mrow>Y_I = \sigma(y_1 E_1 + y_2 E_2 + y_3 E_3 + y_4 E_4)</mrow>
+            </md>
+            where
+            <md>
+                <mrow>\sigma = x_1^2 + x_2^2 + x_3^2 + x_4^2.</mrow>
+            </md>
+            Let the coefficients <m>y_1, y_2, y_3, y_4</m> be not all zero; then there exists the
+            operator <m>Q(Y_I X)</m> finitely and determinately (with reference to <m>\varepsilon</m> as a variable
+            if scalar) if the numbers <m>x_1, x_2, x_3, x_4</m> do not all vanish. In particular,
+            we have for the units <m>E_1, E_2, E_3, E_4</m> the following relations:
+        </p>
+
+        <!-- Original: property 1°. The relation sign printed like + is read as \neq (conventions). -->
+        <p xml:id="schweitzer-1910-prop-1">
+            1<degree/>. If <m>E_{r_1} \neq E_{r_2}</m> then <m>Q(E_{r_1} E_{r_2}) = -Q(E_{r_2} E_{r_1})</m>; if <m>E_{r_1} = E_{r_2}</m>, then
+            <m>Q(E_{r_1} E_{r_2}) = 1</m>.
+        </p>
+
+        <!-- Original: property 2°. The product sign is a × drawn with curved strokes (PDF 588). -->
+        <p xml:id="schweitzer-1910-prop-2">
+            2<degree/>. If <m>E_{r_1}, E_{r_2}, E_{r_3}</m> are any three unit vectors, then
+            <md>
+                <mrow>Q(E_{r_1} E_{r_2}) \times Q(E_{r_2} E_{r_3}) = Q(E_{r_1} E_{r_3}).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: property 3°. -->
+        <p xml:id="schweitzer-1910-prop-3">
+            3<degree/>. If <m>[E_{r_1} \cdot E_{r_2}]</m> is the grassmannian complement of <m>[E_{r_3} \cdot E_{r_4}]</m> then
+            <m>Q(E_{r_1} E_{r_2}) = \varepsilon Q(E_{r_3} E_{r_4})</m>.
+        </p>
+
+        <p>
+            These three properties are sufficient to define the multiplication of
+            quaternion units.
+        </p>
+
+        <p>
+            We now compute the symbol <m>Q(Y_I X)</m> explicitly; we obtain
+            <md>
+                <mrow number="yes" xml:id="schweitzer-1910-eq-8">Q(Y_I X) = \sum_{\substack{r,s=1 \\ r \lt s}}^{4} \begin{vmatrix} y_r \amp y_s \\ x_r \amp x_s \end{vmatrix} Q(E_r E_s) + \sum_{i=1}^{4} x_i y_i.</mrow>
+            </md>
+            Thus <m>Q(Y_I X)</m> is of the form <m>p + \varepsilon q</m> where <m>p</m> and <m>q</m> are quaternions.<!-- Original: footnote **) (PDF 588) --><fn xml:id="schweitzer-1910-fn-7">The scalar part of <m>q</m> may be assumed to vanish.</fn>
+            If <m>\varepsilon</m> is scalar, <m>\varepsilon = \pm 1</m> and <m>Q(Y_I X)</m> is in general a variable quaternion
+            with the range <m>p + q</m>, <m>p - q</m>. If <m>\varepsilon</m> is non scalar, but commutative with
+            scalars and the operators <m>i, j, k</m> then <m>Q(Y_I X)</m> is, in general, an elliptic
+            biquaternion.<!-- Original: footnote ***) (PDF 588) --><fn xml:id="schweitzer-1910-fn-8">Since <m>\varepsilon^2 = 1</m>; compare A. Buchheim, <pubtitle>Proceedings of the London Mathematical Society</pubtitle>, vol. 15 (1884), p. 97.<!-- XREF: Proceedings of the London Mathematical Society, vol. 15, not in this book --></fn>
+            In the latter case we can identify the symbol <m>Q(Y_I X)</m>
+            <!-- page 585 (PDF 589) -->
+            with a middle product of the vectors <m>Y, X</m>. For property <xref ref="schweitzer-1910-prop-1" text="custom">1<degree/></xref> suggests
+            that we interpret <m>Q(E_{r_1} E_{r_2})</m> by a middle product of <m>E_{r_1}, E_{r_2}</m>; we write
+            <md>
+                <mrow number="yes" xml:id="schweitzer-1910-eq-9">Q(E_{r_1} E_{r_2}) = [E_{r_1} E_{r_2}] + [E_{r_1} \mid E_{r_2}]</mrow>
+            </md>
+            so that <m>Q(E_{r_1} E_{r_2})</m> is an outer product if <m>r_1 \neq r_2</m> and an inner product if
+            <m>r_1 = r_2</m>. From <xref ref="schweitzer-1910-eq-9"/> and property <xref ref="schweitzer-1910-prop-3" text="custom">3<degree/></xref> it follows then that the non-scalar <m>\varepsilon</m>,
+            as an operator on <m>Q(E_{r_1} E_{r_2})_{r_1 \neq r_2}</m>, may be interpreted by a grassmannian
+            complement. Hence we may write
+            <!-- The brackets in (10) are worn at the top on the scan and look like lower corners; read as square brackets, as in (9) -->
+            <md>
+                <mrow number="yes" xml:id="schweitzer-1910-eq-10">Q(Y_I X) = [Y X] + [Y \mid X]</mrow>
+            </md>
+            which agrees with Grassmann's formula for a middle product (cf. <xref ref="schweitzer-1910-sec-1" text="custom">§ 1</xref>) if
+            we put
+            <md>
+                <mrow>\lambda = \mu' = 1, \quad X = b, \quad Y = a.</mrow>
+            </md>
+            In particular, the symbol <m>Q(Y_I X)</m> reduces to a quaternion if for <m>Y, X</m>
+            we substitute
+            <md>
+                <mrow>Y_0 \amp = y_2 E_2 + y_3 E_3 + y_4 E_4</mrow>
+                <mrow>X_0 \amp = x_2 E_2 + x_3 E_3 + x_4 E_4</mrow>
+            </md>
+            respectively. An analogous reduction is employed by Grassmann to arrive
+            at quaternions,<!-- Original: footnote *) (PDF 589) --><fn xml:id="schweitzer-1910-fn-9"><pubtitle>Mathematische Annalen</pubtitle>, l. c., p. 376.<!-- XREF: Mathematische Annalen, Band 12, not in this book --></fn>
+            although in our determination outer and inner products
+            of unit vectors appear as quaternion units rather than the vectors themselves.
+        </p>
+
+        <p>
+            From the preceding discussion we conclude, then, that the middle
+            product is not necessary in order that the quaternion occur in Grassmann's
+            calculus; but that a middle product arises if we interpret the symbols
+            <m>Q(E_{r_1} E_{r_2})</m> by outer and inner products.
+        </p>
+    </section>
 </chapter>
