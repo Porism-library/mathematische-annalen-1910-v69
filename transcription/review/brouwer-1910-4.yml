@@ -1,0 +1,60 @@
+entry: brouwer-1910-4
+decisions:
+  - pdf_page: 187
+    where: "§ 2, paragraph 'Nehmen wir nämlich einen Augenblick an', 'identischen Menge Z_{u1v1}'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the page prints this Z without a prime (the later Z'_{u1v1} on the same page clearly has one). The transcription had quietly added the prime. It now has the printed Z_{u_1 v_1}, with a comment saying the sense needs Z'."
+  - pdf_page: 188
+    where: "§ 2, first paragraph, last line, E(T_{u1 v}, T'_{u1 v})"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "At 300 dpi the first index letter of T' is the same rounded u₁ as in the first argument. It is not a v."
+  - pdf_page: 188
+    where: "§ 2, paragraph 'Seien nämlich nämlich'"
+    reviewers: []
+    severity: minor
+    verdict: fixed
+    note: "The page really prints 'nämlich' twice. Kept as printed, with the comment the conventions ask for on a misprint (the comment was missing)."
+  - pdf_page: 190
+    where: "§ 2, paragraph 'Transformationen τ1, τ2, τ3, ⋯, welche … in ₁₁Z_q überführen'"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The archive's 400-dpi photograph (zooms p190-target-index-hires, -close, -max) shows the right-hand index as an upright 2: a curled top and a flat foot. It matches the small upper-row 2s in ₁₂B ₂₁B ₂₂B on the same page (p190-two-examples-rectangle). It does not match the italic q's on the same line or in 'jedem ₁₁Z_q' (p190-q-examples-same-line, p190-q-examples-Zq), which have a closed bowl and a descender. The page prints 2, and the transcription had silently set it right to q. It now keeps the printed Z_2, with a comment that the sense needs q (the chain that starts with ₁₁Z_q, here and on PDF 191). This rests on the photograph; the mathematics only explains why 2 is a misprint. The earlier 600-dpi comment is corrected, and the READING 1 mark, reading and reader_note are removed."
+  - pdf_page: 197
+    where: "§ 5, footnote, cited article title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page does print „…“ around the title, but PreTeXt sets an articletitle in quotation marks itself. Adding q would print the quotes twice."
+  - pdf_page: 200
+    pdf_pages: [200, 201]
+    where: "§ 6, 'ent- / hält' across the page break"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "Joined the word broken across the page into 'enthält'. The page comment now comes after the word."
+  - pdf_page: 204
+    pdf_pages: [204, 205]
+    where: "§ 8, 'Ge- / biete' across the page break"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "Joined the word broken across the page into 'Gebiete'. The page comment now comes after the word."
+  - pdf_page: 202
+    where: "§ 7, first paragraph, 'Uutergruppe'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi the page clearly prints 'Uutergruppe' (a turned n). The transcription already keeps it as printed, with a comment."
+summary: "Fixed five things. Two misprints that had been silently set right are now kept as printed, with comments: a missing prime on PDF 187, and on PDF 190 the index 2 where the sense needs q on ₁₁Z, which the 400-dpi photograph settles. Two words split across page breaks are now joined, and a comment is added for the doubled 'nämlich' on PDF 188, which no reviewer reported. Rejected three findings. No questions remain."

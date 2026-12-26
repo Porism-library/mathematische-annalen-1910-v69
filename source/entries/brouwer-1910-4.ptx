@@ -70,7 +70,7 @@
             Sei weiter <m>P</m> in einer Gebietsmenge beweglich, so konstruieren wir in einem Teilquadrate <m>q</m> ein rechtwinkliges Koordinatensystem, wählen zu den Punkten einer Linie <m>y = c</m> ein System von zusammenhängenden Teilmengen <m>Z_{uc}</m>, welche eineindeutiges stetiges Bild der Punkte <m>(u, c)</m> sind, und analog zu den Punkten <em>jeder</em> Linie <m>x = c'</m> ein analoges System von Mengen <m>Z_{c'v}</m>, zu denen die Menge <m>Z_{c'c}</m> des ersten Systems gehört. Wir konstruieren in dieser Weise eine zusammenhängende Teilmenge <m>Y</m> von <m>\nu</m>, und behaupten, daß <em>alle</em> sie zusammensetzenden Mengen <m>Z</m> eineindeutiges stetiges Bild der entsprechenden Punkte von <m>q</m> sind.
         </p>
         <p>
-            Nehmen wir nämlich einen Augenblick an, daß dies nicht der Fall wäre, so gäbe es für <m>P(u, v)</m> beliebig nahe an <m>P_1(u_1, v_1)</m> entsprechende Mengen <m>Z_{uv}</m> in unbeschränkter Nähe einer mit <m>Z_{u_1 v_1}</m> <em>nicht</em> identischen Menge <m>Z'_{u_1 v_1}</m>, und wir könnten die Menge <m>\lambda_{u_1 v_1}</m> zerlegen in zwei Teilmengen <m>T_{u_1 v_1}</m> und <m>T'_{u_1 v_1}</m> derart, daß <m>E(T_{u_1 v_1}, T'_{u_1 v_1})</m><!-- Original: footnote *) (PDF 187) --><fn xml:id="brouwer-1910-4-fn-5">D. h. das Minimum der Transformationen, durch welche ein Punkt von <m>T_{u_1 v_1}</m> in einen Punkt von <m>T'_{u_1 v_1}</m>, oder ein Punkt von <m>T'_{u_1 v_1}</m> in einen Punkt von <m>T_{u_1 v_1}</m> übergeführt werden kann.</fn> einen endlichen Wert besitzt, während <m>Z_{u_1 v_1}</m> zu <m>T_{u_1 v_1}</m> und <m>Z'_{u_1 v_1}</m> zu <m>T'_{u_1 v_1}</m> gehört.
+            Nehmen wir nämlich einen Augenblick an, daß dies nicht der Fall wäre, so gäbe es für <m>P(u, v)</m> beliebig nahe an <m>P_1(u_1, v_1)</m> entsprechende Mengen <m>Z_{uv}</m> in unbeschränkter Nähe einer mit <m>Z_{u_1 v_1}</m> <em>nicht</em> identischen Menge <m>Z_{u_1 v_1}</m><!-- As printed, without the prime the sense needs (the set is Z'_{u_1 v_1} a few lines below) (PDF 187). -->, und wir könnten die Menge <m>\lambda_{u_1 v_1}</m> zerlegen in zwei Teilmengen <m>T_{u_1 v_1}</m> und <m>T'_{u_1 v_1}</m> derart, daß <m>E(T_{u_1 v_1}, T'_{u_1 v_1})</m><!-- Original: footnote *) (PDF 187) --><fn xml:id="brouwer-1910-4-fn-5">D. h. das Minimum der Transformationen, durch welche ein Punkt von <m>T_{u_1 v_1}</m> in einen Punkt von <m>T'_{u_1 v_1}</m>, oder ein Punkt von <m>T'_{u_1 v_1}</m> in einen Punkt von <m>T_{u_1 v_1}</m> übergeführt werden kann.</fn> einen endlichen Wert besitzt, während <m>Z_{u_1 v_1}</m> zu <m>T_{u_1 v_1}</m> und <m>Z'_{u_1 v_1}</m> zu <m>T'_{u_1 v_1}</m> gehört.
         </p>
 
         <!-- page 184 (PDF 188) -->
@@ -95,7 +95,7 @@
             Jeder Teilkurvenbogen <m>s</m> des T. B. von <m>R</m> erzeugt dann aus einer zusammenhängenden Teilmenge <m>Y</m> von <m>\nu</m> eine zusammenhängende Teilmenge von <m>\varrho</m>. Wir behaupten nun, daß man in jeder dieser Mengen <m>Y</m> eine Menge <m>Z</m> auserwählen kann derart, daß diese Mengen <m>Z</m> eineindeutiges stetiges Bild der entsprechenden Punkte von <m>s</m> sind.
         </p>
         <p>
-            Seien nämlich nämlich <m>{}_1B</m> und <m>{}_2B</m> zwei Punkte von <m>s</m>, und bezeichnen wir mit <m>{}_1B_f</m> einen willkürlichen Punkt von <m>s</m> zwischen <m>{}_1B</m> und <m>{}_2B</m>. Wir wählen <m>{}_1B</m> und <m>{}_2B</m> so nahe aneinander, daß man, nachdem <m>{}_1Z</m> willkürlich angenommen ist, für jeden Punkt <m>{}_1B_f</m> eine Menge <m>Z</m> wählen kann, derart, daß
+            Seien nämlich nämlich<!-- "nämlich" doubled as printed (PDF 188). --> <m>{}_1B</m> und <m>{}_2B</m> zwei Punkte von <m>s</m>, und bezeichnen wir mit <m>{}_1B_f</m> einen willkürlichen Punkt von <m>s</m> zwischen <m>{}_1B</m> und <m>{}_2B</m>. Wir wählen <m>{}_1B</m> und <m>{}_2B</m> so nahe aneinander, daß man, nachdem <m>{}_1Z</m> willkürlich angenommen ist, für jeden Punkt <m>{}_1B_f</m> eine Menge <m>Z</m> wählen kann, derart, daß
             <!-- Original: (1) -->
             <md>
                 <mrow xml:id="brouwer-1910-4-eq-1" number="yes">E({}_1Z, {}_1Z_f) \lt \varepsilon_0.</mrow>
@@ -169,7 +169,7 @@
             </md>
         </p>
         <p>
-            Transformationen <m>\tau_1, \tau_2, \tau_3, \cdots</m>, welche <m>{}_{\twoix{1}{1}}Z_{\twoix{q}{1}}, {}_{\twoix{1}{1}}Z_{\twoix{q}{2}}, {}_{\twoix{1}{1}}Z_{\twoix{q}{3}}, \cdots</m> in <m>{}_{\twoix{1}{1}}Z_q</m><!-- The first-row index here reads as q at 600 dpi (the OCR read 2) (PDF 190). --> überführen, führen <m>{}_{\twoix{1}{1}}Z'_{\twoix{q}{1}}, {}_{\twoix{1}{1}}Z'_{\twoix{q}{2}}, \cdots</m> über in <m>{}^1_{\twoix{1}{1}}Z_q, {}^2_{\twoix{1}{1}}Z_q, {}^3_{\twoix{1}{1}}Z_q, \cdots</m> Letztere Reihe
+            Transformationen <m>\tau_1, \tau_2, \tau_3, \cdots</m>, welche <m>{}_{\twoix{1}{1}}Z_{\twoix{q}{1}}, {}_{\twoix{1}{1}}Z_{\twoix{q}{2}}, {}_{\twoix{1}{1}}Z_{\twoix{q}{3}}, \cdots</m> in <m>{}_{\twoix{1}{1}}Z_2</m><!-- Misprint kept as printed (PDF 190): the page prints the right-hand index as 2 (upright, flat foot, as the 2s of the corner B's on this page); the sense needs q, cf. the chain beginning with 1,1 Z_q below and on PDF 191. --> überführen, führen <m>{}_{\twoix{1}{1}}Z'_{\twoix{q}{1}}, {}_{\twoix{1}{1}}Z'_{\twoix{q}{2}}, \cdots</m> über in <m>{}^1_{\twoix{1}{1}}Z_q, {}^2_{\twoix{1}{1}}Z_q, {}^3_{\twoix{1}{1}}Z_q, \cdots</m> Letztere Reihe
             <!-- page 187 (PDF 191) -->
             liegt ganz in einer und derselben Menge <m>{}_{\twoix{1}{1}}Y_q</m>, und auch für sie gelten die Relationen:
             <md>
@@ -449,9 +449,9 @@
             Diese Transformationen <m>\frac{1}{2^n} T</m> sind, wenn die Kurven <m>\varkappa'</m> entweder geschlossen sind, oder untereinander einen zyklischen Ordnungstypus bilden, nicht eindeutig bestimmt; man kann aber leicht solche Festsetzungen treffen, daß wenigstens die Kurve <m>\varkappa'</m>, in der die Halbierung liegt, eindeutig bestimmt ist, und weiter für Transformationen in genügender Nähe der die Identität enthaltenden Kurve <m>\varkappa'</m> volle Eindeutigkeit erhalten. Dann konvergiert sicher <m>\frac{1}{2^n} T</m> gegen Null. Wir werden aber weiter zeigen, daß auch die Transformation <m>\frac{f}{2^n} T</m> zugleich mit der Zahl <m>\frac{f}{2^n}</m> gegen Null konvergiert.
         </p>
         <p>
-            Zunächst bemerken wir, daß, wenn <m>T</m> die Identität <m>J</m> in den Punkt <m>P</m>, welcher innerhalb einer gewissen Umgebung von <m>J</m> liegt, überführt, man jeden in obiger Weise konstruierten Punkt <m>\frac{a}{2^n} T (a \lt 2^n)</m> mit <m>\frac{a+1}{2^n} T</m> verbinden kann durch einen einfachen Kurvenbogen, welcher keinen weiteren Punkt der von den Punkten <m>\frac{a}{2^n} T</m> und <m>\frac{a+1}{2^n} T</m> bestimmten Kurven <m>\varkappa'</m> ent-
+            Zunächst bemerken wir, daß, wenn <m>T</m> die Identität <m>J</m> in den Punkt <m>P</m>, welcher innerhalb einer gewissen Umgebung von <m>J</m> liegt, überführt, man jeden in obiger Weise konstruierten Punkt <m>\frac{a}{2^n} T (a \lt 2^n)</m> mit <m>\frac{a+1}{2^n} T</m> verbinden kann durch einen einfachen Kurvenbogen, welcher keinen weiteren Punkt der von den Punkten <m>\frac{a}{2^n} T</m> und <m>\frac{a+1}{2^n} T</m> bestimmten Kurven <m>\varkappa'</m> enthält
             <!-- page 197 (PDF 201) -->
-            hält und bei unbeschränkter Zunahme von <m>n</m> gegen Null konvergiert. Der aus diesen Kurvenbogen gebildete, <m>J</m> und <m>P</m> verbindende Weg ist sodann, unabhängig von <m>n</m>, für festes <m>J</m> und festes <m>P</m> im Sinne der Analysis Situs äquivalent mit dem kürzesten Wege zwischen <m>J</m> und <m>P</m>.
+            und bei unbeschränkter Zunahme von <m>n</m> gegen Null konvergiert. Der aus diesen Kurvenbogen gebildete, <m>J</m> und <m>P</m> verbindende Weg ist sodann, unabhängig von <m>n</m>, für festes <m>J</m> und festes <m>P</m> im Sinne der Analysis Situs äquivalent mit dem kürzesten Wege zwischen <m>J</m> und <m>P</m>.
         </p>
 
         <!-- Extra vertical space before this paragraph in the original (no heading). -->
@@ -555,9 +555,9 @@
             Wir behaupten nun, daß es unmöglich ist, daß Wiederholungen derselben Transformation <m>x</m> die Identität beliebig weit sowohl gegen <m>\varrho</m>, wie gegen <m>\varrho'</m> fortrücken lassen.
         </p>
         <p>
-            Wenn nämlich das Gebiet <m>G</m> von <m>px</m> in ein Teilgebiet transformiert wird, so wird es von jeder Transformation <m>(p + n)x</m> in ein Gebiet transformiert, das gänzlich in der Summe des Gebietes <m>G</m> und derjenigen Ge-
+            Wenn nämlich das Gebiet <m>G</m> von <m>px</m> in ein Teilgebiet transformiert wird, so wird es von jeder Transformation <m>(p + n)x</m> in ein Gebiet transformiert, das gänzlich in der Summe des Gebietes <m>G</m> und derjenigen Gebiete,
             <!-- page 201 (PDF 205) -->
-            biete, in welche <m>G</m> durch <m>x, 2x, 3x, \cdots, (n - 1)x</m> übergeführt wird, enthalten sein muß.
+            in welche <m>G</m> durch <m>x, 2x, 3x, \cdots, (n - 1)x</m> übergeführt wird, enthalten sein muß.
         </p>
         <p>
             Sei also <m>T</m> eine willkürliche Transformation der Gruppe <m>F</m>, und sei <m>\varrho'</m> der Rand, gegen den ihre Wiederholungen nicht unbeschränkt weit fortrücken, so kann man die geschlossene Kurve <m>\gamma'</m> in solcher Weise wählen, daß für jede zwischen <m>\gamma'</m> und <m>\varrho'</m> enthaltene Transformation <m>T'</m> die Unmöglichkeit stattfindet, daß <m>aT</m> in beliebige Nähe von <m>bT'</m> gelangen könnte (<m>a</m> und <m>b</m> willkürliche positive ganze Zahlen).
