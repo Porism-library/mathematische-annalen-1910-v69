@@ -2,7 +2,371 @@
 <chapter xml:id="reye-1910" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die Kongruenz der Hauptachsen eines Komplexbündels.</title>
     <author>Th. Reye</author>
-    <p>
-        Not yet transcribed (printed pages 550-559).
-    </p>
+    <!-- Byline as printed: "Von Th. Reye in Straßburg i. E." (name in small capitals) -->
+    <!-- The italic statements without a heading are marked up as theorem (reviewers' standing rule); the original numbers none of them. -->
+    <!-- Sans-serif upright capitals K and A are written \mathsf{K}, \mathsf{A}; the upright Gamma of the same face is \Gamma. -->
+
+    <!-- page 550 (PDF 554) -->
+    <!-- Original: 1. -->
+    <section xml:id="reye-1910-art-1">
+        <title/>
+        <p>
+            Für einen linearen Strahlenkomplex <m>\Gamma</m> sind bekanntlich die <m>\infty^4</m> linearen Komplexe eines Komplexwaldes <q>nullinvariant</q>, d. h. sie sind invariant für die Nullkorrelation, deren <m>\infty^3</m> Nullstrahlen den Komplex <m>\Gamma</m> bilden (vgl. G. d. L.<!-- Original: footnote *) (PDF 554) --><fn xml:id="reye-1910-fn-1">Mit <q>G. d. L.</q> zitiere ich die 4. Auflage meiner <q><pubtitle>Geometrie der Lage</pubtitle></q>, Teil II und III (Leipzig 1907, 1910).</fn> II, Seite 147). Für jeden dieser <m>\infty^4</m> Komplexe ist <m>\Gamma</m> nullinvariant. Der Komplexwald enthält jeden Komplexbüschel, der zwei seiner Komplexe verbindet, und hat mit jedem anderen Komplexbüschel einen und nur einen Komplex gemein; <m>\Gamma</m> heißt sein <q>Stammkomplex</q>. Die <m>\infty^1</m> linearen Komplexe eines Büschels aber haben die <m>\infty^2</m> Strahlen einer linearen Kongruenz miteinander gemein; durch diese seine <q>Basiskongruenz</q> oder auch durch zwei seiner Komplexe ist der Büschel eindeutig bestimmt.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="reye-1910-art-2">
+        <title/>
+        <p>
+            Zwei, drei, vier, fünf voneinander unabhängige Komplexwälder haben bezw. ein Komplexgebüsch, einen Komplexbündel, einen Komplexbüschel, einen linearen Komplex miteinander gemein (G. d. L. II, S. 148<ndash/>150). Durch ein Komplexgebüsch gehen <m>\infty^1</m> Komplexwälder, und deren Stammkomplexe<!-- The page breaks "Stamm" / "komplexe" at the line end with no hyphen; joined as the entry spells the word elsewhere. --> bilden einen Büschel, seinen <q>Stammbüschel</q>. Durch einen Komplexbündel oder -Büschel gehen <m>\infty^2</m> bezw. <m>\infty^3</m> Komplexwälder, und deren Stammkomplexe bilden einen Bündel bezw. ein Gebüsch, seinen <q>Stammbündel</q> bezw. sein <q>Stammgebüsch</q>.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="reye-1910-art-3">
+        <title/>
+        <p>
+            Die Hauptachse eines linearen Komplexes ist dadurch ausgezeichnet, daß sie alle zu ihr rechtwinkligen Strahlen des Komplexes und insbesondere seine unendlich fernen Strahlen schneidet. Jede eigentliche Gerade <m>h</m> ist die Hauptachse von <m>\infty^1</m> linearen Strahlenkomplexen. Diese bilden einen Büschel, denn sie haben die <m>\infty^2</m><!-- The exponent is broken in the print (a curved top and a foot); read as 2. --> Strahlen gemein, welche <m>h</m> rechtwinklig schneiden. Je nachdem <m>h</m> die Hauptachse eines linearen Komplexes <m>\Gamma</m>
+            <!-- page 551 (PDF 555) -->
+            rechtwinklig schneidet oder nicht, sind alle diese Komplexe oder ist nur einer von ihnen nullinvariant für <m>\Gamma</m> (<xref ref="reye-1910-art-1" text="custom">1.</xref>).
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="reye-1910-art-4">
+        <title/>
+        <p>
+            Die <m>\infty^3</m> linearen Komplexe, deren <m>\infty^2</m> Hauptachsen eine eigentliche Gerade <m>h</m> rechtwinklig schneiden, haben die Gerade <m>h</m> und die unendlich ferne Gerade der zu <m>h</m> normalen Ebenen miteinander gemein. Sie bilden ein Gebüsch, und dessen <m>\infty^1</m> Stammkomplexe haben <m>h</m> zur Hauptachse (vgl. <xref ref="reye-1910-art-2" text="custom">2.</xref>, <xref ref="reye-1910-art-3" text="custom">3.</xref>).
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="reye-1910-art-5">
+        <title/>
+        <p>
+            Die Hauptachsen der <m>\infty^1</m> linearen Komplexe eines Büschels <m>(\mathsf{K})</m>, dessen Basiskongruenz <m>\mathsf{K}</m> weder rotatorisch ist noch eine unendlich ferne Leitgerade hat, liegen bekanntlich auf einem Zylindroid <m>Z^3</m>, einer merkwürdigen kubischen Regelfläche.<!-- Original: footnote *) (PDF 555) --><fn xml:id="reye-1910-fn-2">Vgl. Ball, <pubtitle>Theory of Screws</pubtitle> (Dublin 1876, Cambr. 1900); Schell, <pubtitle>Theorie der Bewegung und der Kräfte</pubtitle>, 2. Aufl., I (Leipzig 1879); Sturm, <pubtitle>Liniengeometrie</pubtitle> I (Leipzig 1892); Study, <pubtitle>Geometrie der Dynamen</pubtitle> (Leipzig 1903); Zindler, <pubtitle>Liniengeometrie</pubtitle> I, II (Leipzig 1902<ndash/>1906); Reye, <pubtitle>Geometrie der Lage</pubtitle> II, 4. Aufl. (Leipzig 1907).</fn> Sie schneiden die Doppelpunktsgerade <m>d</m> der Regelfläche rechtwinklig und haben mit einem beliebig durch <m>d</m> gelegten Rotationszylinder noch je einen Punkt einer Ellipse gemein (vgl. G. d. L. II, Seite 140). Das Zylindroid <m>Z^3</m> ist also der Ort der auf <m>d</m> aus den Punkten einer seiner Ellipsen gefällten Lote; es ist demnach durch <m>d</m> und drei seiner Regelstrahlen eindeutig bestimmt. Die zu <m>d</m> normalen Ebenen enthalten den unendlich fernen Strahl der linearen Kongrenz<!-- As printed (for "Kongruenz"); confirmed on a zoom. --> <m>\mathsf{K}</m>, und <m>d</m> ist der <q>Hauptstrahl</q> von <m>\mathsf{K}</m>.
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="reye-1910-art-6">
+        <title/>
+        <p>
+            Die Ebenen einer Geraden <m>a</m>, die zu der Doppelpunktsgeraden <m>d</m> des Zylindroids <m>Z^3</m> parallel ist, schneiden je eine durch <m>d</m> gehende Ebene und je einen Regelstrahl von <m>Z^3</m> rechtwinklig, und zwar liegen die Schnittstrahlen und Schnittpunkte auf einem durch <m>d</m> und <m>a</m> gehenden Rotationszylinder. Die Schnittpunkte mit den Regelstrahlen von <m>Z^3</m> liegen also auf einer Ellipse (<xref ref="reye-1910-art-5" text="custom">5.</xref>); sie sind die Fußpunkte der aus den Punkten von <m>a</m> auf die Regelstrahlen von <m>Z^3</m> gefällten Lote. Hieraus ergibt sich:
+        </p>
+        <!-- Original: unnumbered italic statement, PDF 555 -->
+        <theorem xml:id="reye-1910-thm-fusspunktkurve">
+            <statement>
+                <p>
+                    Die Regelstrahlen des Zylindroids <m>Z^3</m> haben eine Ellipse zur Fußpunktkurve für jeden eigentlichen Punkt <m>\mathsf{A}</m>, der nicht auf der Doppelpunktsgeraden <m>d</m> von <m>Z^3</m> liegt. Die <m>\infty^3</m> Strahlen, die je einen Regelstrahl von <m>Z^3</m> rechtwinklig schneiden, bilden demnach einen quadratischen Komplex <m>\Gamma^2</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Der Komplex <m>\Gamma^2</m> enthält alle unendlich fernen und alle zu <m>d</m> parallelen Strahlen, seine übrigen Strahlen umhüllen <m>\infty^3</m> Parabeln, seine Singularitätenfläche besteht aus <m>Z^3</m> und der unendlich fernen Ebene bezw. dem unendlich fernen Punkte der Geraden <m>d</m>.
+        </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="reye-1910-art-7">
+        <title/>
+        <p>
+            Das Zylindroid <m>Z^3</m> ist durch die lineare Kongruenz <m>\mathsf{K}</m> eindeutig bestimmt als Ort der Geraden, die je <m>\infty^1</m> Strahlen der Kongruenz rechtwinklig schneiden. Dagegen ist die Kongruenz durch <m>Z^3</m> nicht eindeutig bestimmt; es gibt vielmehr <m>\infty^1</m> lineare Kongruenzen, die alle dasselbe
+            <!-- page 552 (PDF 556) -->
+            Zylindroid bestimmen wie <m>\mathsf{K}</m>, und ihre Strahlen bilden den quadratischen Komplex <m>\Gamma^2</m>. Nämlich die <m>\infty^1</m> linearen Komplexe, die je einen Regelstrahl von <m>Z^3</m> zur Hauptachse haben und durch einen beliebigen Strahl von <m>\Gamma^2</m> gehen, haben eine dieser Kongruenzen miteinander gemein und bilden einen Büschel (G. d. L. II, S. 141).
+        </p>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="reye-1910-art-8">
+        <title/>
+        <p>
+            Ein den Komplexbüschel <m>(\mathsf{K})</m> enthaltender Komplexwald enthält zugleich das Gebüsch der <m>\infty^3</m> linearen Komplexe, deren Hauptachsen die Hauptachse <m>h</m> eines Stammkomplexes rechtwinklig schneiden (vgl. <xref ref="reye-1910-art-4" text="custom">4.</xref>). Das Gebüsch hat deshalb mit dem Büschel <m>(\mathsf{K})</m> einen Komplex gemein, und <m>h</m> schneidet die Hauptachse dieses Komplexes, also einen Regelstrahl des Zylindroids <m>Z^3</m> rechtwinklig. Wir schließen daraus:
+        </p>
+        <!-- Original: unnumbered italic statement, PDF 556 -->
+        <theorem xml:id="reye-1910-thm-stammkomplexe">
+            <statement>
+                <p>
+                    Die Hauptachsen der <m>\infty^3</m> Stammkomplexe des Büschels <m>(\mathsf{K})</m> bilden den quadratischen Komplex <m>\Gamma^2</m> der Strahlen, die je einen Regelstrahl des Zylindroids <m>Z^3</m> rechtwinklig schneiden.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In der Tat ist jeder Strahl von <m>\Gamma^2</m> die Hauptachse von <m>\infty^1</m> linearen Komplexen; diese bilden einen Büschel und sind nullinvariant für <em>den</em><!-- "den" is letterspaced (gesperrt) on the page --> Komplex des Büschels <m>(\mathsf{K})</m>, auf dessen Hauptachse der Strahl normal steht (<xref ref="reye-1910-art-3" text="custom">3.</xref>). Einer der <m>\infty^1</m> Komplexe aber ist zugleich für einen beliebigen anderen Komplex von <m>(\mathsf{K})</m> nullinvariant; er ist der Stammkomplex eines durch <m>(\mathsf{K})</m> gehenden Komplexwaldes (vgl. <xref ref="reye-1910-art-1" text="custom">1</xref><!-- printed "(vgl. 1 )", without the period -->).
+        </p>
+    </section>
+
+    <!-- Original: 9. -->
+    <section xml:id="reye-1910-art-9">
+        <title/>
+        <p>
+            Die <m>\infty^3</m> Stammkomplexe des Büschels <m>(\mathsf{K})</m> bilden ein Gebüsch (<xref ref="reye-1910-art-2" text="custom">2.</xref>); der quadratische Komplex <m>\Gamma^2</m> aber besteht aus den <m>\infty^3</m> Hauptachsen des Gebüsches und bestimmt das Zylindroid <m>Z^3</m> eindeutig. Die Doppelpunktsgerade <m>d</m> von <m>Z^3</m><!-- this Z is set upright (wrong font); written like every other Z^3 --> ist die Hauptachse von <m>\infty^1</m> linearen Komplexen des Gebüsches, sie ist dadurch in <m>\Gamma^2</m> ausgezeichnet. Übrigens gibt es <m>\infty^1</m> Komplexgebüsche, die die Strahlen des quadratischen Komplexes <m>\Gamma^2</m> zu Hauptachsen haben; jeder ihrer <m>\infty^1</m> Stammbüschel hat die Regelstrahlen des Zylindroids <m>Z^3</m> zu Hauptachsen (<xref ref="reye-1910-art-7" text="custom">7.</xref>). Die <m>\infty^3</m> linearen Komplexe, die je einen Strahl von <m>\Gamma^2</m> zur Hauptachse und einen beliebigen Regelstrahl von <m>Z^3</m> miteinander gemein haben, bilden eines dieser Gebüsche.
+        </p>
+    </section>
+
+    <!-- Original: 10. -->
+    <section xml:id="reye-1910-art-10">
+        <title/>
+        <p>
+            Ein Komplexbündel und sein Stammbündel bestimmen einander, denn die <m>\infty^2</m> linearen Komplexe eines jeden der beiden Bündel sind für die des anderen nullinvariant (<xref ref="reye-1910-art-1" text="custom">1.</xref>, <xref ref="reye-1910-art-2" text="custom">2.</xref>). Wir nennen einen dieser Bündel, gleichgültig welchen, den linken und bezeichnen seine Komplexe und deren Hauptachsen als <em>linke</em>; den anderen Bündel nennen wir den rechten und bezeichnen seine Komplexe und deren Hauptachsen als <em>rechte</em>. Was von dem linken Komplexbündel bewiesen wird, gilt auch von dem rechten. Wenn die <m>\infty^2</m> linken Komplexe reelle Strahlen gemein haben, so bilden diese bekanntlich eine Regelschar zweiten Grades, die aus rechten Hauptachsen besteht; die Leitstrahlen der Regelschar sind gemeinsame Strahlen der rechten Komplexe und zugleich linke Hauptachsen (vgl.
+            <!-- page 553 (PDF 557) -->
+            G. d. L. II, Seite 152, 156). Die Regelschar kann jedoch zerfallen in zwei zentrische Strahlenbüschel, die einen Strahl gemein haben und in verschiedenen Ebenen liegen. Den besonderen Fall, in welchem die linken Komplexe eine paraboloidische Regelschar und damit einen unendlich fernen Strahl gemein haben, schließen wir vorläufig von unserer Untersuchung aus.
+        </p>
+    </section>
+
+    <!-- Original: 11. -->
+    <section xml:id="reye-1910-art-11">
+        <title/>
+        <p>
+            Der linke Komplexbündel enthält <m>\infty^2</m> Komplexbüschel, denn er enthält jeden Büschel <m>(\mathsf{K})</m>, der zwei linke Komplexe <m>\Gamma, \Gamma_1</m> verbindet (<xref ref="reye-1910-art-1" text="custom">1.</xref>, <xref ref="reye-1910-art-2" text="custom">2.</xref>). Der linke Komplexbüschel <m>(\mathsf{K})</m> ist der Stammbüschel eines Komplexgebüsches, das alle rechten Komplexe enthält; seine <m>\infty^1</m> Hauptachsen sind die Regelstrahlen eines Zylindroids <m>Z^3</m>; die <m>\infty^3</m> Hauptachsen des Gebüsches schneiden je eine dieser <m>\infty^1</m> linken Hauptachsen rechtwinklig (<xref ref="reye-1910-art-8" text="custom">8.</xref>). Auch die Hauptachsen der <m>\infty^2</m> rechten Komplexe schneiden demnach je einen Regelstrahl des Zylindroids <m>Z^3</m> rechtwinklig.
+        </p>
+    </section>
+
+    <!-- Original: 12. -->
+    <section xml:id="reye-1910-art-12">
+        <title/>
+        <p>
+            Die Doppelpunktsgerade des Zylindroids <m>Z^3</m> ist eine rechte Hauptachse. Sie schneidet nämlich die Regelstrahlen von <m>Z^3</m> und insbesondere die Hauptachse der zwei linken Komplexe <m>\Gamma, \Gamma_1</m> rechtwinklig und ist die Hauptachse von <m>\infty^1</m> linearen Komplexen, die für <m>\Gamma</m> und <m>\Gamma_1</m> nullinvariant sind und einen Büschel bilden (<xref ref="reye-1910-art-3" text="custom">3.</xref>); ein Komplex des Büschels aber ist für einen beliebigen dritten linken Komplex nullinvariant und folglich in dem rechten Komplexbündel enthalten (<xref ref="reye-1910-art-1" text="custom">1.</xref>, <xref ref="reye-1910-art-2" text="custom">2.</xref>). Hieraus folgt:
+        </p>
+        <!-- Original: unnumbered italic statement, PDF 557; the closing "(11.)" is upright -->
+        <theorem xml:id="reye-1910-thm-gerade-zwei-linke">
+            <statement>
+                <p>
+                    Eine Gerade, die zwei linke Hauptachsen rechtwinklig schneidet, ist eine rechte Hauptachse. Sie ist die Doppelpunktsgerade eines Zylindroids <m>Z^3</m>, dessen <m>\infty^1</m> Regelstrahlen aus linken Hauptachsen bestehen. Jede andere rechte Hauptachse schneidet einen Regelstrahl von <m>Z^3</m> rechtwinklig (<xref ref="reye-1910-art-11" text="custom">11.</xref>).
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Ebenso ist eine Gerade, die zwei rechte Hauptachsen rechtwinklig schneidet, eine linke Hauptachse. Sie schneidet <m>\infty^1</m> rechte Hauptachsen rechtwinklig, und deren Ort ist ein Zylindroid.
+        </p>
+    </section>
+
+    <!-- Original: 13. -->
+    <section xml:id="reye-1910-art-13">
+        <title/>
+        <p>
+            Die <m>\infty^2</m> linken Hauptachsen bilden die kubischen Regelscharen von <m>\infty^2</m> Zylindroiden; diese haben je eine der <m>\infty^2</m> rechten Hauptachsen zur Doppelpunktsgeraden, und je zwei von ihnen haben einen Regelstrahl miteinander gemein (<xref ref="reye-1910-art-12" text="custom">12.</xref>). Eine rechte Hauptachse schneidet alle Regelstrahlen des ihr zugehörigen Zylindroides und je einen Regelstrahl der übrigen <m>\infty^2</m> Zylindroide rechtwinklig. Die Kongruenz der rechten Hauptachsen ist demnach durch zwei <m>Z^3, Z_1^3</m> der Zylindroide eindeutig bestimmt; sie besteht aus den <m>\infty^2</m> eigentlichen Strahlen, die je zwei Regelstrahlen von <m>Z^3</m> und <m>Z_1^3</m> rechtwinklig schneiden. Die quadratischen Komplexe <m>\Gamma^2, \Gamma_1^2</m>, deren <m>\infty^3</m> Strahlen je einen Regelstrahl von <m>Z^3</m> bzw. <m>Z_1^3</m> rechtwinklig schneiden, haben außer dieser Kongruenz alle unendlich fernen Strahlen und die <m>\infty^2</m> Strahlen gemein, welche den gemeinschaftlichen Strahl <m>g</m> der Zylindroide <m>Z^3, Z_1^3</m> rechtwinklig schneiden.
+        </p>
+    </section>
+
+    <!-- page 554 (PDF 558) -->
+    <!-- Original: 14. -->
+    <section xml:id="reye-1910-art-14">
+        <title/>
+        <p>
+            Zwei konzentrische Strahlenkegel der quadratischen Komplexe <m>\Gamma^2, \Gamma_1^2</m> haben einen zu <m>g</m> normalen Strahl und folglich nur drei rechte Hauptachsen gemein, von denen aber zwei konjugiert imaginär sein können. Zwei in einer Ebene liegende Komplexkegelschnitte von <m>\Gamma^2</m> und <m>\Gamma_1^2</m> haben eine unendlich ferne und eine zu <m>g</m> normale Tangente gemein; ihre übrigen zwei gemeinschaftlichen Tangenten sind die in der Ebene gelegenen rechten Hauptachsen, sie können jedoch konjugiert imaginär sein. Also:
+        </p>
+        <!-- Original: unnumbered italic statement, PDF 558; the semicolon and "(Sturm*))" are upright -->
+        <theorem xml:id="reye-1910-thm-dritter-ordnung">
+            <statement>
+                <p>
+                    Die <m>\infty^2</m> rechten Hauptachsen bilden eine Strahlenkongruenz dritter Ordnung zweiter Klasse; ebenso die <m>\infty^2</m> linken Hauptachsen (Sturm<!-- Original: footnote *) (PDF 558) --><fn xml:id="reye-1910-fn-3">Vgl. Sturm, <pubtitle>Liniengeometrie</pubtitle> I, Seite 184.</fn>).
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Zu jeder Ebene <m>\eta</m> ist nur eine rechte (oder linke) Hauptachse normal. Sie schneidet die beiden linken (bezw. rechten) Hauptachsen rechtwinklig, die in <m>\eta</m> oder in einer zu <m>\eta</m> parallelen Ebene liegen.
+        </p>
+    </section>
+
+    <!-- Original: 15. -->
+    <section xml:id="reye-1910-art-15">
+        <title/>
+        <!-- Original: unnumbered italic statement, PDF 558, run in after the number "15." -->
+        <theorem xml:id="reye-1910-thm-vier-strahlen">
+            <statement>
+                <p>
+                    Die Kongruenz der rechten (oder der linken) Hauptachsen ist eindeutig bestimmt durch vier ihrer Strahlen, von denen keine drei zu einer Ebene parallel sind.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Denn die sechs Strahlen, die je zwei der vier rechten Hauptachsen rechtwinklig schneiden, sind linke Hauptachsen (<xref ref="reye-1910-art-12" text="custom">12.</xref>); sie bestimmen zu dreien vier Zylindroide, die je eine der vier rechten zur Doppelpunktsgeraden haben (<xref ref="reye-1910-art-5" text="custom">5.</xref>). Die <m>\infty^2</m> eigentlichen Strahlen, die je zwei Regelstrahlen von zweien dieser Zylindroide rechtwinklig schneiden, sind rechte Hauptachsen; sie bilden die Kongruenz (<xref ref="reye-1910-art-13" text="custom">13.</xref>).
+        </p>
+    </section>
+
+    <!-- Original: 16. -->
+    <section xml:id="reye-1910-art-16">
+        <title/>
+        <p>
+            Die <m>\infty^2</m> linken Hauptachsen sind die Hauptachsen von <m>\infty^1</m> verschiedenen Komplexbündeln. Denn die <m>\infty^2</m> linearen Strahlenkomplexe, die durch eine beliebige rechte Hauptachse <m>r</m> gehen und je eine linke zur Hauptachse haben, bilden <m>\infty^2</m> Büschel (<xref ref="reye-1910-art-7" text="custom">7.</xref>) und folglich einen dieser <m>\infty^1</m> Bündel. Sie haben die Strahlen einer durch <m>r</m> gehenden Regelschar zweiten Grades gemein, die aus rechten Hauptachsen besteht (<xref ref="reye-1910-art-10" text="custom">10.</xref>). Die <m>\infty^2</m> Stammkomplexe des Bündels gehen durch <m>\infty^1</m> linke Hauptachsen, nämlich durch die Leitstrahlen der Regelschar (<xref ref="reye-1910-art-10" text="custom">10.</xref>), sie haben je eine rechte Hauptachse. Es ergibt sich:
+        </p>
+        <!-- Original: unnumbered italic statement, PDF 558 -->
+        <theorem xml:id="reye-1910-thm-regelscharen">
+            <statement>
+                <p>
+                    Die <m>\infty^2</m> rechten Hauptachsen bilden <m>\infty^1</m> Regelscharen zweiten Grades, jede von ihnen ist in einer der Regelscharen enthalten. Die <m>\infty^2</m> linken Hauptachsen bilden die Leitscharen der <m>\infty^1</m> Regelscharen. Durch einen Punkt gehen drei, eine Ebene berührt zwei der <m>\infty^1</m> Hyperboloide, die je eine Schar rechter und je eine Schar linker Hauptachsen enthalten (<xref ref="reye-1910-art-14" text="custom">14.</xref>).
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: 17. -->
+    <section xml:id="reye-1910-art-17">
+        <title/>
+        <p>
+            Die <m>\infty^1</m> linken Hauptachsen, die eine rechte <m>r</m> schneiden, bilden eine Regelschar zweiten und eine dritten Grades. Die Schar zweiten Grades liegt mit <m>r</m> auf einem Hyperboloid (<xref ref="reye-1910-art-16" text="custom">16.</xref>), die Schar dritten Grades liegt auf einem Zylindroid, das <m>r</m> zur Doppelpunktsgeraden hat (<xref ref="reye-1910-art-12" text="custom">12.</xref>). Ist
+            <!-- page 555 (PDF 559) -->
+            die rechte Hauptachse <m>r</m> zugleich eine linke, so ist sie in der Schar zweiten Grades enthalten, und diese zerfällt in zwei reelle oder konjugiert imaginäre Strahlenbüschel erster Ordnung, die den Strahl <m>r</m> miteinander gemein haben (vgl. <xref ref="reye-1910-art-10" text="custom">10.</xref>).
+        </p>
+    </section>
+
+    <!-- Original: 18. -->
+    <section xml:id="reye-1910-art-18">
+        <title/>
+        <p>
+            Durch eine der <m>\infty^1</m> Regelscharen zweiten Grades, die aus rechten Hauptachsen bestehen, ist die Kongruenz der rechten Hauptachsen und damit auch die der linken eindeutig bestimmt. Denn die <m>\infty^2</m> Strahlen, die je zwei Strahlen der Regelschar rechtwinklig schneiden, sind linke Hauptachsen (<xref ref="reye-1910-art-12" text="custom">12.</xref>); sie bilden die Regelstrahlen von <m>\infty^1</m> Zylindroiden, die je einen Strahl der Schar zur Doppelpunktsgeraden haben. Durch zwei der Zylindroide aber ist die Kongruenz der rechten Hauptachsen bestimmt (<xref ref="reye-1910-art-13" text="custom">13.</xref>). Herr Emil Waelsch<!-- Original: footnote *) (PDF 559) --><fn xml:id="reye-1910-fn-4">Waelsch, <articletitle>Über eine Strahlenkongruenz beim Hyperboloid</articletitle> (<pubtitle>Sitzungsberichte der Wiener Akademie</pubtitle>, Bd. 95, Aprilheft 1887).</fn> hat als erster die Kongruenz eingehend untersucht, indem er von einer Regelschar zweiten Grades ausging. Diese Ableitung der Kongruenz hat ihre großen Vorzüge, sie bietet aber der synthetischen Erörterung Schwierigkeiten deshalb, weil nicht jede linke Hauptachse zwei <em>reelle</em> Strahlen der Regelschar rechtwinklig schneidet.
+        </p>
+    </section>
+
+    <!-- Original: 19. -->
+    <section xml:id="reye-1910-art-19">
+        <title/>
+        <p>
+            Enthält ein Hyperboloid <m>H^2</m> eine Schar rechter und eine Schar linker Hauptachsen, so sind die zwei Durchmesser <m>a, b</m>, welche seine zwei Paar Scheitelpunkte verbinden, sowohl linke als auch rechte Hauptachsen. Denn sie schneiden je zwei Paar Scheitelstrahlen von <m>H^2</m>, also je zwei rechte und je zwei linke Hauptachsen rechtwinklig. Auch der zu <m>a</m> und <m>b</m> normale Durchmesser <m>c</m> von <m>H^2</m> ist folglich sowohl eine rechte als auch eine linke Hauptachse (<xref ref="reye-1910-art-12" text="custom">12.</xref>). Also:
+        </p>
+        <!-- Original: unnumbered italic statement, PDF 559 -->
+        <theorem xml:id="reye-1910-thm-drei-strahlen">
+            <statement>
+                <p>
+                    Die beiden Kongruenzen der rechten und der linken Hauptachsen haben drei sich rechtwinklig schneidende Strahlen <m>a, b, c</m> gemein; diese sind die Hauptachsen des Hyperboloids <m>H^2</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Ist <m>H^2</m> ein Rotationshyperboloid, so haben die beiden Kongruenzen seine Rotationsachse und seine <m>\infty^1</m> übrigen, zur Rotationsachse normalen Hauptachsen miteinander gemein. Wir schließen diesen Spezialfall hiermit aus.
+        </p>
+    </section>
+
+    <!-- Original: 20. -->
+    <section xml:id="reye-1910-art-20">
+        <title/>
+        <p>
+            Das Hyperboloid <m>H^2</m> wird von zwei Durchmesserebenen, die durch eine, <m>a</m>, seiner Hauptachsen gehen, in zwei Kreisen <m>k, k_1</m> geschnitten. Projizieren wir die auf <m>H^2</m> gelegenen rechten und linken Hauptachsen orthogonal auf die Ebene des Kreises <m>k</m>, dann umhüllen die Projektionen einen Kegelschnitt; dieser berührt <m>k</m> in den Scheitelpunkten der Hauptachse <m>a</m> und hat <m>k</m> zum Scheitelkreise. Der Scheitelkreis aber enthält bekanntlich die Fußpunkte der Lote, die aus den Brennpunkten <m>F, F_1</m> des Kegelschnitts auf seine Tangenten gefällt werden. Jedes der Lote enthält<!-- page 556 (PDF 560): the word is divided "ent-" / "hält" across the page turn -->
+            zwei Fußpunkte und schneidet in ihnen zwei der auf <m>H^2</m> gelegenen Hauptachsen rechtwinklig, und zwar zwei rechte oder linke, je nachdem es durch den einen oder den andern Brennpunkt geht. Daraus folgt:
+        </p>
+        <!-- Original: unnumbered italic statement, PDF 560 -->
+        <theorem xml:id="reye-1910-thm-kleinste-kreise">
+            <statement>
+                <p>
+                    Die Ebenen der zwei kleinsten Kreise <m>k, k_1</m> des Hyperboloids <m>H^2</m> enthalten je einen Büschel linker und je einen Büschel rechter Hauptachsen; auf ihrer Schnittgeraden <m>a</m>, die eine Hauptachse von <m>H^2</m> ist, liegen die Mittelpunkte <m>F, F_1</m> dieser Hauptachsenbüschel. Die <m>\infty^1</m> rechten (oder linken) Hauptachsen, welche <m>a</m> unter schiefen Winkeln schneiden, bilden zwei der vier Büschel.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Der rechte (oder aber linke) Komplexbündel enthält zwei rotatorische Komplexbüschel. Ihre Hauptachsen bilden je einen der vier Hauptachsenbüschel, und ihre Rotationsachsen schneiden bezw. in <m>F</m> und <m>F_1</m> dessen Strahlen und Ebenen rechtwinklig.
+        </p>
+    </section>
+
+    <!-- Original: 21. -->
+    <section xml:id="reye-1910-art-21">
+        <title/>
+        <p>
+            In die zwei rechten Hauptachsenbüschel <m>F, F_1</m> zerfällt eine der <m>\infty^1</m> Regelscharen zweiten Grades, die von den rechten Hauptachsen gebildet werden (<xref ref="reye-1910-art-16" text="custom">16.</xref>, <xref ref="reye-1910-art-17" text="custom">17.</xref>). Die <m>\infty^2</m> linken Hauptachsen schneiden je zwei Strahlen dieser Büschel rechtwinklig; ihre Kongruenz und zugleich die der rechten Hauptachsen ist durch die beiden Büschel eindeutig bestimmt (Waelsch). Die Ebenen der Büschel aber enthalten die zwei kleinsten Kreise <m>k, k_1</m> des Hyperboloids <m>H^2</m>, und dieses ist ein beliebiges der <m>\infty^1</m> Hyperboloide, die je eine Schar rechter und eine Schar linker Hauptachsen enthalten. Wir schließen daraus:
+        </p>
+        <!-- Original: unnumbered italic statement, PDF 560; "(Waelsch*))" is upright -->
+        <theorem xml:id="reye-1910-thm-konzyklisch">
+            <statement>
+                <p>
+                    Die <m>\infty^1</m> Hyperboloide, deren Regelscharen aus rechten und linken Hauptachsen bestehen, sind konzyklisch und haben ihre drei Hauptachsen <m>a, b, c</m> miteinander gemein (Waelsch<!-- Original: footnote *) (PDF 560) --><fn xml:id="reye-1910-fn-5">Nach Herrn Waelsch werden die Hyperboloide in rechtwinkligen Koordinaten dargestellt durch die Gleichung:<!-- The page sets this equation on its own line; a fn admits no md, so it is inline here. --> <m>(\mu_1 - \mu) x^2 + (\mu_2 - \mu) y^2 + (\mu_3 - \mu) z^2 + (\mu_1 - \mu)(\mu_2 - \mu)(\mu_3 - \mu) = 0</m>, worin <m>\mu</m> einen Parameter bezeichnet. Das Vorzeichen des letzten Gliedes habe ich berichtigt.</fn>).
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: 22. -->
+    <section xml:id="reye-1910-art-22">
+        <title/>
+        <p>
+            Für einen eigentlichen Punkt <m>\mathsf{A}</m> ist die Fußpunktkurve der Regelstrahlen eines Zylindroids eine Ellipse (<xref ref="reye-1910-art-6" text="custom">6.</xref>); die einer Regelschar zweiten Grades ist eine rationale Raumkurve vierter Ordnung. Die <m>\infty^2</m> linken Hauptachsen aber bilden die Regelstrahlen von <m>\infty^2</m> Zylindroiden (<xref ref="reye-1910-art-13" text="custom">13.</xref>) und von <m>\infty^1</m> Regelscharen zweiten Grades (<xref ref="reye-1910-art-16" text="custom">16.</xref>). Ihre Fußpunktfläche <m>\mathsf{A}^4</m> für den Punkt <m>\mathsf{A}</m> enthält also <m>\infty^2</m> Ellipsen und <m>\infty^1</m> rationale Raumkurven vierter Ordnung; sie hat die drei durch <m>\mathsf{A}</m> gehenden rechten Hauptachsen zu Doppelpunktsgeraden. Weil je zwei der Zylindroide einen Strahl gemein haben (<xref ref="reye-1910-art-13" text="custom">13.</xref>), so schneiden sich je zwei der <m>\infty^2</m> Ellipsen in einem Punkt. Eine der <m>\infty^1</m> Raumkurven vierter Ordnung zerfällt in zwei
+            <!-- page 557 (PDF 561) -->
+            Kreise, die in den zyklischen Durchmesserebenen der <m>\infty^1</m> Hyperboloide <m>H^2</m> liegen (<xref ref="reye-1910-art-20" text="custom">20.</xref>,<xref ref="reye-1910-art-21" text="custom">21.</xref>).
+        </p>
+    </section>
+
+    <!-- Original: 23. -->
+    <section xml:id="reye-1910-art-23">
+        <title/>
+        <p>
+            Die Fußpunktfläche <m>\mathsf{A}^4</m> ist auf der unendlich fernen Ebene abgebildet, wenn auf jeder linken Hauptachse der Fußpunkt des von <m>\mathsf{A}</m> auf sie gefällten Lotes und der unendlich ferne Punkt einander entsprechen. Weil die zu einer Ebene parallelen linken Hauptachsen auf einem Zylindroid liegen, so entspricht einer unendlich fernen Geraden eine Ellipse auf <m>\mathsf{A}^4</m>. Zwei der <m>\infty^2</m> Ellipsen auf <m>\mathsf{A}^4</m> schneiden sich in dem Punkte, durch dessen Bildpunkt die zwei ihnen entsprechenden unendlich fernen Geraden gehen. Zwei Punkte der Fußpunktfläche können durch eine ihrer Ellipsen verbunden werden, denn ihre Bildpunkte liegen auf einer unendlich fernen Geraden.
+        </p>
+    </section>
+
+    <!-- Original: 24. -->
+    <section xml:id="reye-1910-art-24">
+        <title/>
+        <p>
+            Wenn die Ebene <m>\eta</m> einer Ellipse <m>e^2</m> der Fußpunktfläche <m>\mathsf{A}^4</m><!-- a speck after A^4 on the page, not a stop --> nicht alle übrigen Ellipsen von <m>\mathsf{A}^4</m> berührt, so schneidet sie <m>\mathsf{A}^4</m> in <m>e^2</m> und einer zweiten Ellipse. Denn sie schneidet <m>\mathsf{A}^4</m> auch in Punkten, die nicht auf <m>e^2</m> liegen, und die Ellipse <m>e_1^2</m> von <m>\mathsf{A}^4</m>, welche zwei dieser Punkte verbindet, liegt in <m>\eta</m>, weil sie mit <m>e^2</m> einen dritten Punkt der Ebene gemein hat (<xref ref="reye-1910-art-22" text="custom">22.</xref>). Übrigens haben die Ellipsen <m>e^2, e_1^2</m> vier Punkte gemein; drei dieser Punkte liegen auf den drei Doppelpunktsgeraden von <m>\mathsf{A}^4</m>, in dem vierten wird die Fläche <m>\mathsf{A}^4</m> von der Ebene <m>\eta</m> berührt. Mit den übrigen Ellipsen der Fläche hat die Ebene je einen Punkt von <m>e^2</m> und je einen von <m>e_1^2</m> gemein. <mdash/> Schneidet eine Gerade <m>g</m> die Fläche in drei reellen Punkten, die keine Doppelpunkte sind, so liegen die drei Ellipsen von <m>\mathsf{A}^4</m>, welche je zwei der drei Punkte verbinden, mit <m>g</m> und je einer anderen Ellipse von <m>\mathsf{A}^4</m> in drei Berührungsebenen der Fläche, und <m>g</m> schneidet <m>\mathsf{A}^4</m> in noch einem vierten Punkte. Aus diesen Bemerkungen folgt:
+        </p>
+        <!-- Original: unnumbered italic statement, PDF 561; "(Waelsch)" and "(22.)" are upright -->
+        <theorem xml:id="reye-1910-thm-steinersche-flaeche">
+            <statement>
+                <p>
+                    Die Fußpunktfläche <m>\mathsf{A}^4</m> der <m>\infty^2</m> linken (oder rechten) Hauptachsen für einen Punkt <m>\mathsf{A}</m> ist eine Steinersche Fläche vierter Ordnung dritter Klasse (Waelsch). Sie hat die drei durch <m>\mathsf{A}</m> gehenden rechten (bezw. linken) Hauptachsen zu Doppelpunktsgeraden und enthält <m>\infty^2</m> Ellipsen, die paarweise in ihren Berührungsebenen liegen, darunter zwei Kreise (<xref ref="reye-1910-art-22" text="custom">22.</xref>).
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: 25. -->
+    <section xml:id="reye-1910-art-25">
+        <title/>
+        <p>
+            Auch die <em>Mittelfläche</em> der linken (oder rechten) Hauptachsenkongruenz ist eine Steinersche Fläche, sie ist die Fußpunktfläche der Kongruenz für den Mittelpunkt der <m>\infty^1</m> Hyperboloide <m>H^2</m> (Waelsch). In betreff der Brennfläche und der mit ihr identischen Grenzfläche der beiden Kongruenzen verweise ich auf die Abhandlung des Herrn Waelsch.
+        </p>
+    </section>
+
+    <!-- Original: 26. -->
+    <section xml:id="reye-1910-art-26">
+        <title/>
+        <p>
+            Wir wollen noch kurz den besonderen Fall erörtern, in welchem die <m>\infty^2</m> linken Komplexe einen unendlich fernen Strahl <m>u</m> gemein haben. Auch die <m>\infty^2</m> rechten Komplexe haben in diesem Falle einen unendlich fernen Strahl <m>v</m> gemein (<xref ref="reye-1910-art-10" text="custom">10.</xref>). Der uneigentliche spezielle Komplex <m>(v)</m> der Strahlen, die mit <m>v</m> in je einer Ebene liegen, ist ein Stammkomplex
+            <!-- page 558 (PDF 562) -->
+            des rechten Komplexbündels, also ein linker Komplex; die <m>\infty^2</m> parallelen Geraden, welche die durch <m>v</m> gehenden Ebenen rechtwinklig schneiden, können als seine Hauptachsen aufgefaßt werden. Die übrigen <m>\infty^2</m> linken Hauptachsen liegen in durch <m>u</m> gehenden parallelen Ebenen (<xref ref="reye-1910-art-3" text="custom">3.</xref>); sie bilden die Regelscharen von <m>\infty^2</m> Zylindroiden, deren Doppelpunktsgeraden zu diesen Ebenen normal sind und die parallelen Hauptachsen des uneigentlichen speziellen Komplexes <m>(u)</m> der mit <m>u</m> inzidenten Strahlen darstellen. Die Kongruenz dieser <em>eigentlichen</em> linken Hauptachsen und ebenso die der eigentlichen rechten ist, wie hernach (<xref ref="reye-1910-art-28" text="custom">28.</xref>) bewiesen wird, zweiter Ordnung und erster Klasse.
+        </p>
+    </section>
+
+    <!-- Original: 27. -->
+    <section xml:id="reye-1910-art-27">
+        <title/>
+        <p>
+            Ein rechter Komplexbüschel, der den speziellen Komplex <m>(u)</m> nicht enthält, ist der Stammbüschel eines die <m>\infty^2</m> linken Komplexe enthaltenden Komplexgebüsches. Seine <m>\infty^1</m> Hauptachsen sind die Regelstrahlen eines Zylindroids <m>Z^3</m>; die <m>\infty^3</m> Hauptachsen des Gebüsches aber bilden den quadratischen Komplex <m>\Gamma^2</m> der Strahlen, die je einen Regelstrahl von <m>Z^3</m> rechtwinklig schneiden (<xref ref="reye-1910-art-8" text="custom">8.</xref>). Die <m>\infty^2</m> linken Hauptachsen sind die mit <m>u</m> inzidenten Strahlen des Komplexes <m>\Gamma^2</m>; sie umhüllen Parabeln in den durch <m>u</m> gehenden parallelen Ebenen (<xref ref="reye-1910-art-6" text="custom">6.</xref>). Zugleich ergibt sich:
+        </p>
+        <!-- Original: unnumbered italic statement, PDF 562 -->
+        <theorem xml:id="reye-1910-thm-parallele-strahlen">
+            <statement>
+                <p>
+                    Die <m>\infty^1</m> parallelen Strahlen, welche die unendlich ferne Gerade <m>u</m> und eine eigentliche rechte Hauptachse (oder <m>v</m> und eine eigentliche linke) rechtwinklig schneiden, sind linke (bezw. rechte) Hauptachsen; sie liegen in einer Ebene.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Es gibt also <m>\infty^1</m> Ebenen, die je <m>\infty^1</m> parallele linke Hauptachsen und je <m>\infty^1</m> parallele rechte, zu den linken normale Hauptachsen enthalten.
+        </p>
+    </section>
+
+    <!-- Original: 28. -->
+    <section xml:id="reye-1910-art-28">
+        <title/>
+        <p>
+            Durch die unendlich fernen Geraden <m>u, v</m> gehen <m>\infty^1</m> hyperbolische Paraboloide, die je eine Schar rechter und je eine Schar linker Hauptachsen enthalten (vgl. <xref ref="reye-1910-art-16" text="custom">16.</xref>). Auf einem beliebigen der Paraboloide, <m>P^2</m>, gibt es bekanntlich <m>\infty^1</m> Paare zueinander normaler Strahlen. Ihre Schnittpunkte liegen auf einer Hyperbel, deren Ebene zu der Hauptachse <m>a</m> von <m>P^2</m> normal ist; die Ebenen der Strahlenpaare berühren <m>P^2</m> in je einem Punkte der Hyperbel, umhüllen also einen Tangentenkegel <m>T^2</m> von <m>P^2</m>, dessen Mittelpunkt auf <m>a</m> liegt. Jede dieser Ebenen schneidet die zwei durch <m>u</m> und <m>v</m> gehenden Berührungsebenen von <m>T^2</m> in zwei normalen Strahlen und enthält <m>\infty^1</m> parallele linke und <m>\infty^1</m> parallele rechte, zu den linken normale Hauptachsen (<xref ref="reye-1910-art-27" text="custom">27.</xref>). Die Kongruenz der linken (oder rechten) Hauptachsen besteht demnach aus den <m>\infty^2</m> Tangenten des Kegels <m>T^2</m>, welche seine unendlich ferne Tangente <m>u</m> (bezw. <m>v</m>) treffen, aber nicht mit ihr in einer Berührungsebene von <m>T^2</m> liegen. Die Kongruenz ist also zweiter Ordnung erster Klasse.
+        </p>
+    </section>
+
+    <!-- Original: 29. -->
+    <section xml:id="reye-1910-art-29">
+        <title/>
+        <p>
+            Der Kegel <m>T^2</m> zweiter Ordnung ist der Ort der <m>\infty^1</m> von linken
+            <!-- page 559 (PDF 563) -->
+            oder rechten Hauptachsen umhüllten Parabeln, die mit <m>u</m> oder <m>v</m> in je einer Ebene liegen. Durch Spiegelung an einer der zwei Symmetrieebenen des Paraboloides <m>P^2</m> gehen <m>P^2</m> und <m>T^2</m> in sich selbst, <m>u</m> und <m>v</m> aber, also auch die Kongruenzen der linken und der rechten Hauptachsen, ineinander über. Wir schließen hieraus, daß die <m>\infty^1</m> hyperbolischen Paraboloide <m>P^2</m> alle dem Tangentenkegel <m>T^2</m> einbeschrieben sind (<xref ref="reye-1910-art-28" text="custom">28.</xref>) und ihre zwei Symmetrieebenen und die Hauptachse <m>a</m> miteinander gemein haben. Diese schneidet <m>u, v</m> und die Scheitelstrahlen der Paraboloide, also <m>\infty^1</m> rechte und <m>\infty^1</m> linke Hauptachsen rechtwinklig und ist ein gemeinsamer Strahl der beiden Kongruenzen.
+        </p>
+    </section>
+
+    <conclusion xml:id="reye-1910-conclusion">
+        <p>
+            Straßburg, den 1. Januar 1910.
+        </p>
+    </conclusion>
 </chapter>
