@@ -18,12 +18,12 @@
     </p>
 
     <!-- Original: "Satz:" (letterspaced run-in heading, unnumbered); statement in italics.
-         The statement opens with „ and the page prints no closing quotation mark after
-         "fortsetzbar ist."; the marks are not reproduced (see notes). -->
+         The statement opens with „ (set as lq) and the page prints no closing quotation
+         mark after "fortsetzbar ist."; kept as printed, with no rq. -->
     <theorem xml:id="knopp-1910-satz-1">
         <statement>
             <p>
-                Aus jeder über ihren Konvergenzkreis nicht fortsetzbaren Potenzreihe läßt
+                <lq/>Aus jeder über ihren Konvergenzkreis nicht fortsetzbaren Potenzreihe läßt
                 sich eine (gewöhnliche) Dirichletsche Reihe ableiten, die über ihre
                 Grenzgerade nicht fortsetzbar ist.
             </p>
@@ -139,11 +139,11 @@
 
     <!-- Original: "Satz:" (letterspaced run-in heading, unnumbered), ending the sentence
          "... und führt dann zu dem"; statement in italics, enclosed in „ ... “ on the page
-         (the marks span two displays and are not reproduced; see notes). -->
+         (the marks span two displays, so they are set as lq and rq rather than q). -->
     <theorem xml:id="knopp-1910-satz-2">
         <statement>
             <p>
-                Aus jeder über ihren Konvergenzkreis nicht fortsetzbaren Potenzreihe läßt
+                <lq/>Aus jeder über ihren Konvergenzkreis nicht fortsetzbaren Potenzreihe läßt
                 sich eine über ihre Grenzgerade nicht fortsetzbare Dirichletsche Reihe von
                 vorgeschriebenem Typus
                 <md>
@@ -155,7 +155,7 @@
                 <md number="yes" xml:id="knopp-1910-eq-5">
                     \lambda_{\nu+1} - \lambda_\nu \lt e^{-p\lambda_\nu}
                 </md>
-                für ein positives <m>p</m> und alle hinreichend großen <m>\nu</m> genügt.
+                für ein positives <m>p</m> und alle hinreichend großen <m>\nu</m> genügt.<rq/>
             </p>
         </statement>
         <!-- Original: "Beweis." (letterspaced) -->
