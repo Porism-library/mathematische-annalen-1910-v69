@@ -2,7 +2,844 @@
 <chapter xml:id="dehn-1910" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die Topologie des dreidimensionalen Raumes.</title>
     <author>M. Dehn</author>
-    <p>
-        Not yet transcribed (printed pages 137-168).
-    </p>
+    <!-- Byline as printed: "Von M. Dehn in Münster i/W." -->
+
+    <!-- page 137 (PDF 141) -->
+    <introduction xml:id="dehn-1910-inhalt">
+        <!-- The printed table of contents, with its page numbers ("Seite") as printed; its centred bold heading is a paragraph of its own. -->
+        <p>Inhalt.</p>
+        <p>
+            <ul marker="">
+                <li><p><xref ref="dehn-1910-einleitung" text="custom">Einleitung</xref> <ellipsis/> 137</p></li>
+                <li>
+                    <p><xref ref="dehn-1910-kap-1" text="custom">Kapitel I.</xref> Vorstudien.
+                    <ul marker="">
+                        <li><p><xref ref="dehn-1910-kap-1-art-1" text="custom">§ 1.</xref> Gruppentheoretische Hilfsmittel (das Gruppenbild) <ellipsis/> 140</p></li>
+                        <li><p><xref ref="dehn-1910-kap-1-art-2" text="custom">§ 2.</xref> Die Fundamentalgruppe eines Flächenkomplexes <ellipsis/> 145</p></li>
+                        <li><p><xref ref="dehn-1910-kap-1-art-3" text="custom">§ 3.</xref> Ein topologischer Hilfssatz (das <q>Lemma</q>) <ellipsis/> 147</p></li>
+                    </ul></p>
+                </li>
+                <li>
+                    <p><xref ref="dehn-1910-kap-2" text="custom">Kapitel II.</xref> Knoten und Gruppen.
+                    <ul marker="">
+                        <li><p><xref ref="dehn-1910-kap-2-art-1" text="custom">§ 1.</xref> Definition <ellipsis/> 153</p></li>
+                        <li><p><xref ref="dehn-1910-kap-2-art-2" text="custom">§ 2.</xref> Der verknotete Schlauch <ellipsis/> 153</p></li>
+                        <li><p><xref ref="dehn-1910-kap-2-art-3" text="custom">§ 3.</xref> Konstruktion der zu einem Knoten gehörigen Fundamentalgruppe <ellipsis/> 154</p></li>
+                        <li><p><xref ref="dehn-1910-kap-2-art-4" text="custom">§ 4.</xref> Unverknotete Raumkurven <ellipsis/> 157</p></li>
+                        <li><p><xref ref="dehn-1910-kap-2-art-5" text="custom">§ 5.</xref> Spezielle Knoten und Poincarésche Räume <ellipsis/> 159</p></li>
+                    </ul></p>
+                </li>
+                <li>
+                    <p><xref ref="dehn-1910-kap-3" text="custom">Kapitel III.</xref> Dreidimensionale Mannigfaltigkeiten.
+                    <ul marker="">
+                        <li><p><xref ref="dehn-1910-kap-3-art-1" text="custom">§ 1.</xref> Allgemeines (Konstruktion des Nahtkomplexes und der Fundamentalgruppe) <ellipsis/> 165</p></li>
+                        <li><p><xref ref="dehn-1910-kap-3-art-2" text="custom">§ 2.</xref> Der gewöhnliche Raum <ellipsis/> 167</p></li>
+                    </ul></p>
+                </li>
+            </ul>
+        </p>
+
+        <!-- Original: unnumbered Einleitung (centred bold heading).  Kept in the introduction, so that the Kapitel keep their printed numbers I, II, III; an introduction holds no titled division, so the heading is a paragraph of its own, as the Inhalt's is. -->
+            <p xml:id="dehn-1910-einleitung">Einleitung.</p>
+            <p>
+                In der vorliegenden Arbeit werden sowohl der dreidimensionale Raum im allgemeinen (<xref ref="dehn-1910-kap-3" text="custom">Kapitel III</xref>) als auch (<xref ref="dehn-1910-kap-2" text="custom">Kapitel II</xref>) die in dem gewöhnlichen (d. i. hypersphärischen) Raum laufenden geschlossenen Kurven (<em>Knoten</em>) topologisch untersucht. Vorangestellt sind (<xref ref="dehn-1910-kap-1" text="custom">Kapitel I</xref>) für diese Erörterungen notwendige allgemeine Untersuchungen. Und zwar werden in <xref ref="dehn-1910-kap-1-art-1" text="custom">§ 1</xref> Gruppen diskreter Operationen betrachtet, nämlich diejenigen, die gebildet werden durch eine <em>endliche</em> Anzahl erzeugender Operationen, zwischen denen eine <em>endliche</em> Anzahl Relationen gegeben sind.
+                <!-- page 138 (PDF 142) -->
+                Für eine solche Gruppe wird ein Bild konstruiert, nämlich ein regulärer Streckenkomplex, dessen Konstruktion im Gegensatz zu den sonstigen Darstellungen allgemeiner unendlicher Gruppen wichtige auf die Gruppe bezügliche Probleme erledigt. Dementsprechend ist diese Konstruktion auch mit Schwierigkeiten verbunden. Gruppenbilder werden im Laufe der Arbeit sowohl für bekannte (<xref ref="dehn-1910-fig-7" text="custom">S. 145</xref>) als auch bisher wohl noch unbekannte (<xref ref="dehn-1910-kap-2-art-5" text="custom">S. 159</xref>) endliche und unendliche Gruppen gegeben. Sie hängen alle eng zusammen mit regulären Einteilungen der Euklidischen oder Nicht-Euklidischen Ebene.
+            </p>
+            <p>
+                Im <xref ref="dehn-1910-kap-1-art-2" text="custom">§ 2</xref> folgt die Konstruktion der zu einem beliebigen Flächenkomplex gehörigen Fundamentalgruppe. Durch das Gruppenbild wird so jedem Flächenkomplex ein im allgemeinen unendlicher regulärer Streckenkomplex zugeordnet. Dieser ist für den Fall geschlossener zweiseitiger Flächen als reguläres Netz in der hyperbolischen Ebene mit <m>4n</m>-seitigen Maschen, die zu je <m>4n</m> in einem Punkt zusammenstoßen, bekannt.
+            </p>
+            <p>
+                Im <xref ref="dehn-1910-kap-1-art-3" text="custom">§ 3</xref> wird ein allgemeiner Satz über Flächenkomplexe abgeleitet, das <q>Lemma</q>, das in den weiteren Untersuchungen oft gebraucht wird. Es ist die 2-dimensionale Verallgemeinerung des (trivialen) Satzes, daß man zwei Punkte eines Streckenkomplexes durch einen singularitätenfreien Streckenzug verbinden kann.
+            </p>
+            <p>
+                In <xref ref="dehn-1910-kap-2" text="custom">Kapitel II</xref> wird zunächst die Definition des Knotens erledigt (<xref ref="dehn-1910-kap-2-art-1" text="custom">§ 1</xref>), in <xref ref="dehn-1910-kap-2-art-2" text="custom">§ 2</xref> der den Knoten umgebende Schlauch eingeführt. Im <xref ref="dehn-1910-kap-2-art-3" text="custom">§ 3</xref> wird die Fundamentalgruppe des Knotens konstruiert, deren Definition sich unmittelbar in der einfachsten Weise aus der ebenen Projektion des Knotens ablesen läßt. <em>Ist diese Gruppe abelsch, so ist die gegebene Kurve unverknotet</em> (<xref ref="dehn-1910-kap-2-art-4" text="custom">§ 4</xref>, <xref ref="dehn-1910-satz-2" text="custom">Satz 2</xref>). Es wird ferner durch den <xref ref="dehn-1910-satz-1" text="custom">Satz 1</xref> eine Methode angegeben, wie man die Entscheidung, ob eine Kurve verknotet ist oder nicht, durch die Konstruktion des Bildes der Fundamentalgruppe des Knotens erledigt.
+            </p>
+            <p>
+                Im <xref ref="dehn-1910-kap-2-art-5" text="custom">§ 5</xref> werden spezielle Knoten und zwar die Kleeblattschlinge und ihr verwandte Knoten behandelt. Es werden die zugehörigen Gruppenbilder konstruiert und ferner aus ihnen <em>Poincarésche Räume</em> abgeleitet, d. i. solche dreidimensionale Mannigfaltigkeiten, die, ohne Torsion und mit einfachem Zusammenhang, doch nicht mit dem gewöhnlichen Raum homöomorph sind. Der einfachste hier gefundene hat eine endliche Fundamentalgruppe und zwar die Ikosaedergruppe mit Spiegelung. Die anderen haben unendliche Gruppen. Für alle werden die Gruppenbilder aufgestellt; diese erledigen die Frage, ob eine gegebene Kurve der betreffenden Mannigfaltigkeit auf einen Punkt zusammenziehbar ist oder nicht. Diese Frage war bisher noch für keine solche Mannigfaltigkeit gelöst, auch wußte man nichts über Endlichkeit oder Unendlichkeit der zugehörigen Fundamental<!-- page 139 (PDF 143) -->gruppen. Die Resultate haben noch den besonderen Wert, daß sie eine sehr einfache Methode liefern, um unendlich viele Poincarésche Räume zu konstruieren, von denen der Entdecker nur einen einzigen auf komplizierte Weise konstruiert hat<!-- Original: footnote *) (PDF 143) --><fn xml:id="dehn-1910-fn-1">s. a. Dehn, <pubtitle>D. Math. Ver.</pubtitle> 1907, S. 573.</fn>.
+            </p>
+            <p>
+                Im <xref ref="dehn-1910-kap-3-art-1" text="custom">§ 1</xref> des <xref ref="dehn-1910-kap-3" text="custom">Kapitels III</xref> werden verschiedene übersichtliche Erzeugungsweisen der dreidimensionalen Mannigfaltigkeit gegeben. So werden zum Beispiel alle zweiseitigen Mannigfaltigkeiten durch eine geschlossene, zweiseitige Fläche in zwei Stücke zerlegt, die dem einfachsten von einer solchen Fläche im gewöhnlichen Raum begrenzten Raumteil homöomorph sind. Diese Erzeugungsweisen liefern auch die Konstruktion der Fundamentalgruppe der gegebenen Mannigfaltigkeit.
+            </p>
+            <p>
+                Der <xref ref="dehn-1910-kap-3-art-2" text="custom">§ 2</xref> geht etwas auf das wichtige Problem der topologischen Charakterisierung des gewöhnlichen Raumes ein, ohne doch das Problem zur Erledigung zu bringen. Es handelt sich um die Frage, wie der gewöhnliche Raum durch die Eigenschaften seiner geschlossenen Kurven topologisch zu definieren ist, um damit dann die Entscheidung zu ermöglichen, ob ein gegebener Raum mit dem gewöhnlichen Raum homöomorph ist oder nicht. Was die Geschichte dieses Problems angeht, so hatte zuerst Heegaard (Diss. Kopenhagen 1898) und sodann Poincaré (<pubtitle>Pal. Rend.</pubtitle> Bd. 13 u. <pubtitle>Lond. M. S.</pubtitle> Bd. 32) darauf hingewiesen, daß es zur Charakterisierung des gewönlichen<!-- As printed: "gewönlichen", without h (PDF 143) --> Raumes nicht genügt, vorauszusetzen, daß jede Kurve, eventuell mehrfach durchlaufen, begrenzt. Und zwar zeigen dies die Mannigfaltigkeiten mit <em>Torsion</em>. Sodann hat Poincaré <pubtitle>Pal. Rend.</pubtitle> 1904 durch Konstruktion eines <q>Poincaréschen Raumes</q> (s. oben) bewiesen, daß es ebenfalls nicht genügt, vorauszusetzen, daß jede Kurve einmal durchlaufen begrenzt.
+            </p>
+            <p>
+                Es liegt nun nahe, zu untersuchen, ob es nicht genügt vorauszusetzen, daß jede Kurve des Raumes ein Elementarflächenstück begrenzt. Dies wird auch am Ende der Poincaréschen Arbeit angedeutet. Die in der vorliegenden Arbeit gegebene Reduktion des Problems scheint aber noch nicht direkt zur Lösung führen zu können. Es dürfte eine tiefere Untersuchung der bekannten Fundamentalgruppen für zweiseitige geschlossene Flächen nicht zu umgehen sein.
+            </p>
+    </introduction>
+
+    <!-- page 140 (PDF 144) -->
+    <!-- Original: Kapitel I. -->
+    <section xml:id="dehn-1910-kap-1">
+        <title>Vorstudien</title>
+
+        <!-- Original: § 1. -->
+        <subsection xml:id="dehn-1910-kap-1-art-1">
+            <title>Gruppentheoretische Hilfsmittel (das Gruppenbild)</title>
+            <p>
+                In der Topologie wird man häufig auf Probleme der folgenden Form geführt:
+            </p>
+            <p>
+                Gegeben sei eine endliche Reihe von Operationen <m>a_1, a_2, \cdots, a_n</m> als <em>erzeugende Operationen</em> einer Gruppe. Die Gruppe <m>G</m> sei dadurch vollständig bestimmt, daß zwischen den erzeugenden Operationen eine endliche Anzahl von <em>Relationen</em> bestehen, etwa von der Form
+                <md>
+                    <mrow>\boldsymbol{A}\begin{cases} \prod\limits_i a_{k_i^{(1)}}^{\varepsilon_i^{(1)}} = S_1 = 1 \\ \cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot \\ \cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot \\ \prod\limits_i a_{k_i^{(m)}}^{\varepsilon_i^{(m)}} = S_m = 1 \end{cases} \qquad \bigl(\varepsilon_i^{(l)} = +1 \text{ oder } -1\bigr).</mrow>
+                </md>
+                Die Gruppe <m>G</m> kann in der Tat durch <m>\boldsymbol{A}</m> vollständig bestimmt werden. Denn sind zwei Operationen <m>S</m> und <m>T</m> der Gruppe durch ihre Zusammensetzung aus den <m>a_i</m> gegeben, so ist es vollständig bestimmt, ob die Relation <m>S = T</m> aus den Relationen <m>\boldsymbol{A}</m> folgt oder nicht, d. i. ob in der Gruppe, mit den erzeugenden Operationen <m>a_i</m> und den Relationen <m>\boldsymbol{A}</m>, <m>S = T</m> sein muß oder nicht.
+            </p>
+            <p>
+                Unsere Probleme lauten nun so:
+            </p>
+            <p>
+                1) Es wird eine Methode gesucht, um in einer endlichen Anzahl von Schritten zu entscheiden, ob zwei durch ihre Zusammensetzung aus den <m>a_i</m> gegebene Operationen von <m>G</m> gleich sind oder nicht, speziell, ob eine solche Operation gleich der Identität ist.
+            </p>
+            <p>
+                2) Es wird eine Methode gesucht, um in einer endlichen Anzahl von Schritten zu entscheiden, ob es zu zwei gegebenen Substitutionen <m>S</m> und <m>T</m> von <m>G</m> eine dritte <m>U</m> gibt, sodaß
+                <md>
+                    <mrow>S = U T U^{-1},</mrow>
+                </md>
+                d. i. ob <m>S</m> vermöge <m>\boldsymbol{A}</m> sich als Transformation von <m>T</m> erweist.
+            </p>
+            <p>
+                Diese beiden Probleme sind vollständig gelöst für die speziellen Gruppen <m>G_p</m>, die folgendermaßen gegeben sind:
+                <md>
+                    <mrow>G_p \begin{cases} \text{erzeugende Operationen } a_1, b_1, \cdots, a_p, b_p, \\ \text{Relation:} \\ \qquad a_1 b_1 a_1^{-1} b_1^{-1} \cdots a_p b_p a_p^{-1} b_p^{-1} = 1. \end{cases}</mrow>
+                </md>
+                <!-- page 141 (PDF 145) -->
+                <m>G_p</m> ist nichts anderes als die <em>Fundamentalgruppe der Kurven auf einer zweiseitigen Fläche <m>F_p</m></em> vom Geschlecht <m>p</m>. Unsere Probleme sind hier äquivalent mit dem Problem: wann sind zwei geschlossene Kurven auf <m>F_p</m> ineinander reduzierbar (mit oder ohne Festhaltung eines Punktes)? Die Lösung wird erzielt durch eine Abbildung der <m>G_p</m> auf ein reguläres Netz der hyperbolischen Ebene. Wir werden versuchen, die Lösung des allgemeinen Problems durch eine Verallgemeinerung dieser Abbildung anzubahnen.
+            </p>
+            <p>
+                Wir konstruieren den folgenden zur Gruppe <m>G</m> gehörenden Streckenkomplex <m>C_1^G</m>. Sei etwa:
+                <md>
+                    <mrow>S_1 \equiv a_{k_1}^{\varepsilon_1} a_{k_2}^{\varepsilon_2} \cdots a_{k_l}^{\varepsilon_l},</mrow>
+                </md>
+                so legen wir durch einen Punkt <m>Z</m> einen Kreis (geschlossene Kurve) <m>K^1</m> mit <m>l</m> Eckpunkten <m>Z, P_1, \cdots, P_{l-1}</m> und bezeichnen <m>Z P_1</m> mit <m>+ a_{k_1}</m> oder <m>- a_{k_1}</m>, <m>P_1 P_2</m> mit <m>+ a_{k_2}</m> oder <m>- a_{k_2}</m> etc., je nachdem <m>\varepsilon_1, \varepsilon_2, \cdots</m> gleich <m>+1</m> oder <m>-1</m> ist. Sodann legen wir durch <m>Z</m> einen zweiten Kreis <m>K^2</m>, dessen Strecken, der Reihe nach von <m>Z</m> ausgehend durchlaufen, im Durchlaufungssinn mit <m>+ a_{k_2}</m> oder <m>- a_{k_2}, \cdots, + a_{k_l}</m> oder <m>- a_{k_l}</m><!-- As printed: k_l, the tall l of the S_1 display above, not the short 1 of a_{k_1} (PDF 145, zoomed at 600 dpi) --> bezeichnet werden. (Über die Vorzeichen entscheidet wieder der Wert <m>\varepsilon_i</m>.) In dieser Weise fahren wir fort, bis wir alle zyklischen Transformationen von <m>S_1</m> erschöpft haben. Es werden dann also <m>l</m> Kreise an <m>Z</m> hängen, deren Strecken, in bestimmtem Sinn durchlaufen, die angegebene Bezeichnung erhalten haben. In umgekehrtem Sinn durchlaufen werden sie, wie immer, diese Bezeichnung mit umgekehrtem Vorzeichen erhalten. Gehen nun von <m>Z</m> zwei solche Strecken <m>ZP</m> und <m>ZQ</m> aus, die, von <m>Z</m> nach <m>P</m> resp. <m>Q</m> durchlaufen, die gleiche Bezeichnung tragen, so wollen wir <m>P</m> und <m>Q</m>, sowie die Strecken <m>ZP</m> und <m>ZQ</m> zusammenfallen lassen und mit diesem Prozeß so lange fortfahren, bis von <m>Z</m> nur noch verschieden benannte Strecken ausgehen. Denselben Prozeß wollen wir auch für die anderen Punkte der Kreise ausführen, und damit so lange fortfahren, bis von jedem Punkte nur noch verschieden benannte Strecken ausgehen. Wir wollen den so konstruierten Streckenkomplex <m>\bar{C}_1^1</m> und <m>Z</m> sein Zentrum nennen.
+            </p>
+            <p>
+                Wir wollen nun folgende Eigenschaften von <m>\bar{C}_1^1</m> nachweisen: Besteht eine geschlossene Kurve von <m>\bar{C}_1^1</m>, in bestimmter Reihenfolge durchlaufen, aus den Strecken <m>d_1, d_2, \cdots, d_q</m> (die alle gleich <m>\pm a_i</m> sind), dann ist die Operation <m>d_1 d_2 \cdots d_q</m> vermöge der Relation <m>S_1 = 1</m> ebenfalls gleich 1: sie entsteht aus der Operation <m>S_1</m> durch Transformation und Komposition.
+            </p>
+            <p>
+                In der Tat: unsere Behauptung ist richtig im Anfangszustand des <m>C_1</m>, wo alle geschlossenen Kurven des Komplexes durch <m>Z</m> gehen und sich zusammensetzen aus Kurven von der Form:
+                <md>
+                    <!-- As printed: the first factor of the third expression reads a_{k_1}^{-\varepsilon_2}, its subscript like the k_1 beside it (PDF 145, zoomed at 600 dpi) -->
+                    <mrow>S_1,\; a_{k_1}^{-\varepsilon_1} S_1 a_{k_1}^{\varepsilon_1},\; a_{k_1}^{-\varepsilon_2} a_{k_1}^{-\varepsilon_1} S_1 a_{k_1}^{\varepsilon_1} a_{k_2}^{\varepsilon_2} \text{ usw.}</mrow>
+                </md>
+                <!-- page 142 (PDF 146) -->
+                Aber jeder geschlossene Streckenweg, dessen Anfangs- und Endpunkt <m>Z</m> ist, wird dargestellt durch eine Komposition dieser Ausdrücke. Jede andere Wahl des Anfangspunktes aber ist durch zyklische Vertauschung, und diese wieder durch Transformation zu erreichen. Wir müssen jetzt uns überzeugen, daß durch das Zusammenfallenlassen zweier Strecken, die von einem Punkt ausgehen, diese Eigenschaft nicht verloren gehen kann. Sei nun <m>d = PQ = PR</m> eine solche Strecke, so können wir annehmen, daß die zu untersuchende Kurve durch <m>Q</m> hindurchgeht; denn alle anderen geschlossenen Kurven waren ja auch schon vor der Änderung geschlossen und haben nach Voraussetzung die behauptete Eigenschaft. Möge also <m>K</m><!-- As printed: a capital K here, k in what follows (PDF 146) --> eine geschlossene Kurve sein, die durch <m>Q</m> hindurchgeht. Dann war die Kurve <m>k' = d k d^{-1}</m> schon vor der Änderung geschlossen, und da sie nach Annahme aus <m>S_1</m> durch Transformation und Komposition hervorgeht, so ist dasselbe mit <m>k</m> selbst der Fall, die ja eine Transformierte von <m>k'</m> ist.
+            </p>
+            <p>
+                Wir führen nun nacheinander die anderen Relationen <m>S_2, \cdots, S_m</m> ein, wobei wir annehmen können, daß jede erzeugende Operation <m>a_i</m> mindestens in einer von ihnen oder in <m>S_1</m> vorkommt. Andernfalls fügen wir zu <m>\boldsymbol{A}</m>, ohne daß dadurch die Gruppe geändert würde, die triviale Relation <m>a_i a_i^{-1} = 1</m> hinzu. Wir wenden nun wieder den oben beschriebenen Prozeß so lange an, bis wir zu einem Komplex <m>C_1^1</m> kommen, bei dem von keinem Punkte zwei gleich bezeichnete Strecken ausgehen und von <m>Z</m> jede der Seiten <m>a_1 \cdots a_n</m>, <m>a_1^{-1} \cdots a_n^{-1}</m> ausgeht.
+            </p>
+            <p>
+                Es ist vollständig bestimmt, welche von den Kurven <m>S_1, a_{k_1}^{-\varepsilon_1} S_1 a_{k_1}^{\varepsilon_1}, \cdots, S_2, \cdots, S_n, \cdots</m> durch einen Punkt <m>P</m> von <m>C_1^1</m> als Anfangspunkt hindurchgehen. Wir fügen nun zu <m>C_1^1</m> so viel Kreise, die am Punkte <m>P</m> hängen, dergestalt bezeichnet hinzu, daß nun von <m>P</m> zusammen mit den schon vorhin vorhandenen Kurven alle Kurven der Gesamtheit <m>S_1, a_{k_1}^{-\varepsilon_1} S_1 a_{k_1}^{\varepsilon_1}, \cdots, S_n, \cdots</m> ausgehen. Dasselbe machen wir mit allen Punkten von <m>C_1^1</m>. Ändern wir nun den entstehenden Komplex durch Zusammenfallenlassen von Seiten mit einem gemeinsamen Punkt derart ab, daß von keinem Punkte des Komplexes zwei voneinander verschiedene, gleich bezeichnete Strecken ausgehen, so erhalten wir einen Komplex <m>C_1^2</m>. Ebenso, wie wir <m>C_1^2</m> aus <m>C_1^1</m> konstruiert haben, konstruieren wir weiter <m>C_1^3</m> usw. Wir erhalten so eine im allgemeinen unbegrenzte, aber auch unter besonderen Umständen begrenzte Reihe von Streckenkomplexen (die Reihe bricht dann ab, wenn bereits alle Kurven des Systems <m>S_1, \cdots, S_2, \cdots</m><!-- As printed: S_2 (PDF 146, zoomed at 600 dpi) --> von jedem Punkte eines Komplexes <m>C_2^i</m><!-- As printed: C_2^i, where C_1^i stands elsewhere (PDF 146, zoomed at 600 dpi) --> ausgehen).
+            </p>
+            <p>
+                a) Ebenso wie oben folgt: sind die Strecken einer geschlossenen Kurve auf <m>C_1^i</m> in bestimmter Reihenfolge durchlaufen <m>d_1, d_2, \cdots, d_q</m>, dann ist die Operation
+                <md>
+                    <mrow>S = d_1 d_2 \cdots d_q</mrow>
+                </md>
+                <!-- page 143 (PDF 147) -->
+                durch <m>S_1, S_2, \cdots, S_n</m> durch Transformation und Komposition erzeugt, d. i. <m>S</m> ist in <m>G</m> gleich 1.
+            </p>
+            <p>
+                b) Wir wollen jetzt noch zeigen: Ist eine Operation <m>S</m> gegeben, so existiert eine Zahl <m>r</m> so, daß, wenn <m>i > r</m> ist, eine Kurve in <m>C_1^i</m> mit <m>Z</m> als Anfangspunkt existiert, die <m>S</m> darstellt und geschlossen ist, wenn <m>S</m> in der Gruppe <m>G</m> durch Transformation und Komposition aus den <m>S_i</m> hervorgeht.
+            </p>
+            <p>
+                Denn sei
+                <md>
+                    <mrow>S = d_1 d_2 \cdots d_f,</mrow>
+                </md>
+                wo die Darstellung auf der rechten Seite so gewählt sei, daß die Erzeugung von <m>S</m> durch Komposition und Transformation aus den <m>S_i</m> unmittelbar aus der Darstellung hervorgeht, d. i. daß die rechte Seite aus mehreren Teilen zusammengesetzt ist, die <em>identisch</em> mit den <m>S_i</m> resp. den aus ihnen durch Komposition und Transformation entstehenden Operationen sind. Man kann dann <m>r</m> so finden, daß die in dieser Darstellung <m>S</m> entsprechende Kurve (die also aus den Strecken <m>d_1, d_2, \cdots, d_f</m> zusammengesetzt ist) von <m>Z</m> ausgehend in jedem <m>C_1^i\,(i \geqq r)</m> existiert. Diese Kurve ist notwendigerweise geschlossen in jedem <m>C_1^i\,(i > r)</m>. Denn ein Teil der Kurve von der Form <m>S_i</m>, der von einem Punkte des <m>C_1^r</m> ausgeht, existiert nach Konstruktion im <m>C_1^i\,(i > r)</m> und läuft in denselben Punkt wieder zurück. Ist aber ein Teil <m>T</m> der Kurve geschlossen, so auch der Teil von der Form <m>U T U^{-1}</m>, der in <m>C_1^r</m> liegt, weil dann infolge unserer Konstruktion in <m>C_1^i\,(i > r)</m> <m>U</m> und <m>U^{-1}</m> zusammenfallende, aber in entgegengesetztem Sinn durchlaufene Streckenzüge sind.
+            </p>
+            <p>
+                Ist <m>S</m> ursprünglich in einer anderen Bezeichnung gegeben, so entsteht diese aus der obigen durch ev. wiederholte Weglassung zweier aufeinander folgender Glieder von der Form <m>e</m> und <m>e^{-1}</m>. Aber eine solche Weglassung verwandelt eine geschlossene Bildkurve wieder in eine geschlossene Kurve, wie dies wieder unmittelbar aus den Eigenschaften unserer Konstruktion hervorgeht.
+            </p>
+            <p>
+                Hieraus ergibt sich: In einem <m>C_1^i</m> können zwei Punkte <m>P</m> und <m>U</m> voneinander verschieden sein, die bei Erweiterung dieses Komplexes zum Zusammenfallen gebracht werden. Aber es gibt jedenfalls eine Zahl <m>r_i</m> derart, daß keine zwei Punkte von <m>C_1^i</m>, die in <m>C_1^{r_i}</m> voneinander verschieden sind, in einen<!-- As printed: "einen" (PDF 147) --> <m>C_1^l</m> zum Zusammenfallen kommen: Jede Kurve des <m>C_1^i</m>, die in <m>C_1^{r_i}</m> ungeschlossen ist, bleibt dies auch, soweit wir auch die Konstruktion ausdehnen, und repräsentiert folglich eine von der Identität verschiedene Operation der Gruppe. Wir wollen nun die unveränderliche Gestalt von <m>C_1^i</m>, die er in <m>C_1^{r_i}</m> erhält, mit <m>[C_1^i]</m> bezeichnen und konstruieren den <em>unendlichen Streckenkomplex <m>C_1^G</m>, das Gruppenbild der Gruppe <m>G</m></em>, dessen Punkte und Strecken wir erhalten als Punkte und Strecken von <m>[C_1^i]</m>, wenn wir <m>i</m> sukzessive die Werte <m>1, 2, \cdots, n</m> erteilen. Wir ordnen das
+                <!-- page 144 (PDF 148) -->
+                Zentrum <m>Z</m> <em>der Identität</em> zu, dann ist jedem Element <m>S = d_1 d_2 \cdots d_f</m> der Endpunkt des gleichbezeichneten Streckenzuges zugeordnet. Zwei voneinander verschiedene Elemente erhalten auch zwei verschiedene Bildpunkte, und umgekehrt, zwei verschiedene Bildpunkte entsprechen zwei voneinander verschiedenen Elementen der Gruppe. <em>Durch die Konstruktion des <m>C_1^G</m> des Gruppenbildes ist das erste fundamentale Problem gelöst.</em> Das Vorstehende aber gibt nur den Beweis für die Existenz des Gruppenbildes, nicht aber die Möglichkeit, dieses Bild in einer endlichen Anzahl von Schritten abzuleiten. Genauer können wir uns so ausdrücken: um zu entscheiden, ob zwei Elemente <m>S</m> und <m>T</m> gleich sind, konstruieren wir ein <m>C_1^i</m>, in dem beide Elemente durch von <m>Z</m> ausgehende Streckenzüge abgebildet werden. Sind die Endpunkte dieser Streckenzüge auch in <m>C_1^{r_i}</m> voneinander verschieden, so sind <m>S</m> und <m>T</m> voneinander verschiedene Elemente der Gruppe. Wir haben wohl die Existenz von <m>r_i</m> nachgewiesen, aber kennen keine allgemeine Methode, um es wirklich zu bestimmen. Im folgenden Abschnitt werden wir eine ganze Reihe von solchen Gruppenbildern ableiten, die uns den größten Nutzen für die Erforschung der zugehörigen Gruppen und topologischen Gebilde leisten werden. Hier wollen wir nur darauf hinweisen, daß das Gruppenbild außer für die am Anfang erwähnten Fundamentalgruppen der geschlossenen zweiseitigen Fläche ganz einfach für Abelsche Gruppen ist, aber hier gerade gar keine Bedeutung besitzt, weil für diese Gruppen die Lösung der fundamentalen Probleme trivial ist.
+            </p>
+            <p>
+                Als Beispiel ist in der nebenstehenden <xref ref="dehn-1910-fig-7" text="custom">Figur 7</xref> das Gruppenbild der Ikosaedergruppe gegeben. Die Gruppe ist erzeugt durch die beiden Substitutionen <m>a_1</m> und <m>a_2</m> mit den drei Relationen
+                <md>
+                    <mrow>a_1^5 = 1, \quad a_2^3 = 1, \quad a_1 a_2 a_1 a_2 = 1.</mrow>
+                </md>
+                In der Figur bedeuten die Strecken, in der Pfeilrichtung durchlaufen, die den beigesetzten Zahlen entsprechenden erzeugenden Substitutionen. Man erkennt deutlich, wie die 60 Elemente der Gruppe durch <m>a_1</m> und <m>a_2</m> aus einem Anfangselement entstehen.<!-- Original: footnote *) (PDF 148) --><fn xml:id="dehn-1910-fn-2">Die Zuordnung dieses Komplexes zu der Ikosaedergruppe ist bekannt (s. Maschke, <pubtitle>Am. Journ.</pubtitle> 1896). Überhaupt ist das Gruppenbild für <em>endliche</em> Gruppen eigentlich nicht neu. Es steht in enger Beziehung zu dem Cayleyschen <q>Colour-Diagram</q>.</fn>
+            </p>
+            <p>
+                <em>Das Gruppenbild einer endlichen Gruppe ist ein endlicher Streckenkomplex</em> (s. das Gruppenbild für die Ikosaedergruppe mit Spiegelung <xref ref="dehn-1910-fig-7" text="custom">S. 145</xref>).
+            </p>
+            <p>
+                Wir wollen noch einen allgemeinen Schluß aus unserer Konstruktion ziehen: wir sahen, daß jede geschlossene Kurve des Gruppenbildes eine Operation der Gruppe darstellt, die gleich 1 ist, weil sie durch Komposition und Transformation aus den <m>S_i</m> hervorgeht. Andererseits wird ja
+                <!-- page 145 (PDF 149) -->
+                jede der Identität gleiche Operation durch eine geschlossene Kurve dargestellt. Wir haben also den Satz:
+            </p>
+            <!-- Original: unnumbered Satz, set in italics (PDF 149) -->
+            <theorem xml:id="dehn-1910-satz-relationen">
+                <statement>
+                    <p>
+                        Jede der Identität gleiche Operation einer Gruppe, die durch erzeugende Operationen mit den Relationen <m>S_1 = S_2 = \cdots = S_m = 1</m> definiert ist, geht durch Komposition und Transformation aus den <m>S_i</m> hervor.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- Original: Fig. 7 (so printed, before Figs. 1-6), PDF 149, across the page below the Satz; PreTeXt numbers it by its place -->
+            <figure xml:id="dehn-1910-fig-7">
+                <caption></caption>
+                <image source="dehn-1910-figure-7" width="90%">
+                    <description>
+                        <p>
+                            The group diagram of the icosahedral group, drawn as a pentagonal net. A large outer pentagon with doubled edges contains a ring of smaller pentagons around a central pentagon: in all, twelve pentagons, as on the faces of a dodecahedron seen in projection, the outer one being the twelfth. Every corner of a pentagon is cut off by a small triangle, so that the net is made of the pentagons' edges and of small triangles at the corners. The edges of the pentagons carry arrows and the label 1; the sides of the small triangles carry arrows and the label 2. Following the arrows, a 1-edge stands for the generator <m>a_1</m> and a 2-edge for <m>a_2</m>; each pentagon is a cycle of five 1-edges, each small triangle a cycle of three 2-edges.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </subsection>
+
+        <!-- Original: § 2. -->
+        <subsection xml:id="dehn-1910-kap-1-art-2">
+            <title>Die Fundamentalgruppe eines Flächenkomplexes</title>
+            <p>
+                Um Eigenschaften unendlicher Gruppen für die Topologie zu verwerten, bedürfen wir der folgenden Überlegungen:
+            </p>
+            <!-- Original: unnumbered Satz, set in italics after the item number "1." (PDF 149) -->
+            <theorem xml:id="dehn-1910-satz-kreise">
+                <statement>
+                    <p>
+                        1. In einem Streckenkomplex <m>C_1</m> mit <m>\alpha_0</m> Ecken und <m>\alpha_1</m> Seiten kann man <m>\alpha_1 - \alpha_0 + 1 = \mu</m> Kreise (geschlossene Streckenzüge) <m>a_1, a_2, \cdots, a_\mu</m>, die durch einen Punkt <m>O</m> von <m>C_1</m> gehen, so auswählen, daß jeder andere Kreis von <m>C_1</m> stetig auf <m>C_1</m> in einen Kreis <m>k'</m> hinübergeführt werden kann, der aus Kreisen <m>a_1, \cdots, a_\mu</m>, in passender Aufeinanderfolge und Richtung durchlaufen, entsteht.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- page 146 (PDF 150) -->
+            <p>
+                Wir schreiben:
+                <md>
+                    <!-- The exponents read on the page as epsilon_1, epsilon_2, epsilon_mu and the subscripts as k_1, k_2, k_n, with dots between (PDF 150, zoomed at 600 dpi) -->
+                    <mrow>k = k' = a_{k_1}^{\varepsilon_1} \cdots a_{k_2}^{\varepsilon_2} \cdots a_{k_n}^{\varepsilon_\mu} \qquad \left(\begin{array}{l} \varepsilon_i = +1 \\ \text{oder } \;\; -1 \\ \qquad k_i = 1, 2 \cdots, \\ \text{oder } \mu \end{array}\right),</mrow>
+                </md>
+                was bedeutet, daß <m>k'</m> entsteht, wenn man erst <m>a_{k_1}</m>, dann <m>a_{k_2} \cdots</m>, endlich <m>a_{k_n}</m> durchläuft und zwar in positiver oder negativer Richtung, je nachdem <m>\varepsilon_1, \cdots, \varepsilon_n</m> gleich <m>+1</m> oder gleich <m>-1</m> ist.
+            </p>
+            <p>
+                Der Beweis für den Satz wird unmittelbar durch die bekannten Sätze über die Reduktion von Kurven auf geschlossenen zweiseitigen Flächen gegegeben<!-- As printed: "ge-" at the line end, then "gegeben" (PDF 150) -->, wenn man die zweiseitige Fläche vom Geschlecht <m>p = \mu</m> betrachtet, die aus dem <m>C_1</m> folgendermaßen entsteht: Man ersetzt jeden <m>n</m>-fachen Knotenpunkt durch ein Blatt mit <m>n - 1</m> Löchern, jede Strecke durch eine 2 solche Löcher an den 2 zu ihr gehörigen Knotenpunkten verbindende Röhre.
+            </p>
+            <p>
+                2. Wir wandeln den <m>C_1</m> in einen Flächenkomplex <m>C_2</m> um, indem wir durch <m>m</m> Kreise <m>k_1, k_2, \cdots, k_m</m> Elementarflächenstücke legen.
+            </p>
+            <p>
+                Es mögen <m>k_1, k_2, \cdots</m> die Darstellungen haben:
+                <md>
+                    <mrow>\left.\begin{array}{l} k_1 = a_{k_1^{(1)}}^{\varepsilon_1^{(1)}} a_{k_2^{(1)}}^{\varepsilon_2^{(1)}} \cdots a_{k_{n_1}^{(1)}}^{\varepsilon_{n_1}^{(1)}} \\ \cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot \\ \cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot \\ k_m = a_{k_1^{(m)}}^{\varepsilon_1^{(m)}} \cdots\cdots a_{k_{n_m}^{(m)}}^{\varepsilon_{n_m}^{(m)}} \end{array}\right\} \boldsymbol{A}.</mrow>
+                </md>
+                Dann bilden wir die Gruppe, deren einzige Operationen <m>a_1, \cdots, a_\mu</m> sind und deren Relationen durch <m>\boldsymbol{A}</m> geliefert werden, wenn man statt der linken Seite überall 1 schreibt. Diese Gruppe heißt die <em>Fundamentalgruppe <m>G_{C_2}</m> des Flächenkomplexes <m>C_2</m>. Jedem Kreis <m>k</m> von <m>C_2</m> entspricht durch seine Darstellung in den <m>a_i</m> eine Operation dieser Gruppe und umgekehrt jeder Operation der Gruppe ein Kreis des <m>C_2</m></em>.
+            </p>
+            <p>
+                Wenn man bedenkt, a) daß jede Operation von <m>G_{C_2}</m>, die gleich 1 ist, durch Komposition und Transformation aus den <m>k_1, \cdots, k_m</m> entsprechenden Operationen der Gruppe entsteht, b) daß jedes aus mehreren Flächenstücken zusammengesetzte Elementarflächenstück mindestens ein solches besitzt, dessen Wegnahme es wieder in ein Elementarflächenstück verwandelt, so ergibt sich leicht:
+            </p>
+            <!-- Original: unnumbered Satz, set in italics (PDF 150) -->
+            <theorem xml:id="dehn-1910-satz-fundamentalgruppe">
+                <statement>
+                    <p>
+                        Die notwendige und hinreichende Bedingung dafür, daß ein Kreis <m>k</m> in dem <m>C_2</m> ein Elementarflächenstück begrenzt, ist, daß die <m>k</m> entsprechende Operation der Fundamentalgruppe des <m>C_2</m> in dieser gleich 1 ist.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+        <!-- page 147 (PDF 151) -->
+        <!-- Original: § 3. -->
+        <subsection xml:id="dehn-1910-kap-1-art-3">
+            <title>Ein topologischer Hilfssatz (das <q>Lemma</q>)</title>
+            <p>
+                Wir werden des öfteren uns des folgenden Satzes aus der Topologie der Flächenkomplexe bedienen müssen, den wir wegen seiner ausgezeichneten Stellung in dieser Arbeit kurz das <em>Lemma</em> nennen wollen.
+            </p>
+            <!-- Original: unnumbered, set in italics; the text calls it "das Lemma" (PDF 151) -->
+            <lemma xml:id="dehn-1910-lemma">
+                <statement>
+                    <p>
+                        Ein Flächenkomplex <m>C_2</m> möge ganz im Inneren einer homogenen Mannigfaltigkeit <m>M_n\,(n > 2)</m> liegen. Auf dem <m>C_2</m> möge die Kurve <m>k</m> ein Elementarflächenstück <m>E_2'</m> begrenzen. Hat <m>E_2'</m> auf seinem Rande keine Singularitäten, dann begrenzt <m>k</m> in der <m>M_n</m> auch ein völlig singularitätenfreies Elementarflächenstück.
+                    </p>
+                </statement>
+            </lemma>
+            <p>
+                Dieser Satz ist selbstverständlich, wenn die <m>M_n</m> mehr als drei Dimensionen hat, denn in einer solchen Mannigfaltigkeit ist jedem zweidimensionalen Gebilde ein homöomorphes ohne Singularitäten benachbart. Wir können also <m>n = 3</m> annehmen.
+            </p>
+            <p>
+                1. a) Es sei <m>AB</m> eine mehrfach zu zählende Strecke (<m>A \neq B</m>), an der eine Reihe von Blättern hängen, d. i. Paare von Flächenstücken, die je auf dem singularitätenfreien Abbild <m>E_2^0</m> von <m>E_2'</m> aneinandergrenzen. Da wir uns nach Voraussetzung im Innern einer homogenen <m>M_3</m> befinden, so ist die Umgebung von <m>AB</m> in der <m>M_3</m> ein Elementarraumstück, und wir können davon reden, daß sich zwei jener Blätter längs <m>AB</m> durchsetzen (schneiden) oder berühren.
+            </p>
+            <p>
+                <em>Nehmen wir nun an, daß sich sämtliche Blätter längs <m>AB</m> berühren</em>, so wird es jedenfalls ein Blatt geben, auf dessen einer Seite kein anderes der Blätter liegt, und wir können dieses Blatt durch ein anderes ersetzen, das auf dieser Seite liegt und keinen inneren Punkt der Strecke <m>AB</m> enthält, ohne daß es etwa neue Punkte mit den anderen Blättern gemeinsam hat. Wir können dann mit einem weiteren der an <m>AB</m> hängenden Blätter genau so verfahren und so erreichen, daß sich keine zwei Blätter mehr längs <m>AB</m> berühren, daß <m>AB</m> also aufhört, singuläre Kante zu sein, ohne daß etwa neue Singularitäten hereingekommen wären.
+            </p>
+            <p>
+                b) Sei ferner <m>A</m> ein mehrfach zu zählender Punkt, an dem eine Reihe von Blättern hängen, die aber keine von <m>A</m> ausgehende gemeinsame Strecke haben. Da die Umgebung von <m>A</m> in der <m>M_3</m> wieder ein Elementarraumstück ist, so können wir ein Blatt finden, auf dessen einer Seite kein anderes der Blätter liegt, und dasselbe durch ein anderes Blatt ersetzen, das auf dieser Seite liegt und nicht mehr<!-- The page shows a raised dot between "nicht" and "mehr", a speck (PDF 151) --> durch <m>A</m> hindurchgeht, ohne daß es etwa neue Punkte mit den anderen gemeinsam hat. Auf diese Weise fortfahrend, können wir <m>A</m> als singulären Punkt fortschaffen, ohne neue Singularitäten einzuführen.
+            </p>
+            <!-- page 148 (PDF 152) -->
+            <p>
+                Aus a) und b) erkennen wir, daß wir eine <m>E_2'</m> mit Singularitäten durch eine singularitätenfreie <m>E_2</m> ersetzen können, wofern nur an sämtlichen singulären Kanten bloß einander berührende Blätter vorkommen. Wir werden also unsern Satz bewiesen haben, wenn wir ein Verfahren angeben können, das eine gegebene <m>E_2'</m> in eine solche transformiert, bei der allen singulären Strecken obige Eigenschaft zukommt.
+            </p>
+            <p>
+                2. a) Zunächst kann man alle etwa vorhandenen <m>n</m>-fach (<m>n > 2</m>) zu zählenden singulären Strecken fortschaffen, indem man die einzelnen Blätter durch benachbarte ersetzt, gerade so, wie man den <m>n</m>-fachen Punkt einer Kurve durch stetige Abänderung derselben in Doppelpunkte auflösen kann.
+            </p>
+            <p xml:id="dehn-1910-singulaere-strecken">
+                b) Durch Abänderung nach 1) schaffen wir sich an Punkten oder Kanten berührende Blätter fort. Es können ferner singuläre Punkte vorkommen, an denen sich zwei Blätter mehrfach durchsetzen (d. i. es kann Durchdringungslinien mit entsprechenden mehrfachen Punkten geben). Durch Ersetzen dieser Blätter durch benachbarte beseitigen wir diese Erscheinung. Endlich können wir jeden <m>n</m>-fachen Punkt (<m>n > 3</m>) durch dasselbe Verfahren in bloß dreifache Punkte auflösen. Nach diesen Transformationen ist <em>jeder singuläre Punkt:</em> entweder ein allgemeiner Punkt auf einer singulären zweifach zu zählenden Linie oder ein gewöhnlicher dreifacher Punkt, durch den drei Blätter hindurchgehen, wie die drei Koordinatenebenen des Cartesischen Systems durch den Anfangspunkt (<q>Verzweigungspunkte</q> sind nach unserer Bezeichnung nicht singuläre Punkte, da ja nur <em>ein</em> [sich selbst durchdringendes] Blatt durch einen solchen Punkt hindurchgeht). An <em>singulären Linien</em> hat die <m>E_2'</m> nur noch: 1. Paare von singulären Strecken mit gemeinsamen Endpunkten, die ungeschlossene, in einfachen Verzweigungspunkten endende Doppellinien bilden, 2. geschlossene Linien, die, entweder zyklisch auf sich selbst bezogen oder paarweise auf einander bezogen, geschlossene Doppellinien bilden. Keine einzelne Strecke (des singularitätenfreien Abbilds) hört in einem Punkte auf, ohne daß sich eine weitere singuläre Strecke an diesen Punkt anschließt. Andernfalls müßte der dem Endpunkte entsprechende Punkt auf dem Rande der <m>E_2'</m> liegen gegen die Voraussetzung: <em>der Rand würde die <m>E_2'</m> in einem inneren Punkte schneiden.</em>
+            </p>
+            <p>
+                A) Wir wollen zunächst die <em>ungeschlossenen Doppellinien behandeln.</em> Seien <m>l'</m> und <m>l''</m> zwei Strecken auf dem singularitätenfreien Abbild <m>E_2^0</m> von <m>E_2'</m> mit denselben Anfangs- und Endpunkten <m>A</m> und <m>B</m>. Die Linien <m>l'</m> und <m>l''</m> fallen in <m>E_2'</m> zusammen und bilden eine Doppellinie <m>l</m>. <m>A</m> und <m>B</m> sind die zu ihr gehörigen Verzweigungspunkte. <m>l'</m> und <m>l''</m> können Doppelpunkte haben und auch einander schneiden. Sei <m>C</m> ein solcher Schnittpunkt, so entspricht <m>C = C'</m> auf <m>l'</m> etwa <m>C''</m> auf <m>l''</m>, und wir können
+                <!-- page 149 (PDF 153) -->
+                <m>C'</m> und <m>C''</m> voneinander verschieden annehmen, da andernfalls <m>C</m> als zu der Doppellinie gehöriger End- und Verzweigungspunkt angesehen werden kann (s. <xref ref="dehn-1910-fig-1" text="custom">Fig. 1</xref>).
+            </p>
+            <!-- Original: Figs. 1 and 2, PDF 153, side by side below the paragraph -->
+            <sidebyside widths="16% 41%" margins="10%" valign="bottom">
+                <figure xml:id="dehn-1910-fig-1">
+                    <caption></caption>
+                    <image source="dehn-1910-figure-1">
+                        <description>
+                            <p>
+                                A figure eight standing upright, its upper end labelled <m>A</m> and its lower end <m>B</m>. The two strands running from <m>A</m> to <m>B</m> are labelled <m>l'</m> and <m>l''</m> on the upper loop and again on the lower loop; they cross at the waist of the eight, where the crossing point is labelled <m>C = C'</m> on the left and <m>C''</m> on the right.
+                            </p>
+                        </description>
+                    </image>
+                </figure>
+                <figure xml:id="dehn-1910-fig-2">
+                    <caption></caption>
+                    <image source="dehn-1910-figure-2">
+                        <description>
+                            <p>
+                                Two straight segments descend from a common upper point <m>A</m>, like an inverted V. Each ends below in a small circle, the left one labelled <m>F'</m> and the right one <m>F''</m>. Points <m>P'</m> and <m>P''</m> are marked on the left and right segments, and short curved arrows of different kinds join the half-sheets on either side of each segment, near <m>P'</m>, <m>P''</m> and the two circles, to show how the half-sheets are joined anew.
+                            </p>
+                        </description>
+                    </image>
+                </figure>
+            </sidebyside>
+            <p>
+                Seien nun <m>AF'</m> und <m>AF''</m> (s. <xref ref="dehn-1910-fig-2" text="custom">Fig. 2</xref>) zwei einander entsprechende singularitätenfreie Strecken von <m>l'</m> und <m>l''</m> ohne gemeinsame Punkte, dann können wir längs des entsprechenden Stückes <m>AF</m> von <m>l</m> eine <q><em>Umschaltung</em></q> vornehmen, d. i. die Blatthälften, in die jedes Blatt durch <m>AF</m> zerfällt, in anderer Weise aneinanderheften, so zwar, daß sich die neuen Blätter längs <m>AF</m> berühren und die Umgebung von <m>A</m> zweiblättrig wird. Das können wir so machen, daß wir jede Blatthälfte mit derjenigen Hälfte der anderen Blätter verbinden, die von ihr in <m>E_2^0</m> durch keine der Linien <m>AF'</m> oder <m>AF''</m> getrennt wird (s. <xref ref="dehn-1910-fig-2" text="custom">Fig. 2</xref>, wo diese Verbindung durch verschiedenartige Pfeile angedeutet ist). Dadurch wird der früher einfach zu zählende Punkt <m>A</m> in einen zweifachen verwandelt; der zweifache Punkt <m>F</m> in einen einfachen. Die Anzahl <m>\alpha_0</m> der Ecken von <m>E_2'</m> bleibt also unverändert, und damit auch ihre Charakteristik, und da die neue Fläche auch nicht zerfällt, wie z. B. ein Blick auf die Figur zeigt, so ist sie <em>einfach</em> zusammenhängend geblieben. Von dem Punkt <m>F</m> geht wieder eine ungeschlossene Doppellinie <m>k</m> aus, welche aber nicht notwendig mit einem Teil von <m>l</m> identisch ist. Da die Schnittpunkte der die Doppellinie bildenden Strecken sich nicht selbst entsprechen, so können wir diesen Prozeß so lange wiederholen, bis als Doppellinie bloß ein Stück <m>DE = \{(DE)', (DE)''\}</m> übrig bleibt, auf der kein Schnittpunkt der Stücke <m>(DE)'</m> und <m>(DE)''</m> und kein Doppelpunkt derselben liegt. <m>(DE)'</m> und <m>(DE)''</m> sind also singularitätenfreie Strecken ohne gemeinsame Punkte.
+            </p>
+            <!-- Original: Fig. 3, PDF 153, set beside the text at the right -->
+            <figure xml:id="dehn-1910-fig-3">
+                <caption></caption>
+                <image source="dehn-1910-figure-3" width="14%">
+                    <description>
+                        <p>
+                            A tall, narrow oval, labelled <m>D</m> at its top and <m>E</m> at its bottom: the two strands <m>(DE)'</m> and <m>(DE)''</m> of the double line, meeting only at <m>D</m> and <m>E</m>. Both strands are bordered by short hatching strokes, drawn alike on the sheets that are to be joined to one another.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Es ist nun leicht einzusehen, daß wir längs dieser Doppellinien das Schneiden der Blätter durch Umschalten der Blatthälften in Berührung verwandeln können, so zwar, daß die Umgebungen von <m>D</m> und <m>E</m> <em>ein</em>blättrig bleiben. Die aneinander zu heftenden Blätter sind in der <xref ref="dehn-1910-fig-3" text="custom">Fig. 3</xref> durch gleiche Schraffur ausgezeichnet. Wieder bleibt die Anzahl der Ecken ungeändert, die neue Fläche zusammenhängend und also auch <em>einfach</em> zusammenhängend. Schaffen wir also noch die Berührung längs
+                <!-- page 150 (PDF 154) -->
+                <m>AB</m> gemäß 1. a) fort, so haben wir die Singularität von <m>l</m> beseitigt, ohne neue Singularitäten einzuführen oder den Zusammenhang zu ändern. Auf<!-- The page shows a raised dot after "Auf" at the line end, a speck (PDF 154) --> diese Weise können wir an die Stelle von <m>E_2'</m> ein Elementarflächenstück <m>E_2''</m> mit derselben Randkurve setzen, dessen Singularitäten bloß in geschlossenen Doppellinien bestehen.
+            </p>
+            <p>
+                B) Es bleibt noch übrig, die geschlossenen Doppellinien wegzuschaffen. Wir ordnen sie in Gruppen zusammen, und zwar betrachten wir als zu einer Gruppe gehörig die Strecken, die eine Doppellinie bilden, ferner die Strecken aller derjenigen singulären Linien, die durch die singulären Punkte der ersten Doppellinie hindurchgehen; und weiter die Strecken aller derjenigen singulären Linien, die durch die singulären Punkte jener zweiten Schar von Kurven hindurchgehen usw. Die Strecken einer Gruppe bilden nach dem oben Auseinandergesetzten eine Reihe von geschlossenen Kurven auf dem singularitätenfreien Abbild der Mannigfaltigkeit. Haben wir also irgend zwei Punkte der Mannigfaltigkeit, die nicht auf diesen Linien liegen, so haben alle Verbindungsstrecken derselben entweder eine gerade oder eine ungerade Anzahl von Punkten mit jenen Linien gemeinsam. Wir nehmen nun irgend ein Paar entsprechender Strecken der Linien einer Gruppe und schalten längs derselben die an ihr hängenden Halbblätter um, und zwar so, daß zwei Halbblätter ineinander übergehen, bei denen je zwei Punkte Verbindungsstrecken haben, die eine ungerade Anzahl von Punkten mit den Linien der Gruppe gemeinsam haben. Wir behaupten nun folgendes: Wenn wir jene Umschaltung nach der einen Seite der Strecke genügend lang stetig fortsetzen, so kommen wir zu allen Strecken der Gruppe, mit Ausnahme eines Paares entsprechender Strecken, auf denen kein singulärer Punkt liegt. Die Mannigfaltigkeit geht über in eine zwei- oder einseitige Fläche mit der Zahl <m>p = 1</m> resp. <m>k = 2</m>, auf der die übrigbleibenden Strecken eine geschlossene, singularitätenfreie, nicht zerstückelnde, zweirandige Kurve zusammensetzen. Schneiden wir längs dieser die Fläche auf und heften die Strecken jeder der beiden Randkurven zusammen, so ist die Umschaltung für die Linien der Gruppe vollendet, d. h. wir haben die Mannigfaltigkeit ohne Hinzufügung neuer Singularitäten übergeführt in eine neue, einfach zusammenhängende Mannigfaltigkeit, bei der die Singularität längs der Linien der Gruppe nach 1. fortgeschafft werden kann. Durch den Beweis der obigen Behauptung wird also das Lemma vollständig bewiesen sein.
+            </p>
+            <p>
+                1. Zeigen wir, daß wir bei Fortsetzung der Umschaltung zu allen Strecken der Gruppe kommen: Verlängern wir die Umschaltung über den nächsten singulären Punkt herüber, so erhalten wir eine offenbar zusammenhängende Mannigfaltigkeit, bei der nun die von dem Endpunkt der Umschaltung ausgehende singuläre Linie sich verändert hat: Vor der Um<!-- page 151 (PDF 155) -->schaltung lief sie noch ein zweites Mal durch den singulären Punkt. Durch die Umschaltung werden nun die beiden außer der Umschaltungsstrecke durch den singulären Punkt gehenden Zweige selbst umgeschaltet, wie das in der <xref ref="dehn-1910-fig-4" text="custom">Figur 4</xref> durch die punktierten Linien angedeutet ist. Kommen wir also jetzt von dem Endpunkt der Umschaltungsstrecke fortschreitend zu dem singulären Punkt zurück, so müssen wir auf dem andern Zweige uns wieder von demselben entfernen. Dieser andere Zweig gehört einer zweiten, ebenfalls zur betrachteten Gruppe gehörigen, Doppellinie an. Beim Durchlaufen derselben kommen wir wieder zu dem singulären Punkt zurück (n. Vs. ist die Linie ja geschlossen) und entfernen uns von dem Punkt auf der noch übrigbleibenden Strecke, die der ersten singulären Linie angehört. Verfolgen wir diese weiter, so kommen wir zum Anfangspunkt der Umschaltungsstrecke zurück. Wir sehen also: die vom Endpunkt der Umschaltungsstrecke auslaufende singuläre Linie besteht aus dem übrigbleibenden Teil der ersten singulären Linie und der anderen Linie, die von dem singulären Punkt ausgeht, und für diese neue Doppellinie ist der betreffende Punkt nicht mehr singulär. In dieser Weise fortfahrend, erkennen wir, daß wir bei stetiger Fortsetzung der Umschaltung in der Tat, alle Linien der Gruppe durchlaufend, endlich als vom Endpunkte der Umschaltung auslaufende singuläre Linie eine im Anfangspunkt endigende Strecke übrig behalten, die keinen singulären Punkt mehr hat. Neue singuläre Strecken sind dabei nicht entstanden.
+            </p>
+            <!-- Original: Fig. 4, PDF 155, set beside the text at the right -->
+            <figure xml:id="dehn-1910-fig-4">
+                <caption></caption>
+                <image source="dehn-1910-figure-4" width="32%">
+                    <description>
+                        <p>
+                            A closed curve shaped like a figure eight lying on its side, with a small loop on the left and a large loop on the right, both drawn with a dotted line running beside the solid one. At the point where the loops meet, the labels <m>C</m>, <m>B</m> and <m>A</m> are written close together; there the dotted lines show how the two branches through the singular point are switched over.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                2. Durch die Umschaltung bleibt die Fläche offenbar zusammenhängend. Die Multiplizität aller Punkte bleibt unverändert, nur Anfangs- und Endpunkt der Umschaltung, die vorher zweifache Punkte waren, sind jetzt einfache Punkte geworden. Also hat die neue Fläche die Zahl <m>p = 1</m> resp. <m>k = 2</m>.
+            </p>
+            <p>
+                3. Mögen <m>A'B'</m> und <m>A''B''</m> (s. <xref ref="dehn-1910-fig-5" text="custom">Fig. 5</xref>) die singularitätenfreie Strecke bilden, längs deren wir mit der Umschaltung begonnen haben. Diese ist aber so eingerichtet, daß wir zwei Punkte <m>P'</m> und <m>P''</m> auf Seiten von <m>B'A'</m> und <m>B''A''</m>, die ineinander übergehen, durch einen Streckenzug <m>\Pi</m> verbinden können, der<!-- The page shows a speck like a comma after "der" (PDF 155) --> eine ungerade Anzahl von Punkten mit den Strecken der Gruppen, die als singulär übrig bleiben, gemeinsam hat. Setzen wir nun die Umschaltung über den nächsten
+                <!-- page 152 (PDF 156) -->
+                singulären Punkt <m>S</m> hinüber etwa bis <m>(C', C'')</m> fort, so können wir auch jetzt eine Kurve <m>\Pi'</m> finden, die eine ungerade Anzahl von Punkten mit den als singulär übrig bleibenden Strecken der Gruppe gemeinsam hat; wir brauchen nur jede die Strecken <m>B'C'</m> oder <m>B''C''</m> schneidende Strecke <m>XY</m> von <m>\Pi</m> durch das Streckenpaar <m>YC'</m>, <m>C'X</m> resp. <m>YC''</m>, <m>C''X</m> zu ersetzen, das drei Punkte mit jenen Strecken gemeinsam hat. Durch diesen Prozeß entsteht aus <m>\Pi</m> wieder eine <em>geschlossene</em> Kurve mit der verlangten Eigenschaft. Auf diese Weise fortfahrend behalten wir endlich von den Strecken der Gruppe nur noch zwei singularitätenfreie Strecken <m>AZ</m> übrig, und wir können eine geschlossene Kurve <m>\Pi^0</m> finden, die eine ungerade Anzahl von Punkten mit diesen beiden Strecken gemeinsam hat. Diese bilden also eine <em>nicht zerstückelnde</em> Kurve der Fläche.
+            </p>
+            <!-- Original: Fig. 5, PDF 155, set beside the text at the right -->
+            <figure xml:id="dehn-1910-fig-5">
+                <caption></caption>
+                <image source="dehn-1910-figure-5" width="40%">
+                    <description>
+                        <p>
+                            Two pieces of the switched surface, one above the other. In the upper piece a curve runs from <m>C'</m> on the left through <m>S'</m> and <m>B'</m> to <m>A'</m>, with the point <m>P'</m> near <m>A'</m>; it is crossed near <m>S'</m> by a long arc, and from <m>C'</m> two further strokes fan out, one of them passing the point <m>Y</m>. In the lower piece a curve runs from <m>C''</m> through <m>S''</m>, <m>B''</m> and <m>P''</m> to <m>A''</m>, also crossed by an arc near <m>S''</m>. A long curve labelled <m>\Pi</m> starts at <m>P'</m>, loops round the upper piece, descends on the right and ends at <m>P''</m>.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                4. Wir haben endlich nachzuweisen, daß die aus den beiden Strecken <m>AZ</m> gebildete Kurve zweirandig ist. Wir betrachten die Kurve, die aus den beiden Strecken <m>A'B'</m> und <m>A''B''</m> gebildet ist, mit denen wir die Umschaltung begonnen haben. Diese Kurve ist sicher zweirandig; ihre beiden Ränder werden aus den beiden Seiten von <m>A'B'</m> resp. aus den Seiten von <m>A''B''</m> gebildet.<!-- Original: footnote *) (PDF 156) --><fn xml:id="dehn-1910-fn-3">Die von <m>A</m> ausgehenden zwei singulären Strecken liegen auf <em>verschiedenen</em> Rändern der Kurve (<m>A'B'</m>, <m>A''B''</m>).</fn> Daran ändert sich auch nichts, wenn wir die Umschaltung bis zum Punkte <m>C</m> über einen singulären Punkt fortsetzen. Andererseits ist die Kurve <m>(A'B', A''B'')</m> resp. <m>(A'C', A''C'')</m> eine nicht zerstückelnde, denn es gibt eine geschlossene Kurve <m>\Pi</m>, resp. <m>\Pi'</m>, die sie nur in einem Punkte trifft. Führen wir die Umschaltung bis zum Punkte <m>Z</m>, so erhalten wir demzufolge eine zweirandige, nicht zerstückelnde, doppelpunktlose Kurve, die von der aus den beiden Strecken <m>AZ</m> gebildeten Kurve in zwei Punkten, nämlich <m>A</m> und <m>Z</m>, <em>geschnitten</em> wird. Folglich ist auch diese letztere Kurve zweirandig, womit unser Beweis vollendet ist.
+            </p>
+            <!-- Original: Fig. 6, PDF 156, set beside the text at the left -->
+            <figure xml:id="dehn-1910-fig-6">
+                <caption></caption>
+                <image source="dehn-1910-figure-6" width="48%">
+                    <description>
+                        <p>
+                            A large circle labelled <m>\Pi^0</m> at its lower right. A narrow lens, made of two arcs joining a point <m>A</m> outside the circle on the left to a point <m>Z</m> inside it, crosses the circle once; the part of the circle near the crossing is drawn dotted.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+            <!-- Original: "Zusatz." letter-spaced run-in heading, then the statement in italics (PDF 156) -->
+            <corollary xml:id="dehn-1910-zusatz">
+                <title>Zusatz</title>
+                <statement>
+                    <p>
+                        Wir werden das Lemma noch in folgender Form gebrauchen:
+                    </p>
+                    <p>
+                        Auch dann wird unter sonst gleichen Voraussetzungen <m>K</m> ein singularitätenfreies Elementarflächenstück begrenzen, wenn im ursprünglich gegebenen <m>E_2'</m> zwar Singularitäten auf <m>K</m> liegen, aber <m>K</m> nicht das Innere von <m>E_2'</m> schneidet (d. i. von der einen Seite von <m>E_2'</m> zu der anderen durchdringt).
+                    </p>
+                </statement>
+            </corollary>
+            <!-- page 153 (PDF 157) -->
+            <p>
+                In der Tat genügt diese Voraussetzung, um, was allein zum Beweis nötig ist (s. <xref ref="dehn-1910-singulaere-strecken" text="custom">S. 148</xref>), die Unmöglichkeit singulärer Strecken, die im Innern von <m>E_2^0</m> aufhören, ohne daß sich eine zweite singuläre Strecke anschließt, herbeizuführen.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: Kapitel II. -->
+    <section xml:id="dehn-1910-kap-2">
+        <title>Knoten und Gruppen</title>
+
+        <!-- Original: § 1. -->
+        <subsection xml:id="dehn-1910-kap-2-art-1">
+            <title>Definition</title>
+            <p>
+                Gehen zwei Gebilde <m>G</m> und <m>G'</m> des gewöhnlichen Raumes durch eine stetige Deformation des Gesamtraumes ineinander über, so werden <m>G</m> und <m>G'</m> im Enzyklopädieartikel als <em>isotop</em> in bezug auf den Raum bezeichnet. Zwei singularitätenfreie Strecken, Elementarflächenstücke, Kugelflächen oder Elementarraumstücke sind je miteinander isotop. Dagegen gibt es homöomorphe, aber nicht isotope geschlossene Kurven, berandete oder geschlossene Flächen von höherem Geschlecht: Sei <m>U</m> die Randkurve eines singularitätenfreien Elementarflächenstückes, <m>K</m> eine weitere geschlossene Raumkurve ohne Singularitäten. Dann ist <m>K</m> nur dann isotop mit <m>U</m>, wenn es auch ein von <m>K</m> berandetes singularitätenfreies Elementarflächenstück gibt. Das ist aber im allgemeinen nicht der Fall, nämlich immer dann nicht, wenn <m>K</m> im gewöhnlichen Sinne eine verknotete Kurve ist.
+            </p>
+            <!-- Original: "Definition:" letter-spaced run-in heading, the statement in italics (PDF 157) -->
+            <definition xml:id="dehn-1910-def-unverknotet">
+                <statement>
+                    <p>
+                        Eine geschlossene (singularitätenfreie) Kurve <m>K</m> heißt dann und nur dann <term>unverknotet</term>, wenn sie isotop ist mit der Begrenzung eines singularitätenfreien Elementarflächenstückes.
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                Wir werden im <xref ref="dehn-1910-kap-2-art-3" text="custom">dritten Paragraphen</xref> dieses Kapitels eine Methode entwickeln, um für jede topologisch definierte Raumkurve zu entscheiden, ob sie verknotet ist oder nicht.
+            </p>
+            <p>
+                Während für später die Benutzung unendlicher Gruppen erforderlich ist, wollen wir zunächst rein geometrisch Eigenschaften von Knoten entwickeln, die auch für das Folgende von Wichtigkeit sind.
+            </p>
+        </subsection>
+
+        <!-- Original: § 2. -->
+        <subsection xml:id="dehn-1910-kap-2-art-2">
+            <title>Der verknotete Schlauch</title>
+            <p>
+                Die Begrenzung der Umgebung einer geschlossenen Raumkurve <m>K</m> ist eine Ringfläche <m>R</m> (ein Schlauch). Wir finden sie als die Begrenzung einer aus zwei Elementarraumstücken <m>E_3^1</m> und <m>E_3^2</m> bestehenden Domäne <m>J</m>: <m>E_3^1</m> und <m>E_3^2</m> haben zwei Elementarflächenstücke <m>E_2^1</m> und <m>E_2^2</m> gemeinsam, und die Raumkurve <m>K</m> besteht aus zwei Strecken, die zwei Punkte
+                <!-- page 154 (PDF 158) -->
+                von <m>E_2^1</m> und <m>E_2^2</m> im Innern von <m>E_3^1</m> und <m>E_3^2</m> miteinander verbinden. Wir erkennen: jede doppelpunktlose Kurve auf <m>\Sigma</m>, die die Begrenzung von <m>E_2^1</m> und <m>E_2^2</m> je einmal schneidet (sie zerstückelt <m>\Sigma</m> nicht), begrenzt mit <m>K</m> zusammen ein in <m>J</m> liegendes singularitätenfreies Band und ist daher in <m>J</m> mit <m>K</m> isotop. Ist also <m>K</m> verknotet, so muß es auch jene Kurve sein. <mdash/> Die Domäne, die zusammen mit dem Innern <m>J</m> des Schlauches den Gesamtraum bildet, wollen wir als Außenraum <m>A</m> bezeichnen, ferner die Begrenzung von <m>E_2^1</m>, die nach Konstruktion in <m>J</m> ein einfach zusammenhängendes Flächenstück begrenzt, mit <m>\mathfrak{J}</m>. Wir zeigen, daß es unter jenen <m>\mathfrak{J}</m> einmal schneidenden Kurven solche gibt, die in <m>A</m> begrenzen (homolog Null sind). In der Tat: fügen wir zu <m>A</m> das Elementarraumstück <m>E_3^1</m> hinzu, so wird <m>A</m> zu einem Elementarraumstück, in dem jede geschlossene Kurve homolog Null ist. Es ist also jede Kurve von <m>A</m> homolog mit einer Anzahl von Kurven auf der Begrenzung von <m>E_3^1</m>. Da aber von diesen bloß die Begrenzungen von <m>E_2^1</m> und <m>E_2^2</m> in <m>A</m> nicht begrenzen und alle beide mit <m>\mathfrak{J}</m> homolog sind, so ergibt sich, daß jede Kurve in <m>A</m> und auf seiner Begrenzung mit der mehrfach gezählten Kurve <m>\mathfrak{J}</m> homolog Null ist. Sei also <m>C</m> eine beliebige, <m>\mathfrak{J}</m> einmal schneidende Kurve des Schlauches, so ist in <m>A</m>
+                <md>
+                    <mrow>C \sim n \mathfrak{J},</mrow>
+                </md>
+                also
+                <md>
+                    <mrow>C - n \mathfrak{J} \sim 0.</mrow>
+                </md>
+                Aber man kann stets eine <m>\mathfrak{J}</m> einmal schneidende, singularitätenfreie Kurve <m>\mathfrak{A}</m> finden, die mit <m>C - n \mathfrak{J}</m> homolog ist. Es folgt also, daß
+                <md>
+                    <mrow>\mathfrak{A} \sim 0</mrow>
+                </md>
+                ist im Außenraum <m>A</m>, wie behauptet. Und zwar wird das von <m>\mathfrak{A}</m> in <m>A</m> begrenzte Flächenstück dann und nur dann einfach zusammenhängend sein können, wenn <m>K</m> unverknotet ist. Denn in diesem Falle werden wir durch Hinzufügung des oben erwähnten singularitätenfreien Bandes ein von <m>K</m> begrenztes Elementarflächenstück ohne Randsingularitäten und folglich nach dem Lemma ein solches überhaupt ohne Singularitäten erhalten, woraus folgt, daß <m>K</m> unverknotet ist. Hierauf werden wir im <xref ref="dehn-1910-kap-2-art-4" text="custom">nächsten Paragraphen</xref> zurückkommen.
+            </p>
+        </subsection>
+
+        <!-- Original: § 3. -->
+        <subsection xml:id="dehn-1910-kap-2-art-3">
+            <title>Konstruktion der zu einem Knoten gehörigen Fundamentalgruppe</title>
+            <p>
+                Ein jeder Streckenkomplex liefert (s. <xref ref="dehn-1910-kap-1-art-2" text="custom">Kap. I, § 2</xref>) eine mehrfach zusammenhängende Fläche: Die Strecken werden mit Röhren umgeben, die an den Knotenpunkten ineinander übergehen. Wir wollen speziell diese Flächen betrachten für die ebene Projektion eines Knotens. Es liefert
+                <!-- page 155 (PDF 159) -->
+                z. B. die einfachste Projektion des einfachsten Knotens, die Kleeblattschlinge, eine Fläche vom Geschlecht 4. Allgemein liefert eine Projektion mit <m>n - 1</m> Überkreuzungsstellen eine Fläche <m>F</m> vom Geschlecht <m>p = n</m>.
+            </p>
+            <p>
+                Um eine bestimmte Anschauung den folgenden Erörterungen zugrunde legen zu können, denken wir uns die Fläche <m>F</m> symmetrisch in bezug auf die Projektionsebene. Sie kann dann ferner so gelegt werden, daß sie <m>n + 1</m> Kurven mit der Projektionsebene gemeinsam hat: den äußeren Umriß und die Umrisse der <m>n</m> Parzellen. Diese letzteren Kurven transformieren wir auf <m>F</m> durch einander und die Umrisse nicht schneidende Doppelstrecken, die zwei Nachbarpunkte mit je einem der inneren Umrisse und außerdem alle einen etwa auf der Oberseite von <m>F</m> liegenden Punkt <m>P</m> gemeinsam haben. Wir bezeichnen die so entstehenden <m>n</m> auf der Fläche und durch <m>P</m> laufenden, singularitätenfreien Kurven mit <m>C_{n+1}, C_{n+2}, \cdots, C_{2n}</m>. Wir legen durch <m>P</m> noch weitere <m>n</m> Kurven <m>C_1, \cdots, C_n</m> von der Art, daß <m>C_i</m> die Kurve <m>C_{n+i}</m> in <m>P</m> <em>schneidet</em> (d. i. von der einen Seite von <m>C_{n+i}</m> auf die andere übergeht), <m>C_i</m> die Kurve <m>C_{n+h}\,(h \neq i)</m> nicht schneidet und daß zwei Kurven <m>C_i</m> und <m>C_k</m> außer <m>P</m> überhaupt keinen Punkt gemeinsam haben. Dann wird die Fläche durch Zerschneiden längs <m>C_1, \cdots, C_{2n}</m> in ein Polygon verwandelt, dessen Berandung bei geeigneter Bezeichnung durch die Kurven <m>C_1, C_{n+1}, C_1^{-1}, C_{n+1}^{-1}, \cdots</m> in der angegebenen Weise durchlaufen gebildet wird. Jede Kurve <m>L</m> auf <m>F_h</m> ist äquivalent mit einer Anzahl von Kurven <m>C_i</m> in bestimmtem Sinn nacheinander durchlaufen, wie etwa der Ausdruck angibt
+                <md>
+                    <mrow>C_{l_1}^{\varepsilon_1} C_{l_2}^{\varepsilon_2} \cdots C_{l_m}^{\varepsilon_m} \qquad (\varepsilon_k = \pm 1).</mrow>
+                </md>
+                Bilden wir die unendliche (Fuchssche) Gruppe mit den erzeugenden Operationen <m>C_1, C_2, \cdots, C_{2n}</m> und der einzigen Relation
+                <md>
+                    <mrow>C_1 C_{n+1} C_1^{-1} C_{n+1}^{-1} \cdots = 1,</mrow>
+                </md>
+                dann entspricht jedem Element der Gruppe eine Kurve auf <m>F</m> und umgekehrt; ferner jedem Element der Gruppe, das sich vermöge der Relation als <m>= 1</m> erweist, eine Kurve, die auf der Fläche ein einfach-zusammenhängendes Flächenstück begrenzt und umgekehrt.
+            </p>
+            <p>
+                Bilden wir nun eine neue Gruppe mit denselben erzeugenden Relationen und
+                <md>
+                    <mrow>C_{n+1} = C_{n+2} = \cdots = C_{2n} = 1,</mrow>
+                </md>
+                so folgt die obige Relation und ferner wird jede Kurve auf <m>F</m>, deren zugehörige Substitution in<!-- The page shows a raised dot between "in" and "dieser", a speck (PDF 159) --> dieser neuen Gruppe <m>= 1</m> ist, im zu <m>F</m> gehörenden Außenraum ein Elementarflächenstück begrenzen, da ja dies für <m>C_{n+1}, \cdots, C_{2n}</m> der Fall ist. Aber auch umgekehrt, jeder Flächenkurve <m>L</m>, die in jenem Außenraum ein Elementarflächenstück begrenzt,
+                <!-- page 156 (PDF 160) -->
+                entspricht eine Substitution in der Gruppe, die gleich 1 ist. Um dies einzusehen, konstruiere man von <m>C_{n+1}, \cdots, C_{2n}</m> begrenzte, im Außenraum gelegene, singularitätenfreie Elementarflächenstücke. Werden diese doppelt genommen, so bildet <m>F</m> zusammen mit ihnen eine Kugelfläche. Ein Elementarflächenstück <m>E</m>, dessen Rand <m>L</m> ist und das wir uns dem Lemma zufolge etwa singularitätenfrei vorstellen können, schneidet diese Kugel möglicherweise in geschlossenen Kurven. Jedes der Stücke, in die <m>E</m> zerfällt, ersetzen wir durch ein Stück der Kugeloberfläche und erhalten so ein von <m>L</m> begrenztes Elementarflächenstück, das bloß aus Flächenstücken jener Kugeloberfläche zusammengesetzt ist. Diese sind aber von den Kurven <m>C_{n+1}, \cdots, C_{2n}</m> oder von der Kurve <m>C_1 C_{n+1} C_1^{-1} C_{n+1}^{-1} \cdots</m> begrenzt, woraus folgt, daß das der Kurve <m>L</m> entsprechende Element der Gruppe <m>= 1</m> ist. <mdash/> Da wir aus einer Gruppe erzeugende Elemente, die gleich 1 sind, fortlassen können, so erhalten wir als den Kurven der Fläche <m>F</m> in bezug auf den Außenraum entsprechende Gruppe diejenige, in der <m>C_1, \cdots, C_n</m> erzeugende Elemente sind, zwischen denen keine Relation besteht.
+            </p>
+            <p>
+                Wir wollen nun zu dem Außenraum von <m>F</m> noch <m>n - 1</m> Elementarraumstücke hinzufügen, entsprechend den <m>n - 1</m> Überkreuzungspunkten der Projektionsfigur: Sei <m>ABCD</m> (s. <xref ref="dehn-1910-fig-8" text="custom">Fig. 8</xref>) eine einen Überkreuzungspunkt umgebende Kurve auf der Fläche, und zwar sollen die Punkte <m>ABCD</m> auf solchen Umrißteilen liegen, die dem Zweig entsprechen, der <em>unterhalb</em> des anderen durch den Überkreuzungspunkt hindurchgeht. Ferner sollen die Strecken <m>AB</m> und <m>CD</m> auf der Oberseite, die Strecken <m>BC</m> und <m>AD</m> auf der Unterseite von <m>F</m> verlaufen. <m>A'B'C'D'</m> sei eine Nachbarkurve von <m>ABCD</m> auf <m>F</m>. Dann nehmen wir aus dem Innenraum von <m>F</m> ein Elementarraumstück heraus, das von diesen beiden Kurven, dem zwischen ihnen liegenden Streifen von <m>F</m> und zwei von ihnen im Innenraum begrenzten Elementarflächenstücken begrenzt wird, und fügen es zu dem Außenraum hinzu. Ebenso verfahren wir bei den anderen Überkreuzungspunkten. Wir erhalten dann einen Außenraum <m>A</m>, der begrenzt ist von einer Ringfläche <m>R</m>, die genau so verknotet ist wie die ursprünglich gegebene Kurve <m>K</m>.
+            </p>
+            <!-- Original: Fig. 8, PDF 160, set beside the text at the left -->
+            <figure xml:id="dehn-1910-fig-8">
+                <caption></caption>
+                <image source="dehn-1910-figure-8" width="44%">
+                    <description>
+                        <p>
+                            A crossing of the knot projection, drawn as two strips of the tube surface: one runs from upper left to lower right, the other, drawn on top, from lower left to upper right. Where they meet, curved edges round off the corners. A closed curve surrounds the crossing on the lower strip, passing through the points <m>A</m> and <m>B</m> on the upper left and <m>C</m> and <m>D</m> on the lower right, with the neighbouring curve through <m>A'</m>, <m>B'</m>, <m>C'</m>, <m>D'</m> beside it; dotted lines, the parts on the underside, run between them beneath the upper strip.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Die <m>n - 1</m> Kurven <m>ABCD</m> usw. sind im Außenraum von <m>F</m>, wie oben gezeigt, auf Kurven von der Form
+                <md>
+                    <mrow>C_{l_1}^{\varepsilon_1} C_{l_2}^{\varepsilon_2} \cdots \qquad \left(\begin{array}{l} \varepsilon_k = \pm 1 \\ l_i = 1, 2, \cdot\, \cdot \text{ oder } n \end{array}\right)</mrow>
+                </md>
+                <!-- page 157 (PDF 161) -->
+                reduzierbar. Wir wollen die <m>n - 1</m> Kurven in dieser Form etwa mit <m>S_1, \cdots, S_{n-1}</m> bezeichnen.
+            </p>
+            <p>
+                In bezug auf den Außenraum <m>A</m> von <m>R</m> haben die Kurven von <m>R</m> folglich die Gruppe:
+                <md>
+                    <mrow>G_K \begin{cases} \text{erzeugende Elemente: } C_1, C_2, \cdots, C_n, \\ \text{Relationen: } S_1 = S_2 = \cdots = S_n = 1. \end{cases}</mrow>
+                </md>
+                <em>Diese Gruppe <m>G_k</m> wollen wir die Fundamentalgruppe der geschlossenen Raumkurve <m>K</m> nennen.</em>
+            </p>
+            <p>
+                Wir wollen noch angeben, wie man in einfachster Weise die <m>n - 1</m> Relationen direkt aus der Projektionsfigur ablesen kann: Seien (<xref ref="dehn-1910-fig-9" text="custom">Fig. 9</xref>) <m>m_1, m_2, m_3, m_4</m> die Nummern der Parzellen, die in einem Überkreuzungspunkt zusammenstoßen und in der Reihe <m>m_1 m_2 m_3 m_4</m> aufeinander um den Punkt herum folgen. Möge nun <m>m_4</m> und <m>m_1</m>, sowie <m>m_2</m> und <m>m_3</m> je an dem untern Zweig zusammenstoßen, so lautet die <em>zum Kreuzungspunkt <m>m</m> gehörige Relation:</em>
+                <md>
+                    <mrow>S_m \equiv C_{m_1} C_{m_2}^{-1} C_{m_3} C_{m_4}^{-1} = 1,</mrow>
+                </md>
+                wenn der Umlaufssinn der <m>C_i</m> geeignet gewählt ist. Für die Kreuzungspunkte, die auf dem äußeren Umriß liegen, ist das in bezug auf diesen vorkommende Glied in der Relation einfach fortzulassen. Der Beweis für diese Behauptung ist leicht mit Hilfe der Sätze über die Reduktion von Kurven auf Flächen zu führen.
+            </p>
+            <!-- Original: Fig. 9, PDF 161, set beside the text at the right -->
+            <figure xml:id="dehn-1910-fig-9">
+                <caption></caption>
+                <image source="dehn-1910-figure-9" width="37%">
+                    <description>
+                        <p>
+                            Two lines crossing: a long one rising steeply from lower left to upper right, and a flatter one running from the left down to the right. The four angles around the crossing are labelled <m>m_1</m> (top), <m>m_2</m> (right), <m>m_3</m> (bottom) and <m>m_4</m> (left).
+                        </p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                <em>Alle Relationen der Gruppe <m>G_k</m> sind also drei- oder viergliedrig.</em> Wir erhalten auf diese Weise für die Kleeblattschlinge (<xref ref="dehn-1910-fig-10" text="custom">Fig. 10</xref>) die Fundamentalgruppe:
+                <md>
+                    <mrow>\begin{cases} \text{erzeugende Elemente: } C_1, C_2, C_3, C_4; \\ \text{Relationen: } \begin{cases} C_1 C_4^{-1} C_2 = C_2 C_4^{-1} C_3 \\ \qquad = C_3 C_4^{-1} C_1 = 1. \end{cases} \end{cases}</mrow>
+                </md>
+            </p>
+            <!-- Original: Fig. 10, PDF 161, set beside the text at the right -->
+            <figure xml:id="dehn-1910-fig-10">
+                <caption></caption>
+                <image source="dehn-1910-figure-10" width="35%">
+                    <description>
+                        <p>
+                            The usual plane projection of the trefoil knot (Kleeblattschlinge): three interlaced loops with three crossings. The regions of the plane it bounds are numbered: 1 in the left loop, 2 in the right loop, 3 in the upper loop, and 4 in the central region where the loops overlap.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </subsection>
+
+        <!-- Original: § 4. -->
+        <subsection xml:id="dehn-1910-kap-2-art-4">
+            <title>Unverknotete Raumkurven</title>
+            <p>
+                Eine unverknotete Raumkurve ist dadurch charakterisiert, daß sie die Begrenzung eines singularitätenfreien Elementarflächenstückes ist. Da nun die Ringfläche <m>R</m> wie die gegebene Kurve <m>K</m> verknotet ist, so
+                <!-- page 158 (PDF 162) -->
+                ist die im Außenraum <m>A</m> von <m>R</m> begrenzende Kurve <m>\mathfrak{A}</m> auf <m>R</m> verknotet oder unverknotet, je nachdem es <m>K</m> ist. Ist <m>K</m> unverknotet, so wird <m>\mathfrak{A}</m> im Außenraum <m>A</m> ein singularitätenfreies Elementarflächenstück begrenzen. Ist also <m>S_{\mathfrak{A}}</m> die <m>\mathfrak{A}</m> in der Gruppe <m>G_k</m> darstellende Substitution, so muß <m>S_{\mathfrak{A}} = 1</m> sein, wenn <m>K</m> unverknotet ist. Umgekehrt: ist <m>S_{\mathfrak{A}} = 1</m>, so begrenzt <m>\mathfrak{A}</m> im Außenraum ein Elementarflächenstück, das, da <m>\mathfrak{A}</m> auf der Begrenzung von <m>A</m> liegt, keine wesentlichen Randsingularitäten haben kann. Folglich begrenzt <m>\mathfrak{A}</m> dann auch nach dem Lemma ein singularitätenfreies Elementarflächenstück in <m>A</m>. Wir haben damit den Satz:
+            </p>
+            <!-- Original: Satz 1. (letter-spaced heading, statement in italics; PDF 162) -->
+            <theorem xml:id="dehn-1910-satz-1">
+                <statement>
+                    <p>
+                        Damit die Raumkurve <m>K</m> unverknotet ist, ist notwendig und hinreichend, daß in der zu <m>K</m> gehörenden Gruppe <m>G_K</m> eine bestimmte Substitution <m>S_{\mathfrak{A}} = 1</m> ist.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Im Falle daß <m>K</m> unverknotet ist, also auch der Schlauch <m>R</m>, sind alle Kurven auf <m>R</m> in dem Außenraum <m>A</m> reduzierbar auf die Potenz einer einzigen Kurve, der im Innern begrenzenden Kurve <m>\mathfrak{J}</m> auf <m>R</m>. Es ist also in diesem Falle <m>G_K</m> isomorph mit der (Abelschen) Gruppe, die aus einer einzigen erzeugenden Operation ohne Relation besteht. Umgekehrt, wenn <m>G_K</m> eine Abelsche Gruppe ist, so folgt, daß <m>K</m> unverknotet ist. Denn da <m>\mathfrak{A}</m> im Außenraum homolog Null ist, so folgt, daß
+                <md>
+                    <mrow>\mathfrak{A} \equiv \sum_1^n \nu_i C_i \equiv \sum_1^{n-1} \lambda_j s_j</mrow>
+                </md>
+                sein muß, wo <m>s_j</m> an der Stelle der der Substitution <m>S_j</m> entsprechenden Kurve von <m>R</m> steht. Aus dieser Kongruenz folgt aber, wenn Vertauschung der Reihenfolge der Substitutionen erlaubt ist, sofort
+                <md>
+                    <mrow>S_{\mathfrak{A}} = 1,</mrow>
+                </md>
+                womit die in <xref ref="dehn-1910-satz-1" text="custom">Satz 1</xref> aufgestellte hinreichende Bedingung erreicht ist. Wir haben also den
+            </p>
+            <!-- Original: Satz 2. (letter-spaced heading, statement in italics; PDF 162) -->
+            <theorem xml:id="dehn-1910-satz-2">
+                <statement>
+                    <p>
+                        Dann und nur dann ist <m>K</m> unverknotet, wenn die Fundamentalgruppe von <m>K</m> abelsch ist.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Ist eine Knotengruppe abelsch, so ist sie isomorph mit der Gruppe <m>\{S^\alpha\}</m>.
+            </p>
+            <p xml:id="dehn-1910-poincaresche-raeume">
+                Noch eine dritte Methode kann man anwenden, um die unverknoteten Kurven zu erkennen: Sei <m>\mathfrak{R}</m> irgend eine singularitätenfreie Kurve auf der Ringfläche <m>R</m>, für die die Homologie besteht
+                <md>
+                    <mrow>\mathfrak{R} \sim \mathfrak{J} + m \mathfrak{A}.</mrow>
+                </md>
+                (Jede Kurve <m>\mathfrak{R}</m>, die <m>\mathfrak{A}</m> nur einmal schneidet, wird eine Homologie dieser Art befriedigen.) <m>\mathfrak{J}</m> (die im Inneren begrenzende Kurve) kann dargestellt werden durch die Substitution <m>C_i</m> (wo <m>i</m> der Index einer Parzelle ist, die
+                <!-- page 159 (PDF 163) -->
+                mit dem Außenrand eine Strecke gemeinsam hat). <m>\mathfrak{R}</m> sei dargestellt durch die Substitution <m>S_{\mathfrak{R}}</m> von <m>G_K</m>. Ist nun <m>G_K</m> abelsch, so ist
+                <md>
+                    <mrow>S_{\mathfrak{A}} = 1 \quad \text{und} \quad S_{\mathfrak{R}} = C_i.</mrow>
+                </md>
+                Fügt man nun zu <m>A</m> eine in <m>J</m> liegende, von einem Streifen längs <m>\mathfrak{J}</m> begrenzte Scheibe hinzu, so wird <m>A</m> für jeden Knoten ein Elementarraumstück. Die Gruppe der Kurven auf <m>R</m> in bezug auf dieses Elementarraumstück entsteht aber aus <m>G_K</m>, wenn man die Relation <m>C_i = 1</m> hinzufügt. Da aber alle Kurven auf <m>R</m> in diesem Elementarraumstück ein Elementarflächenstück begrenzen, so muß die Gruppe, die aus <m>G_K</m> durch Hinzufügen von <m>C_i = 1</m> entsteht, die Identität sein. Folglich muß nach obigem, wenn <m>K</m> unverknotet ist, auch <m>G_K</m> zur Identität werden, wenn man <m>S_{\mathfrak{R}} = 1</m> hinzufügt. Ist aber <m>K</m> verknotet, so wird das im allgemeinen nicht der Fall sein, wie wir an Beispielen im <xref ref="dehn-1910-kap-2-art-5" text="custom">nächsten Paragraphen</xref> zeigen werden. Vielmehr entstehen aus verknoteten Schläuchen Mannigfaltigkeiten von der Art, wie sie von Poincaré (<pubtitle>Pal. Rend.</pubtitle> 1904) entdeckt sind und die wir deshalb <em>Poincarésche Räume</em> nennen wollen. Dies sind geschlossene <m>M_3</m> ohne Torsion mit einfachem Zusammenhang, d. i. jede geschlossene Kurve begrenzt in den <m>M_3</m> einmal genommen. Aber sie sind im allgemeinen nicht mit dem gewöhnlichen Raum homöomorph. Eine solche Mannigfaltigkeit kann, in diesem allgemeinen Falle, wie im <xref ref="dehn-1910-kap-3" text="custom">letzten Kapitel</xref> bewiesen wird, nicht als Fundamentalgruppe die Identität haben. Folglich haben wir (s. über Konstruktion der Fundamentalgruppe in <m>M_3</m>, Kapitel III, § 3<!-- As printed: "Kapitel III, § 3"; Kapitel III has only §§ 1 and 2, and the construction of the fundamental group of an M_3 is in Kapitel III, § 1 (dehn-1910-kap-3-art-1) (PDF 163) -->):
+            </p>
+            <!-- Original: unnumbered Satz, set in italics (PDF 163) -->
+            <theorem xml:id="dehn-1910-satz-verknotet">
+                <statement>
+                    <p>
+                        <m>K</m> ist verknotet, wenn durch Hinzufügen irgend einer von gewissen Relationen <m>S_{\mathfrak{R}} = 1</m> zur Fundamentalgruppe <m>G_K</m> diese nicht zur Identität wird.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: § 5. -->
+        <subsection xml:id="dehn-1910-kap-2-art-5">
+            <title>Spezielle Knoten und Poincarésche Räume</title>
+            <p>
+                a) <em>Die Kleeblattschlinge.</em>
+            </p>
+            <p>
+                Die Fundamentalgruppe der Kleeblattschlinge ist, wie oben gezeigt:
+                <md>
+                    <mrow>\begin{cases} \text{erzeugende Substitutionen: } C_1, C_2, C_3, C_4; \\ \text{Relationen:} \\ C_1 C_4^{-1} C_2 = C_2 C_4^{-1} C_3 = C_3 C_4^{-1} C_1 = 1. \end{cases}</mrow>
+                </md>
+                Das <em>Gruppenbild</em> (s. <xref ref="dehn-1910-kap-1-art-1" text="custom">Kap. I, § 1</xref>) setzen wir zusammen aus Parallelstreifen (<xref ref="dehn-1910-fig-11" text="custom">Fig. 11</xref>), die begrenzt sind von Linien, die aus Strecken <m>C_4</m> bestehen. Wir zeichnen nun zwei gleichlaufende Ketten von Strecken <m>C_4</m>, die wir durch einen Streckenzug <m>C_1 C_2 C_3 C_1 C_2 C_3</m> etc. so verbinden, daß die Ecken dieses Streckenzuges abwechselnd auf den beiden <m>C_4</m>-Ketten liegen. Wir erhalten auf diese Weise drei verschiedene Arten von Ecken
+                <!-- page 160 (PDF 164) -->
+                bei den Streifen: solche, von denen <m>C_1</m> und <m>C_2^{-1}</m>, solche, von denen <m>C_2</m> und <m>C_3^{-1}</m>, endlich solche, von denen <m>C_3</m> und <m>C_1^{-1}</m> ausgehen. Wir nehmen nun einen Streifen und heften an seinen einen Rand zwei weitere Streifen, mit ihren Rändern gleichlaufend, so an, daß an jedem der Eckpunkte des gemeinsamen Randes jetzt alle drei Arten von Ecken zusammenstoßen. Wir brauchen nur dafür zu sorgen, daß dies an einem einzigen Eckpunkt der Fall ist, dann wird von selbst die Forderung für alle Eckpunkte erfüllt sein. An den drei freien Rändern dieses Streifentripels heften wir wieder in derselben Weise je zwei weitere Streifen an und fahren so for<!-- As printed: "for" (PDF 164) -->. Wir erkennen leicht, daß der so entstehende unendliche Streckenkomplex tatsächlich das Bild der vorgegebenen Gruppe ist. Denn von jedem Punkte gehen die acht Strecken
+                <md>
+                    <mrow>C_1 C_2 C_3 C_4 C_1^{-1} C_2^{-1} C_3^{-1} C_4^{-1}</mrow>
+                </md>
+                aus und an jeder der Strecken hängen die zwei resp. drei Kreise, die den zwei resp. drei verschiedenen Arten entsprechen, wie die betreffenden Substitutionen in den Relationen vorkommen.
+            </p>
+            <!-- Original: Fig. 11, PDF 164, set beside the text at the left -->
+            <figure xml:id="dehn-1910-fig-11">
+                <caption></caption>
+                <image source="dehn-1910-figure-11" width="28%">
+                    <description>
+                        <p>
+                            A tall vertical strip between two parallel lines. Both lines carry downward arrows labelled 4: they are chains of edges <m>C_4</m>. A zigzag runs down between them, its corners alternating between the left and the right line, and its edges are labelled in turn 3, 2, 1, 3, 2, 1, 3 from the top, each with an arrow; they are the edges <m>C_3</m>, <m>C_2</m>, <m>C_1</m> of the chain <m>C_1 C_2 C_3 C_1 C_2 C_3 \ldots</m>.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Wir erkennen nun sofort, daß die Gruppe nicht isomorph ist mit der Gruppe <m>\{S^\alpha\}</m>, daß sie nicht abelsch ist. Zum Beispiel ist der Streckenzug <m>C_1 C_4 C_1^{-1} C_4^{-1}</m> nicht geschlossen.
+            </p>
+            <p>
+                Der im Außenraum begrenzenden Kurve <m>\mathfrak{A}</m> auf <m>R</m> entspricht die Substitution <m>S_{\mathfrak{A}} = C_1 C_2 C_3 C_2^{-1} C_2^{-1} C_2^{-1}</m><!-- The subscripts of the three inverses are worn; they read as 2, like the C_2 before them, and unlike the taller 4 of C_4^{-1} in the relations below (PDF 164, zoomed at 600 dpi) -->. Wir erkennen auf dem Gruppenbild sofort, daß <m>S_{\mathfrak{A}}</m> durch einen ungeschlossenen Streckenzug dargestellt wird, also <m>\mathfrak{A}</m> begrenzt im Außenraum kein Elementarflächenstück, sondern nur eine Fläche höheren Zusammenhangs, wie es sein muß, da <m>K</m> verknotet ist.
+            </p>
+            <p>
+                Wir wollen nun den zur <em>Kleeblattschlinge gehörigen Poincaréschen Raum</em> (s. <xref ref="dehn-1910-poincaresche-raeume" text="custom">S. 159</xref>) betrachten: Eine die Kurven <m>\mathfrak{A}</m> und <m>C_1</m> einmal schneidende Kurve <m>\mathfrak{R}</m> der Ringfläche wird durch die Substitution <m>S_{\mathfrak{R}} = C_1 C_2 C_3 C_2^{-1} C_2^{-1}</m><!-- The subscripts of the two inverses are worn and read as 2 (PDF 164, zoomed at 600 dpi) --> dargestellt. Fügen wir zu dem Außenraum längs <m>\mathfrak{R}</m> eine Scheibe hinzu, so entsteht ein von einer Kugelfläche begrenzter <em>Poincaréscher</em> Raum <m>\Phi</m>. Die Gruppe dieses Raumes ist, da alle Kurven des Außenraumes <m>A</m> auf Kurven der Ringfläche reduzierbar sind, gleich der Gruppe der auf der Ringfläche liegenden Kurven in bezug auf <m>\Phi</m>, d. i. sie ist folgende:
+                <md>
+                    <!-- The subscripts of the two inverses in relation 4) are worn and read as 2 (PDF 164, zoomed at 450 and 600 dpi) -->
+                    <mrow>\left.\begin{array}{l} \text{erzeugende Elemente: } C_1, C_2, C_3, C_4; \\ \text{Relationen: } 1)\ C_1 C_4^{-1} C_2 = 2)\ C_2 C_4^{-1} C_3 = 3)\ C_3 C_4^{-1} C_1 = 1 \\ \phantom{\text{Relationen: }} 4)\ C_1 C_2 C_3 C_2^{-1} C_2^{-1} = 1 \end{array}\right\} G_\Phi.</mrow>
+                </md>
+            </p>
+            <!-- page 161 (PDF 165) -->
+            <p>
+                Wir wollen das Gruppenbild konstruieren: Dazu betrachten wir die folgende dodekaedrische <xref ref="dehn-1910-fig-12" text="custom">Figur 12</xref>. Die den Strecken beigefügten Pfeile und Zahlen bedeuten, daß die Strecken, im Pfeilsinn durchlaufen, die erzeugenden Operationen mit dem der Zahl entsprechenden Index darstellen. Die Figur besteht aus neun Fünfecken, einem Sieben- und einem Achteck und dem Randpolygon. Jedes Polygon stellt, in einem bestimmten Sinn durchlaufen, den Ausdruck der linken Seite der 4ten<!-- Printed with "ten" raised: 4^ten (PDF 165) --> Relation dar, resp. diesen Ausdruck transformiert durch die ersten drei Relationen. Wir erkennen, daß aus den vier Relationen die (dem Randpolygon entsprechende) Relation
+                <md>
+                    <mrow>5)\ C_2^5 C_4^3 = 1</mrow>
+                </md>
+                folgt. Andererseits erhalten wir durch Transformation der 4ten<!-- Printed with "ten" raised (PDF 165) --> Relation mit Hilfe der drei anderen
+                <md>
+                    <mrow>6)\ C_2^5 C_4^{-3} = 1,</mrow>
+                </md>
+                woraus folgt:
+                <md>
+                    <!-- The page shows a dot above the second C, a speck (PDF 165) -->
+                    <mrow>7)\ C_1^{10} = C_2^{10} = C_3^{10} = C_4^6 = 1.</mrow>
+                </md>
+            </p>
+            <!-- Original: Fig. 12, PDF 165, across the page between "einem Achteck" and "und dem Randpolygon" -->
+            <figure xml:id="dehn-1910-fig-12">
+                <caption></caption>
+                <image source="dehn-1910-figure-12" width="90%">
+                    <description>
+                        <p>
+                            A dodecahedral net: a large outer pentagon (the boundary polygon), a central pentagon, and a ring of polygons between them, drawn as a projection of the dodecahedron. Every edge carries an arrow and one of the labels 1, 2, 3, 4, naming the generators <m>C_1</m> to <m>C_4</m>. From the top vertex of the outer pentagon a short edge labelled 4 runs down to the inner ring, and the upper left side of the outer pentagon is divided into several edges labelled 2, 4 and 4; the two polygons beside them have more sides than five, the seven-gon and the eight-gon of the text.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Wir wollen, ehe wir diese Relationen benutzen, noch etwas darauf eingehen, wie man die Behauptung nachweist, daß die den Polygonen der
+                <!-- page 162 (PDF 166) -->
+                <xref ref="dehn-1910-fig-12" text="custom">Fig. 12</xref> entsprechenden Relationen, sowie 6) aus der Relation 4) vermöge 1), 2) und 3) hervorgehen. Zu dem Zwecke konstruieren wir uns einen Teil des Gruppenbildes für die Gruppe der Kleeblattschlinge, in der der Ausdruck auf der linken Seite von 4) dargestellt wird. Dieser Teil besteht aus fünf Streifen (s. <xref ref="dehn-1910-fig-13" text="custom">Fig. 13</xref>). Aus der Relation 4) folgt, daß die beiden freien Ränder zusammenfallen, und zwar so, daß die Endpunkte des den Ausdruck 4) darstellenden Streckenzuges aufeinander fallen und dementsprechend die anderen Punkte der beiden Ränder. Dann folgt durch direkte Betrachtung der Figur, daß die anderen behaupteten Relationen gelten: Die sie darstellenden Streckenzüge endigen in korrespondierenden Punkten der beiden Ränder. (In der untenstehenden <xref ref="dehn-1910-fig-13" text="custom">Fig. 13</xref> wird die Bezeichnung einer Strecke durch eine aus ihr durch horizontale Verschiebung entstehenden Strecke gegeben. Von den Strecken <m>C_4</m> sind nur die Randstrecken und von diesen nur die Richtung je einer angegeben. Die Relation 4) ist in der Figur durch einen stark ausgezogenen Streckenzug, die den Polygonen der Dodekaederfigur entsprechende Relation durch punktierte, resp. strichpunktierte Streckenzüge, der Streckenzug der Relation 6) durch eine gewellte Linie dargestellt).
+            </p>
+            <p>
+                Unter Benutzung der Relation 7) erhalten wir nun folgende Konstruktion des Gruppenbildes: Aus den fünf in der <xref ref="dehn-1910-fig-13" text="custom">Figur 13</xref> dargestellten Streifen konstruieren wir eine <em>Ringfläche</em>, indem wir erstens entsprechend der Relation 4) die beiden freien Ränder zusammenheften, ferner der Relation <m>C_4^6 = 1</m> entsprechend je auf einer Kette von <m>C_4</m> um sechs Strecken auseinanderliegende Punkte als identisch erklären. Dadurch erhalten wir eine Ringfläche. Jedes der Polygone der Dodekaederfigur ist eine nicht zerstückelnde geschlossene Kurve auf dieser Ringfläche; wir können deswegen durch jedes der Polygone eine solche Ringfläche hindurchlegen. Da an jeder Ecke der Dodekaederfigur drei Strecken zusammenstoßen, die den drei verschiedenen Ecken der Strecken entsprechen, so haben wir in der Gesamtheit der Punkte und Streifen auf den 12 Ringflächen, die sich paarweise längs eines Streifens berühren und zu dreien in einer Kante zusammenstoßen, den gesuchten, das Gruppenbild darstellenden Streckenkomplex.
+            </p>
+            <!-- Original: Fig. 13, PDF 166, set beside the text at the left -->
+            <figure xml:id="dehn-1910-fig-13">
+                <caption></caption>
+                <image source="dehn-1910-figure-13" width="65%">
+                    <description>
+                        <p>
+                            Five parallel strips of the trefoil's group diagram, drawn slanting from lower left to upper right on a grid of vertical and horizontal lines. Short labelled arrows (1, 2, 3 and 4) along the strips name the edges. A heavy polygonal line runs through the lower part (relation 4)); dotted and dash-dotted lines cross the middle (the relations of the polygons of the dodecahedral figure); a wavy line runs near the top (relation 6)).
+                        </p>
+                    </description>
+                </image>
+            </figure>
+            <!-- page 163 (PDF 167) -->
+            <p>
+                <em>Die Gruppe unseres Poincaréschen Raumes ist also endlich</em>, sie besteht aus 120 Substitutionen, denn auf jeder Ringfläche liegen 30 Punkte, jeder Punkt liegt aber auf drei Ringflächen, so daß wir als Anzahl der Substitutionen <m>\frac{12 \cdot 30}{3} = 120</m> erhalten. Diese Zahl läßt vermuten, daß die Gruppe <em>mit der durch die Spiegelung erweiterten Ikosaedergruppe isomorph</em> ist, eine Vermutung, die sich leicht verifizieren läßt. In der Tat lassen sich <m>C_1, C_2, C_3</m> als Drehungen um die drei Ecken einer Ikosaederfläche verbunden mit Spiegelung am Mittelpunkt, <m>C_4</m> als Drehung um den Mittelpunkt der Fläche verbunden mit Spiegelung am Mittelpunkt des Ikosaeders auffassen.
+            </p>
+            <!-- Original: unnumbered Satz, set in italics (PDF 167) -->
+            <theorem xml:id="dehn-1910-satz-ikosaeder">
+                <statement>
+                    <p>
+                        Die Fundamentalgruppe eines zur Kleeblattschlinge gehörigen Poincaréschen Raumes ist isomorph mit der durch Spiegelung erweiterten 120-gliedrigen Ikosaedergruppe.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Es ist leicht, die <em>Gruppen anderer zur Kleeblattschlinge gehöriger Poincaréscher Räume</em> zu finden. <em>Sie sind</em>, mit Ausnahme natürlich des trivialen Falles des gewöhnlichen Raumes, <em>alle unendlich</em>. Den einfachsten Fall erhält man, wenn man zur <m>G_K</m> der Kleeblattschlinge die Relation:
+                <md>
+                    <mrow>8)\ C_1 C_2 C_3 C_1 C_2 C_3 C_2^{-5} = 1</mrow>
+                </md>
+                setzt. Geometrisch bedeutet das, daß man zum Außenraum längs einer <m>\mathfrak{J}</m> zweimal und <m>\mathfrak{A}</m> einmal schneidenden Kurve einen Elementarraumteil hinzufügt. Der entstehende Poincarésche Raum hat die Gruppe, die durch die erzeugenden Operationen mit den Relationen 1), 2), 3), 8) gegeben ist. Mit Hilfe der Relationen können wir (analog wie vorhin) 8) transformieren in
+                <md>
+                    <mrow>9)\ C_2^{-11} C_4^6 = 1.</mrow>
+                </md>
+                Wir erkennen, daß das Gruppenbild folgendermaßen zu konstruieren ist: Die Ränder eines aus 11 Streifen zusammengesetzten Blattes lassen wir passend zusammenfallen und erhalten dadurch einen Zylinder. Wir nehmen ferner ein reguläres Netz in der Lobatschewskyschen Ebene, das aus Elfecken besteht, die zu je dreien an einen Punkt hängen. Durch die Netzmaschen legen wir Zylinder, die paarweise einen Streifen und zu dreien eine Kante gemeinsam haben. Wir haben die Zylinder derartig einzusetzen, daß an einer Kante je drei Streifen in der Weise zusammenstoßen, wie es bei dem Gruppenbild der Kleeblattschlinge der Fall ist. Das ist, wie unschwer einzusehen, ohne weiteres möglich. Die Punkte und Strecken auf diesen Zylindern liefern das Bild der gegebenen Gruppe, die also unendlich ist. Analoges gilt für die anderen Poincaréschen Gruppen, die durch die <m>\mathfrak{J}</m> <m>n</m>-mal und <m>\mathfrak{A}</m> einmal schneidenden Kurven des Ringes erzeugt werden. Wir haben das Resultat:
+            </p>
+            <!-- page 164 (PDF 168) -->
+            <!-- Original: unnumbered Satz, set in italics (PDF 168) -->
+            <theorem xml:id="dehn-1910-satz-kleeblatt-unendlich">
+                <statement>
+                    <p>
+                        Alle Poincaréschen Räume, die zur Kleeblattschlinge gehören, haben, mit Ausnahme der oben untersuchten und des gewöhnlichen Raumes, unendliche Gruppen, deren Bilder durch reguläre Polygoneinteilung der Nicht-Euklidischen Ebene, bei der je drei <m>(6n - 1)</m>-Ecke <m>(n > 1)</m> in einem Punkte zusammenstoßen, erzeugt werden.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Um die Bedeutung des Gruppenbildes stärker hervortreten zu lassen, sei bemerkt, daß jeder geschlossenen Kurve auf dem Bild eine Substitution entspricht, die <m>= 1</m> ist, und eine Kurve der Mannigfaltigkeit, die auf Null zusammenziehbar ist, d. i. ein einfach zusammenhängendes Flächenstück begrenzt. Die Aufstellung des obigen Gruppenbildes hilft nicht nur zum Beweis, daß die Raumkurven verknotet oder die Räume dem gewöhnlichen nicht homöomorph sind, sondern <em>es wird dadurch auch die Aufgabe gelöst, von jeder gegebenen Kurve des Außenraums, bezw. der verschiedenen Poincaréschen Räume, in einer endlichen Anzahl von Schritten zu entscheiden, ob sie auf Null zusammenziehbar ist oder nicht.</em>
+            </p>
+            <p>
+                b) <em>Andere Knoten.</em> Hier soll nur eine Gruppe von ganz besonders einfachen Knoten behandelt werden, die eng mit der Kleeblattschlinge verwandt sind. Die ersten beiden Glieder sind in den nebenstehenden <xref ref="dehn-1910-fig-14" text="custom">Figuren 14</xref>, <xref ref="dehn-1910-fig-15" text="custom">15</xref> angedeutet, die anderen werden analog fortschreitend erhalten. Sie haben <m>5, 7, \cdots, 3 + 2n</m> Kreuzungspunkte und gehen durch <m>1, 2, \cdots, n</m> Umschaltungen an den Kreuzungspunkten in die Kleeblattschlinge über. Man erkennt nach der im vorigen Paragraphen gegebenen Regel leicht, daß für <m>n = 1</m> die Gruppe gegeben ist durch
+                <md>
+                    <mrow>\begin{cases} \text{Erzeugende Operationen: } C_1, C_2, C_3, C_4, C_5, C_6. \\ \text{Relationen: } \begin{cases} C_1 C_6^{-1} C_2 = C_2 C_6^{-1} C_3 = C_3 C_6^{-1} C_4 \\ = C_4 C_6^{-1} C_5 = C_5 C_6^{-1} C_1 = 1. \end{cases} \end{cases}</mrow>
+                </md>
+                Das Gruppenbild setzt sich aus ähnlichen Streifen zusammen, wie bei der Kleeblattschlinge (s. <xref ref="dehn-1910-fig-16" text="custom">Fig. 16</xref>), je fünf Streifen stoßen an einer <m>C_6</m>-Kette zusammen. <mdash/> Ähnliches gilt für <m>n > 1</m>. <mdash/> Fügen wir im Falle <m>n = 1</m> zu den Relationen die neue Relation
+                <md>
+                    <mrow>C_1 C_4 C_2 C_5 C_3 C_2^{-4} = 1</mrow>
+                </md>
+                <!-- page 165 (PDF 169) -->
+                hinzu, so entsteht die Gruppe eines zu dem Knoten gehörigen Poincaréschen Raumes. Man erkennt, daß das Gruppenbild erzeugt wird durch Zylinder, die aus je neun Streifen zusammengesetzt sind, die zu je fünf längs einer <m>C_6</m>-Kette zusammenhängen. Die Durchschnitte der Zylinder entsprechen einer regulären Polygoneinteilung der hyperbolischen Nicht-Euklidischen Ebene in 9-Ecke, die zu je fünfen in einer Ecke zusammenstoßen. Ähnliches gilt für <m>n > 1</m>. Wir haben also:
+            </p>
+            <!-- Original: Figs. 14 and 15, PDF 168, side by side across the page -->
+            <sidebyside widths="38% 55%" margins="0%" valign="bottom">
+                <figure xml:id="dehn-1910-fig-14">
+                    <caption></caption>
+                    <image source="dehn-1910-figure-14">
+                        <description>
+                            <p>
+                                A knot projection shaped like a deep bowl: two nested curves form the sides and bottom, and along the top a strand winds over and under the other, giving a row of small twisted loops. The regions are numbered: 4, 3 and 2 in the small loops along the top from left to right, 5 in the narrow band on the left side, 1 in the band on the right side, and 6 in the large interior.
+                            </p>
+                        </description>
+                    </image>
+                </figure>
+                <figure xml:id="dehn-1910-fig-15">
+                    <caption></caption>
+                    <image source="dehn-1910-figure-15">
+                        <description>
+                            <p>
+                                A wider knot projection of the same bowl shape as Fig. 14, with a longer row of twisted loops along the top (more crossings) and no numbering of the regions.
+                            </p>
+                        </description>
+                    </image>
+                </figure>
+            </sidebyside>
+            <!-- Original: Fig. 16, PDF 168, set beside the group of the knot at the left -->
+            <figure xml:id="dehn-1910-fig-16">
+                <caption></caption>
+                <image source="dehn-1910-figure-16" width="15%">
+                    <description>
+                        <p>
+                            A vertical strip between two parallel lines with downward arrows, like Fig. 11, crossed by a zigzag whose edges carry arrows and the labels 1, 5, 4, 3, 2, 1, 5, 4 from the top.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+            <!-- Original: unnumbered Satz, set in italics (PDF 169) -->
+            <theorem xml:id="dehn-1910-satz-andere-knoten">
+                <statement>
+                    <p>
+                        Die Poincaréschen Räume, die zu den angeführten Knoten gehören, haben sämtlich unendliche Gruppen, die durch reguläre Gebietseinteilungen der hyperbolischen Ebene erzeugt werden.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Außer der Ikosaedergruppe und der Identität haben wir also bloß unendliche Gruppen für Poincarésche Räume bekommen. Für Mannigfaltigkeiten mit Torsion sind die zyklischen Gruppen die einzigen bekannten endlichen Gruppen.
+            </p>
+            <p>
+                Weitere Untersuchungen über Knotengruppen, sowohl im speziellen, als im allgemeinen, d. i. Aufsuchung von Eigenschaften, die allen Knotengruppen eigentümlich sind, sollen weiteren Arbeiten vorbehalten bleiben.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: Kapitel III. -->
+    <section xml:id="dehn-1910-kap-3">
+        <title>Dreidimensionale Mannigfaltigkeiten</title>
+
+        <!-- Original: § 1. -->
+        <subsection xml:id="dehn-1910-kap-3-art-1">
+            <title>Allgemeines (Konstruktion des Nahtkomplexes und der Fundamentalgruppe)</title>
+            <p>
+                Sei <m>M_3</m> eine geschlossene Mannigfaltigkeit von drei Dimensionen, <m>S_3'</m> ein beliebiges konstituierendes Raumstück derselben, <m>\Pi_2'</m> die <m>S_3'</m> begrenzende Kugelfläche. <m>S_3^2</m> sei eines von den konstituierenden Raumstücken, die mit <m>S_3'</m> mindestens <em>ein</em> Elementarflächenstück gemeinsam haben. Wir bilden aus <m>S_3'</m> und <m>S_3^2</m> ein Elementarraumstück <m>\Sigma_3^2</m>, indem wir <m>S_3^1</m> und <m>S_3^2</m> längs <em>eines</em> gemeinsamen Elementarflächenstückes zusammenheften. Die <m>\Sigma_3^2</m> begrenzende Kugelfläche <m>\Pi_2^2</m> besitzt nur solche Flächen, die auch der <m>M_3</m> angehören, aber es kann mehreren Paaren solcher Flächen auf <m>\Pi_2^2</m> je nur eine einzige Fläche in <m>M_3</m> entsprechen, wenn nämlich <m>S_3^1</m> und <m>S_3^2</m> mehr als ein Elementarflächenstück gemeinsam haben. An <m>\Sigma_2^2</m><!-- As printed: Sigma_2^2, where Sigma_3^2 stands before and after (PDF 169) --> heften wir nun ein drittes Raumstück <m>S_3^3</m> der <m>M_3</m>, das mit <m>\Pi_2^2</m> mindestens <em>ein</em> Elementarflächenstück gemeinsam hat, und zwar längs eines solchen Flächenstückes. <m>\Sigma_3^2</m> und <m>S_3^3</m> mögen zusammen <m>\Sigma_3^3</m> mit der Begrenzung <m>\Pi_2^3</m> bilden. In dieser Weise fahren wir fort, bis wir ein Elementarraumstück <m>\Sigma_3</m> erhalten, das sämtliche konstituierende Raumstücke der <m>M_3</m> enthält, und das begrenzt sein möge von der Kugelfläche <m>\Pi_2</m>. Jede Fläche
+                <!-- page 166 (PDF 170) -->
+                von <m>\Pi_2</m> kommt auch in <m>M_3</m> vor, je zwei Flächen von <m>\Pi_2</m> entspricht eine und dieselbe Fläche in <m>M_3</m>, da ja <m>M_3</m> nach Voraussetzung geschlossen ist. Wir nennen <m>\Pi_2</m> <q><em>Schnittfläche</em> der <m>M_3</m></q>. <em>Die <m>M_3</m> ist demnach homöomorph mit einem</em> von der Schnittfläche begrenzten <em>Elementarraumstück, wenn die Flächen derselben in bestimmter</em>, aus der obigen Konstruktion sich ergebender, <em>Weise paarweise als identisch erklärt werden</em> (erste allgemeine Erzeugungsweise einer <m>M_3</m>). Durch diese Beziehung der Flächen von <m>\Pi_2</m> aufeinander werden gleichzeitig ihre Indikatrizen (Umlaufssinne) einander zugeordnet. Aus der Definition der Zwei- resp. Einseitigkeit mehrdimensionaler Mannigfaltigkeiten ergibt sich dann unmittelbar das Resultat: Haben zwei entsprechende Flächen der <m>\Pi_2</m> mit <em>in obiger Weise</em> zugeordnetem Umlaufssinn <em>in bezug auf die <m>\Pi_2</m></em> allemal verschiedenen Umlaufssinn, so ist die <m>M_3</m> zweiseitig, andernfalls einseitig. So bietet uns die <m>\Pi_2</m> ein bequemes Mittel, um diese erste Frage nach dem Charakter der vorgelegten <m>M_3</m> zu entscheiden. Wir lassen nun entsprechende Flächen der Schnittfläche <m>\Pi_2</m> zusammenfallen und erhalten einen Flächenkomplex <m>N_2</m>, den wir die <em>Nahtfläche</em> der <m>M_3</m> nennen. Diese Bezeichnung deutet an, daß man aus einem Kugelraum durch Zusammenheften längs des <m>N_2</m> die vorgelegte <m>M_3</m> erhält. Dem <m>C_2</m> entspricht bei zweidimensionaler Mannigfaltigkeit ein Schnittsystem, durch das die <m>M_2</m> in ein einfach zusammenhängendes Flächenstück verwandelt wird. Es ergeben sich dann folgende Resultate:
+            </p>
+            <p>
+                1) Jeder Streckenkomplex und jeder Flächenkomplex der <m>M_3</m> ist homotop mit einem Strecken- resp. Flächenkomplex der Nahtfläche (d. i. in einen solchen stetig mit Selbstdurchdringung auf der <m>M_3</m> überführbar). Denn jeder Strecken- oder Flächenkomplex, der nicht der Nahtfläche <m>N_2</m> angehört, liegt im Kugelraum <m>\Sigma_3</m> und ist also homotop mit einem Komplex auf der Begrenzung <m>\Pi_2</m> und also auch mit einem solchen auf <m>N_2</m>. Begrenzt also eine Kurve (oder auch ein Kurvenkomplex) ein Elementarflächenstück resp. ein Flächenstück höheren Zusammenhangs in <m>M_3</m>, so begrenzt eine entsprechende Kurve (oder auch ein entsprechender Kurvenkomplex) von <m>N_2</m> ein Elementarflächenstück resp. eine Fläche höheren Zusammenhangs auf <m>N_2</m>, und umgekehrt. Sind zwei Kurvensysteme auf <m>N_2</m> nicht ineinander stetig überführbar, so ist dies auch für die <m>M_3</m> nicht der Fall; ist eine Kurve auf <m>N_2</m> speziell nicht auf einen Punkt zusammenziehbar (begrenzt kein Elementarflächenstück auf <m>N_2</m>), so ist sie auch in der <m>M_3</m> nicht auf einen Punkt zusammenziehbar. <em>Wir bezeichnen</em> deswegen mit Recht <em>die Fundamentalgruppe von <m>N_2</m> als die Fundamentalgruppe der <m>M_3</m>: <m>G_{N_2} \equiv G_{M_3}</m>.</em> Die Konstruktion von <m>G_{N_2}</m> durch die Darstellung der begrenzenden Kreise in einem passend gewählten System von durch einen Punkt laufenden Kurven auf <m>N_2</m> ist in <xref ref="dehn-1910-kap-1-art-2" text="custom">Kapitel I, § 2</xref> entwickelt.
+            </p>
+            <!-- page 167 (PDF 171) -->
+            <p>
+                Der <m>N_2</m> liegt ein Streckenkomplex zugrunde, den wir mit <m>N_1</m> bezeichnen. Die Umgebung dieses Komplexes wird in der <m>M_3</m>, falls sie zweiseitig ist, begrenzt von einer zweiseitigen geschlossenen Fläche <m>F</m> vom Geschlecht <m>p = \mu = \nu_1 - \nu_0 + 1</m> (<m>\nu_1</m>: Anzahl der Strecken, <m>\nu_0</m>: Anzahl der Ecken von <m>N_1</m>) (s. <xref ref="dehn-1910-kap-1-art-2" text="custom">Kapitel I, § 2</xref>). Diese Umgebung <m>J_3</m> entsteht aus einem Elementarraumstück durch Hinzufügung von <m>p</m> weiteren Elementarraumstücken (<q>Henkeln</q>), die mit dem ersten je zwei Anheftungsflächen gemein haben. Sie ist also in unserem gewöhnlichen Raum repräsentierbar. Wir bezeichnen sie etwa als <em>gewöhnlichen zweiseitigen mehrfachen Ringraum</em>. Desgleichen wird der Teil von <m>M_3</m>, der übrig bleibt, wenn man <m>J_3</m> wegläßt, der <q>Außenraum</q> <m>A_3</m> von <m>N_1</m>, ein solcher gewöhnlicher mehrfacher Ringraum sein, wie sich aus der Konstruktion unmittelbar ergibt. Im Falle, daß die <m>M_3</m> einseitig ist, sind <m>J_3</m> und <m>A_3</m> von einer einseitigen Fläche gerader Charakteristik begrenzt. <m>J_3</m> und <m>A_3</m> bilden gewöhnliche einseitige mehrfache Ringräume. Wir haben also als zweite Erzeugungsweise:
+            </p>
+            <!-- Original: unnumbered Satz, set in italics (PDF 171) -->
+            <theorem xml:id="dehn-1910-satz-ringraeume">
+                <statement>
+                    <p>
+                        Die allgemeinste homogene geschlossene <m>M_3</m> erhält man durch Verschmelzung der Oberfläche zweier gewöhnlicher mehrfacher Ringräume.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Daraus folgt:
+            </p>
+            <!-- Original: unnumbered, set in italics after "Daraus folgt:" (PDF 171) -->
+            <corollary xml:id="dehn-1910-folgerung-vier">
+                <statement>
+                    <p>
+                        Jede homogene geschlossene <m>M_3</m> ist in vier singularitätenfreie Elementarraumstücke zerlegbar.
+                    </p>
+                </statement>
+            </corollary>
+            <p>
+                Jede Kurve des Raumes ist mit einer Kurve auf der Fläche <m>F</m>, die <m>A_3</m> und <m>J_3</m> trennt, isotop. Man kann dann ohne weiteres die Poincaréschen Sätze über die Beziehung zwischen dem Kurven- und dem Flächenzusammenhang ableiten, worauf wir hier nicht weiter eingehen. Es sei nur bemerkt, daß sich diese Überlegungen unmittelbar auf beliebig viele Dimensionen erweitern lassen, woraus unter anderm folgt, daß jede homogene <m>M_n</m>, für jedes beliebige <m>n</m>, sich aus vier Elementarmannigfaltigkeiten zusammensetzen läßt, dann aber auch sich ein einfacher Beweis für die entsprechenden Poincaréschen Sätze für eine <m>M_n\,(n > 3)</m> ergibt.
+            </p>
+        </subsection>
+
+        <!-- Original: § 2. -->
+        <subsection xml:id="dehn-1910-kap-3-art-2">
+            <title>Der gewöhnliche Raum</title>
+            <p>
+                Daß die Fundamentalgruppe des gewöhnlichen Raumes die Identität ist, sieht man gleich ein. Denn es begrenzt ja jede Kurve im Raume ein Elementarflächenstück (ev. mit Singularitäten), also auch jede Kurve der <m>N_2</m> auf der <m>N_2</m>, woraus nach <xref ref="dehn-1910-kap-1-art-2" text="custom">Kapitel 1, § 2</xref> folgt, daß die Fundamentalgruppe von <m>N_2</m> oder, was dasselbe ist, von <m>M_3</m> die Identität ist.
+            </p>
+            <p>
+                Ist umgekehrt die Fundamentalgruppe <m>G_{N_2}</m> der <m>N_2</m> gleich der Identität, dann begrenzt jede Kurve auf <m>N_2</m>. Unter dieser Voraussetzung wird die <m>N_2</m> keine geschlossene zweiseitige Fläche enthalten, woraus folgt, daß
+                <!-- page 168 (PDF 172) -->
+                keine ungeschlossene Strecke der <m>N_2</m> für sich allein ein Elementarflächenstück begrenzt. Enthält dann <m>N_1</m> eine ungeschlossene Strecke, so können wir diese durch Zusammenziehen beseitigen, d. i.: legen wir in der modifizierten <m>N_1</m> durch geeignete Kreise Elementarflächenstücke, so bilden diese doppelt genommen wieder eine Kugelfläche, und erklären wir bei einem von dieser Kugelfläche begrenzten Elementarraumstück die entsprechende Flächen der Begrenzung als identisch, so erhalten wir eine der gegebenen <m>M_3</m> homöomorphe <m>M_3</m>. Auf diese Weise können wir alle ungeschlossenen Strecken der <m>N_1</m> entfernen: derselbe besteht dann aus lauter Kreisen mit <em>einem</em> gemeinsamen Punkt <m>O</m>. Ist nun <m>G_N</m> die Identität, so begrenzt jeder dieser Kreise ein Elementarflächenstück, dessen einzige singuläre Linien die Kreise durch <m>O</m> sind. Könnten wir nun zeigen, daß keine diese Flächen wesentliche Randsingularitäten (s. <xref ref="dehn-1910-kap-1-art-3" text="custom">Kap. I, § 3</xref>) hat, so würde sofort aus dem Lemma folgen, daß es ein System von singularitätenfreien Elementarflächenstücken gibt, die je von einem der Kreise begrenzt werden und außer <m>O</m> keinen gemeinsamen Punkt haben. Die Umgebung eines solchen Flächenkomplexes in einer homogenen <m>M_3</m> ist aber ein Kugelraum. Wir können also <m>N_1</m> in einen Kugelraum <m>E_3^i</m> einschließen. Die Begrenzung <m>K_2</m> dieses Kugelraumes liegt aber nach der Auseinandersetzung des <xref ref="dehn-1910-kap-3-art-1" text="custom">vorigen Paragraphen</xref> in einem passend gewählten Außenraum <m>A_3</m> und begrenzt in diesem ein Elementarraumstück <m>E_3^a</m>. Denn jede geschlossene Fläche begrenzt in einem gewöhnlichen mehrfachen Ringraum, speziell die Kugelfläche ein Elementarraumstück, und zwar gilt dies, ohne daß vorausgesetzt zu werden braucht, daß der Ringraum zweiseitig ist. Die <m>E_3^a</m> aber und <m>E_3^i</m> ergeben, längs der begrenzenden Kugelfläche <m>K</m> verschmolzen, die gegebene <m>M_3</m> und diese ist folglich homöomorph mit einem gewöhnlichen Raume. Aber unsere Annahme des Nichtvorhandenseins wesentlicher Randsingularitäten ist nicht ohne weiteres zu begründen. Dazu ist es nötig, die Fälle, bei denen <m>G_N</m> zur Identität wird, näher zu studieren.
+            </p>
+        </subsection>
+    </section>
 </chapter>
