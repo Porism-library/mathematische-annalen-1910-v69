@@ -316,9 +316,9 @@
             <md>
                 <mrow xml:id="landsberg-1910-s4-eq-3">\varphi(s) = g(s) - z\, \frac{F\left(z, \stk{K(s, \cdot)}{g}\right)}{F(z)}. \tag{3}</mrow>
             </md>
-            Die mit unbestimmtem <m>x(t)</m> gebildete Gleichung <xref ref="landsberg-1910-s4-eq-2" text="custom">(2)</xref> bleibt aber stets die wesentliche für die Auflösung; man kann dann eben, wenn erforder-
-            <!-- page 237 (PDF 241) -->
-            lich, aus ihr die Funktion <m>\varphi(t)</m> selbst durch die angegebene Spezialisierung ableiten.
+            Die mit unbestimmtem <m>x(t)</m> gebildete Gleichung <xref ref="landsberg-1910-s4-eq-2" text="custom">(2)</xref> bleibt aber stets die wesentliche für die Auflösung; man kann dann eben, wenn erforderlich,
+            <!-- page 237 (PDF 241); "erforder-lich" is divided across the page break -->
+            aus ihr die Funktion <m>\varphi(t)</m> selbst durch die angegebene Spezialisierung ableiten.
         </p>
         <p>
             Daß umgekehrt die so bestimmte Funktion <m>\varphi(s)</m> wirklich die Gleichung <xref ref="landsberg-1910-s4-eq-1" text="custom">(1)</xref> befriedigt, ergibt sich jetzt aus der ersten Identität <xref ref="landsberg-1910-s3-eq-10" text="custom">(10)</xref> des vorigen Paragraphen. Auf Grund derselben erhält man nämlich, wenn man die Gleichung <xref ref="landsberg-1910-s4-eq-3" text="custom">(3)</xref> mit der willkürlichen Funktion <m>x(s)</m> multipliziert und sodann integriert,
@@ -673,7 +673,7 @@
                 <mrow>\amp - \sum_{\varrho=1}^{\varkappa} y^{(\varrho)}(t)\, F\left(z, \stk{x^{(1)}, \cdots, x^{(\varrho-1)},}{y^{(1)}, \cdots, y^{(\varrho-1)},}\ \stk{x^{(\varrho)},}{y^{(\varrho)} \mid K(\cdot, t),}\ \stk{x^{(\varrho+1)}, \cdots, x^{(\varkappa)}}{y^{(\varrho+1)}, \cdots, y^{(\varkappa)}}\right). \tag{4}</mrow>
             </md>
             <!-- As printed: a comma after t before the bar in the first line of (4), none in (3). The label (4) is printed beside the third line. --><!-- Original: footnote *) printed at the end of (4) (PDF 251); a display holds no footnote, so it is hung after it --><fn xml:id="landsberg-1910-fn-14">In dieser Formel bedeutet das Zeichen <m>x^{(\varrho)} \mid K(s, \cdot)</m>, daß die Funktion <m>x^{(\varrho)}(t)</m> durch <m>K(s, t)</m> ersetzt werden soll. Die Bestimmung der Vorzeichen ist in der Formel nicht direkt zum Ausdruck gebracht, weil es hierauf nicht weiter ankommt.</fn>
-            Wenn also die Relation <m>p > p_1 > \cdots > p_\varkappa</m> bereits bewiesen ist, so würde aus <m>p_{\varkappa+1} \geqq p_\varkappa</m> folgen, daß auch
+            Wenn also die Relation <m>p > p_1 > \cdots > p_\varkappa</m> bereits bewiesen ist, so würde aus <m>p_{\varkappa+1} \geqq p_k</m><!-- As printed: the second subscript is a Latin k (with ascender), a misprint for \varkappa. --> folgen, daß auch
             <md>
                 <mrow>\mathsf{K}\left(z, s, t\, \middle|\, \stk{x^{(1)}, \cdots, x^{(\varkappa)}}{y^{(1)}, \cdots, y^{(\varkappa)}}\right)</mrow>
             </md>
@@ -1237,7 +1237,7 @@
             </md>
             wobei auf der rechten Seite der Gleichungen diejenigen Funktionen <m>\varphi</m>, welche negative Indizes erhalten, gleich Null zu setzen sind.
         </p>
-        <p>
+        <p xml:id="landsberg-1910-s8-allgemein">
             Man überzeugt sich leicht davon, daß das System der Gleichungen <xref ref="landsberg-1910-s8-eq-3" text="custom">(3)</xref> durch eine lineare Transformation:
             <md>
                 <mrow>\bar{\varphi}_h(s) = \sum_{i=0}^{r-1} c_{hi}\, \varphi_i(s) \qquad (h = 0, 1, \cdots, r - 1)</mrow>
@@ -1246,19 +1246,16 @@
             <md>
                 <mrow>\lambda^\nu \int_0^1 K^\nu(s, t)\, \bar{\varphi}_h(t)\, dt = \bar{\varphi}_h(s) - \bar{\varphi}_{h-1}(s)</mrow>
             </md>
-            gebracht werden kann.
-        </p>
-        <p xml:id="landsberg-1910-s8-allgemein">
-            Man kann aber auch in Verallgemeinerung des Begriffs der Eigenfunktionen bei dem System <xref ref="landsberg-1910-s8-eq-3" text="custom">(3)</xref> stehen bleiben und überhaupt <m>r</m> linear unabhängige Funktionen <m>\varphi_0(s), \varphi_1(s), \cdots, \varphi_{r-1}(s)</m> als ein System zum Kerne <m>L(s, t)</m> und zum Eigenwerte <m>\mu</m> gehöriger Eigenfunktionen bezeichnen, wenn die <m>r</m> Gleichungen:
+            gebracht werden kann. Man kann aber auch in Verallgemeinerung des Begriffs der Eigenfunktionen bei dem System <xref ref="landsberg-1910-s8-eq-3" text="custom">(3)</xref> stehen bleiben und überhaupt <m>r</m> linear unabhängige Funktionen <m>\varphi_0(s), \varphi_1(s), \cdots, \varphi_{r-1}(s)</m> als ein System zum Kerne <m>L(s, t)</m> und zum Eigenwerte <m>\mu</m> gehöriger Eigenfunktionen bezeichnen, wenn die <m>r</m> Gleichungen:
             <md>
                 <mrow>\mu \int_0^1 L(s, t)\, \varphi_h(t)\, dt = \sum_{i=0}^{h} c_{hi}\, \varphi_i(s) \qquad (h = 0, 1, \cdots, r - 1)</mrow>
             </md>
-            mit konstanten Koeffizienten <m>c_{hi}</m> bestehen. Ein solches System wird alsdann überdies <em>irreduktibel</em> genannt werden müssen, wenn es sich nicht in Teilsysteme zerlegen läßt.
+            mit konstanten Koeffizienten <m>c_{hi}</m> bestehen. Ein solches System wird alsdann überdies irreduktibel genannt werden müssen, wenn es sich nicht in Teilsysteme zerlegen läßt.
         </p>
         <p>
-            Man kann nun aber aus den aufeinanderfolgenden Potenzen von <m>K</m> durch Multiplikation mit Konstanten und Addition neue Funktionen zu-
-            <!-- page 263 (PDF 267) -->
-            sammensetzen, für welche ebenfalls <m>\varphi_0(s), \cdots, \varphi_{r-1}(s)</m> ein System von Eigenfunktionen bilden und der zugehörige Eigenwert unmittelbar angebbar ist. Es sei nämlich, wenn <m>G</m> die obere Grenze für die absoluten Beträge der Kernfunktion <m>K(s, t)</m> im Intervalle <m>0 \leqq \stk{t}{s} \leqq 1</m> bedeutet,
+            Man kann nun aber aus den aufeinanderfolgenden Potenzen von <m>K</m> durch Multiplikation mit Konstanten und Addition neue Funktionen zusammensetzen,
+            <!-- page 263 (PDF 267); "zu-sammensetzen" is divided across the page break -->
+            für welche ebenfalls <m>\varphi_0(s), \cdots, \varphi_{r-1}(s)</m> ein System von Eigenfunktionen bilden und der zugehörige Eigenwert unmittelbar angebbar ist. Es sei nämlich, wenn <m>G</m> die obere Grenze für die absoluten Beträge der Kernfunktion <m>K(s, t)</m> im Intervalle <m>0 \leqq \stk{t}{s} \leqq 1</m> bedeutet,
             <!-- Original: (4) -->
             <md>
                 <mrow xml:id="landsberg-1910-s8-eq-4">\Theta(z) = c_1 z + c_2 z^2 + c_3 z^3 + c_4 z^4 + \cdots \tag{4}</mrow>
