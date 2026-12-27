@@ -1,0 +1,10 @@
+entry: koch-1910
+decisions:
+  - pdf_page: 270
+    where: "Byline beneath the title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Book-wide practice in every entry (brill, bernstein, brouwer, dehn, faber, haar, klein, hafen ...): <author> holds the name only, and the full printed byline with the place is kept in a 'Byline as printed' comment. The file already does this: \"Par Helge von Koch à Stockholm.\" Changing it here alone would break the book's consistency; a rule to render places would be a book-wide decision."
+summary: "One finding (codex): the place 'à Stockholm' missing from the rendered byline. I rejected it because every entry in the book keeps the place in a byline comment, as this one does. Claude reported no findings. The transcription is unchanged."
