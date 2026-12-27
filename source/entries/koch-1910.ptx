@@ -2,7 +2,890 @@
 <chapter xml:id="koch-1910" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Sur un théorème de M. Hilbert.</title>
     <author>Helge von Koch</author>
-    <p>
-        Not yet transcribed (printed pages 266-283).
-    </p>
+    <!-- Byline as printed: "Par Helge von Koch à Stockholm." -->
+    <!-- Equations are numbered (1) to (57) with primed labels such as (2'), (9'), (13'); unprimed labels that continue the run carry number="yes", primed ones are written by hand with \tag. -->
+
+    <!-- page 266 (PDF 270) -->
+    <introduction xml:id="koch-1910-introduction">
+        <p>
+            Dans sa théorie des formes quadratiques réelles
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-1" number="yes">f(x) = \sum_{i,k=1}^{+\infty} a_{ik} x_i x_k \qquad (a_{ik} = a_{ki})</mrow>
+            </md>
+            à une infinité de variables indépendantes
+            <md>
+                <mrow>x_1,\ x_2,\ x_3,\ \cdots</mrow>
+            </md>
+            M. Hilbert<!-- Original: footnote *) (PDF 270) --><fn xml:id="koch-1910-fn-1">Grundzüge einer allgemeinen Theorie der linearen Integralgleichungen. Vierte Mitteilung. (<pubtitle>Nachr. der K. Ges. der Wiss. zu Göttingen, Mathematisch-physikalische Klasse</pubtitle>. 1906).</fn> a démontré que, pour une forme restreinte et continue (<q>beschränkt</q> und <q>vollstetig</q>), il existe une substitution <em>orthogonale</em>
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-2" number="yes">x_i' = o_{i1} x_1 + o_{i2} x_2 + \cdots \qquad (i = 1, 2, \cdots),</mrow>
+            </md>
+            <!-- Original: (2') -->
+            <md>
+                <mrow xml:id="koch-1910-eq-2p">\Sigma_k o_{ik} o_{jk} = \Sigma_k o_{ki} o_{kj} = \begin{Bmatrix} 1 \text{ pour } i = j \\ 0 \quad \text{,,} \quad i \neq j \end{Bmatrix} \tag{2'}</mrow>
+            </md>
+            qui transforme <m>f(x)</m> en la forme suivante
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-3" number="yes">f(x) = k_1 x_1''^2 + k_2 x_2''^2 + \cdots,</mrow>
+            </md>
+            les <m>x_i''</m> étant certaines des formes linéaires <xref ref="koch-1910-eq-2" text="custom">(2)</xref> et les <m>k_i</m> étant des constantes réelles ayant, dans le cas où leur nombre est infini, zéro comme seule valeur limite.
+        </p>
+        <p>
+            Parmi les cas où cette transformation est possible, je citerai celui où la série
+            <!-- Original: (4) -->
+            <md>
+                <!-- The page shows a raised dot after the sum, read as a stray mark (the sentence continues) (PDF 270). -->
+                <mrow xml:id="koch-1910-eq-4" number="yes">\sum_{i,k} a_{ik}^2</mrow>
+            </md>
+            est convergente. Or même dans ce cas relativement simple qui joue, comme on sait, un rôle important dans les recherches de M. Hilbert, on
+            <!-- page 267 (PDF 271) -->
+            ne possède pas de méthode pour réaliser la substitution dont l'existence est assurée par le théorème cité.
+        </p>
+        <p>
+            Dans ce qui suit je veux montrer que certains résultats sur les déterminants infinis que j'ai demontrés<!-- As printed: "demontrés" without the first accent (PDF 271) --> précédemment<!-- Original: footnote *) (PDF 271) --><fn xml:id="koch-1910-fn-2">Sur la convergence des déterminants d'ordre infini (<pubtitle>Bihang till K. Svenska Vet.-Akad. Handlingar</pubtitle> Bd. 22, 1896). Sur la convergence des déterminants infinis (<pubtitle>Rendiconti del Circolo matematico di Palermo</pubtitle>, t. 28, 1909).</fn>, donnent un moyen simple non seulement pour la démonstration du théorème, mais aussi pour le calcul effectif de la substitution dans des cas étendus.
+        </p>
+    </introduction>
+
+    <!-- Original: 1. -->
+    <section xml:id="koch-1910-art-1">
+        <title/>
+        <p>
+            Résumons d'abord quelques faits relatifs à la forme à <m>n</m> variables
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-5" number="yes">f_n(x) = \sum_{i,k=1}^{n} a_{ik} x_i x_k \qquad (a_{ik} = a_{ki})</mrow>
+            </md>
+            <m>n</m> désignant un entier positif quelconque.
+        </p>
+        <p>
+            Soit <m>\Delta^{(n)}(\lambda)</m> le discriminant de cette forme c'est-à-dire le déterminant des éléments
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-6" number="yes">\delta_{ik} - \lambda a_{ik} \qquad (i, k = 1, 2, \cdots, n)</mrow>
+            </md>
+            <m>\delta_{ik}</m> désignant toujours, dans ce qui suit, la valeur <m>1</m> ou <m>0</m> selon que <m>i = k</m> ou <m>i \neq k</m>. Soit <m>\Delta_{ik}^{(n)}</m> le mineur de <m>\Delta^{(n)}</m> adjoint à l'élément <m>\delta_{ik} - \lambda a_{ik}</m> et désignons, avec M. Hilbert, par <m>D_n(\lambda, x)</m> le déterminant bordé
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-7" number="yes">D_n(\lambda, x) = \begin{vmatrix} 0 \amp x_1 \amp \cdots \amp x_n \\ x_1 \amp 1 - \lambda a_{11} \amp \cdots \amp -\lambda a_{1n} \\ \cdot \amp \cdot \amp \cdots \amp \cdot \\ x_n \amp -\lambda a_{n1} \amp \cdots \amp 1 - \lambda a_{nn} \end{vmatrix},</mrow>
+            </md>
+            et par <m>F_n(\lambda, x)</m> la résolvante de la forme quadratique, définie par l'égalité
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-8" number="yes">\Delta^{(n)}(\lambda) F_n(\lambda, x) = - D_n(\lambda, x) = \sum_{i,k=1}^{n} \Delta_{ki}^{(n)} x_i x_k.</mrow>
+            </md>
+        </p>
+        <p>
+            Les zéros de <m>\Delta^{(n)}(\lambda)</m> sont nécessairement réels et différents de zéro. Soient
+            <!-- Original: (9) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-9" number="yes">\lambda_1^{(n)},\ \lambda_2^{(n)},\ \cdots,\ \lambda_N^{(n)}</mrow>
+            </md>
+            les zéros <em>distincts</em> de <m>\Delta^{(n)}(\lambda)</m> rangés par ordre de modules croissants et
+            <!-- Original: (9') -->
+            <md>
+                <mrow xml:id="koch-1910-eq-9p">\nu_1^{(n)},\ \nu_2^{(n)},\ \cdots,\ \nu_N^{(n)} \tag{9'}</mrow>
+            </md>
+            leurs ordres de multiplicité respectifs.
+        </p>
+        <p>
+            Pour <m>\lambda = \lambda_i^{(n)}</m>, tous les mineurs <m>\Delta_{ki}^{(n)}</m> s'annulent d'ordre <m>\nu_i^{(n)} - 1</m> au moins et l'un d'entre eux s'annule d'ordre <m>\nu_i^{(n)} - 1</m> exactement.
+        </p>
+        <p>
+            Si le degré de <m>\Delta^{(n)}(\lambda)</m> par rapport à <m>\lambda</m>, c'est-à-dire la somme des
+            <!-- page 268 (PDF 272) -->
+            nombres <xref ref="koch-1910-eq-9p" text="custom">(9')</xref> est égal a<!-- As printed: "a" without accent (PDF 272) --> <m>n'</m> <m>(n' \leqq n)</m> le degré de chaque <m>\Delta_{ik}^{(n)}</m> est au plus égal à <m>n''</m> <m>(n'' \leqq n',\ n - 1)</m>.
+        </p>
+        <p>
+            <m>F_n(\lambda, x)</m> peut être mis sous la forme
+            <!-- Original: (10) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-10" number="yes">F_n(\lambda, x) = E^{(n)} + \sum_{\varrho=1}^{N} \frac{E_\varrho^{(n)}}{1 - \dfrac{\lambda}{\lambda_\varrho^{(n)}}}</mrow>
+            </md>
+            les <m>E</m> étant indépendants de <m>\lambda</m>. <m>E_\varrho^{(n)}</m> est une forme quadratique définie positive en <m>x_1, x_2, \cdots, x_n</m> qu'on peut écrire sous la forme
+            <md>
+                <mrow>E_\varrho^{(n)} = \bigl[L_{\varrho 1}^{(n)}(x)\bigr]^2 + \cdots + \bigl[L_{\varrho \nu_\varrho}^{(n)}(x)\bigr]^2,</mrow>
+            </md>
+            les <m>L_{\varrho p}^{(n)}</m> désignant certaines formes linéaires, homogènes et réelles en <m>x_1, x_2, \cdots, x_n</m>.<!-- Original: footnote *) (PDF 272) --><fn xml:id="koch-1910-fn-3">Pour les obtenir, on pourrait se servir d'une méthode tout analogue à celle que nous allons exposer dans ce qui suit pour les formes à une infinité de variables.</fn> De même <m>E^{(n)}</m> est une forme semblable représentable sous la forme
+            <md>
+                <mrow>E^{(n)} = \bigl[L_1^{(n)}(x)\bigr]^2 + \cdots + \bigl[L_{n-n'}^{(n)}(x)\bigr]^2.</mrow>
+            </md>
+        </p>
+        <p>
+            En particulier, si le déterminant de la forme <m>f_n(x)</m>:
+            <!-- Original: (11) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-11" number="yes">|a_{ik}|_{i,k=1,2,\cdots,n}</mrow>
+            </md>
+            est différent de zéro on a <m>n' = n</m> et <m>E^{(n)}</m> se réduit identiquement à zéro.
+        </p>
+        <p>
+            Enfin, le développement de <m>F_n(\lambda, x)</m> en série de Maclaurin par rapport à <m>\lambda</m> commence ainsi:
+            <!-- Original: (12) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-12" number="yes">F_n(\lambda, x) = \sum_{i=1}^{n} x_i^2 + \lambda f_n(x) + \cdots,</mrow>
+            </md>
+            les termes non écrits étant de dégre<!-- As printed: "dégre" (PDF 272) --> <m>\geqq 2</m> par rapport à <m>\lambda</m>.
+        </p>
+        <p>
+            La comparaison de <xref ref="koch-1910-eq-10" text="custom">(10)</xref>, <xref ref="koch-1910-eq-12" text="custom">(12)</xref> donne les formules
+            <!-- Original: (13) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-13" number="yes">\sum_{i=1}^{n} x_i^2 = E^{(n)} + \sum_{\varrho=1}^{N} E_\varrho^{(n)},</mrow>
+            </md>
+            <!-- Original: (13') -->
+            <md>
+                <mrow xml:id="koch-1910-eq-13p">\sum_{i,k=1}^{n} a_{ik} x_i x_k = \sum_{\varrho=1}^{N} \frac{E_\varrho^{(n)}}{\lambda_\varrho^{(n)}}, \tag{13'}</mrow>
+            </md>
+            d'apres<!-- As printed: "d'apres" without accent (PDF 272) --> lesquelles les <m>n</m> fonctions <m>L(x)</m> introduites plus haut définissent une substitution orthogonale des <m>x</m> qui transforme <m>f_n(x)</m> en une somme de <m>n'</m> carrés de formes linéaires par rapport aux <m>x</m>, multipliés par les <m>\dfrac{1}{\lambda_\varrho^{(n)}}</m>.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="koch-1910-art-2">
+        <title/>
+        <p>
+            Passons au cas d'une forme <xref ref="koch-1910-eq-1" text="custom">(1)</xref> à une infinité de variables et considérons d'abord le cas où les deux séries
+            <md>
+                <mrow>\textstyle\sum_i |a_{ii}| \quad \text{et} \quad \displaystyle\sum_{i,k} a_{ik}^2</mrow>
+            </md>
+            <!-- page 269 (PDF 273) -->
+            sont convergentes. D'après un théorème démontré dans ma deuxième note citée plus haut, on sait alors que le déterminant infini
+            <!-- Original: (14) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-14" number="yes">\Delta(\lambda) = \begin{vmatrix} 1 - \lambda a_{11} \amp -\lambda a_{12} \cdots \\ -\lambda a_{21} \amp 1 - \lambda a_{22} \cdots \\ \cdot \amp \cdot \quad \cdots \end{vmatrix}</mrow>
+            </md>
+            converge absolument quel que soit <m>\lambda</m> et représente une <em>fonction entière</em> de cette variable; il en est de même pour chaque mineur de <m>\Delta</m> et aussi pour le déterminant suivant
+            <!-- Original: (15) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-15" number="yes">D(\lambda, x) = \begin{vmatrix} 0, \amp x_1, \amp x_2, \amp \cdots \\ x_1, \amp 1 - \lambda a_{11}, \amp -\lambda a_{12}, \amp \cdots \\ x_2, \amp -\lambda a_{21}, \amp 1 - \lambda a_{22}, \amp \cdots \\ \cdot \amp \cdot \amp \cdot \amp \cdots \end{vmatrix}</mrow>
+            </md>
+            quand, comme nous le supposons, <em>la somme <m>(x, x)</m> des carrés</em> des <m>x_i</m> <em>est convergente.</em>
+        </p>
+        <p>
+            La convergence de ce déterminant <xref ref="koch-1910-eq-15" text="custom">(15)</xref> étant <em>absolue</em> on peut en ordonner les termes ainsi:
+            <!-- Original: (16) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-16" number="yes">D(\lambda, x) = - \sum_{i,k} \Delta_{ki} x_i x_k</mrow>
+            </md>
+            où <m>\Delta_{ki}</m> désigne le mineur de <m>\Delta</m> adjoint à l'élément <m>\delta_{ki} - \lambda a_{ki}</m>. D'un autre théorème relatif aux déterminants infinis résulte qu'on a <em>uniformément</em> (<m>\lambda</m> restant dans un domaine fini):
+            <!-- Original: (17) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-17" number="yes">\lim_{n=\infty} \Delta^{(n)}(\lambda) = \Delta(\lambda),</mrow>
+            </md>
+            <!-- Original: (17') -->
+            <md>
+                <mrow xml:id="koch-1910-eq-17p">\lim_{n=\infty} D_n(\lambda, x) = D(\lambda, x). \tag{17'}</mrow>
+            </md>
+        </p>
+        <p>
+            Donc la résolvante <m>F_n(\lambda, x)</m> définie par l'égalité <xref ref="koch-1910-eq-8" text="custom">(8)</xref> tend pour <m>n = \infty</m> (<m>\lambda</m> restant dans un domaine fini quelconque), uniformément vers une limite <m>F(\lambda, x)</m> qui s'exprime sous la forme
+            <!-- Original: (18) -->
+            <md>
+                <!-- As printed: the denominator of the first fraction is "D(λ)", where Δ(λ) is meant (PDF 273). -->
+                <mrow xml:id="koch-1910-eq-18" number="yes">F(\lambda, x) = - \frac{D(\lambda, x)}{D(\lambda)} = \sum_{i,k} \frac{\Delta_{ki} x_i x_k}{\Delta}.</mrow>
+            </md>
+        </p>
+        <p>
+            Dans ce cas, la résolvante de M. Hilbert, qui coïncide évidemment avec <m>F(\lambda, x)</m>, est donc une fonction méromorphe dans tout le plan des <m>\lambda</m> admettant pour pôles les zéros du déterminant infini <m>\Delta(\lambda)</m>.
+        </p>
+        <p>
+            Pour pousser plus loin l'étude de cette fonction nous aurons besoin de deux formules relatives à la dérivée de <m>\Delta</m>.
+        </p>
+        <p>
+            Je dis d'abord qu'on a<!-- A stray raised dot follows "a" on the page (PDF 273). -->
+            <!-- Original: (19) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-19" number="yes">\Delta'(\lambda) = - \sum_{i,k} a_{ik} \Delta_{ik}.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 270 (PDF 274) -->
+            En effet, d'après des résultats obtenus dans mes travaux cités plus haut on voit que la série
+            <md>
+                <mrow>\sum_{i,k} |a_{ik} \Delta_{ik}|</mrow>
+            </md>
+            non seulement converge pour toute valeur finie de <m>\lambda</m>, mais aussi que la convergence est <em>uniforme</em> dans un domaine fini quelconque même si on remplace les <m>\Delta_{ik}</m> par les <m>\overline{\Delta}_{ik}</m>, <m>\overline{\Delta}_{ik}</m> désignant ce que devient le déterminant <m>\Delta_{ik}</m> quand on y remplace les <m>\delta_{\mu\nu} - \lambda a_{\mu\nu}</m> par <m>\delta_{\mu\nu} + |\lambda a_{\mu\nu}|</m> et que l'on y prend tous les termes avec le signe <m>+</m>.
+        </p>
+        <p>
+            Nous avons désigné par <m>\Delta_{i,k}^{(n)}</m> le mineur de <m>\Delta^{(n)}</m> adjoint à l'élément <m>\delta_{ik} - \lambda a_{ik}</m>. Il en résulte qu'on passe de <m>\Delta_{ik}</m> à <m>\Delta_{ik}^{(n)}</m> en remplaçant dans <m>\Delta_{ik}</m> certains des <m>a_{\mu\nu}</m> par zéro. D'après la définition de <m>\overline{\Delta}_{ik}</m> on a donc:
+            <md>
+                <mrow>\bigl|\Delta_{ik} - \Delta_{ik}^{(n)}\bigr| \lt \overline{\Delta}_{ik}.</mrow>
+            </md>
+            Convenant d'attribuer au symbole <m>\Delta_{ik}^{(n)}</m> la valeur zéro si l'un au moins des indices <m>i</m>, <m>k</m> dépasse <m>n</m>, on peut donc affirmer que pour une valeur donnée de <m>\lambda</m>, les termes de la série
+            <md>
+                <mrow>\sum a_{ik} \bigl(\Delta_{ik} - \Delta_{ik}^{(n)}\bigr)</mrow>
+            </md>
+            sont, en valeur absolue et quel que soit <m>n</m>, inférieurs à des nombres positifs fixes formant une série convergente.
+        </p>
+        <p>
+            On en conclut, d'après un théorème bien connu,
+            <md>
+                <mrow>\lim_{n=\infty} \sum_{i,k} a_{ik} \bigl(\Delta_{ik} - \Delta_{ik}^{(n)}\bigr) = 0</mrow>
+            </md>
+            ce qui peut s'écrire aussi
+            <md>
+                <mrow>\lim_{n=\infty} \frac{d}{d\lambda} \Delta^{(n)}(\lambda) = - \sum_{i,k} a_{ik} \Delta_{ik}</mrow>
+            </md>
+            ou
+            <md>
+                <mrow>\frac{d\Delta(\lambda)}{d\lambda} = - \sum_{i,k} a_{ik} \Delta_{ik}</mrow>
+            </md>
+            comme nous l'avions annoncé.
+        </p>
+        <p>
+            Désignons, d'une manière générale, par
+            <md>
+                <mrow>\begin{pmatrix} i_1 \cdots i_r \\ k_1 \cdots k_r \end{pmatrix}</mrow>
+            </md>
+            celui des mineurs d'ordre <m>r</m> de <m>\Delta</m> qu'on obtient en remplaçant dans <m>\Delta</m> chacun des éléments
+            <md>
+                <mrow>\delta_{i_1 k_1} - \lambda a_{i_1 k_1},\ \cdots,\ \delta_{i_r k_r} - \lambda a_{i_r k_r}</mrow>
+            </md>
+            <!-- page 271 (PDF 275) -->
+            par <em>un</em> et les autres éléments des lignes <m>i_1 \cdots i_r</m> (colonnes <m>k_1 \cdots k_r</m>) par <em>zéro</em>. (Dans le cas où deux <m>i</m> ou deux <m>k</m> sont égaux nous attribuons la valeur <em>zéro</em> au symbole <m>\begin{pmatrix} i_1 \cdots i_r \\ k_1 \cdots k_r \end{pmatrix}</m>.) En particulier on a alors
+            <md>
+                <mrow>\Delta_{ik} = \begin{pmatrix} i \\ k \end{pmatrix}.</mrow>
+            </md>
+        </p>
+        <p>
+            Le déterminant étant symétrique, par hypothèse, on trouve
+            <!-- Original: (20) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-20" number="yes">\left\{\begin{aligned} \begin{pmatrix} i \\ k \end{pmatrix} \amp = \begin{pmatrix} k \\ i \end{pmatrix}, \\ \begin{pmatrix} i_1 \cdots i_r \\ k_1 \cdots k_r \end{pmatrix} \amp = \begin{pmatrix} k_1 \cdots k_r \\ i_1 \cdots i_r \end{pmatrix}. \end{aligned}\right.</mrow>
+            </md>
+        </p>
+        <p>
+            Ecrivons maintenant<!-- Original: footnote *) (PDF 275) --><fn xml:id="koch-1910-fn-4">La formule <xref ref="koch-1910-eq-21" text="custom">(21)</xref> peut être déduite de la formule correspondante pour <m>\Delta^{(n)}</m> en augmentant <m>n</m> indéfiniment.</fn>
+            <md>
+                <!-- Original: (21) -->
+                <mrow xml:id="koch-1910-eq-21" number="yes">\begin{vmatrix} \Delta_{\gamma\gamma} \amp \Delta_{\gamma k} \\ \Delta_{i\gamma} \amp \Delta_{ik} \end{vmatrix} = \begin{pmatrix} \gamma \amp i \\ \gamma \amp k \end{pmatrix} \cdot \Delta,</mrow>
+                <!-- Original: (22) -->
+                <mrow xml:id="koch-1910-eq-22" number="yes">\Delta'(\lambda) = - \sum_{i,k} a_{ik} \Delta_{ik}</mrow>
+                <!-- Original: (23) -->
+                <mrow xml:id="koch-1910-eq-23" number="yes">\Delta_{\gamma\gamma}'(\lambda) = - \sum_{i,k} a_{ik} \begin{pmatrix} \gamma \amp i \\ \gamma \amp k \end{pmatrix},</mrow>
+            </md>
+            d'où
+            <md>
+                <mrow>\Delta \Delta_{\gamma\gamma}' = - \sum_{i,k} a_{ik} \Delta_{\gamma\gamma} \Delta_{ik} + \sum_{i,k} a_{ik} \Delta_{i\gamma} \Delta_{\gamma k},</mrow>
+                <mrow>\Delta' \Delta_{\gamma\gamma} = - \sum_{i,k} a_{ik} \Delta_{\gamma\gamma} \Delta_{ik},</mrow>
+                <!-- Original: (24) -->
+                <mrow xml:id="koch-1910-eq-24" number="yes">\Delta \Delta_{\gamma\gamma}' - \Delta' \Delta_{\gamma\gamma} = \sum_{i,k} a_{ik} \Delta_{i\gamma} \Delta_{\gamma k}.</mrow>
+            </md>
+        </p>
+        <p>
+            Comme d'autre part
+            <md>
+                <mrow>\textstyle\sum_i (\delta_{ik} - \lambda a_{ik}) \Delta_{i\gamma} = \delta_{k\gamma} \Delta,</mrow>
+            </md>
+            ou
+            <md>
+                <mrow>\textstyle\sum_i a_{ik} \Delta_{i\gamma} = \dfrac{\Delta_{k\gamma}}{\lambda} - \dfrac{\delta_{k\gamma} \Delta}{\lambda}</mrow>
+            </md>
+            la formule <xref ref="koch-1910-eq-24" text="custom">(24)</xref> se réduit à
+            <!-- Original: (25) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-25" number="yes">\Delta \Delta_{\gamma\gamma}' - \Delta' \Delta_{\gamma\gamma} = \frac{1}{\lambda} \textstyle\sum_k \Delta_{\gamma k} \Delta_{k\gamma} - \dfrac{\Delta \Delta_{\gamma\gamma}}{\lambda}.</mrow>
+            </md>
+        </p>
+        <!-- page 272 (PDF 276) -->
+        <p>
+            Dans cette déduction on ne s'est pas servi de l'hypothèse <m>a_{ik} = a_{ki}</m> et les formules <xref ref="koch-1910-eq-22" text="custom">(22)</xref>, <xref ref="koch-1910-eq-25" text="custom">(25)</xref> sont donc valables aussi bien pour un déterminant non-symétrique.
+        </p>
+        <p>
+            Nous appuyant maintenant sur la relation <m>a_{ik} = a_{ki}</m> nous avons
+            <md>
+                <mrow>\Delta_{ik} = \Delta_{ki},</mrow>
+            </md>
+            et la formule <xref ref="koch-1910-eq-25" text="custom">(25)</xref> s'écrit ainsi
+            <!-- Original: (26) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-26" number="yes">\Delta \Delta_{\gamma\gamma}' - \Delta' \Delta_{\gamma\gamma} = \frac{1}{\lambda} \textstyle\sum_k \Delta_{\gamma k}^2 - \dfrac{\Delta \Delta_{\gamma\gamma}}{\lambda}.</mrow>
+            </md>
+        </p>
+        <p>
+            Soit <m>\lambda = \lambda_1</m> un zéro réel de <m>\Delta(\lambda)</m> d'ordre de multiplicité <m>\nu_1</m>. La formule <xref ref="koch-1910-eq-22" text="custom">(22)</xref> montre que, parmi les mineurs <m>\Delta_{ik}</m>, il y a un au moins qui s'annule, pour <m>\lambda = \lambda_1</m>, d'ordre <m>\nu_1 - 1</m> au plus.
+        </p>
+        <p>
+            Supposons que tous les <m>\Delta_{ik}</m> admettent <m>\lambda_1</m> comme zéro d'ordre <m>\mu_1</m> au moins, mais que l'un d'entre eux, soit <m>\Delta_{\beta\gamma}</m>, s'annule d'ordre <m>\mu_1</m> exactement. D'après ce que nous avons dit on a
+            <!-- Original: (27) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-27" number="yes">\mu_1 \leqq \nu_1 - 1.</mrow>
+            </md>
+            Je dis que le signe <m>\lt</m> dans cette formule doit être exclu.
+        </p>
+        <p>
+            En effet, les termes
+            <!-- Original: (28) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-28" number="yes">\Delta \Delta_{\gamma\gamma}',\quad \Delta' \Delta_{\gamma\gamma},\quad \frac{\Delta \Delta_{\gamma\gamma}}{\lambda}</mrow>
+            </md>
+            de la formule <xref ref="koch-1910-eq-26" text="custom">(26)</xref> s'annulent tous d'ordre <m>\nu_1 + \mu_1 - 1</m> <em>au moins</em> et
+            <!-- Original: (29) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-29" number="yes">\frac{1}{\lambda} \textstyle\sum_k \Delta_{\gamma k}^2</mrow>
+            </md>
+            s'annule d'ordre <m>2 \mu_1</m> <em>au plus</em>. Il faut donc qu'on ait
+            <md>
+                <mrow>2 \mu_1 \geqq \nu_1 + \mu_1 - 1</mrow>
+            </md>
+            d'où
+            <md>
+                <mrow>\mu_1 \geqq \nu_1 - 1</mrow>
+            </md>
+            ce qui, comparé a<!-- As printed: "a" without accent (PDF 276) --> <xref ref="koch-1910-eq-27" text="custom">(27)</xref>, donne
+            <md>
+                <mrow>\mu_1 = \nu_1 - 1.</mrow>
+            </md>
+        </p>
+        <p>
+            On voit aussi que, le mineur <m>\Delta_{\beta\gamma}</m> étant supposé nul, pour <m>\lambda = \lambda_1</m>, d'ordre <m>\nu_1 - 1</m> exactement, il en résulte que <m>\Delta_{\gamma\gamma}</m> doit avoir la même propriété. Soit en effet <m>\varrho</m> l'ordre de multiplicité, pour <m>\Delta_{\gamma\gamma}</m>, du zéro <m>\lambda_1</m>. Les termes <xref ref="koch-1910-eq-28" text="custom">(28)</xref> s'annulent d'ordre <m>\nu_1 + \varrho - 1</m> au moins et <xref ref="koch-1910-eq-29" text="custom">(29)</xref> d'ordre <m>2 \nu_1 - 2</m> au plus ce qui donne
+            <md>
+                <mrow>2 \nu_1 - 2 \geqq \nu_1 + \varrho - 1,</mrow>
+            </md>
+            d'où la formule
+            <md>
+                <mrow>\varrho \leqq \nu_1 - 1</mrow>
+            </md>
+            qui, comparée à la condition
+            <md>
+                <mrow>\varrho \geqq \nu_1 - 1,</mrow>
+            </md>
+            donne le résultat énoncé:
+            <md>
+                <mrow>\varrho = \nu_1 - 1.</mrow>
+            </md>
+        </p>
+        <!-- page 273 (PDF 277) -->
+        <p>
+            Le déterminant <m>\Delta_{\gamma\gamma}</m> étant de la même forme que <m>\Delta</m>, les résultats obtenus s'appliquent à ce déterminant. Tous les mineurs de <m>\Delta_{\gamma\gamma}</m>:
+            <md>
+                <mrow>\begin{pmatrix} \gamma \amp i \\ \gamma \amp k \end{pmatrix} \qquad (i, k = 1, 2, \cdots)</mrow>
+            </md>
+            s'annulent donc d'ordre <m>\nu_1 - 2</m> au moins et il y a un indice <m>\gamma_1</m> tel que le mineur
+            <md>
+                <mrow>\begin{pmatrix} \gamma \amp \gamma_1 \\ \gamma \amp \gamma_1 \end{pmatrix}</mrow>
+            </md>
+            s'annule d'ordre <m>\nu_1 - 2</m> <em>exactement</em>.
+        </p>
+        <p>
+            De même, tous les mineurs
+            <md>
+                <mrow>\begin{pmatrix} \gamma \amp \gamma_1 \amp i \\ \gamma \amp \gamma_1 \amp k \end{pmatrix} \qquad (i, k = 1, 2, \cdots)</mrow>
+            </md>
+            s'annulent d'ordre <m>\nu_1 - 3</m> au moins et il y a un mineur
+            <md>
+                <mrow>\begin{pmatrix} \gamma \amp \gamma_1 \amp \gamma_2 \\ \gamma \amp \gamma_1 \amp \gamma_2 \end{pmatrix}</mrow>
+            </md>
+            qui s'annule <em>exactement</em> d'ordre <m>\nu_1 - 3</m>.
+        </p>
+        <p>
+            Continuant ainsi on arrive à un mineur
+            <!-- Original: (30) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-30" number="yes">\begin{pmatrix} \gamma \amp \gamma_1 \cdots \gamma_{\nu_1 - 1} \\ \gamma \amp \gamma_1 \cdots \gamma_{\nu_1 - 1} \end{pmatrix}</mrow>
+            </md>
+            qui ne s'annule pas pour <m>\lambda = \lambda_1</m>.
+        </p>
+        <p>
+            Soient
+            <!-- Original: (31) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-31" number="yes">\lambda_1,\ \lambda_2,\ \lambda_3,\ \cdots</mrow>
+            </md>
+            les zéros distincts de <m>\Delta(\lambda)</m> rangés par ordre de modules croissants et
+            <md>
+                <mrow>\nu_1,\ \nu_2,\ \nu_3,\ \cdots</mrow>
+            </md>
+            leurs ordres de multiplicité respectifs.
+        </p>
+        <p>
+            Le polynome <m>\Delta^{(n)}(\lambda)</m> tendant <em>uniformément</em> (pour <m>n = \infty</m>) vers <m>\Delta(\lambda)</m> quand la variable complexe <m>\lambda</m> est assujettie à rester dans un domaine fini quelconque, un théorème bien connu montre que chacun des <m>\lambda_p^{(n)}</m> tend (pour <m>n = \infty</m>) vers un zéro déterminé de <m>\Delta(\lambda)</m> et que chaque <m>\lambda_p</m> est un point limite des <m>\lambda_p^{(n)}</m>. Ceci prouve, en particulier, que <em>tous les <m>\lambda_p</m> sont réels.</em>
+        </p>
+        <p>
+            Pour <m>\lambda = \lambda_p</m> <m>\Delta(\lambda)</m> s'annule d'ordre <m>\nu_p</m> et <m>D(\lambda, x)</m> d'ordre <m>\nu_p - 1</m>. Dans le voisinage de cette valeur on peut donc écrire
+            <!-- Original: (32) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-32" number="yes">F(\lambda, x) = \frac{E_p}{1 - \dfrac{\lambda}{\lambda_p}} + \mathfrak{P}_p,</mrow>
+            </md>
+            <m>\mathfrak{P}_p</m> étant une série de puissances en <m>\lambda - \lambda_p</m> et <m>E_p</m> une quantité indépendante de <m>\lambda</m>.
+        </p>
+        <!-- page 274 (PDF 278) -->
+        <p>
+            Soient
+            <md>
+                <mrow>\lambda_1^{(n)},\ \lambda_2^{(n)},\ \cdots,\ \lambda_\nu^{(n)}</mrow>
+            </md>
+            ceux des <m>\lambda_p^{(n)}</m> qui tendent vers <m>\lambda_1</m>,
+            <md>
+                <mrow>\lambda_{\nu+1}^{(n)},\ \lambda_{\nu+2}^{(n)},\ \cdots,\ \lambda_{\nu+\nu'}^{(n)}</mrow>
+            </md>
+            ceux qui tendent vers <m>\lambda_2</m> et ainsi de suite. Un raisonnement simple, fondé sur le calcul des résidus, montre que l'on a
+            <md>
+                <mrow>E_1 = \lim_{n=\infty} \bigl(E_1^{(n)} + E_2^{(n)} + \cdots + E_\nu^{(n)}\bigr),</mrow>
+                <!-- As printed: the superscript of the last term reads "(ν)", where (n) is meant (PDF 278). -->
+                <mrow>E_2 = \lim_{n=\infty} \bigl(E_{\nu+1}^{(n)} + E_{\nu+2}^{(n)} + \cdots + E_{\nu+\nu'}^{(\nu)}\bigr)</mrow>
+            </md>
+            et ainsi de suite. Grâce à ces formules, la représentation de <m>F(\lambda, x)</m> d'après le théorème de M. Mittag-Leffler devient très simple.
+        </p>
+        <p>
+            Comme, en effet, les <m>E_p^{(n)}</m> <m>(p = 1, 2, \cdots)</m> sont des nombres positifs dont la somme ne peut pas dépasser <m>(x, x)</m>, il en résulte que les <m>E_p</m> sont positifs et possèdent une somme au plus égale à <m>(x, x)</m>.
+        </p>
+        <p>
+            La série
+            <!-- Original: (33) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-33" number="yes">\textstyle\sum_p \dfrac{E_p}{1 - \dfrac{\lambda}{\lambda_p}}</mrow>
+            </md>
+            converge donc absolument et uniformément dans chaque domaine qui ne contient aucun des <m>\lambda_p</m>. La différence entre <m>F(\lambda, x)</m> et cette série ne saurait donc être qu'une fonction entière de <m>\lambda</m> et l'égalité <xref ref="koch-1910-eq-17" text="custom">(17)</xref> permet dès lors de démontrer rigoureusement que cette fonction entière se réduit nécessairement à une quantité indépendante de <m>\lambda</m>.
+        </p>
+        <p>
+            Cette quantité étant désignée par <m>E</m>, l'égalité
+            <!-- Original: (34) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-34" number="yes">\lim_{n=\infty} E^{(n)} = E</mrow>
+            </md>
+            montre que <m>E</m> est une forme quadratique en <m>x_1, x_2, \cdots</m> essentiellement positive ou nulle et l'on obtient:
+            <!-- Original: (35) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-35" number="yes">F(\lambda, x) = E + \textstyle\sum_p \dfrac{E_p}{1 - \dfrac{\lambda}{\lambda_p}}</mrow>
+            </md>
+            la sommation s'étendant à tous les zéros distincts de <m>\Delta(\lambda)</m>.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="koch-1910-art-3">
+        <title/>
+        <p>
+            Pour calculer les <m>E_p</m> nous allons considérer d'abord le cas où tous les zéros de <m>\Delta(\lambda)</m> sont <em>simples</em>.
+        </p>
+        <p>
+            D'après la définition <xref ref="koch-1910-eq-18" text="custom">(18)</xref> de <m>F(\lambda, x)</m> il vient
+            <!-- Original: (36) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-36" number="yes">E_p = - \frac{\sum_{i,k} \Delta_{ki}(\lambda_p) x_i x_k}{\lambda_p \Delta'(\lambda_p)}.</mrow>
+            </md>
+        </p>
+        <p>
+            Déterminons un mineur <m>\Delta_{\gamma\gamma}</m> qui ne s'annule pas pour <m>\lambda = \lambda_p</m>, et multiplions<!-- page 275 (PDF 279) begins inside "multi-plions" --> le numérateur et le dénominateur dans <xref ref="koch-1910-eq-36" text="custom">(36)</xref> par <m>\Delta_{\gamma\gamma}(\lambda_p)</m>. Comme on a, d'après <xref ref="koch-1910-eq-21" text="custom">(21)</xref>:
+            <md>
+                <mrow>\Delta_{\gamma\gamma}(\lambda_p) \Delta_{ki}(\lambda_p) \amp = \Delta_{\gamma i}(\lambda_p) \Delta_{k\gamma}(\lambda_p)</mrow>
+                <mrow>\amp = \Delta_{\gamma i}(\lambda_p) \Delta_{\gamma k}(\lambda_p)</mrow>
+            </md>
+            et, d'après <xref ref="koch-1910-eq-25" text="custom">(25)</xref>:<!-- A stray dot follows the colon on the page (PDF 279). -->
+            <md>
+                <mrow>\lambda_p \Delta_{\gamma\gamma}(\lambda_p) \Delta'(\lambda_p) = - \Sigma_k \Delta_{\gamma k}^2(\lambda_p),</mrow>
+            </md>
+            l'expression <xref ref="koch-1910-eq-36" text="custom">(36)</xref> prend la forme
+            <!-- Original: (37) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-37" number="yes">E_p = (E_{p1} x_1 + E_{p2} x_2 + \cdots)^2</mrow>
+            </md>
+            où les coefficients
+            <!-- Original: (37') -->
+            <md>
+                <mrow xml:id="koch-1910-eq-37p">E_{pi} = \frac{\Delta_{\gamma i}(\lambda_p)}{\sqrt{\Sigma_k \Delta_{\gamma k}^2(\lambda_p)}} \tag{37'}</mrow>
+            </md>
+            vérifient, comme on le prouve facilement, les relations<!-- Original: footnote *) (PDF 279) --><fn xml:id="koch-1910-fn-5">Voir Hilbert, mém. cité, p. 189<ndash/>193.</fn>
+            <!-- Original: (37'') -->
+            <md>
+                <mrow xml:id="koch-1910-eq-37pp">\left\{\begin{array}{lll} \Sigma_i E_{pi}^2 \amp = 1 \amp \quad (p = 1, 2, \cdots), \\ \Sigma_i E_{pi} E_{qi} \amp = 0 \amp \quad (p \neq q;\ p, q = 1, 2, \cdots). \end{array}\right. \tag{37''}</mrow>
+            </md>
+        </p>
+        <p>
+            Quant au premier terme, <m>E</m>, de l'expression <xref ref="koch-1910-eq-35" text="custom">(35)</xref> qui est une forme positive ou nulle en <m>x_1, x_2, \cdots</m>, on ne l'obtient pas, par cette méthode, exprimé en somme de carrés<!-- Original: footnote **) (PDF 279) --><fn xml:id="koch-1910-fn-6">Prenons, par exemple <m>a_{ik} = a_i a_k</m> <m>(i, k = 1, 2, \cdots)</m> la somme <m>A = a_1^2 + a_2^2 + \cdots</m> étant supposée convergente. Dans ce cas on trouve <m>\Delta(\lambda) = 1 - \lambda A</m>, <m>\Delta_{ii} = 1 - \lambda A + \lambda a_i^2</m>, <m>\Delta_{ik} = \lambda a_i a_k</m> <m>(i \neq k)</m> d'où <m>F(x, \lambda) = E + \dfrac{(\Sigma_i a_i x_i)^2}{A(1 - \lambda A)}</m>, <m>E = (x, x) - \dfrac{(\Sigma_i a_i x_i)^2}{A}</m>. La forme sous laquelle se présente <m>E</m> n'est donc pas une somme de carrés.<!-- The footnote sets each formula on a line of its own (five displays, PDF 279); a fn holds no display in PreTeXt, so they are inline here. --></fn>.
+        </p>
+        <p>
+            Mais si on suppose le déterminant
+            <!-- Original: (38) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-38" number="yes">\begin{vmatrix} a_{11} \amp \cdots \amp a_{1n} \\ \cdot \amp \cdots \amp \cdot \\ a_{n1} \amp \cdots \amp a_{nn} \end{vmatrix}</mrow>
+            </md>
+            différent de zéro pour des valeurs de <m>n</m> supérieures à toute quantité donnée, on a
+            <md>
+                <mrow>E^{(n)} = 0</mrow>
+            </md>
+            <!-- page 276 (PDF 280) -->
+            pour ces valeurs de <m>n</m> d'où, d'après <xref ref="koch-1910-eq-34" text="custom">(34)</xref>
+            <md>
+                <mrow>E = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Dans ce cas, <xref ref="koch-1910-eq-35" text="custom">(35)</xref> s'écrit donc
+            <!-- Original: (39) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-39" number="yes">F(\lambda, x) = \textstyle\sum_p \dfrac{1}{1 - \dfrac{\lambda}{\lambda_p}} (E_{p1} x_1 + E_{p2} x_2 + \cdots)^2.</mrow>
+            </md>
+        </p>
+        <p>
+            D'autre part la combinaison des formules <xref ref="koch-1910-eq-12" text="custom">(12)</xref>, <xref ref="koch-1910-eq-17" text="custom">(17)</xref>, <xref ref="koch-1910-eq-17p" text="custom">(17')</xref> conduit à la formule
+            <!-- Original: (40) -->
+            <md>
+                <!-- As printed: "f_n(x)" (PDF 280). -->
+                <mrow xml:id="koch-1910-eq-40" number="yes">F(\lambda, x) = (x, x) + \lambda f_n(x) + \cdots</mrow>
+            </md>
+            qui, comparée à <xref ref="koch-1910-eq-35" text="custom">(35)</xref>, nous donne
+            <!-- Original: (41) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-41" number="yes">\Sigma_i x_i^2 = E + \Sigma_i x_i'^2,</mrow>
+            </md>
+            <!-- Original: (41') -->
+            <md>
+                <mrow xml:id="koch-1910-eq-41p">\sum_{i,k} a_{ik} x_i x_k = \textstyle\sum_i \dfrac{x_i'^2}{\lambda_i} \tag{41'}</mrow>
+            </md>
+            où
+            <!-- Original: (42) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-42" number="yes">x_i' = E_{i1} x_1 + E_{i2} x_2 + \cdots.</mrow>
+            </md>
+        </p>
+        <p>
+            Dans le cas de <m>E = 0</m>, <xref ref="koch-1910-eq-42" text="custom">(42)</xref> définit donc une <em>substitution orthogonale</em> <xref ref="koch-1910-eq-2" text="custom">(2)</xref> transformant la forme donnée dans l'expression de M. Hilbert.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="koch-1910-art-4">
+        <title/>
+        <p>
+            Passons au cas où <m>\Delta(\lambda)</m> a des zéros multiples. Soit <m>\lambda_1</m> un zéro d'ordre <m>\nu_1</m> et déterminons, de la manière expliquée plus haut,
+            <md>
+                <mrow>\gamma,\ \gamma_1,\ \cdots,\ \gamma_{\nu_1 - 1}</mrow>
+            </md>
+            de telle manière que le mineur
+            <md>
+                <mrow>\begin{pmatrix} \gamma \amp \gamma_1 \amp \cdots \amp \gamma_{\nu_1 - 1} \\ \gamma \amp \gamma_1 \amp \cdots \amp \gamma_{\nu_1 - 1} \end{pmatrix}</mrow>
+            </md>
+            ne s'annule pas pour <m>\lambda = \lambda_1</m> tandis que les mineurs
+            <md>
+                <mrow>\begin{pmatrix} \gamma \\ \gamma \end{pmatrix},\ \begin{pmatrix} \gamma \amp \gamma_1 \\ \gamma \amp \gamma_1 \end{pmatrix},\ \cdots,\ \begin{pmatrix} \gamma \amp \gamma_1 \cdots \gamma_{\nu_1 - 2} \\ \gamma \amp \gamma_1 \cdots \gamma_{\nu_1 - 2} \end{pmatrix}</mrow>
+            </md>
+            s'annulent exactement d'ordre
+            <md>
+                <mrow>\nu_1 - 1,\ \nu_1 - 2,\ \cdots,\ 1.</mrow>
+            </md>
+        </p>
+        <p>
+            Pour calculer <m>E_1</m> dans ce cas nous partons de l'égalité <xref ref="koch-1910-eq-21" text="custom">(21)</xref> ainsi écrite:
+            <!-- Original: (43) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-43" number="yes">\frac{\begin{pmatrix} i \\ k \end{pmatrix}}{\Delta} = \frac{\begin{pmatrix} i \\ \gamma \end{pmatrix} \begin{pmatrix} \gamma \\ k \end{pmatrix}}{\Delta \cdot \begin{pmatrix} \gamma \\ \gamma \end{pmatrix}} + \frac{\begin{pmatrix} \gamma \amp i \\ \gamma \amp k \end{pmatrix}}{\begin{pmatrix} \gamma \\ \gamma \end{pmatrix}}.</mrow>
+            </md>
+        </p>
+        <p>
+            Appliquant la même formule au déterminant <m>\begin{pmatrix} \gamma \\ \gamma \end{pmatrix}</m> et à ses mineurs nous obtenons
+            <!-- Original: (44) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-44" number="yes">\frac{\begin{pmatrix} \gamma \amp i \\ \gamma \amp k \end{pmatrix}}{\begin{pmatrix} \gamma \\ \gamma \end{pmatrix}} = \frac{\begin{pmatrix} \gamma \amp i \\ \gamma \amp \gamma_1 \end{pmatrix} \begin{pmatrix} \gamma \amp \gamma_1 \\ \gamma \amp k \end{pmatrix}}{\begin{pmatrix} \gamma \\ \gamma \end{pmatrix} \begin{pmatrix} \gamma \amp \gamma_1 \\ \gamma \amp \gamma_1 \end{pmatrix}} + \frac{\begin{pmatrix} \gamma \amp \gamma_1 \amp i \\ \gamma \amp \gamma_1 \amp k \end{pmatrix}}{\begin{pmatrix} \gamma \amp \gamma_1 \\ \gamma \amp \gamma_1 \end{pmatrix}}</mrow>
+            </md>
+            <!-- page 277 (PDF 281) -->
+            et ainsi de suite. Ecrivons finalement
+            <!-- Original: (45) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-45" number="yes">\frac{\begin{pmatrix} \gamma \amp \gamma_1 \cdots \gamma_{\nu_1 - 2} \amp i \\ \gamma \amp \gamma_1 \cdots \gamma_{\nu_1 - 2} \amp k \end{pmatrix}}{\begin{pmatrix} \gamma \amp \gamma_1 \cdots \gamma_{\nu_1 - 2} \\ \gamma \amp \gamma_1 \cdots \gamma_{\nu_1 - 2} \end{pmatrix}} \amp = \frac{\begin{pmatrix} \gamma \amp \gamma_1 \cdots \gamma_{\nu_1 - 2} \amp i \\ \gamma \amp \gamma_1 \cdots \gamma_{\nu_1 - 2} \amp \gamma_{\nu_1 - 1} \end{pmatrix} \begin{pmatrix} \gamma \amp \gamma_1 \cdots \gamma_{\nu_1 - 2} \amp \gamma_{\nu_1 - 1} \\ \gamma \amp \gamma_1 \cdots \gamma_{\nu_1 - 2} \amp k \end{pmatrix}}{\begin{pmatrix} \gamma \amp \gamma_1 \cdots \gamma_{\nu_1 - 2} \\ \gamma \amp \gamma_1 \cdots \gamma_{\nu_1 - 2} \end{pmatrix} \begin{pmatrix} \gamma \amp \gamma_1 \cdots \gamma_{\nu_1 - 1} \\ \gamma \amp \gamma_1 \cdots \gamma_{\nu_1 - 1} \end{pmatrix}}</mrow>
+                <mrow>\amp \quad + \frac{\begin{pmatrix} \gamma \cdots \gamma_{\nu_1 - 1} \amp i \\ \gamma \cdots \gamma_{\nu_1 - 1} \amp k \end{pmatrix}}{\begin{pmatrix} \gamma \cdots \gamma_{\nu_1 - 1} \\ \gamma \cdots \gamma_{\nu_1 - 1} \end{pmatrix}}</mrow>
+            </md>
+            et faisons la somme des égalités ainsi obtenues. Il vient
+            <!-- Original: (46) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-46" number="yes">\frac{\begin{pmatrix} i \\ k \end{pmatrix}}{\Delta} = \frac{\begin{pmatrix} i \\ \gamma \end{pmatrix} \begin{pmatrix} \gamma \\ k \end{pmatrix}}{\Delta \cdot \begin{pmatrix} \gamma \\ \gamma \end{pmatrix}} + \sum_{\varrho=0}^{\nu_1 - 2} \frac{\begin{pmatrix} \gamma \cdots \gamma_\varrho \amp i \\ \gamma \cdots \gamma_\varrho \amp \gamma_{\varrho+1} \end{pmatrix} \begin{pmatrix} \gamma \cdots \gamma_\varrho \amp \gamma_{\varrho+1} \\ \gamma \cdots \gamma_\varrho \amp k \end{pmatrix}}{\begin{pmatrix} \gamma \cdots \gamma_\varrho \\ \gamma \cdots \gamma_\varrho \end{pmatrix} \begin{pmatrix} \gamma \cdots \gamma_{\varrho+1} \\ \gamma \cdots \gamma_{\varrho+1} \end{pmatrix}} + C,</mrow>
+            </md>
+            <m>C</m> désignant le dernier terme de la formule <xref ref="koch-1910-eq-45" text="custom">(45)</xref>, et la valeur <m>\varrho = 0</m> dans la somme correspondant au premier terme du second membre de <xref ref="koch-1910-eq-44" text="custom">(44)</xref>.
+        </p>
+        <p>
+            Il s'agit de calculer le résidu de cette expression pour <m>\lambda = \lambda_1</m>. Désignons le résidu du premier membre de <xref ref="koch-1910-eq-46" text="custom">(46)</xref> par <m>R_{ik}</m>, celui du premier terme du second membre par <m>R_{ik}^{(1)}</m>, celui du second terme par <m>R_{ik}^{(2)}</m> et ainsi de suite.
+        </p>
+        <p>
+            Comme <m>C</m> est fini pour <m>\lambda = \lambda_1</m>, il vient ainsi
+            <md>
+                <mrow>R_{ik} = R_{ik}^{(1)} + R_{ik}^{(2)} + \cdots + R_{ik}^{(\nu_1)}.</mrow>
+            </md>
+            On obtient d'abord
+            <md>
+                <mrow>R_{ik}^{(1)} = \nu_1 \cdot \frac{\begin{pmatrix} i \\ \gamma \end{pmatrix}_1^{(\nu_1 - 1)} \begin{pmatrix} \gamma \\ k \end{pmatrix}_1^{(\nu_1 - 1)}}{\Delta_1^{(\nu_1)} \cdot \begin{pmatrix} \gamma \\ \gamma \end{pmatrix}_1^{(\nu_1 - 1)}}</mrow>
+            </md>
+            l'indice supérieur dans chaque facteur indiquant l'ordre de la dérivée, et l'indice inférieur <m>1</m> désignant que <m>\lambda</m> doit être remplacé par <m>\lambda_1</m>.
+        </p>
+        <p>
+            Or la formule <xref ref="koch-1910-eq-26" text="custom">(26)</xref> donne, après un calcul facile,
+            <md>
+                <mrow>\Delta_1^{(\nu_1)} \begin{pmatrix} \gamma \\ \gamma \end{pmatrix}_1^{(\nu_1 - 1)} = - \frac{\nu_1}{\lambda_1} \textstyle\sum_k \Bigl[\begin{pmatrix} \gamma \\ k \end{pmatrix}_1^{(\nu_1 - 1)}\Bigr]^2</mrow>
+            </md>
+            d'où l'on obtient
+            <md>
+                <!-- As printed: in the denominator the superscript is "ν_1 - 1" without brackets and no subscript 1 is visible (PDF 281). -->
+                <mrow>R_{ik}^{(1)} = - \lambda_1 \frac{\begin{pmatrix} i \\ \gamma \end{pmatrix}_1^{(\nu_1 - 1)} \begin{pmatrix} \gamma \\ k \end{pmatrix}_1^{(\nu_1 - 1)}}{\textstyle\sum_k \Bigl[\begin{pmatrix} \gamma \\ k \end{pmatrix}^{\nu_1 - 1}\Bigr]^2}.</mrow>
+            </md>
+        </p>
+        <!-- page 278 (PDF 282) -->
+        <p>
+            De la même manière on trouve
+            <md>
+                <mrow>R_{ik}^{(2)} = - \lambda_1 \frac{\begin{pmatrix} \gamma \amp i \\ \gamma \amp \gamma_1 \end{pmatrix}_1^{(\nu_1 - 2)} \begin{pmatrix} \gamma \amp \gamma_1 \\ \gamma \amp k \end{pmatrix}_1^{(\nu_1 - 2)}}{\textstyle\sum_k \Bigl[\begin{pmatrix} \gamma \amp \gamma_1 \\ \gamma \amp k \end{pmatrix}_1^{\nu_1 - 2}\Bigr]^2}</mrow>
+            </md>
+            et ainsi de suite.
+        </p>
+        <p>
+            Par définition, on a
+            <md>
+                <mrow>E_1 = - \frac{1}{\lambda_1} \sum_{i,k} R_{ik} x_i x_k.</mrow>
+            </md>
+        </p>
+        <p>
+            Donc, si l'on définit <m>\nu_1</m> fonctions linéaires des <m>x</m> par les formules:
+            <!-- Original: (47) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-47" number="yes">\left\{\begin{array}{l} L_{1\cdot 1}(x) = \textstyle\sum_i \dfrac{\begin{pmatrix} \gamma \\ i \end{pmatrix}_1^{(\nu_1 - 1)} x_i}{\sqrt{\Sigma \Bigl[\begin{pmatrix} \gamma \\ k \end{pmatrix}_1^{(\nu_1 - 1)}\Bigr]^2}}, \\[3ex] L_{1\cdot 2}(x) = \textstyle\sum_i \dfrac{\begin{pmatrix} \gamma \amp \gamma_1 \\ \gamma \amp i \end{pmatrix}_1^{(\nu_1 - 2)} x_i}{\sqrt{\Sigma_k \Bigl[\begin{pmatrix} \gamma \amp \gamma_1 \\ \gamma \amp k \end{pmatrix}_1^{(\nu_1 - 2)}\Bigr]^2}} \\[3ex] \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \end{array}\right.</mrow>
+            </md>
+            et qu'on se rappelle les relations
+            <md>
+                <mrow>\begin{pmatrix} i \\ \gamma \end{pmatrix} = \begin{pmatrix} \gamma \\ i \end{pmatrix},\quad \begin{pmatrix} \gamma \amp i \\ \gamma \amp \gamma_1 \end{pmatrix} = \begin{pmatrix} \gamma \amp \gamma_1 \\ \gamma \amp i \end{pmatrix},\ \cdots</mrow>
+            </md>
+            on arrive à l'expression suivante pour <m>E_1</m>:
+            <md>
+                <mrow>E_1 = [L_{1\cdot 1}(x)]^2 + \cdots + [L_{1\cdot \nu_1}(x)]^2.</mrow>
+            </md>
+        </p>
+        <p>
+            D'une manière générale, à un zéro quelconque <m>\lambda_p</m> d'ordre de multiplicité <m>\nu_p</m> on peut, par cette méthode, faire correspondre <m>\nu_p</m> formes linéaires
+            <md>
+                <mrow>L_{p\cdot 1}(x),\ \cdots,\ L_{p\cdot \nu_p}(x)</mrow>
+            </md>
+            telles que l'on ait
+            <md>
+                <mrow>E_p = [L_{p\cdot 1}(x)]^2 + \cdots + [L_{p\cdot \nu_p}(x)]^2.</mrow>
+            </md>
+        </p>
+        <p>
+            Formons avec les <m>\lambda_p</m> une suite
+            <md>
+                <mrow>\lambda_1^*,\ \lambda_2^*,\ \lambda_3^*,\ \cdots</mrow>
+            </md>
+            où chaque zéro <m>\lambda_p</m> de <m>\Delta(\lambda)</m> figure autant de fois qu'indique son ordre de multiplicité, et rangeons les formes <m>L_{pq}(x)</m> dans une suite simple correspondante
+            <md>
+                <mrow>L_1^*(x),\ L_2^*(x),\ L_3^*(x),\ \cdots</mrow>
+            </md>
+            où
+            <md>
+                <mrow>L_1^*(x) = L_{1\cdot 1}(x),\ \cdots,\ L_{\nu_1}^*(x) = L_{1\cdot \nu_1}(x),\ L_{\nu_1 + 1}^*(x) = L_{2\cdot 1}(x),\ \cdots.</mrow>
+            </md>
+        </p>
+        <!-- page 279 (PDF 283) -->
+        <p>
+            Posant
+            <md>
+                <mrow>L_p^*(x) = E_{p1} x_1 + E_{p2} x_2 + \cdots</mrow>
+            </md>
+            les relations <xref ref="koch-1910-eq-37pp" text="custom">(37'')</xref> sont, comme dans le cas précédent, vérifiées et la résolvante prend la forme
+            <md>
+                <mrow>F(\lambda, x) = E + \textstyle\sum_p \dfrac{[L_p^*(x)]^2}{1 - \dfrac{\lambda}{\lambda_p^*}}.</mrow>
+            </md>
+        </p>
+        <p>
+            Il en résulte que l'on a
+            <!-- Original: (48) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-48" number="yes">\sum x_i^2 = E + \textstyle\sum_p [L_p^*(x)]^2,</mrow>
+            </md>
+            <!-- Original: (48') -->
+            <md>
+                <!-- The subscript ik of a is broken on the page; read a_{ik}. The page shows no subscript p on L^* (a gap stands where it would be), kept as printed (PDF 283). -->
+                <mrow xml:id="koch-1910-eq-48p">\sum a_{ik} x_i x_k = \textstyle\sum_p \dfrac{[L^*(x)]^2}{\lambda_p^*} \tag{48'}</mrow>
+            </md>
+            pour tout système de valeurs des <m>x</m> tel que la somme <m>(x, x)</m> soit finie.
+        </p>
+        <p>
+            D'après ce que nous avons vu plus haut, si on suppose le déterminant <xref ref="koch-1910-eq-38" text="custom">(38)</xref> différent de zéro pour des <m>n</m> supérieurs a<!-- As printed: "a" without accent (PDF 283) --> tout nombre donné on a <m>E = 0</m> identiquement, et <xref ref="koch-1910-eq-48" text="custom">(48)</xref> montre que la substitution
+            <md>
+                <mrow>x_p' = L_p^*(x)</mrow>
+            </md>
+            est <em>orthogonale</em>. Cette substitution transforme, d'après <xref ref="koch-1910-eq-48p" text="custom">(48')</xref>, la forme donnée en l'expression
+            <md>
+                <!-- As printed: no subscripts are visible on the numerators x'^2 (PDF 283). -->
+                <mrow>\frac{x'^2}{\lambda_1^*} + \frac{x'^2}{\lambda_2^*} + \cdots.</mrow>
+            </md>
+        </p>
+        <p>
+            Ce cas peut être considéré comme l'analogue de celui traité par Weierstrass pour les formes à <m>n</m> variables, à savoir le cas d'une forme de déterminant non nul<!-- Original: footnote *) (PDF 283) --><fn xml:id="koch-1910-fn-7"><pubtitle>Monatsberichte der K. Preuß. Akad. d. Wissenschaften</pubtitle>, Berlin 1858. <pubtitle>Mathem. Werke</pubtitle>, Bd. 1, p. 233.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="koch-1910-art-5">
+        <title/>
+        <p>
+            Pour arriver aux résultats précédents, nous avons supposé les deux séries
+            <!-- Original: (49) -->
+            <md>
+                <!-- As printed: the first sum has the index k beneath it and the summand a_{ii} (PDF 283). -->
+                <mrow xml:id="koch-1910-eq-49" number="yes">\sum_k |a_{ii}| \quad \text{et} \quad \sum_{i,k} a_{ik}^2</mrow>
+            </md>
+            convergentes<!-- Original: footnote **) (PDF 283) --><fn xml:id="koch-1910-fn-8">D'après des théorèmes démontrés dans mes mém. cités on peut affirmer que la convergence des séries <xref ref="koch-1910-eq-49" text="custom">(49)</xref> est une condition en même temps nécessaire et suffisante pour la convergence absolue d'un déterminant symétrique <xref ref="koch-1910-eq-14" text="custom">(14)</xref> <m>(a_{ik} = a_{ki})</m>.</fn>, mais il est facile de se débarrasser d'une partie de ces conditions.
+        </p>
+        <p>
+            Supposons seulement que la série
+            <md>
+                <mrow>\sum_{i,k}{}' a_{ik}^2</mrow>
+            </md>
+            <!-- page 280 (PDF 284) -->
+            (étendue à toutes les valeurs <m>i, k = 1, 2, 3, \cdots</m> sauf les combinaisons <m>i = k</m>) soit convergente et que l'on ait
+            <md>
+                <mrow>\lim_{i=+\infty} a_{ii} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Alors la méthode des facteurs primaires de Weierstrass permet de former un facteur exponentiel <m>W(\lambda a_{ii})</m> ayant pour limite <em>un</em> (pour <m>i = +\infty</m>) et tel que le produit
+            <md>
+                <mrow>\textstyle\prod_i (1 - \lambda a_{ii}) W(\lambda a_{ii})</mrow>
+            </md>
+            converge absolument et uniformément dans un domaine fini quelconque. Multipliant chaque ligne <m>i</m> de <m>\Delta</m> par <m>W(\lambda a_{ii})</m> on ramène ce déterminant au cas où le produit des éléments diagonaux converge absolument et la somme des carrés des éléments non-diagonaux converge absolument. On peut opérer de la même manière sur le déterminant <m>D(\lambda, x)</m> <xref ref="koch-1910-eq-15" text="custom">(15)</xref> et arrive ainsi à une résolvante <m>F(\lambda, x)</m> représentable par le quotient de deux déterminants absolument convergents.
+        </p>
+        <p>
+            Pour ce qui concerne une forme quadratique réelle <em>quelconque</em>
+            <!-- Original: (50) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-50" number="yes">f(x) = \sum_{i,k} a_{ik} x_i x_k \qquad (a_{ik} = a_{ki})</mrow>
+            </md>
+            on peut faire les remarques suivantes.
+        </p>
+        <p>
+            Soient <m>c_1, c_2, \cdots</m> des valeurs réelles non nulles telles que les séries
+            <!-- Original: (51) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-51" number="yes">\textstyle\sum_i |a_{ii}| c_i^2 \quad \text{et} \quad \displaystyle\sum_{i,k} a_{ik}^2 c_i^2 c_k^2</mrow>
+            </md>
+            soient convergentes.<!-- Original: footnote *) (PDF 284) --><fn xml:id="koch-1910-fn-9">L'existence de telles valeurs <m>c_i</m> résulte de la remarque suivante. Pour donner à une expression <xref ref="koch-1910-eq-50" text="custom">(50)</xref> le nom d'une forme quadratique il faut exiger que les termes <m>a_{ik} x_i x_k</m> rangés d'une manière déterminée dans une suite simple forment une série convergente du moins pour un système de valeurs non nulles <m>(x_1, x_2, \cdots)</m> des variables. Pour ces valeurs la somme des <m>a_{ik}^2 x_i^2 x_k^2 t_i^2 t_k^2</m> <m>(i, k = 1, 2, \cdots)</m><!-- A stray stroke stands to the left of this formula on the page (PDF 284). --> converge donc si <m>\Sigma_i t_i^2</m> converge et il suffit d'assujettir <m>c_1, c_2, \cdots</m> aux conditions <m>|c_i| \leqq |x_i t_i|</m>, <m>\sum |a_{ii}| c_i^2 =</m> quantité finie pour répondre aux conditions dont il s'agit.<!-- The footnote sets four formulas on lines of their own (PDF 284); a fn holds no display in PreTeXt, so they are inline here. --></fn> Posant alors
+            <!-- page 281 (PDF 285) -->
+            <md>
+                <mrow>b_{ik} = a_{ik} c_i c_k,</mrow>
+                <mrow>y_i = \frac{x_i}{c_i}</mrow>
+            </md>
+            la forme <m>f(x)</m> devient une forme en <m>y_1, y_2, \cdots</m>
+            <md>
+                <mrow>f(x) = \sum_{i,k} b_{ik} y_i y_k</mrow>
+            </md>
+            que nous appellerons <m>g(y)</m> et dont les coefficients <m>b_{ik}</m> sont tels que les deux séries
+            <!-- Original: (52) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-52" number="yes">\textstyle\sum_i |b_{ii}| \quad \text{et} \quad \displaystyle\sum_{i,k} b_{ik}^2</mrow>
+            </md>
+            convergent. En lui appliquant les résultats précédents on peut donc écrire
+            <!-- Original: (53) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-53" number="yes">\textstyle\sum_i y_i^2 = E + \textstyle\sum_p (E_{p1} y_1 + E_{p2} y_2 + \cdots)^2,</mrow>
+            </md>
+            <!-- Original: (53') -->
+            <md>
+                <mrow xml:id="koch-1910-eq-53p">g(y) = \textstyle\sum_p \dfrac{1}{\lambda_p} (E_{p1} y_1 + E_{p2} y_2 + \cdots)^2 \tag{53'}</mrow>
+            </md>
+            où
+            <md>
+                <mrow>\lambda_1,\ \lambda_2,\ \lambda_3,\ \cdots</mrow>
+            </md>
+            désignent les zéros du déterminant infini
+            <!-- Original: (54) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-54" number="yes">|\delta_{ik} - \lambda a_{ik} c_i c_k|_{i,k=1,2,\cdots}</mrow>
+            </md>
+            chacun d'eux figurant autant de fois qu'indique son ordre de multiplicité; <m>E</m> est une forme en <m>y_1, y_2, \cdots</m> essentiellement positive ou nulle, les <m>E_{pq}</m> sont des coefficients réels satisfaisant aux relations <xref ref="koch-1910-eq-37pp" text="custom">(37'')</xref> et les formules <xref ref="koch-1910-eq-52" text="custom">(52)</xref>, (52')<!-- As printed: "(52), (52')", where (53), (53') seem to be meant; there is no (52') (PDF 285). --> ont lieu tant que la somme
+            <md>
+                <mrow>(y, y) = y_1^2 + y_2^2 + \cdots</mrow>
+            </md>
+            reste finie.
+        </p>
+        <p>
+            Retournant aux variables <m>x</m> on obtient
+            <!-- Original: (55) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-55" number="yes">\textstyle\sum_i \dfrac{x_i^2}{c_i^2} = E + \textstyle\sum_p \Bigl(E_{p1} \dfrac{x_1}{c_1} + E_{p2} \dfrac{x_2}{c_2} + \cdots\Bigr)^2,</mrow>
+            </md>
+            <!-- Original: (55') -->
+            <md>
+                <mrow xml:id="koch-1910-eq-55p">\sum_{i,k} a_{ik} x_i x_k = \textstyle\sum_p \dfrac{1}{\lambda_p} \Bigl(E_{p1} \dfrac{x_1}{c_1} + E_{p2} \dfrac{x_2}{c_2} + \cdots\Bigr)^2 \tag{55'}</mrow>
+            </md>
+            tant que le premier membre de <xref ref="koch-1910-eq-55" text="custom">(55)</xref> reste fini.
+        </p>
+        <p>
+            Considérant le cas où le déterminant
+            <!-- Original: (56) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-56" number="yes">\begin{vmatrix} a_{11} \amp \cdots \amp a_{1n} \\ \cdot \amp \cdots \amp \cdot \\ a_{n1} \amp \cdots \amp a_{nn} \end{vmatrix}</mrow>
+            </md>
+            est différent de zéro pour des <m>n</m> aussi grands qu'on veut, il en sera de même
+            <!-- page 282 (PDF 286) -->
+            du déterminant correspondant des <m>b_{ik}</m>; on sait alors que la forme <m>E</m> s'annule, et que les <m>E_{pq}</m> dans ce cas sont les coefficients d'une substitution orthogonale.
+        </p>
+        <p>
+            Nous pouvons résumer les résultats obtenus ainsi:
+        </p>
+        <!-- Original: unnumbered statement set in italics, page 282 (PDF 286) -->
+        <theorem xml:id="koch-1910-theorem-resume">
+            <statement>
+                <p>
+                    Soit donnée une forme quadratique réelle quelconque <xref ref="koch-1910-eq-50" text="custom">(50)</xref> et choisissons une suite de constantes non nulles
+                    <md>
+                        <mrow>c_1, c_2, \cdots</mrow>
+                    </md>
+                    de manière que les séries <xref ref="koch-1910-eq-51" text="custom">(51)</xref> convergent; désignant par
+                    <md>
+                        <mrow>\lambda_1, \lambda_2, \cdots</mrow>
+                    </md>
+                    les zéros de la fonction entière <xref ref="koch-1910-eq-53" text="custom">(53)</xref><!-- As printed: "(53)", where the determinant (54) seems to be meant (PDF 286). --> (chacun d'eux répété le nombre de fois indiqué par son ordre de multiplicité), on peut former des coefficients réels
+                    <md>
+                        <mrow>E_{p1},\ E_{p2},\ \cdots \qquad (p = 1, 2, \cdots)</mrow>
+                    </md>
+                    tels que les relations <xref ref="koch-1910-eq-37pp" text="custom">(37'')</xref> soient remplies et que les égalités <xref ref="koch-1910-eq-55" text="custom">(55)</xref>, <xref ref="koch-1910-eq-55p" text="custom">(55')</xref> aient lieu pour tout système de valeurs des <m>x</m> tel que la somme
+                    <md>
+                        <mrow>\Bigl(\frac{x}{c}, \frac{x}{c}\Bigr) = \frac{x_1^2}{c_1^2} + \frac{x_2^2}{c_2^2} + \cdots</mrow>
+                    </md>
+                    reste finie. <m>E</m> est une forme positive vérifiant la condition
+                    <md>
+                        <mrow>E \lt \Bigl(\frac{x}{c}, \frac{x}{c}\Bigr)</mrow>
+                    </md>
+                    qui s'annule identiquement dans le cas où le déterminant <xref ref="koch-1910-eq-56" text="custom">(56)</xref> reste différent de zéro pour certaines valeurs de <m>n</m> arbitrairement grandes; et dans ce cas les coefficients
+                    <md>
+                        <mrow>E_{pq} \qquad (p, q = 1, 2, \cdots)</mrow>
+                    </md>
+                    vérifient les relations <xref ref="koch-1910-eq-2p" text="custom">(2')</xref> et définissent une substitution orthogonale.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Comme application simple de ce résultat on peut déterminer une limite supérieure du module d'une forme quadratique quelconque dans un certain domaine des variables.
+        </p>
+        <p>
+            En effet, <m>\lambda_1</m> désignant le zéro de module minimum du déterminant <xref ref="koch-1910-eq-53" text="custom">(53)</xref><!-- As printed: "(53)" (PDF 286). --> les formules <xref ref="koch-1910-eq-55" text="custom">(55)</xref>, <xref ref="koch-1910-eq-55p" text="custom">(55')</xref> montrent que l'on a toujours
+            <!-- Original: (57) -->
+            <md>
+                <mrow xml:id="koch-1910-eq-57" number="yes">|f(x)| \leqq \Bigl|\frac{1}{\lambda_1}\Bigr| \textstyle\sum_i \dfrac{x_i^2}{c_i^2}</mrow>
+            </md>
+            en supposant seulement les
+            <md>
+                <mrow>c_1,\ c_2,\ \cdots</mrow>
+            </md>
+            choisis de manière que les séries <xref ref="koch-1910-eq-51" text="custom">(51)</xref> convergent.
+        </p>
+        <p>
+            Dans le cas de la convergence des séries <xref ref="koch-1910-eq-49" text="custom">(49)</xref> on peut prendre
+            <md>
+                <mrow>c_i = 1 \qquad (i = 1, 2, \cdots),</mrow>
+            </md>
+            <!-- page 283 (PDF 287) -->
+            et <xref ref="koch-1910-eq-57" text="custom">(57)</xref> prend la forme:
+            <md>
+                <mrow>|f(x)| \leqq \Bigl|\frac{1}{\lambda_1}\Bigr| (x_1^2 + x_2^2 + \cdots)</mrow>
+            </md>
+            <m>\lambda_1</m> étant le zéro de module minimum de la fonction entière
+            <md>
+                <mrow>\begin{vmatrix} 1 - \lambda a_{11}, \amp -\lambda a_{12}, \cdots \\ -\lambda a_{21}, \amp 1 - \lambda a_{22}, \cdots \\ \cdot \amp \cdot \quad \cdots \end{vmatrix}.</mrow>
+            </md>
+        </p>
+        <p>
+            Djursholm, 24 août 1909.
+        </p>
+    </section>
 </chapter>
