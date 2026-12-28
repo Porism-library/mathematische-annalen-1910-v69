@@ -48,4 +48,122 @@ decisions:
     verdict: fixed
     cause: dropped
     note: "The page shows an opening brace on the left of the two inequalities as well as the closing one, so \\left. is now \\left\\{."
+  - pdf_page: 300
+    where: 'p. 296, the second row'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a_{21} x_1 y_1 + a_{22}'
+    corrected: 'a_{21} x_2 y_1 + a_{22}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 301
+    where: 'p. 297, the last root'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sqrt{\sum_{(q)} y_p^2}. \tag{1}'
+    corrected: '\sqrt{\sum_{(q)} y_ q^2}. \tag{1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 302
+    where: 'p. 298, the last root'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{p=n+1}^{n+h} x_p^2}\, \sqrt{\sum_{(q)} y_p^2}.'
+    corrected: '\sum_{p=n+1}^{n+h} x_p^2}\, \sqrt{\sum_{(q)} y_ q^2}.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 320
+    where: 'p. 316'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Formenschar <m>A_2 - \lambda A_2</m> ist'
+    corrected: 'Formenschar <m>A_1 - \lambda A_2</m> ist'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 321
+    where: 'p. 317'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '(IIa)'
+    corrected: '(IIIa)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 325
+    where: 'p. 321'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{p=1}^{n''''''} a_p x_p >'
+    corrected: '\sum_{p=1}^{n''''''} a_p x_p'''''' >'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 326
+    where: 'p. 322, the second sum'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{p=1}^{n''''} \Bigl( \sum_{(q)} a_{pq} x_p'' y_q'' \Bigr), \cdots'
+    corrected: '\sum_{p=1}^{n''''} \Bigl( \sum_{(q)} a_{pq} x_p'''' y_q'''' \Bigr), \cdots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 327
+    where: 'p. 323, the last subscript'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x_1'', x_2'', \cdots, x_{m''}''</m>;'
+    corrected: 'x_1'', x_2'', \cdots, x_{n''}''</m>;'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 328
+    where: 'p. 324, the first equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\eta_1 = y_1'' = c'' \eta_1'', \cdots'
+    corrected: '\eta_1 = \eta_1'' = c'' y_1'', \cdots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 328
+    where: 'p. 324, the upper limit'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'A_{n''}(x, y) = \sum_{p=1}^{n''''} \Bigl( \sum_{(q)}'
+    corrected: 'A_{n''}(x, y) = \sum_{p=1}^{n''} \Bigl( \sum_{(q)}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 328
+    where: 'p. 324'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\cdots, y_m''</m> entscheidend'
+    corrected: '\cdots, y_{m''}''</m> entscheidend'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 327
+    where: 'p. 323'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>y_1, \cdots, y_m</m> enthaltenden'
+    corrected: '<m>y_1, \cdots, y_{m''}</m> enthaltenden'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 327
+    where: 'p. 323, the last equation of the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\xi_{n''} = c'' x_n''; \\'
+    corrected: '\xi_{n''} = c'' x_{n''}''; \\'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Six of the seven findings were real and are fixed: primes dropped on PDF 328, a missing left brace in (9′), the 'jsomorphen' misprint in the table of contents, a speck that had been read as a full stop on PDF 320, and two chapter references that now link with xref. The (IIa) footnote reference stays unlinked because the printed label is itself a misprint."
+corrections: "2026-12-28: 13 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

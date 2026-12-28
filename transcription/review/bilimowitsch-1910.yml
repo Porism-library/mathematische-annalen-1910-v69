@@ -1,3 +1,49 @@
 entry: bilimowitsch-1910
-decisions: []
+decisions:
+  - pdf_page: 592
+    where: 'p. 588, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(v_1'' + \Omega\cos i_1)^2'
+    corrected: '(v_1'' + \Omega''\cos i_1)^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 593
+    where: 'p. 589, the last fraction'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{c\sin i_1}{\mu r^2'
+    corrected: '\frac{C\sin i_1}{\mu r^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 593
+    where: 'p. 589, the last fraction'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{c\sin i}{\mu_1 r_1^2'
+    corrected: '\frac{C\sin i}{\mu_1 r_1^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 593
+    where: 'p. 589'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(U_1 + h - N)'
+    corrected: '(U + h - N)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 594
+    where: 'p. 590, the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varphi''\sin\theta)^2 - B(\psi'''
+    corrected: '\varphi''\sin\theta)^2 + B(\psi'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one reviewer (claude) checked PDF pages 590-595 and reported no findings, and there was no checks file. I found nothing to add, so the transcription is left unchanged."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

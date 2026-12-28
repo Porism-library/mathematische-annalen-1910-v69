@@ -21,4 +21,140 @@ decisions:
     verdict: rejected
     cause: pretext-limit
     note: "The page does start a second indented paragraph at 'Ich verweise schließlich …'. A PreTeXt fn holds no p, so a footnote with two paragraphs becomes one (skill, references/scans.md). The text is complete and in order."
+  - pdf_page: 19
+    where: 'p. 15'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Substitutionen <m>S_1'', S_2''^2, S_3''^3, \cdots'
+    corrected: 'Substitutionen <m>S_2'', S_2''^2, S_2''^3, \cdots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 24
+    where: 'p. 20'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'so wählen, das jede'
+    corrected: 'so wählen, daß jede'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 26
+    where: 'p. 22'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'wenn <m>\bar{I}</m> und <m>\bar{I}''</m> die'
+    corrected: 'wenn <m>\bar{J}</m> und <m>\bar{J}''</m> die'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 29
+    where: 'p. 25'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'uud'
+    corrected: 'und'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 32
+    where: 'p. 28'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'das Gebiet <m>G_1</m> in <m>G_\alpha</m> überführende'
+    corrected: 'das Gebiet <m>G_0</m> in <m>G_\alpha</m> überführende'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 42
+    where: 'p. 38, the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum^{(3)} \frac{\bar{t}(t)}{t - t_0}\, dt'
+    corrected: '\frac{1}{2\pi i} \sum^{(3)} \int \frac{\bar{t}(t)}{t - t_0}\, dt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 46
+    where: 'p. 42'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'vielbättrigen'
+    corrected: 'vielblättrigen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 50
+    where: 'p. 46'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Begrenzung der Fläche <m>B</m> liegt'
+    corrected: 'Begrenzung der Fläche <m>B''</m> liegt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 51
+    where: 'p. 47, the last denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(M_{\varrho_1} + \frac{1}{\varrho_2}\right)'
+    corrected: '\left(M_{\varrho_1} + \frac{1}{\varrho_1}\right)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 52
+    where: 'p. 48, the second denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\Delta_{\varrho_1} \lt \frac{2}{\varrho_2} + q \left(\frac{2}{\varrho_2}'
+    corrected: '\Delta_{\varrho_1} \lt \frac{2}{\varrho_2} + q \left(\frac{2}{\varrho_1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 56
+    where: 'p. 52'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Größe <m>Q_2</m> gibt, so daß <m>|f''(z)| \lt Q_2</m> ist'
+    corrected: 'Größe <m>Q_1</m> gibt, so daß <m>|f''(z)| \gt Q_1</m> ist'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 58
+    where: 'p. 54'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'in Exemplare <m>F^{(0)}</m>'
+    corrected: 'in Exemplare <m>F_0</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 61
+    where: 'p. 57'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Begrenzunglinien'
+    corrected: 'Begrenzungslinien'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 82
+    where: 'p. 78'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Begrenzugslinie'
+    corrected: 'Begrenzungslinie'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 83
+    where: 'p. 79'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Diese Funktion <m>t</m> kann nicht'
+    corrected: 'Diese Funktion <m>\bar{t}</m> kann nicht'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one reviewer made three minor findings, and I rejected all three. The v/ν question is now settled book-wide as a new rule in conventions.md (decide from the mathematics, since the glyphs are the same), and the transcription already follows it. The two footnote paragraph breaks cannot be expressed, because a PreTeXt fn holds no p. The entry file is unchanged."
+corrections: "2026-12-28: 15 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

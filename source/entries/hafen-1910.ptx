@@ -333,11 +333,10 @@
                 <mrow>\amp = \frac{8}{\pi} \frac{z^2 h}{\sqrt{r^2 + (z + h)^2} \sqrt{r^2 + (z - h)^2}} \int_0^{\Psi(a)} \Biggl\{ \frac{1}{4 z^2 \operatorname{tang}^2 \Psi + \bigl[\sqrt{r^2 + (z + h)^2} - \sqrt{r^2 + (z - h)^2}\bigr]^2}</mrow>
                 <mrow>\amp \qquad - \frac{1}{4 z^2 \operatorname{tang}^2 \Psi + \bigl[\sqrt{r^2 + (z + h)^2} + \sqrt{r^2 + (z - h)^2}\bigr]^2} \Biggr\} d(\operatorname{tang} \Psi).</mrow>
             </md>
-            Setzt man der Kürze halber:
-            <!-- As printed (PDF 529): both radicals are set equal to \varrho_1; the second is evidently meant as \varrho_2 -->
+            Setzt man der Kürze halber:<fn xml:id="hafen-1910-corrected-1">The original prints <m>\varrho_1</m> in the second equation, an apparent misprint.</fn>
             <md>
                 <mrow>\sqrt{r^2 + (z - h)^2} \amp = \varrho_1,</mrow>
-                <mrow>\sqrt{r^2 + (z + h)^2} \amp = \varrho_1,</mrow>
+                <mrow>\sqrt{r^2 + (z + h)^2} \amp = \varrho_2,</mrow>
                 <mrow>\operatorname{tang} \Psi \amp = u,</mrow>
             </md>
             so ist
@@ -581,10 +580,9 @@
         <!-- page 532 (PDF 536) -->
         <p>
             Aus Gleichung <xref ref="hafen-1910-s4-eq-3" text="custom">(3)</xref> folgt <m>A = F(0)</m>. Wenn man diesen Wert und den Ausdruck für <m>f(\xi) - f(0)</m> aus Gleichung <xref ref="hafen-1910-s4-eq-4" text="custom">(4)</xref> in die Gleichung <xref ref="hafen-1910-s4-eq-2" text="custom">(2)</xref> einsetzt, so ergibt sich:
-            <!-- As printed (PDF 536): F'' in the second line, against F' in the first line and in (4), (5); checked at 1000 dpi -->
             <md>
                 <mrow>\varphi \amp = F(0) + \Bigl[C + \frac{4a}{\pi} \int_0^1 \sqrt{\frac{\eta}{1 - \eta}}\, F'(2a\eta)\, d\eta\Bigr] \Psi(2a)</mrow>
-                <mrow>\amp \qquad - \frac{2}{\pi} \int_0^{2a} \Psi'(\xi)\, \xi\, d\xi \int_0^1 \sqrt{\frac{\eta}{1 - \eta}}\, F''(\xi\eta)\, d\eta.</mrow>
+                <mrow>\amp \qquad - \frac{2}{\pi} \int_0^{2a} \Psi'(\xi)\, \xi\, d\xi \int_0^1 \sqrt{\frac{\eta}{1 - \eta}}\, F'(\xi\eta)\, d\eta.</mrow>
             </md>
         </p>
         <p>
@@ -630,10 +628,9 @@
             <md>
                 <mrow>\int_0^x \frac{\sqrt{\eta}\, d\eta}{\sqrt{x - \eta}} \int_0^1 \frac{F'(\xi\eta)\, d\xi}{\sqrt{1 - \xi}} = \pi [F(x) - F(0)].</mrow>
             </md>
-            Setzt man nun noch <m>x\eta</m> statt <m>\eta</m>, so kann man nach Vertauschung der Integrationsfolge schreiben:
-            <!-- As printed (PDF 537): "dx" in the first integral, read at 600 dpi -->
+            Setzt man nun noch <m>x\eta</m> statt <m>\eta</m>, so kann man nach Vertauschung der Integrationsfolge schreiben:<fn xml:id="hafen-1910-corrected-2">The original prints <m>dx</m> in the first integral, an apparent misprint.</fn>
             <md>
-                <mrow>F(x) = F(0) + \frac{x}{\pi} \int_0^1 \frac{dx}{\sqrt{1 - \xi}} \int_0^1 \sqrt{\frac{\eta}{1 - \eta}}\, F'(x\xi\eta)\, d\eta.</mrow>
+                <mrow>F(x) = F(0) + \frac{x}{\pi} \int_0^1 \frac{d\xi}{\sqrt{1 - \xi}} \int_0^1 \sqrt{\frac{\eta}{1 - \eta}}\, F'(x\xi\eta)\, d\eta.</mrow>
             </md>
             Vergleicht man die Formel <xref ref="hafen-1910-s4-eq-7" text="custom">(7)</xref> hiermit, so sieht man sofort, daß für <m>y = 0</m> und <m>0 \lt x \lt 2a</m>, <m>\varphi</m> gleich <m>F(x)</m> wird.
         </p>
@@ -657,8 +654,7 @@
         </p>
         <!-- page 534 (PDF 538) -->
         <p>
-            <!-- As printed (PDF 538): "multiplizert" -->
-            Schreibt man in dieser Formel <m>\eta</m> statt <m>x</m>, multiplizert mit <m>\sqrt{\dfrac{\eta}{\eta - x}}\, d\eta</m> und integriert zwischen den Grenzen <m>x</m> und <m>2a</m>, so kommt:
+            Schreibt man in dieser Formel <m>\eta</m> statt <m>x</m>, multipliziert<fn xml:id="hafen-1910-corrected-3">The original prints <q>multiplizert</q>, an apparent typo.</fn> mit <m>\sqrt{\dfrac{\eta}{\eta - x}}\, d\eta</m> und integriert zwischen den Grenzen <m>x</m> und <m>2a</m>, so kommt:
             <md>
                 <mrow>\int_x^{2a} \sigma(\eta) \sqrt{\frac{\eta}{\eta - x}}\, d\eta \amp = \frac{1}{2\pi^2} [f(2a) - f(0)] \int_x^{2a} \frac{d\eta}{\sqrt{\eta - x} \sqrt{2a - \eta}}</mrow>
                 <mrow>\amp \qquad - \frac{1}{2\pi^2} \int_x^{2a} \frac{d\eta}{\sqrt{\eta - x}} \int_{\eta}^{2a} f'(\xi) \frac{d\xi}{\sqrt{\xi - \eta}}.</mrow>
@@ -691,10 +687,9 @@
                 <mrow>\int_0^1 F'(\xi\eta) \sqrt{\frac{\eta}{1 - \eta}}\, d\eta \amp = \begin{cases} \dfrac{2\sqrt{a}}{\xi \sqrt{\xi - a}}, \amp \text{wenn} \quad \xi \gt a, \\ \qquad 0 \quad, \amp \quad\text{„}\qquad \xi \lt a, \end{cases}</mrow>
                 <mrow>\varphi \amp = -1 - \frac{4\sqrt{a}}{\pi} \int_a^{2a} \Psi'(\xi) \frac{d\xi}{\sqrt{\xi - a}}.</mrow>
             </md>
-            Setzt man aus der Gleichung <xref ref="hafen-1910-s4-eq-6" text="custom">(6)</xref> den Wert für <m>\xi</m> ein:
-            <!-- PDF 539: the radical of the denominator is printed short, before the 4; it is written over the whole denominator, as the next display requires -->
+            Setzt man aus der Gleichung <xref ref="hafen-1910-s4-eq-6" text="custom">(6)</xref> den Wert für <m>\xi</m> ein:<fn xml:id="hafen-1910-corrected-4">The original prints no square on the last bracket in the last bracket of the numerator, an apparent typo. The value of <m>a^2(\frac{4u^2}{a^2} - 4)</m> in the next integral needs the square.</fn>
             <md>
-                <mrow>\varphi = -1 - \frac{4\sqrt{a}}{\pi} \int_{\Psi(a)}^{\Psi(2a)} \frac{e^{2\Psi} - e^{-2\Psi}}{\sqrt{4(e^{2\Psi} + e^{-2\Psi}) \sqrt{x^2 + y^2} - 8x - a(e^{2\Psi} - e^{-2\Psi})}}\, d\Psi</mrow>
+                <mrow>\varphi = -1 - \frac{4\sqrt{a}}{\pi} \int_{\Psi(a)}^{\Psi(2a)} \frac{e^{2\Psi} - e^{-2\Psi}}{\sqrt{4(e^{2\Psi} + e^{-2\Psi}) \sqrt{x^2 + y^2} - 8x - a(e^{2\Psi} - e^{-2\Psi})^2}}\, d\Psi</mrow>
             </md>
             und setzt man
             <md>

@@ -58,4 +58,122 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The file already has '\\Theta\\left(\\frac{1}{\\lambda}\\right) - u \\amp \\cdots 0' in that entry. The reviewer quoted it wrongly."
+  - pdf_page: 236
+    where: 'p. 232, the last factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varphi_n(x_n)\, \varphi_\nu(x_n)'
+    corrected: '\varphi_n(x_n)\, \psi_\nu(x_n)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 239
+    where: 'p. 235, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\stk{\sum_g k_{gh} x_g}{y}\right) = f(\zeta)'
+    corrected: '\stk{\sum_g k_{gh} x_g}{y}\right) = f_n(\zeta)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 239
+    where: 'p. 235, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\stk{x}{\sum_h k_{gh} y_h}\right) = f(\zeta)'
+    corrected: '\stk{x}{\sum_h k_{gh} y_h}\right) = f_n(\zeta)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 244
+    where: 'p. 240, the first term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varphi_z(z) - z \int_0^1 K(s, t)\, \varphi_z(t)\, dt = (z - \lambda)^p'
+    corrected: '\varphi_z(s) - z \int_0^1 K(s, t)\, \varphi_z(t)\, dt = (z - \lambda)^p'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 257
+    where: 'p. 253, the last coefficient'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ A_r\, \psi_z^{(r)}(t)</mrow>'
+    corrected: '+ B_r\, \psi_z^{(r)}(t)</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 257
+    where: 'p. 253, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\psi_z(t) - z \int_0^1 K(s, t)\, \psi_z(t)\, dt = - \sum'
+    corrected: '\psi_z(t) - z \int_0^1 K(s, t)\, \psi_z(s)\, ds = - \sum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 258
+    where: 'p. 254'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Fundamentallösungen <xref ref="landsberg-1910-s6-eq-21" text="custom">(19)</xref> der'
+    corrected: 'Fundamentallösungen <xref ref="landsberg-1910-s6-eq-21" text="custom">(21)</xref> der'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 259
+    where: 'p. 255'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'und <m>\varphi_0^{(\varrho)}(t)</m>, sondern'
+    corrected: 'und <m>\psi_0^{(\varrho)}(t)</m>, sondern'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 264
+    where: 'p. 260'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\cdots, e_\varrho = 1)'
+    corrected: '\cdots, e_\varrho - 1)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 267
+    where: 'the third denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{2 c_2}{\lambda^2} + \frac{3 c_3}{\lambda^2}'
+    corrected: '\frac{2 c_2}{\lambda^2} + \frac{3 c_3}{\lambda^3}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 264
+    where: 'p. 260'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Funktion des Kerne <m>'
+    corrected: 'Funktion des Kernes <m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 268
+    where: 'p. 264'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'einer linearen Transformationen, indem'
+    corrected: 'einer linearen Transformation, indem'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 264
+    where: 'p. 260'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'die Restfunktion <m>L(s, t)</m>'
+    corrected: 'die Restfunktion <m>M(s, t)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Five findings fixed: two words divided across page breaks, the misprint p_k on PDF 251 now kept as printed, a paragraph break that is not on the page, and added italics on PDF 266. Three were rejected: the byline is kept in a comment, the PDF 235 subscript is a 2, and the PDF 268 matrix entry already has − u."
+corrections: "2026-12-28: 13 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

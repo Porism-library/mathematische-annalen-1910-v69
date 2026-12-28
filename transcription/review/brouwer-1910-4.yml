@@ -57,4 +57,41 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "At 300 dpi the page clearly prints 'Uutergruppe' (a turned n). The transcription already keeps it as printed, with a comment."
+  - pdf_page: 187
+    where: 'p. 183'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'entprechende'
+    corrected: 'entsprechende'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 188
+    where: 'p. 184'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'nämlich nämlich'
+    corrected: 'nämlich'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 202
+    where: 'p. 198'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Uutergruppe'
+    corrected: 'Untergruppe'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 203
+    where: 'p. 199'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'zeigt man an genau derselben Weise'
+    corrected: 'zeigt man in genau derselben Weise'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Fixed five things. Two misprints that had been silently set right are now kept as printed, with comments: a missing prime on PDF 187, and on PDF 190 the index 2 where the sense needs q on ₁₁Z, which the 400-dpi photograph settles. Two words split across page breaks are now joined, and a comment is added for the doubled 'nämlich' on PDF 188, which no reviewer reported. Rejected three findings. No questions remain."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

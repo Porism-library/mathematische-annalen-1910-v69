@@ -7,4 +7,41 @@ decisions:
     verdict: rejected
     cause: misread
     note: "Zoomed at 300 dpi (the largest zoom allows): the sign is two strokes, a compressed > over a <, the same height as the neighbouring letters. That is how this type sets ≷. A ⋛ would be visibly taller, with a separate = bar between the two parts, and there is none. Either sign gives the same sense here (Ψ satisfies I–III on both sides of a²), so the transcription keeps \\gtrless."
+  - pdf_page: 529
+    where: 'p. 525, the second equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sqrt{r^2 + (z + h)^2} \amp = \varrho_1,'
+    corrected: '\sqrt{r^2 + (z + h)^2} \amp = \varrho_2,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 537
+    where: 'p. 533, the first integral'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_0^1 \frac{dx}{\sqrt{1 - \xi}}'
+    corrected: '\int_0^1 \frac{d\xi}{\sqrt{1 - \xi}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 538
+    where: 'p. 534'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'multiplizert'
+    corrected: 'multipliziert'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 539
+    where: 'p. 535, the last bracket of the numerator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sqrt{x^2 + y^2} - 8x - a(e^{2\Psi} - e^{-2\Psi})'
+    corrected: '\sqrt{x^2 + y^2} - 8x - a(e^{2\Psi} - e^{-2\Psi})^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Codex found nothing. Claude's single low-confidence finding (≷ against ⋛ on PDF 525) was checked on the scan and rejected: the glyph is a two-part ≷. The transcription is unchanged."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -29,4 +29,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "Zoomed: a small full stop stands right after the subscript r at both line ends, so the two stops in the file are on the page."
+  - pdf_page: 225
+    where: 'p. 221, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\pm (1 - m \sqrt{'
+    corrected: '\pm (1 - m) \sqrt{'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "All four findings were rejected after zooming the scan: the full stops after q_r on PDF 223 are printed, 'deficiency' is printed correctly (the OCR layer had it wrong), the single-bar ⋝ is written \\geq with a note as the conventions require, and the affiliation stays in the byline comment because a PreTeXt chapter author holds only the name. The entry is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

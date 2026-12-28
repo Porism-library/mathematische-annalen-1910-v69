@@ -42,7 +42,7 @@
             Möglichkeit, in sehr allgemeinen Fällen entscheidende Kriterien zu entwickeln, ist erst seit kurzem gegeben, seitdem nämlich der Begriff des Integrals durch Lebesgue jene geistreiche und glückliche Erweiterung erfahren hat, welcher nun manche, bisher gescheiterte Probleme ihre sinngemäße Erledigung verdanken.
         </p>
         <p xml:id="riesz-1910-page-451">
-            Vor einigen Jahren haben E. Fischer und Verfasser gleichzeitig die Frage nach der Auflösbarkeit des Systems für den Fall beantwortet, daß die für irgend eine Strecke <m>(a, b)</m> erklärten, reellen, integrierbaren Funktionen <m>f(x)</m> ein <em>normiertes Orthogonalsystem</em> bilden, d. i. ihre Produktintegrale <m>= 0</m> and<!-- As printed: "and" for "und" (PDF 454). --> ihre Quadratintegrale <m>= 1</m> sind, und auch von der lösenden Funktion quadratische Integrierbarkeit gefordert wird.<!-- Original: footnote *) (PDF 454); two paragraphs on the page, joined here since a fn holds no p --><fn xml:id="riesz-1910-fn-1">E. Fischer, <q>Sur la convergence en moyenne</q>, <pubtitle>Paris Comptes Rendus</pubtitle> 13 mai 1907. F. Riesz, <q>Sur les systèmes orthogonaux de fonctions</q>, <pubtitle>C. R.</pubtitle> 18 mars 1907. <q>Über orthogonale Funktionensysteme</q>, <pubtitle>Göttingen, Nachrichten</pubtitle> 1907, S. 116<ndash/>122.</fn> <em>Als notwendige und hinreichende Bedingung für die Lösbarkeit des Systems</em>
+            Vor einigen Jahren haben E. Fischer und Verfasser gleichzeitig die Frage nach der Auflösbarkeit des Systems für den Fall beantwortet, daß die für irgend eine Strecke <m>(a, b)</m> erklärten, reellen, integrierbaren Funktionen <m>f(x)</m> ein <em>normiertes Orthogonalsystem</em> bilden, d. i. ihre Produktintegrale <m>= 0</m> und ihre<fn xml:id="riesz-1910-corrected-1">The original prints <q>and</q>, an apparent typo.</fn> Quadratintegrale <m>= 1</m> sind, und auch von der lösenden Funktion quadratische Integrierbarkeit gefordert wird.<!-- Original: footnote *) (PDF 454); two paragraphs on the page, joined here since a fn holds no p --><fn xml:id="riesz-1910-fn-1">E. Fischer, <q>Sur la convergence en moyenne</q>, <pubtitle>Paris Comptes Rendus</pubtitle> 13 mai 1907. F. Riesz, <q>Sur les systèmes orthogonaux de fonctions</q>, <pubtitle>C. R.</pubtitle> 18 mars 1907. <q>Über orthogonale Funktionensysteme</q>, <pubtitle>Göttingen, Nachrichten</pubtitle> 1907, S. 116<ndash/>122.</fn> <em>Als notwendige und hinreichende Bedingung für die Lösbarkeit des Systems</em>
             <md>
                 <mrow>\int_a^b f_k(x)\, \xi(x)\, dx = c_k \qquad (k = 1, 2, \cdots)</mrow>
             </md>
@@ -180,10 +180,10 @@
             </md>
         </p>
         <p>
-            Die Definition der bestimmten Integrale, wie sie im <xref ref="riesz-1910-sec-1" text="custom">§ 1</xref> wiedergegeben ist, gestattet es, aus den Ungleichungen <xref ref="riesz-1910-eq-3"/>, <xref ref="riesz-1910-eq-4"/> unmittelbar auf die Ungleichungen
+            Die Definition der bestimmten Integrale, wie sie im <xref ref="riesz-1910-sec-1" text="custom">§ 1</xref> wiedergegeben ist, gestattet es, aus den Ungleichungen <xref ref="riesz-1910-eq-3"/>, <xref ref="riesz-1910-eq-4"/> unmittelbar auf die Ungleichungen<fn xml:id="riesz-1910-corrected-2">The original prints no opening bracket in the second factor, an apparent typo.</fn>
             <!-- Original: (5).  As printed, the second factor on the right has a closing bracket and no opening one (PDF 460). -->
             <md>
-                <mrow xml:id="riesz-1910-eq-5" number="yes">\Bigl|\int_{\mathfrak{M}} f(x)\, h(x)\, dx\Bigr| \leqq \Bigl[\int_{\mathfrak{M}} |f(x)|^p\, dx\Bigr]^{\frac{1}{p}} \int_{\mathfrak{M}} |h(x)|^{\frac{p}{p-1}}\, dx\Bigr]^{\frac{p-1}{p}}, \qquad (p \gt 1)</mrow>
+                <mrow xml:id="riesz-1910-eq-5" number="yes">\Bigl|\int_{\mathfrak{M}} f(x)\, h(x)\, dx\Bigr| \leqq \Bigl[\int_{\mathfrak{M}} |f(x)|^p\, dx\Bigr]^{\frac{1}{p}} \Bigl[\int_{\mathfrak{M}} |h(x)|^{\frac{p}{p-1}}\, dx\Bigr]^{\frac{p-1}{p}}, \qquad (p \gt 1)</mrow>
             </md>
             <!-- Original: (6) -->
             <md>
@@ -256,7 +256,7 @@
         <p>
             Um den Beweis zu führen, nehmen wir im Widerspruche zu unserem Satze an, es gebe eine Funktion <m>h(x)</m>, so daß jedes jener Produkte integrierbar, die Potenz <m>|h(x)|^{\frac{p}{p-1}}</m> dagegen nicht integrierbar sei. Da die Produkte <m>f(x)\, h(x)</m> und <m>|f(x)|\, |h(x)|</m> gleichzeitig integrierbar oder nicht integrierbar sind, dürfen wir <m>h(x)</m> durch <m>|h(x)|</m> ersetzen resp. wir dürfen annehmen, der Wertevorrat von <m>h(x)</m> bestehe aus positiven Werten und ev. aus 0. Setzen wir ferner <m>f(x) \equiv 1</m>, so folgt aus unserer Annahme die Integrierbarkeit, somit sicher die Meßbarkeit von <m>h(x)</m>. Dann gibt es aber
             <!-- page 458 (PDF 462) -->
-            auch eine integrierbare Funktion <m>h^*(x)</m>, welche nur abzählbar endlich<!-- As printed: "abzählbar endlich" (PDF 462). --> viele verschiedene, ausschließlich positive Werte besitzt und welche die Ungleichung
+            auch eine integrierbare Funktion <m>h^*(x)</m>, welche nur abzählbar unendlich viele<fn xml:id="riesz-1910-corrected-3">The original prints <q>endlich</q>, an apparent typo.</fn> verschiedene, ausschließlich positive Werte besitzt und welche die Ungleichung
             <md>
                 <mrow>|h(x) - h^*(x)| \lt \varepsilon</mrow>
             </md>
@@ -613,10 +613,9 @@
             <md>
                 <mrow>F(x) = \int_a^x f(x)\, dx</mrow>
             </md>
-            sämtlicher Funktionen der gegebenen Mannigfaltigkeit. Für alle <m>F</m> ist
-            <!-- As printed: "F(0) = 0" (PDF 471), where F(a) = 0 is meant (cf. "wegen F*(a) = 0" below); a reader has pencilled an a over the 0 and written "a?" in the margin. -->
+            sämtlicher Funktionen der gegebenen Mannigfaltigkeit. Für alle <m>F</m> ist<fn xml:id="riesz-1910-corrected-4">The original prints <m>0</m>, an apparent misprint.</fn>
             <md>
-                <mrow>F(0) = 0, \ |F(x_1) - F(x_2)| = \Bigl|\int_{x_1}^{x_2} f(x)\, dx\Bigr| \leqq |x_1 - x_2|^{\frac{p-1}{p}} G.</mrow>
+                <mrow>F(a) = 0, \ |F(x_1) - F(x_2)| = \Bigl|\int_{x_1}^{x_2} f(x)\, dx\Bigr| \leqq |x_1 - x_2|^{\frac{p-1}{p}} G.</mrow>
             </md>
             Somit sind die Funktionen <m>F(x)</m> in ihrer Gesamtheit beschränkt und gleichmäßig stetig (également continues). Nach einem Satze von Arzelà<!-- Original: footnote **) (PDF 471) --><fn xml:id="riesz-1910-fn-24">C. Arzelà, <q>Sulle serie di funzioni</q>, <pubtitle>Memorie d. R. Accad. d. Scienze di Bologna, sezione d. Sc. Fis. e Mat.</pubtitle>, serie 5, t. VIII (1899<ndash/>1900), S. 3<ndash/>58, 91<ndash/>134.</fn> enthält daher die Mannigfaltigkeit der <m>F(x)</m> sicher eine Teilfolge <m>\Bigl\{F_i(x) = \int_a^x f_i(x)\, dx\Bigr\}</m>, welche gleichmäßig gegen eine Funktion <m>F^*(x)</m> konvergiert.
         </p>
@@ -687,20 +686,20 @@
             <md>
                 <mrow>\int_a^b \Bigl[\sum_{i=1}^n \mu_i f_i(x)\Bigr] \xi(x)\, dx = \sum_{i=1}^n \mu_i c_i;</mrow>
             </md>
-            <m>\mu_1, \cdots, \mu_n</m> sind beliebige reelle oder komplexe Zahlen. Auf Grund der Ungleichung <xref ref="riesz-1910-eq-5"/> ist dann
+            <m>\mu_1, \cdots, \mu_n</m> sind beliebige reelle oder komplexe Zahlen. Auf Grund der Ungleichung <xref ref="riesz-1910-eq-5"/> ist dann<fn xml:id="riesz-1910-corrected-5">The original prints <m>\xi_0</m> in the second line, an apparent misprint.</fn>
             <!-- Original: (20), the label set at the left between the two lines; as printed, xi^0 in the first line and xi_0 in the second -->
             <md>
                 <mrow>\Bigl|\sum_{i=1}^n \mu_i c_i\Bigr|^{\frac{p}{p-1}} \amp = \Bigl|\int_a^b \Bigl[\sum_{i=1}^n \mu_i f_i(x)\Bigr] \xi^0(x)\, dx\Bigr|^{\frac{p}{p-1}}</mrow>
-                <mrow xml:id="riesz-1910-eq-20" number="yes">\amp \leqq \Bigl[\int_a^b |\xi_0(x)|^p\, dx\Bigr]^{\frac{1}{p-1}} \int_a^b \Bigl|\sum_{i=1}^n \mu_i f_i(x)\Bigr|^{\frac{p}{p-1}} dx.</mrow>
+                <mrow xml:id="riesz-1910-eq-20" number="yes">\amp \leqq \Bigl[\int_a^b |\xi^0(x)|^p\, dx\Bigr]^{\frac{1}{p-1}} \int_a^b \Bigl|\sum_{i=1}^n \mu_i f_i(x)\Bigr|^{\frac{p}{p-1}} dx.</mrow>
             </md>
         </p>
         <p>
             Wir haben somit die notwendige Bedingung: <em>Es muß eine endliche Größe <m>M</m> geben derart, daß für jedes <m>n</m> (resp. wenn nur <m>n</m> Gleichungen
             <!-- page 470 (PDF 474) -->
-            vorliegen, für dieses <m>n</m>) und für jedes beliebige System reeller oder komplexer Zahlen <m>\mu_1, \cdots, \mu_n</m> die Ungleichung</em>
+            vorliegen, für dieses <m>n</m>) und für jedes beliebige System reeller oder komplexer Zahlen <m>\mu_1, \cdots, \mu_n</m> die Ungleichung</em><fn xml:id="riesz-1910-corrected-6">The original prints <m>p</m> in the lower limit, an apparent misprint.</fn>
             <!-- Original: (21); as printed, the lower limit of the integral is p (for a) (PDF 474) -->
             <md>
-                <mrow xml:id="riesz-1910-eq-21" number="yes">\Bigl|\sum_{i=1}^n \mu_i c_i\Bigr|^{\frac{p}{p-1}} \leqq M^{\frac{p}{p-1}} \int_p^b \Bigl|\sum_{i=1}^n \mu_i f_i(x)\Bigr|^{\frac{p}{p-1}} dx</mrow>
+                <mrow xml:id="riesz-1910-eq-21" number="yes">\Bigl|\sum_{i=1}^n \mu_i c_i\Bigr|^{\frac{p}{p-1}} \leqq M^{\frac{p}{p-1}} \int_ a^b \Bigl|\sum_{i=1}^n \mu_i f_i(x)\Bigr|^{\frac{p}{p-1}} dx</mrow>
             </md>
             <em>bestehe.</em>
         </p>
@@ -751,15 +750,14 @@
                 <mrow>\frac{|f(\cdots \mu_i + h, \cdots)|^{\frac{p}{p-1}} - |f(\cdots \mu_i, \cdots)|^{\frac{p}{p-1}}}{|h|},</mrow>
                 <mrow>\frac{|f(\cdots \mu_i + h\sqrt{-1}, \cdots)|^{\frac{p}{p-1}} - |f(\cdots \mu_i, \cdots)|^{\frac{p}{p-1}}}{|h|},</mrow>
             </md>
-            wenn nur <m>|h| \lt H</m> vorausgesetzt wird, unterhalb einer integrierbaren Funktion <m>F(x, \mu_1, \cdots, \mu_n, H)</m> liegen, die man auch leicht angeben kann. Daraus folgt auf Grund des Lebesgueschen Satzes über Integration von Funktionenfolgen<!-- Original: footnote *) (PDF 475) --><fn xml:id="riesz-1910-fn-27">H. Lebesgue, <q>Sur la méthode de M. Goursat pour la résolution de l'équation de Fredholm</q>, <pubtitle>Bulletin de la Société Mathématique</pubtitle>, t. 36 (1908), S. 11; <q>Sur les intégrales singulières</q>, l. cit., S. 50.</fn> die Vertauschbarkeit der Differentiation und der Integration in den Ausdrücken
-            <!-- As printed, the exponent is p/(p-1) in the first quotient and 1/(p-1) in the second (PDF 475). -->
+            wenn nur <m>|h| \lt H</m> vorausgesetzt wird, unterhalb einer integrierbaren Funktion <m>F(x, \mu_1, \cdots, \mu_n, H)</m> liegen, die man auch leicht angeben kann. Daraus folgt auf Grund des Lebesgueschen Satzes über Integration von Funktionenfolgen<!-- Original: footnote *) (PDF 475) --><fn xml:id="riesz-1910-fn-27">H. Lebesgue, <q>Sur la méthode de M. Goursat pour la résolution de l'équation de Fredholm</q>, <pubtitle>Bulletin de la Société Mathématique</pubtitle>, t. 36 (1908), S. 11; <q>Sur les intégrales singulières</q>, l. cit., S. 50.</fn> die Vertauschbarkeit der Differentiation und der Integration in den Ausdrücken<fn xml:id="riesz-1910-corrected-7">The original prints <m>\frac{1}{p-1}</m> in the exponent of the second quotient, an apparent misprint.</fn>
             <md>
-                <mrow>\frac{\partial \int_a^b |f(x, \mu_1, \cdots, \mu_n)|^{\frac{p}{p-1}}\, dx}{\partial \mu'_i}, \qquad \frac{\partial \int_a^b |f(x, \mu_1, \cdots, \mu_n)|^{\frac{1}{p-1}}\, dx}{\partial \mu''_i}.</mrow>
+                <mrow>\frac{\partial \int_a^b |f(x, \mu_1, \cdots, \mu_n)|^{\frac{p}{p-1}}\, dx}{\partial \mu'_i}, \qquad \frac{\partial \int_a^b |f(x, \mu_1, \cdots, \mu_n)|^{\frac{p}{p-1}}\, dx}{\partial \mu''_i}.</mrow>
             </md>
-            Somit ist auch <m>\Phi(\mu_1, \cdots, \mu_n)</m> nach den <m>\mu'_i, \mu''_i</m> sicher einmal stetig differenzierbar; man findet
+            Somit ist auch <m>\Phi(\mu_1, \cdots, \mu_n)</m> nach den <m>\mu'_i, \mu''_i</m> sicher einmal stetig differenzierbar; man findet<fn xml:id="riesz-1910-corrected-8">The original prints <m>\frac{p}{p-1}</m> in the exponent, an apparent misprint. Equation (25) has <m>\frac{1}{p-1}</m>.</fn>
             <!-- Original: (24); as printed, the exponent of |f| is p/(p-1) (PDF 475), where (25) has 1/(p-1); the comma after x in the last f(x, ...) is faint -->
             <md>
-                <mrow xml:id="riesz-1910-eq-24" number="yes">\frac{\partial \Phi(\mu_1, \cdots, \mu_n)}{\partial \mu'_i} - i \frac{\partial \Phi(\mu_1, \cdots, \mu_n)}{\partial \mu''_i} = \frac{p}{p-1} \int_a^b f_i(x)\, |f(x, \mu_1, \cdots, \mu_n)|^{\frac{p}{p-1}}\, \overline{\operatorname{sign}}\, f(x, \mu_1, \cdots, \mu_n)\, dx.</mrow>
+                <mrow xml:id="riesz-1910-eq-24" number="yes">\frac{\partial \Phi(\mu_1, \cdots, \mu_n)}{\partial \mu'_i} - i \frac{\partial \Phi(\mu_1, \cdots, \mu_n)}{\partial \mu''_i} = \frac{p}{p-1} \int_a^b f_i(x)\, |f(x, \mu_1, \cdots, \mu_n)|^{\frac{1}{p-1}}\, \overline{\operatorname{sign}}\, f(x, \mu_1, \cdots, \mu_n)\, dx.</mrow>
             </md>
         </p>
         <p>
@@ -867,10 +865,9 @@
                     <md>
                         <mrow>\int_a^b |\xi(x)|^p\, dx \leqq M^p</mrow>
                     </md>
-                    genügende lösende Funktion <m>\xi(x)</m> zu, wenn für alle <m>n</m> bei beliebigen Zahlen <m>\mu_i</m> die Ungleichung
-                    <!-- As printed, the exponent of M is 1/(p-1) (PDF 478), where (21) has p/(p-1); a reader has pencilled a p over the 1. -->
+                    genügende lösende Funktion <m>\xi(x)</m> zu, wenn für alle <m>n</m> bei beliebigen Zahlen <m>\mu_i</m> die Ungleichung<fn xml:id="riesz-1910-corrected-9">The original prints <m>\frac{1}{p-1}</m> in the exponent of <m>M</m>, an apparent misprint. Equation (21) has <m>\frac{p}{p-1}</m>.</fn>
                     <md>
-                        <mrow>\Bigl|\sum_{i=1}^n \mu_i c_i\Bigr|^{\frac{p}{p-1}} \leqq M^{\frac{1}{p-1}} \int_a^b \Bigl|\sum_{i=1}^n \mu_i f_i(x)\Bigr|^{\frac{p}{p-1}} dx</mrow>
+                        <mrow>\Bigl|\sum_{i=1}^n \mu_i c_i\Bigr|^{\frac{p}{p-1}} \leqq M^{\frac{p}{p-1}} \int_a^b \Bigl|\sum_{i=1}^n \mu_i f_i(x)\Bigr|^{\frac{p}{p-1}} dx</mrow>
                     </md>
                     besteht.
                 </p>
@@ -910,7 +907,7 @@
         </theorem>
         <!-- page 476 (PDF 480) -->
         <p>
-            Für <m>p = 2</m> hatte ich den Satz als eine Folge meines Satzes über trigonometrische Reihen ausgesprochen.<!-- Original: footnote *) (PDF 480) --><fn xml:id="riesz-1910-fn-29">F. Riesz, <q>Sur une espèce de Géométrie analytique des systèmes de fonctions sommables</q>, l. cit. An Stelle von <xref ref="riesz-1910-eq-30"/> steht dort die scheinbar allgemeinere Voraussetzung, daß <m>A_{f_i}</m> gegen <m>A_f</m> geht, wenn nur <m>f_i(x)</m> stark gegen <m>f(x)</m> konvergiert. Man zeigt leicht für beliebige <m>p</m>, daß aus dieser Voraussetzung und aus der Distributivität auch <xref ref="riesz-1910-eq-30"/> folgt. Vgl. das analoge Problem betreffend Linearformen abzählbar unendlich vieler Veränderlichen: E. Hellinger u. O. Toeplitz, <q>Grundlagen für eine Theorie der unendlichen Matrizen</q>, <pubtitle>Nachrichten Ges. Wiss. Göttingen</pubtitle> 1906, S. 351<ndash/>355; E. Landau, <q>Über einen Konvergenzsatz</q>, l. cit.</fn> Zu gleicher Zeit hat den Satz auch Frèchet<!-- As printed, with a grave accent (the footnote has Fréchet). --> entwickelt.<!-- Original: footnote **) (PDF 480) --><fn xml:id="riesz-1910-fn-30">M. Fréchet, <q>Sur les ensembles de fonctions et les opérations linéaires</q>, l. cit.</fn>
+            Für <m>p = 2</m> hatte ich den Satz als eine Folge meines Satzes über trigonometrische Reihen ausgesprochen.<!-- Original: footnote *) (PDF 480) --><fn xml:id="riesz-1910-fn-29">F. Riesz, <q>Sur une espèce de Géométrie analytique des systèmes de fonctions sommables</q>, l. cit. An Stelle von <xref ref="riesz-1910-eq-30"/> steht dort die scheinbar allgemeinere Voraussetzung, daß <m>A_{f_i}</m> gegen <m>A_f</m> geht, wenn nur <m>f_i(x)</m> stark gegen <m>f(x)</m> konvergiert. Man zeigt leicht für beliebige <m>p</m>, daß aus dieser Voraussetzung und aus der Distributivität auch <xref ref="riesz-1910-eq-30"/> folgt. Vgl. das analoge Problem betreffend Linearformen abzählbar unendlich vieler Veränderlichen: E. Hellinger u. O. Toeplitz, <q>Grundlagen für eine Theorie der unendlichen Matrizen</q>, <pubtitle>Nachrichten Ges. Wiss. Göttingen</pubtitle> 1906, S. 351<ndash/>355; E. Landau, <q>Über einen Konvergenzsatz</q>, l. cit.</fn> Zu gleicher Zeit hat den Satz auch Fréchet<fn xml:id="riesz-1910-corrected-10">The original prints <q>Frèchet</q>, an apparent typo.</fn> entwickelt.<!-- Original: footnote **) (PDF 480) --><fn xml:id="riesz-1910-fn-30">M. Fréchet, <q>Sur les ensembles de fonctions et les opérations linéaires</q>, l. cit.</fn>
         </p>
         <p>
             Man kann den Satz (für beliebige <m>p \gt 1</m>) auch ohne Anwendung der allgemeinen Betrachtungen über Gleichungssysteme leicht herleiten. Wir definieren zu diesem Zwecke zunächst die Funktion <m>A(\xi)</m> durch die Vorschrift:
@@ -1046,7 +1043,7 @@
             <md>
                 <mrow xml:id="riesz-1910-eq-35b">\int_a^b \xi(x)\, \mathfrak{T}[g(x)]\, dx = \int_a^b f(x)\, g(x)\, dx. \tag{35}</mrow>
             </md>
-            Das Gleichungssystem kann durch endlich oder abzählbar unendlich viele Gleichungen ersetzt werden; man kann hierfür z. B. wieder die Gesamtheit der in <xref ref="riesz-1910-sec-12" text="custom">§ 12</xref><!-- As printed: "§ 12"; the functions meant are probably those of § 11 (PDF 483). --> benutzten speziellen streckenweise konstanten Funktionen heranziehen; denn zufolge der Linearität der Transformation <m>\mathfrak{T}</m> kann man jede Funktion <m>\mathfrak{T}[g(x)]</m> durch jene, die nach Anwendung derselben Transformation aus diesen speziellen Funktionen hervorgehen, <m>\Bigl(</m>in bezug auf <m>\frac{p}{p-1}\Bigr)</m> stark approximieren. Man darf daher das in <xref ref="riesz-1910-sec-11" text="custom">§ 11</xref> formulierte Kriterium auch auf das System <xref ref="riesz-1910-eq-35b" text="custom">(35)</xref> anwenden. Beachtet man noch, daß das System der <m>\mathfrak{T}[g(x)]</m> alle linearen Verbindungen dieser Funktionen mit enthält, so ergibt sich:
+            Das Gleichungssystem kann durch endlich oder abzählbar unendlich viele Gleichungen ersetzt werden; man kann hierfür z. B. wieder die Gesamtheit der in <xref ref="riesz-1910-sec-11" text="custom">§ 11</xref> benutzten<fn xml:id="riesz-1910-corrected-11">The original prints § 12, an apparent typo. The functions are those of § 11.</fn> speziellen streckenweise konstanten Funktionen heranziehen; denn zufolge der Linearität der Transformation <m>\mathfrak{T}</m> kann man jede Funktion <m>\mathfrak{T}[g(x)]</m> durch jene, die nach Anwendung derselben Transformation aus diesen speziellen Funktionen hervorgehen, <m>\Bigl(</m>in bezug auf <m>\frac{p}{p-1}\Bigr)</m> stark approximieren. Man darf daher das in <xref ref="riesz-1910-sec-11" text="custom">§ 11</xref> formulierte Kriterium auch auf das System <xref ref="riesz-1910-eq-35b" text="custom">(35)</xref> anwenden. Beachtet man noch, daß das System der <m>\mathfrak{T}[g(x)]</m> alle linearen Verbindungen dieser Funktionen mit enthält, so ergibt sich:
         </p>
         <!-- Original: unnumbered statement in italics, introduced by "so ergibt sich:" (PDF 483-484) -->
         <theorem xml:id="riesz-1910-satz-funktionalgleichung">
@@ -1097,12 +1094,11 @@
             und zwar für jede Funktion <m>f</m> aus <m>[L^p]</m> und jede Funktion <m>g</m> aus <m>\Bigl[L^{\frac{p}{p-1}}\Bigr]</m>. Das Bestehen dieser Ungleichungen für eine Zahl <m>M</m> ist somit eine notwendige Bedingung für die Existenz einer umkehrenden Transformation, wenn man noch verlangt, daß die absolute Konstante derselben <m>\leqq M</m> ausfalle. Wir zeigen, daß die Bedingung auch hinreicht.
         </p>
         <p>
-            Durch Anwendung der Ungleichung <xref ref="riesz-1910-eq-5"/> leitet man aus den obigen Ungleichungen die für alle <m>f</m> aus <m>[L^p]</m> und alle <m>g</m> aus <m>\Bigl[L^{\frac{p}{p-1}}\Bigr]</m> richtigen Ungleichungen
+            Durch Anwendung der Ungleichung <xref ref="riesz-1910-eq-5"/> leitet man aus den obigen Ungleichungen die für alle <m>f</m> aus <m>[L^p]</m> und alle <m>g</m> aus <m>\Bigl[L^{\frac{p}{p-1}}\Bigr]</m> richtigen Ungleichungen<fn xml:id="riesz-1910-corrected-12">The original prints no closing bar in the second line, an apparent typo.</fn><fn xml:id="riesz-1910-corrected-13">The original prints no closing bar in the first line, an apparent typo.</fn>
             <!-- page 481 (PDF 485) -->
-            <!-- As printed, the absolute-value bars inside the first factors on the right have no closing bar (PDF 485). -->
             <md>
-                <mrow>\Bigl|\int_a^b f(x)\, g(x)\, dx\Bigr| \leqq M \Bigl[\int_a^b |T[f(x)]^p\, dx\Bigr]^{\frac{1}{p}} \Bigl[\int_a^b |g(x)|^{\frac{p}{p-1}}\, dx\Bigr]^{\frac{p-1}{p}},</mrow>
-                <mrow>\Bigl|\int_a^b f(x)\, g(x)\, dx\Bigr| \leqq M \Bigl[\int_a^b |\mathfrak{T}[g(x)]^{\frac{p}{p-1}}\, dx\Bigr]^{\frac{p-1}{p}} \Bigl[\int_a^b |f(x)|^p\, dx\Bigr]^{\frac{1}{p}}</mrow>
+                <mrow>\Bigl|\int_a^b f(x)\, g(x)\, dx\Bigr| \leqq M \Bigl[\int_a^b |T[f(x)]|^p\, dx\Bigr]^{\frac{1}{p}} \Bigl[\int_a^b |g(x)|^{\frac{p}{p-1}}\, dx\Bigr]^{\frac{p-1}{p}},</mrow>
+                <mrow>\Bigl|\int_a^b f(x)\, g(x)\, dx\Bigr| \leqq M \Bigl[\int_a^b |\mathfrak{T}[g(x)]|^{\frac{p}{p-1}}\, dx\Bigr]^{\frac{p-1}{p}} \Bigl[\int_a^b |f(x)|^p\, dx\Bigr]^{\frac{1}{p}}</mrow>
             </md>
             ab. Auf Grund des oben ausgesprochenen Satzes besitzen somit die Gleichungen
             <!-- Original: (38), (39) -->
@@ -1232,7 +1228,7 @@
                     <md>
                         <mrow>\int_a^b |\xi(x)|^2\, dx = 1</mrow>
                     </md>
-                    unterworfen sind. Die entsprechende Transformation <m>E \pm \frac{1}{M_K}</m><!-- As printed, without K. --> ist dann nicht mittels einer linearen Transformation umkehrbar.
+                    unterworfen sind. Die entsprechende Transformation <m>E \pm \frac{1}{M_K} K</m><fn xml:id="riesz-1910-corrected-14">The original prints no <m>K</m>, an apparent misprint.</fn> ist dann nicht mittels einer linearen Transformation umkehrbar.
                 </p>
             </statement>
         </theorem>
@@ -1277,9 +1273,9 @@
             <md>
                 <mrow>K[f(x)] = \int_a^b K(x, y)\, f(y)\, dy</mrow>
             </md>
-            einerseits die später zu definierende Eigenschaft der <em>Vollstetigkeit</em>, andererseits noch die weitere Eigenschaft sichern, <em>daß sie alle Funktionen der Klasse <m>[L^2]</m> in stetige Funktionen überführt.</em> Man kann schon jetzt bemerken, daß es dank dieser letzteren Eigenschaft genügt, überhaupt die Existenz einer nichttrivialen Lösung aus <m>[L^2]</m> der Gleichung
+            einerseits die später zu definierende Eigenschaft der <em>Vollstetigkeit</em>, andererseits noch die weitere Eigenschaft sichern, <em>daß sie alle Funktionen der Klasse <m>[L^2]</m> in stetige Funktionen überführt.</em> Man kann schon jetzt bemerken, daß es dank dieser letzteren Eigenschaft genügt, überhaupt die Existenz einer nichttrivialen Lösung aus <m>[L^2]</m> der Gleichung<fn xml:id="riesz-1910-corrected-15">The original prints <m>y</m> in the first term, an apparent misprint.</fn>
             <md>
-                <mrow>\xi(y) - \lambda \int_a^b K(x, y)\, \xi(y)\, dy = \text{Nullfunktion}</mrow>
+                <mrow>\xi(x) - \lambda \int_a^b K(x, y)\, \xi(y)\, dy = \text{Nullfunktion}</mrow>
             </md>
             zu beweisen, denn die Funktion
             <md>
@@ -1501,9 +1497,9 @@
                     bedeutet.
                 </p>
                 <p>
-                    Da ferner die Folge <m>\{f(x) - f_i(x)\}</m> schwach gegen 0 konvergiert, so ist dies auch, wie wir im letzten Paragraphen gezeigt haben, für die Folge <m>\{\mathfrak{K}[f(x) - f_i(x)\}</m><!-- As printed, without the closing square bracket (PDF 496). --> und somit auch für die konjugierte Folge
+                    Da ferner die Folge <m>\{f(x) - f_i(x)\}</m> schwach gegen 0 konvergiert, so ist dies auch, wie wir im letzten Paragraphen gezeigt haben, für die Folge <m>\{\mathfrak{K}[f(x) - f_i(x)]\}</m><fn xml:id="riesz-1910-corrected-16">The original prints no closing bracket, an apparent typo.</fn> und somit auch für die konjugierte Folge
                     <!-- page 493 (PDF 497) -->
-                    <m>\{\bar{\mathfrak{K}}[\bar{f}(x) - \bar{f}_i(x)\}</m><!-- As printed, without the closing square bracket (PDF 497). --> der Fall. Daraus folgt aber, da <m>K</m> eine vollstetige Transformation ist, daß die Folge <m>\bigl\{K\bigl[\bar{\mathfrak{K}}[\bar{f}(x) - \bar{f}_i(x)]\bigr]\bigr\}</m> stark gegen 0 konvergiert. Somit ist
+                    <m>\{\bar{\mathfrak{K}}[\bar{f}(x) - \bar{f}_i(x)]\}</m><fn xml:id="riesz-1910-corrected-17">The original prints no closing bracket, an apparent typo.</fn> der Fall. Daraus folgt aber, da <m>K</m> eine vollstetige Transformation ist, daß die Folge <m>\bigl\{K\bigl[\bar{\mathfrak{K}}[\bar{f}(x) - \bar{f}_i(x)]\bigr]\bigr\}</m> stark gegen 0 konvergiert. Somit ist
                     <md>
                         <mrow>\lim_{i=\infty} J_i = 0,</mrow>
                     </md>
@@ -1528,10 +1524,9 @@
             </statement>
         </theorem>
         <p>
-            Der Beweis wird ähnlich geführt, wie jener des im vorigen Paragraphen entwickelten spezielleren Satzes. Ist <m>\{\xi_i(x)\}</m> eine Folge unbegrenzt approximierender Lösungen, so gibt es nach <xref ref="riesz-1910-sec-7" text="custom">§ 7</xref> sicher eine Teilfolge <m>\{\xi'_i(x)\}</m>, welche schwach gegen eine Funktion <m>\xi^*(x)</m> konvergiert. Durch Anwendung von <xref ref="riesz-1910-eq-16"/> folgt dann, daß <m>\xi^*(x)</m> eine genaue Lösung der Gleichung <xref ref="riesz-1910-eq-49" text="custom">(49)</xref> darstellt. Es ist zu zeigen, daß <m>\xi^*(x)</m> keine Nullfunktion ist. Aus der Ungleichung
-            <!-- As printed, the bracket on the left has no exponent 1/2 (PDF 497), where the same inequality on PDF 499 has one. -->
+            Der Beweis wird ähnlich geführt, wie jener des im vorigen Paragraphen entwickelten spezielleren Satzes. Ist <m>\{\xi_i(x)\}</m> eine Folge unbegrenzt approximierender Lösungen, so gibt es nach <xref ref="riesz-1910-sec-7" text="custom">§ 7</xref> sicher eine Teilfolge <m>\{\xi'_i(x)\}</m>, welche schwach gegen eine Funktion <m>\xi^*(x)</m> konvergiert. Durch Anwendung von <xref ref="riesz-1910-eq-16"/> folgt dann, daß <m>\xi^*(x)</m> eine genaue Lösung der Gleichung <xref ref="riesz-1910-eq-49" text="custom">(49)</xref> darstellt. Es ist zu zeigen, daß <m>\xi^*(x)</m> keine Nullfunktion ist. Aus der Ungleichung<fn xml:id="riesz-1910-corrected-18">The original prints no exponent in the left side, an apparent typo.</fn>
             <md>
-                <mrow>|\lambda| \Bigl[\int_a^b |K[\xi_i(x)]|^2\, dx\Bigr] \geqq \Bigl[\int_a^b |\xi_i(x)|^2\, dx\Bigr]^{\frac{1}{2}} - \Bigl[\int_a^b |\xi_i(x) - \lambda K[\xi_i(x)]|^2\, dx\Bigr]^{\frac{1}{2}}</mrow>
+                <mrow>|\lambda| \Bigl[\int_a^b |K[\xi_i(x)]|^2\, dx\Bigr]^{\frac{1}{2}} \geqq \Bigl[\int_a^b |\xi_i(x)|^2\, dx\Bigr]^{\frac{1}{2}} - \Bigl[\int_a^b |\xi_i(x) - \lambda K[\xi_i(x)]|^2\, dx\Bigr]^{\frac{1}{2}}</mrow>
             </md>
             folgt, da <m>K</m> vollstetig ist,
             <md>
@@ -1564,10 +1559,10 @@
             <md>
                 <mrow>\int_c^{d_i} |f_i(x)|^2\, dx = \int_a^b |f_i(x)|^2\, dx = 1</mrow>
             </md>
-            und die Ungleichungen
+            und die Ungleichungen<fn xml:id="riesz-1910-corrected-19">The original prints no closing bar, an apparent typo.</fn>
             <!-- Original: (52); as printed, the absolute-value bar has no closing bar -->
             <md>
-                <mrow xml:id="riesz-1910-eq-52">\int_a^b |K[f_i(x)]^2\, dx \gt \delta^2 \tag{52}</mrow>
+                <mrow xml:id="riesz-1910-eq-52">\int_a^b |K[f_i(x)]|^2\, dx \gt \delta^2 \tag{52}</mrow>
             </md>
             statthätten. Zufolge der Ungleichung
             <md>
@@ -1586,10 +1581,9 @@
             </md>
         </p>
         <p>
-            Ist <m>K[f(x)]</m> eine solche Transformation, so sagen wir, die Funktionalgleichung
-            <!-- No label is printed here (PDF 498), but PDF 499 cites this equation as "(53)"; it carries an xml:id, unlabelled as on the page, so that the reference can lead to it.  As printed: phi(x) for xi(x) on the left. -->
+            Ist <m>K[f(x)]</m> eine solche Transformation, so sagen wir, die Funktionalgleichung<fn xml:id="riesz-1910-corrected-20">The original prints <m>\varphi</m> in the first term, an apparent misprint.</fn>
             <md>
-                <mrow xml:id="riesz-1910-eq-53">\varphi(x) - \lambda K[\xi(x)] = f(x)</mrow>
+                <mrow xml:id="riesz-1910-eq-53">\xi(x) - \lambda K[\xi(x)] = f(x)</mrow>
             </md>
             sei vom <em>Volterraschen Typus.</em> Volterra hat sich nämlich, wie wohl bekannt ist, mit Integralgleichungen beschäftigt, die in diese Klassifikation eintreten.
         </p>
@@ -1602,7 +1596,7 @@
             <md>
                 <mrow>\int_a^b |\xi(x)|^2\, dx = 1</mrow>
             </md>
-            wäre. Nehmen wir an, es wäre dies für <xref ref="riesz-1910-eq-34" text="custom">(34)</xref><!-- As printed: "(34)"; the equation meant is probably (49) (PDF 499). --> der Fall. Es sei nun <m>c</m> (<m>a \leqq c \lt b</m>) jene Stelle der Strecke <m>(a, b)</m>, für welche, wenn <m>a \neq c</m>,<!-- printed as a crossed sign that looks like +; read as \neq (conventions, PDF 499) -->
+            wäre. Nehmen wir an, es wäre dies für <xref ref="riesz-1910-eq-49" text="custom">(49)</xref> der Fall<fn xml:id="riesz-1910-corrected-21">The original prints (34), an apparent typo.</fn>. Es sei nun <m>c</m> (<m>a \leqq c \lt b</m>) jene Stelle der Strecke <m>(a, b)</m>, für welche, wenn <m>a \neq c</m>,
             <md>
                 <mrow>\int_a^c |\xi(x)|^2\, dx = 0,</mrow>
             </md>

@@ -7,4 +7,41 @@ decisions:
     verdict: rejected
     cause: misread
     note: "Zoomed at 300 dpi, the first m_1' carries a short bar under the m only. It has the same length, weight and height as the printed underbars under the right-hand pair. It is not part of the long pencil strokes elsewhere on the page ('bezogen sind', 'eineindeutig und stetig'). So the page prints m' m̲_1'. Three lines earlier the same segment is printed m'm_1' with no bar, so this is a misprint, and the misprint rule keeps it as printed. The transcription already does that and has a comment; the context makes the intended segment clear."
+  - pdf_page: 213
+    where: 'p. 209'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Transformation <m>N \rightarrow N</m> führt jeden'
+    corrected: 'Transformation <m>N \rightarrow N^*</m> führt jeden'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 218
+    where: 'p. 214'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\underline{V}</m> geradlinig sein muß'
+    corrected: '<m>V^*</m> geradlinig sein muß'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 213
+    where: 'p. 209'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Verhältnissse'
+    corrected: 'Verhältnisse'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 221
+    where: 'p. 217, the second bracket'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'g(\varphi^* + \pi) = 2(r + \rho)'
+    corrected: 'g(\varphi^* + \pi)] = 2(r + \rho)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "There was one finding, on PDF 212. The underbar under the first m_1' is printed, not a pencil mark. It is a probable misprint and is already kept as printed with a comment, so the finding is rejected. The transcription is unchanged."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -121,7 +121,7 @@
             <p>
                 Die Reihe <xref ref="knopp-1910-eq-4"/> stellt also, wie behauptet, eine für
                 <m>\mathfrak{R}(x) \gt -1</m> reguläre Funktion dar, womit die
-                Nichtfortsetzbarkeit der Reihe <xref ref="knopp-1910-eq-3"/><!-- As printed: "(3)"; the argument concerns (2). -->
+                Nichtfortsetzbarkeit der Reihe <xref ref="knopp-1910-eq-2" text="custom">(2)</xref><fn xml:id="knopp-1910-corrected-1">The original prints (3), an apparent typo. The series (3) was non-continuable by hypothesis.</fn>
                 bewiesen ist.<!-- Original: footnote *) (PDF 290) --><fn xml:id="knopp-1910-fn-2">Macht man in <xref ref="knopp-1910-eq-1"/> die Substitution <m>y = 2^{-x}</m> statt <m>y = e^{-x}</m> und betrachtet demnach statt <xref ref="knopp-1910-eq-2"/> die Dirichletsche Reihe
                 <!-- A display in the footnote (PDF 290) -->
                 <m>\displaystyle \sum_{n=0}^{\infty} \frac{b_n}{(2^n)^x},</m>

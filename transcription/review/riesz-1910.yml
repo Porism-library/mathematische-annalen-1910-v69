@@ -6,4 +6,194 @@ decisions:
     severity: minor
     verdict: fixed
     note: "At the largest zoom the left absolute-value bar shows only as a very faint stroke between the integral sign and f(x). It is a weak impression, not a missing bar, and the closing bar and displays (12) and (13) need it. The bar is kept. An XML comment now says what the page shows. The mathematics is unchanged."
+  - pdf_page: 454
+    where: 'p. 450'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '</m> and ihre'
+    corrected: '</m> und ihre'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 460
+    where: 'p. 456, the second factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'dx\Bigr]^{\frac{1}{p}} \int_{\mathfrak{M}} |h(x)|^{\frac{p}{p-1}}'
+    corrected: 'dx\Bigr]^{\frac{1}{p}} \Bigl[\int_{\mathfrak{M}} |h(x)|^{\frac{p}{p-1}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 462
+    where: 'p. 458'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'nur abzählbar endlich viele'
+    corrected: 'nur abzählbar unendlich viele'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 471
+    where: 'p. 467'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>F(0) = 0, \ |F(x_1)'
+    corrected: '<mrow>F(a) = 0, \ |F(x_1)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 473
+    where: 'p. 469, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\amp \leqq \Bigl[\int_a^b |\xi_0(x)|^p'
+    corrected: '\amp \leqq \Bigl[\int_a^b |\xi^0(x)|^p'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 474
+    where: 'p. 470, the lower limit'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'M^{\frac{p}{p-1}} \int_p^b'
+    corrected: 'M^{\frac{p}{p-1}} \int_ a^b'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 475
+    where: 'p. 471, the exponent of the second quotient'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial \int_a^b |f(x, \mu_1, \cdots, \mu_n)|^{\frac{1}{p-1}}\, dx}{\partial \mu''''_i}'
+    corrected: '\frac{\partial \int_a^b |f(x, \mu_1, \cdots, \mu_n)|^{\frac{p}{p-1}}\, dx}{\partial \mu''''_i}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 475
+    where: 'p. 471, the exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '|f(x, \mu_1, \cdots, \mu_n)|^{\frac{p}{p-1}}\, \overline{\operatorname{sign}}\, f(x, \mu_1, \cdots, \mu_n)\, dx.</mrow>'
+    corrected: '|f(x, \mu_1, \cdots, \mu_n)|^{\frac{1}{p-1}}\, \overline{\operatorname{sign}}\, f(x, \mu_1, \cdots, \mu_n)\, dx.</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 478
+    where: 'p. 474, the exponent of $M$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\leqq M^{\frac{1}{p-1}} \int_a^b'
+    corrected: '\leqq M^{\frac{p}{p-1}} \int_a^b'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 480
+    where: 'p. 476'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Frèchet'
+    corrected: 'Fréchet'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 483
+    where: 'p. 479'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Gesamtheit der in <xref ref="riesz-1910-sec-11" text="custom">§ 12</xref> benutzten'
+    corrected: 'Gesamtheit der in <xref ref="riesz-1910-sec-11" text="custom">§ 11</xref> benutzten'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 485
+    where: 'p. 481, the first line'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\int_a^b |T[f(x)]^p'
+    corrected: '\int_a^b |T[f(x)]|^p'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 485
+    where: 'p. 481, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_a^b |\mathfrak{T}[g(x)]^{\frac{p}{p-1}}'
+    corrected: '\int_a^b |\mathfrak{T}[g(x)]|^{\frac{p}{p-1}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 488
+    where: 'p. 484'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Transformation <m>E \pm \frac{1}{M_K}</m>'
+    corrected: 'Transformation <m>E \pm \frac{1}{M_K} K</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 490
+    where: 'p. 486, the first term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\xi(y) - \lambda \int_a^b K(x, y)\, \xi(y)\, dy = \text'
+    corrected: '<mrow>\xi(x) - \lambda \int_a^b K(x, y)\, \xi(y)\, dy = \text'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 496
+    where: 'p. 492'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<m>\{\mathfrak{K}[f(x) - f_i(x)\}</m>'
+    corrected: '<m>\{\mathfrak{K}[f(x) - f_i(x)]\}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 497
+    where: 'p. 493'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<m>\{\bar{\mathfrak{K}}[\bar{f}(x) - \bar{f}_i(x)\}</m>'
+    corrected: '<m>\{\bar{\mathfrak{K}}[\bar{f}(x) - \bar{f}_i(x)]\}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 497
+    where: 'p. 493, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '|\lambda| \Bigl[\int_a^b |K[\xi_i(x)]|^2\, dx\Bigr] \geqq'
+    corrected: '|\lambda| \Bigl[\int_a^b |K[\xi_i(x)]|^2\, dx\Bigr]^{\frac{1}{2}} \geqq'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 498
+    where: 'p. 494'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_a^b |K[f_i(x)]^2\, dx \gt'
+    corrected: '\int_a^b |K[f_i(x)]|^2\, dx \gt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 498
+    where: 'p. 494, the first term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow xml:id="riesz-1910-eq-53">\varphi(x) - \lambda K[\xi(x)]'
+    corrected: '<mrow xml:id="riesz-1910-eq-53">\xi(x) - \lambda K[\xi(x)]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 499
+    where: 'p. 495'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'es wäre dies für <xref ref="riesz-1910-eq-49" text="custom">(34)</xref> der Fall'
+    corrected: 'es wäre dies für <xref ref="riesz-1910-eq-49" text="custom">(49)</xref> der Fall'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "There was one finding: the faint left bar in display (11) on PDF 464. The bar is kept, with a comment saying it is printed faintly. Nothing else needed changing."
+corrections: "2026-12-28: 21 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -33,7 +33,7 @@
                         <li><p><xref ref="hellinger-1910-art-9" text="custom">§ 9.</xref> Gleichmäßige Endlichkeit linearer Formen <ellipsis/> 318</p></li>
                         <li><p><xref ref="hellinger-1910-art-10" text="custom">§ 10.</xref> Gleichmäßige Endlichkeit bilinearer und quadratischer Formen <ellipsis/> 321</p></li>
                         <li><p><xref ref="hellinger-1910-art-11" text="custom">§ 11.</xref> Die Vollständigkeit des Systems der beschränkten Matrizen <ellipsis/> 327</p></li>
-                        <li><p><xref ref="hellinger-1910-art-12" text="custom">§ 12.</xref> Die jsomorphen<!-- As printed: "jsomorphen" (misprint; the § 12 heading has "isomorphen"). --> Systeme und ihre Unsymmetrie <ellipsis/> 328</p></li>
+                        <li><p><xref ref="hellinger-1910-art-12" text="custom">§ 12.</xref> Die isomorphen Systeme und ihre Unsymmetrie <ellipsis/> 328</p></li>
                     </ul></p>
                 </li>
             </ul>
@@ -239,12 +239,11 @@
                             <mrow>\amp a_{21} \quad a_{22} \quad a_{23} \cdots</mrow>
                             <mrow>\amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
                         </md>
-                        oder die aus ihnen (<em>rein formal</em>) gebildete <q>Bilinearform von unendlichvielen Veränderlichen</q>
+                        oder die aus ihnen (<em>rein formal</em>) gebildete <q>Bilinearform von unendlichvielen Veränderlichen</q><fn xml:id="hellinger-1910-corrected-1">The original prints <m>x_1 y_1</m> in the second row, an apparent misprint.</fn>
                         <md>
                             <mrow>A = A(x, y) \amp = \sum_{p=1}^{\infty} \sum_{q=1}^{\infty} a_{pq} x_p y_q = \sum_{(p, q)} a_{pq} x_p y_q</mrow>
                             <mrow>\amp = a_{11} x_1 y_1 + a_{12} x_1 y_2 + \cdots</mrow>
-                            <!-- As printed: "a_{21} x_1 y_1" (zoomed at 600 dpi, PDF 300); the scheme would give a_{21} x_2 y_1. -->
-                            <mrow>\amp + a_{21} x_1 y_1 + a_{22} x_2 y_2 + \cdots</mrow>
+                            <mrow>\amp + a_{21} x_2 y_1 + a_{22} x_2 y_2 + \cdots</mrow>
                             <mrow>\amp + \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
                         </md>
                         heiße <q><em>beschränkt</em></q>, wenn eine nicht nur von den <m>x_p, y_q</m>, sondern auch von <m>n</m> unabhängige positive Größe <m>M</m> existiert, sodaß für jedes <m>n</m> und für solche <m>x_1, \cdots, x_n; y_1, \cdots, y_n</m>, deren Quadratsummen <m>x_1^2 + \cdots + x_n^2 \leqq 1</m>, <m>y_1^2 + \cdots + y_n^2 \leqq 1</m> sind, der absolute Betrag des <q><m>n^{\text{ten}}</m> Abschnitts</q> der unendlichen Bilinearform:
@@ -288,11 +287,10 @@
                 ist, daß also auch jede einzelne Zeile des Doppelreihenschemas einer beschränkten Bilinearform absolut konvergiert und ihrem absoluten Werte nach unter der oberen Grenze <m>M</m> der Bilinearform gelegen ist, wenn man nur Variabelnsysteme zuläßt, deren Quadratsumme 1 nicht übersteigt.
             </p>
             <p>
-                In ähnlicher Weise erkennt man, indem man <m>x_1, \cdots, x_\nu</m> beliebig, <m>x_{\nu+1} = 0, \cdots, x_n = 0</m> setzt und die Definition der Beschränktheit beobachtet, daß die Summe der ersten <m>\nu</m> Zeilen im Doppelreihenschema der Bilinearform die gleiche Eigenschaft hat:
+                In ähnlicher Weise erkennt man, indem man <m>x_1, \cdots, x_\nu</m> beliebig, <m>x_{\nu+1} = 0, \cdots, x_n = 0</m> setzt und die Definition der Beschränktheit beobachtet, daß die Summe der ersten <m>\nu</m> Zeilen im Doppelreihenschema der Bilinearform die gleiche Eigenschaft hat:<fn xml:id="hellinger-1910-corrected-2">The original prints <m>y_p</m> in the last root, an apparent misprint.</fn>
                 <!-- Original: (1) -->
                 <md>
-                    <!-- As printed: the last root is the sum over (q) of y_p^2 (zoomed at 600 dpi, PDF 301). -->
-                    <mrow xml:id="hellinger-1910-art-2-eq-1">\left| \sum_{p=1}^{\nu} \Bigl( \sum_{(q)} a_{pq} y_q \Bigr) x_p \right| \leqq M \sqrt{\sum_{p=1}^{\nu} x_p^2}\, \sqrt{\sum_{(q)} y_p^2}. \tag{1}</mrow>
+                    <mrow xml:id="hellinger-1910-art-2-eq-1">\left| \sum_{p=1}^{\nu} \Bigl( \sum_{(q)} a_{pq} y_q \Bigr) x_p \right| \leqq M \sqrt{\sum_{p=1}^{\nu} x_p^2}\, \sqrt{\sum_{(q)} y_ q^2}. \tag{1}</mrow>
                 </md>
                 Die Summe linkerhand darf übrigens nach Belieben umgeordnet werden.
             </p>
@@ -319,10 +317,9 @@
                 <md>
                     <mrow xml:id="hellinger-1910-art-2-eq-2">\left| \sum_{p=1}^{n+h} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr) - \sum_{p=1}^{n} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr) \right| = \left| \sum_{p=n+1}^{n+h} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr) \right| \lt \varepsilon \tag{2}</mrow>
                 </md>
-                ist für jedes <m>h > 0</m>. Aus Gleichung <xref ref="hellinger-1910-art-2-eq-1" text="custom">(1)</xref> folgt aber, wenn man <m>\nu = n + h</m>, jedoch <m>x_1 = 0, \cdots, x_n = 0</m> wählt:
+                ist für jedes <m>h > 0</m>. Aus Gleichung <xref ref="hellinger-1910-art-2-eq-1" text="custom">(1)</xref> folgt aber, wenn man <m>\nu = n + h</m>, jedoch <m>x_1 = 0, \cdots, x_n = 0</m> wählt:<fn xml:id="hellinger-1910-corrected-3">The original prints <m>y_p</m> in the last root, an apparent misprint.</fn>
                 <md>
-                    <!-- As printed: the last root is the sum over (q) of y_p^2, as in (1) (PDF 302). -->
-                    <mrow>\left| \sum_{p=n+1}^{n+h} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr) \right| \leqq M \sqrt{\sum_{p=n+1}^{n+h} x_p^2}\, \sqrt{\sum_{(q)} y_p^2}.</mrow>
+                    <mrow>\left| \sum_{p=n+1}^{n+h} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr) \right| \leqq M \sqrt{\sum_{p=n+1}^{n+h} x_p^2}\, \sqrt{\sum_{(q)} y_ q^2}.</mrow>
                 </md>
                 Nun kann man <m>n</m> so groß wählen, daß <m>x_{n+1}^2 + \cdots + x_{n+h}^2</m>, dieser Ausschnitt aus einer als konvergent vorausgesetzten Reihe, für jedes <m>h > 0</m> beliebig klein ist, also auch so groß, daß <xref ref="hellinger-1910-art-2-eq-2" text="custom">(2)</xref> für ein vorgegebenes <m>\varepsilon</m> und jedes <m>h > 0</m> erfüllt ist, w. z. b. w.
             </p>
@@ -1047,8 +1044,7 @@
             <definition xml:id="hellinger-1910-def-spektrum">
                 <statement>
                     <p>
-                        <!-- As printed: "A_2 - λA_2" in the first formula (zoomed at 600 dpi, PDF 320), where the rest of the sentence has A_1 - λA_2. -->
-                        Das Spektrum einer Formenschar <m>A_2 - \lambda A_2</m> ist die Gesamtheit derjenigen Werte des Parameters <m>\lambda</m>, für welche <m>A_1 - \lambda A_2</m> keine eindeutige beschränkte Reziproke hat. Spektrum einer einzelnen Form <m>A</m> schlechthin heißt das Spektrum der Formenschar <m>A - \lambda E</m>.
+                        Das Spektrum einer Formenschar <m>A_1 - \lambda A_2</m> ist<fn xml:id="hellinger-1910-corrected-4">The original prints <m>A_2</m>, an apparent misprint. The rest of the sentence has <m>A_1 - \lambda A_2</m>.</fn> die Gesamtheit derjenigen Werte des Parameters <m>\lambda</m>, für welche <m>A_1 - \lambda A_2</m> keine eindeutige beschränkte Reziproke hat. Spektrum einer einzelnen Form <m>A</m> schlechthin heißt das Spektrum der Formenschar <m>A - \lambda E</m>.
                     </p>
                 </statement>
             </definition>
@@ -1068,7 +1064,7 @@
             <p>
                 Das Problem <xref ref="hellinger-1910-problem-iiib" text="custom">IIIb</xref> bildet den Hauptgegenstand der vierten Mitteilung von Hilbert. Anders als bei endlicher Variabelnzahl erschöpft hier das Spektrum der quadratischen Form bei weitem nicht das volle Invariantensystem. In dem ersten Teil der vierten Mitt. (bis S. 199), in der anschließenden Dissertation<!-- Original: footnote *) (PDF 320) --><fn xml:id="hellinger-1910-fn-28">Die Orthogonalinvarianten quadratischer Formen von unendlichvielen Variabelen. Göttingen 1907.</fn> von E. Hellinger sowie in der von beiden unabhängigen Darstellung in der Habilitationsschrift<!-- Original: footnote **) (PDF 320) --><fn xml:id="hellinger-1910-fn-29">Neue Begründung der Theorie quadratischer Formen von unendlichvielen Veränderlichen. <pubtitle>Journ. f. Math.</pubtitle> 136 (1909), S. 210<ndash/>271.</fn> des letzteren<!-- The page shows a small dot at mid-height (not on the baseline) between "letzteren" and "wird" (zoomed at 300 dpi, PDF 320): a stray speck, not a full stop. --> wird dies Problem in gewissem Sinne vollständig gelöst.Andererseits gibt Hilbert (a. a. O. S. 200<ndash/>203) die vollständige Lösung des Problemes <xref ref="hellinger-1910-problem-iiib" text="custom">IIIb</xref> für die besondere Klasse der vollstetigen<!-- Original: footnote ***) (PDF 320) --><fn xml:id="hellinger-1910-fn-30">Vgl. § 5, <xref ref="hellinger-1910-bemerkung-2" text="custom">zweite</xref> und <xref ref="hellinger-1910-bemerkung-3" text="custom">dritte Bemerkung</xref>.</fn> beschränkten quadratischen Formen, sowie Anwendungen auf einen gewissen Spezialfall des Problemes <xref ref="hellinger-1910-problem-iib" text="custom">IIb</xref> und auf analoge Probleme für Hermitesche und schiefsymmetrische vollstetige Formen (S. 209<ndash/>218). Diese Theorie unterscheidet sich von der zuvor erwähnten allgemeinen Theorie darin, daß ihre Resultate denen der Algebra genau analog sind: die Übereinstimmung der Spektra erweist sich auch als hinreichende Bedingung für die Orthogonaläquivalenz zweier vollstetigen Formen. Diese spezielle Theorie gestattet auch (5. Mitt.), die Resultate der 1. Mitt. von Hilbert, insbesondere die Existenz der Eigenwerte und die Entwicklung nach Eigenfunktionen, durch Rückkehr zu den Integralgleichungen abzuleiten, da die stetigen oder nur hinreichend integrablen Kernen
                 <!-- page 317 (PDF 321) -->
-                <m>K(s, t)</m> entsprechenden quadratischen Formen unter den vollstetigen enthalten sind.<!-- Original: footnote *) (PDF 321); its paragraphs (an introduction and three references, each on a line of its own) are run together, since a PreTeXt fn holds no p --><fn xml:id="hellinger-1910-fn-31">An dieser Stelle sind eine Reihe neuer Arbeiten zu erwähnen, welche an sich Integralgleichungen betreffen, aber, auf unendlichviele Veränderliche übertragen, einen Beitrag zur Theorie des Ähnlichkeitsproblemes (IIa)<!-- As printed: "(IIa)" (zoomed at 600 dpi, PDF 321); the similarity problem is IIIa in the text. --> für vollstetige Formen bedeuten würden: J. Plemelj, Zur Theorie der Fredholmschen Funktionalgleichungen, <pubtitle>Monatshefte f. Math. u. Phys.</pubtitle> 15 (1904) S. 93. E. Goursat, Recherches sur les équations intégrales linéaires, <pubtitle>Annales de la faculté des sciences de l'université de Toulouse</pubtitle>, 1908, S. 6. I. Schur, <pubtitle>Math. Ann.</pubtitle> Bd. 66, S. 488 ff., insbesondere 501<ndash/>510.</fn>
+                <m>K(s, t)</m> entsprechenden quadratischen Formen unter den vollstetigen enthalten sind.<!-- Original: footnote *) (PDF 321); its paragraphs (an introduction and three references, each on a line of its own) are run together, since a PreTeXt fn holds no p --><fn xml:id="hellinger-1910-fn-31">An dieser Stelle sind eine Reihe neuer Arbeiten zu erwähnen, welche an sich Integralgleichungen betreffen, aber, auf unendlichviele Veränderliche übertragen, einen Beitrag zur Theorie des Ähnlichkeitsproblemes (IIIa) für vollstetige Formen bedeuten würden: J. Plemelj, Zur Theorie der Fredholmschen Funktionalgleichungen, <pubtitle>Monatshefte f. Math. u. Phys.</pubtitle> 15 (1904) S. 93. E. Goursat, Recherches sur les équations intégrales linéaires, <pubtitle>Annales de la faculté des sciences de l'université de Toulouse</pubtitle>, 1908, S. 6. I. Schur, <pubtitle>Math. Ann.</pubtitle> Bd. 66, S. 488 ff., insbesondere 501<ndash/>510.</fn><fn xml:id="hellinger-1910-corrected-5">The original prints <q>(IIa)</q>, an apparent typo. The similarity problem is IIIa in the text.</fn>
             </p>
             <p>
                 Zugleich gibt Hilbert (a. a. O. S. 218<ndash/>227) alles, um die Fredholmschen Sätze abzuleiten; mit anderen Worten, er behandelt das Problem <xref ref="hellinger-1910-problem-ia" text="custom">Ia</xref> für vollstetige Bilinearformen.<!-- Original: footnote **) (PDF 321) --><fn xml:id="hellinger-1910-fn-32">Der erste, der eine systematische Theorie einer gewissen Klasse linearer, unendlicher Gleichungssysteme von einiger Allgemeinheit gegeben hat, ist Helge von Koch (Sur les déterminants infinis et les équations différentielles linéaires, <pubtitle>Acta Math.</pubtitle> 16 (1892), S. 217 ff. <mdash/> insbesondere S. 245<ndash/>249). Seine Auflösungsformeln, die sich aus unendlichen Determinanten aufbauen, kann man kurz durch die Bemerkung beschreiben, daß sie, auf Integralgleichungen überschrieben, in die Formeln von Fredholm übergehen. Übrigens hat Helge von Koch neuerdings (Sur la convergence des déterminants infinis, <pubtitle>Rend. del Circ. Mat. di Palermo</pubtitle>, 28 (2. Sem. 1909), S. 255 ff.) unter Ausdehnung seiner früheren Konvergenzeinschränkungen seine Methoden auf die Forderung konvergenter Quadratsumme und auf eine wesentlich umfassendere Teilklasse der vollstetigen Formen angewandt.</fn> Unter das allgemeine Problem <xref ref="hellinger-1910-problem-ia" text="custom">Ia</xref> fallen dann die Arbeiten über Auflösung linearer Gleichungssysteme mit unendlichvielen Unbekannten, soweit sie die Konvergenz der Quadratsumme der Unbekannten fordern: E. Schmidt<!-- Original: footnote ***) (PDF 321) --><fn xml:id="hellinger-1910-fn-33">Über die Auflösung linearer Gleichungen mit unendlich vielen Unbekannten, <pubtitle>Rend. del. Circ. Mat. di Palermo</pubtitle>, 25, 1. Semestre 1908, S. 53<ndash/>77.</fn>, der noch weniger als Beschränktheit des Koeffizientensystems voraussetzt, nämlich nur die Konvergenz der Quadratsumme der Koeffizienten jeder einzelnen Gleichung, und eine vollständige Auflösungstheorie entwickelt; O. Toeplitz<!-- Original: footnote †) (PDF 321) --><fn xml:id="hellinger-1910-fn-34">Die Jacobische Transformation der quadratischen Formen von unendlichvielen Veränderlichen, <pubtitle>Nachr. d. Kgl. Ges. d. Wiss. zu Göttingen, Math.-phys. Kl.</pubtitle>, 1907, S. 101<ndash/>109.</fn>, der ein notwendiges und hinreichendes Kriterium für die Existenz einer eindeutigen, beschränkten Reziproken gibt; E. Hilb<!-- Original: footnote ††) (PDF 321) --><fn xml:id="hellinger-1910-fn-35">Über die Auflösung linearer Gleichungen mit unendlichvielen Unbekannten, <pubtitle>Sitzungsber. d. phys.-med. Soc. in Erlangen</pubtitle>, Bd. 40 (1908), S. 84.</fn>, der dasselbe Kriterium einfacher ableitet.
@@ -1184,11 +1180,10 @@
             </p>
             <!-- page 321 (PDF 325) -->
             <p>
-                Dieses Verfahren können wir nun <em>wörtlich wiederholen:</em> Bezeichnet <m>M''</m> das Maximum der endlichen Form <m>a_{n''}(x)</m> unter der Nebenbedingung <m>\sum\limits_{p=1}^{n''} x_p^2 \leqq 1</m>, so bestimmen wir <m>n''' > n''</m> und <m>x_1''', \cdots, x_{n'''}'''</m> so, daß
+                Dieses Verfahren können wir nun <em>wörtlich wiederholen:</em> Bezeichnet <m>M''</m> das Maximum der endlichen Form <m>a_{n''}(x)</m> unter der Nebenbedingung <m>\sum\limits_{p=1}^{n''} x_p^2 \leqq 1</m>, so bestimmen wir <m>n''' > n''</m> und <m>x_1''', \cdots, x_{n'''}'''</m> so, daß<fn xml:id="hellinger-1910-corrected-6">The original prints <m>x_p</m>, an apparent misprint.</fn>
                 <!-- Original: (2''') -->
                 <md>
-                    <!-- As printed: "a_p x_p" in the sum, without the primes of x_p''' (PDF 325). -->
-                    <mrow xml:id="hellinger-1910-art-9-eq-2ppp">a_{n'''}(x''') = \sum_{p=1}^{n'''} a_p x_p > \frac{1 + M''}{c'''}, \quad \text{während} \quad \sum_{p=1}^{n'''} x_p'''^2 \leqq 1. \tag{2'''}</mrow>
+                    <mrow xml:id="hellinger-1910-art-9-eq-2ppp">a_{n'''}(x''') = \sum_{p=1}^{n'''} a_p x_p''' > \frac{1 + M''}{c'''}, \quad \text{während} \quad \sum_{p=1}^{n'''} x_p'''^2 \leqq 1. \tag{2'''}</mrow>
                 </md>
                 Setzen wir alsdann
                 <!-- Original: (4''') -->
@@ -1251,17 +1246,16 @@
                     <mrow>\amp x_1'', x_2'', \cdots; \ y_1'', y_2'', \cdots,</mrow>
                     <mrow>\amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
                 </md>
-                behaupten, für die <m>A(x, y)</m> beliebig rasch wachsende, sogar durchweg positive Werte annimmt; das gilt auch, wenn wir anstatt der äußeren unendlichen Summation jedesmal nur eine bis zu einem hinreichend hohen Index <m>n', n'', \cdots</m> erstreckte Partialsumme
+                behaupten, für die <m>A(x, y)</m> beliebig rasch wachsende, sogar durchweg positive Werte annimmt; das gilt auch, wenn wir anstatt der äußeren unendlichen Summation jedesmal nur eine bis zu einem hinreichend hohen Index <m>n', n'', \cdots</m> erstreckte Partialsumme<fn xml:id="hellinger-1910-corrected-7">The original prints <m>x_p' y_q'</m> in the second sum, an apparent misprint.</fn>
                 <md>
-                    <!-- As printed: single primes on x_p', y_q' in the second partial sum too (zoomed at 600 dpi, PDF 326). -->
-                    <mrow>\sum_{p=1}^{n'} \Bigl( \sum_{(q)} a_{pq} x_p' y_q' \Bigr), \quad \sum_{p=1}^{n''} \Bigl( \sum_{(q)} a_{pq} x_p' y_q' \Bigr), \cdots</mrow>
+                    <mrow>\sum_{p=1}^{n'} \Bigl( \sum_{(q)} a_{pq} x_p' y_q' \Bigr), \quad \sum_{p=1}^{n''} \Bigl( \sum_{(q)} a_{pq} x_p'' y_q'' \Bigr), \cdots</mrow>
                 </md>
                 verwenden.
             </p>
             <p>
                 Wir beginnen nun <em>erstens</em> wieder mit der danach gewiß möglichen
                 <!-- page 323 (PDF 327) -->
-                Bestimmung eines Index <m>n'</m> und eines Wertsystemes <m>x_1', x_2', \cdots, x_{m'}'</m>;<!-- As printed: "x'_{m'}" (zoomed at 600 dpi, PDF 327), where the index n' is meant. --> <m>y_1', y_2', \cdots</m>, für das
+                Bestimmung eines Index <m>n'</m> und eines Wertsystemes <m>x_1', x_2', \cdots, x_{n'}'</m>;<fn xml:id="hellinger-1910-corrected-8">The original prints <m>m'</m>, an apparent misprint.</fn> <m>y_1', y_2', \cdots</m>, für das
                 <!-- Original: (2') -->
                 <md>
                     <mrow xml:id="hellinger-1910-art-10-eq-2p">A_{n'}(x', y') = \sum_{p=1}^{n'} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr) > \frac{2}{c'^2}, \tag{2'}</mrow>
@@ -1275,10 +1269,10 @@
                 <md>
                     <mrow xml:id="hellinger-1910-art-10-eq-3">c'^2 + c''^2 + \cdots \leqq 1 \tag{3}</mrow>
                 </md>
-                genügenden Zahlen. Setzen wir nunmehr
+                genügenden Zahlen. Setzen wir nunmehr<fn xml:id="hellinger-1910-corrected-9">The original prints <m>x_n'</m> in the last equation of the first line, an apparent misprint.</fn>
                 <!-- Original: (4'), one label for the two braced lines -->
                 <md>
-                    <mrow xml:id="hellinger-1910-art-10-eq-4p">\left\{ \begin{aligned} \amp \xi_1 = c' x_1', \ \xi_2 = c' x_2', \cdots, \ \xi_{n'} = c' x_n'; \\ \amp \eta_1' = c' y_1', \ \eta_2' = c' y_2', \cdots \ (\text{in infin.}), \end{aligned} \right. \tag{4'}</mrow>
+                    <mrow xml:id="hellinger-1910-art-10-eq-4p">\left\{ \begin{aligned} \amp \xi_1 = c' x_1', \ \xi_2 = c' x_2', \cdots, \ \xi_{n'} = c' x_{n'}'; \\ \amp \eta_1' = c' y_1', \ \eta_2' = c' y_2', \cdots \ (\text{in infin.}), \end{aligned} \right. \tag{4'}</mrow>
                 </md>
                 so wird ganz analog wie früher wegen <xref ref="hellinger-1910-art-10-eq-3" text="custom">(3)</xref>
                 <!-- Original: (5') -->
@@ -1293,7 +1287,7 @@
                 In dieser Summe treten zwar nur endlichviele <m>\xi_p</m>, aber möglicherweise <em>alle</em> <m>\eta_q'</m> auf, wir müssen daher noch eine ergänzende Betrachtung einschieben, wenn wir den früheren Beweisgang durchführen wollen, der nun die Möglichkeit der Abänderung auch eines Teiles der <m>\eta_q'</m> verlangt.
             </p>
             <p>
-                Dazu bemerken wir, daß nach der Voraussetzung auch jede einzelne der inneren Reihen <m>\sum\limits_{(q)} a_{pq} x_p y_q</m> stets konvergieren muß, d. h. jede Linearform <m>\sum\limits_{(q)} a_{pq} y_q</m> konvergiert in der ganzen Einheitskugel und ist daher nach dem <xref ref="hellinger-1910-endlichkeit-linearformen" text="custom">Satze des vorigen Paragraphen</xref> eine beschränkte Linearform; insbesondere konvergiert daher jede der Quadratsummen <m>\sum\limits_{(q)} a_{pq}^2</m> <m>(p = 1, 2, \cdots)</m>. Nunmehr spalten wir von <m>A_{n'}(x, y)</m> den gesamten, die <m>m' > n'</m> ersten Veränderlichen <m>y_1, \cdots, y_m</m> enthaltenden Teil ab:
+                Dazu bemerken wir, daß nach der Voraussetzung auch jede einzelne der inneren Reihen <m>\sum\limits_{(q)} a_{pq} x_p y_q</m> stets konvergieren muß, d. h. jede Linearform <m>\sum\limits_{(q)} a_{pq} y_q</m> konvergiert in der ganzen Einheitskugel und ist daher nach dem <xref ref="hellinger-1910-endlichkeit-linearformen" text="custom">Satze des vorigen Paragraphen</xref> eine beschränkte Linearform; insbesondere konvergiert daher jede der Quadratsummen <m>\sum\limits_{(q)} a_{pq}^2</m> <m>(p = 1, 2, \cdots)</m>. Nunmehr spalten wir von <m>A_{n'}(x, y)</m> den gesamten, die <m>m' > n'</m> ersten Veränderlichen <m>y_1, \cdots, y_{m'}</m> enthaltenden<fn xml:id="hellinger-1910-corrected-10">The original prints <m>y_m</m>, an apparent misprint.</fn> Teil ab:
                 <md>
                     <mrow>A_{n'}(x, y) = \sum_{p=1}^{n'} \sum_{q=1}^{m'} a_{pq} x_p y_q + \sum_{p=1}^{n'} \Bigl( \sum_{q=m'+1}^{\infty} a_{pq} x_p y_q \Bigr);</mrow>
                 </md>
@@ -1302,16 +1296,15 @@
                 <md>
                     <mrow>\left\{ \sum_{p=1}^{n'} \Bigl( \sum_{q=m'+1}^{\infty} a_{pq} x_p y_q \Bigr) \right\}^2 \leqq \sum_{p=1}^{n'} \sum_{q=m'+1}^{\infty} a_{pq}^2 \cdot \sum_{p=1}^{n'} x_p^2 \cdot \sum_{q=m'+1}^{\infty} y_q^2.</mrow>
                 </md>
-                Da nun jede der <m>n'</m> Reihen <m>\sum\limits_{(q)} a_{pq}^2</m> konvergiert, können wir <m>m'</m> so groß wählen, daß der erste Faktor rechts beliebig klein wird, und daß damit auch die in Rede stehende Teilform für <em>alle</em> den Bedingungen <m>\sum\limits_{(p)} x_p^2 \leqq 1</m>, <m>\sum\limits_{(q)} y_q^2 \leqq 1</m> genügenden Wertsysteme beliebig klein wird. Für den Wert der Form <m>A_{n'}(x, y)</m> sind dann also von den <m>y_q</m> nur die ersten <m>m'</m> Koordinaten <m>y_1', \cdots, y_m'</m><!-- As printed: "y'_1, ⋯, y'_m", primed y and a plain subscript m (zoomed at 300 dpi, PDF 328). --> entscheidend, und speziell können wir im Hinblick auf <xref ref="hellinger-1910-art-10-eq-6p" text="custom">(6')</xref> aussagen, daß bei hinreichend großem <m>m'</m> <m>\Bigl(</m>für das nur <m>\sum\limits_{p=1}^{n'} \sum\limits_{q=m'+1}^{\infty} a_{pq}^2 \lt 1\Bigr)</m> jedenfalls
+                Da nun jede der <m>n'</m> Reihen <m>\sum\limits_{(q)} a_{pq}^2</m> konvergiert, können wir <m>m'</m> so groß wählen, daß der erste Faktor rechts beliebig klein wird, und daß damit auch die in Rede stehende Teilform für <em>alle</em> den Bedingungen <m>\sum\limits_{(p)} x_p^2 \leqq 1</m>, <m>\sum\limits_{(q)} y_q^2 \leqq 1</m> genügenden Wertsysteme beliebig klein wird. Für den Wert der Form <m>A_{n'}(x, y)</m> sind dann also von den <m>y_q</m> nur die ersten <m>m'</m> Koordinaten <m>y_1', \cdots, y_{m'}'</m> entscheidend<fn xml:id="hellinger-1910-corrected-11">The original prints <m>y_m'</m>, an apparent misprint.</fn>, und speziell können wir im Hinblick auf <xref ref="hellinger-1910-art-10-eq-6p" text="custom">(6')</xref> aussagen, daß bei hinreichend großem <m>m'</m> <m>\Bigl(</m>für das nur <m>\sum\limits_{p=1}^{n'} \sum\limits_{q=m'+1}^{\infty} a_{pq}^2 \lt 1\Bigr)</m> jedenfalls
                 <!-- Original: (7') -->
                 <md>
                     <mrow xml:id="hellinger-1910-art-10-eq-7p">A_{n'}(\xi, \eta) > 1 \tag{7'}</mrow>
                 </md>
-                ist für das in <xref ref="hellinger-1910-art-10-eq-4p" text="custom">(4')</xref> definierte Wertsystem <m>\xi</m> (von dem ja <m>\xi_{n'+1}, \cdots</m> ohnehin noch unbestimmt sind) und für jedes sonst beliebige Wertsystem <m>\eta</m>, das nur in den ersten <m>m'</m> Koordinaten mit dem in <xref ref="hellinger-1910-art-10-eq-4p" text="custom">(4')</xref> definierten Wertsystem übereinstimmt und eine Quadratsumme <m>\leqq 1</m> hat:
+                ist für das in <xref ref="hellinger-1910-art-10-eq-4p" text="custom">(4')</xref> definierte Wertsystem <m>\xi</m> (von dem ja <m>\xi_{n'+1}, \cdots</m> ohnehin noch unbestimmt sind) und für jedes sonst beliebige Wertsystem <m>\eta</m>, das nur in den ersten <m>m'</m> Koordinaten mit dem in <xref ref="hellinger-1910-art-10-eq-4p" text="custom">(4')</xref> definierten Wertsystem übereinstimmt und eine Quadratsumme <m>\leqq 1</m> hat:<fn xml:id="hellinger-1910-corrected-12">The original prints <m>y_1' = c' \eta_1'</m> in the first equation, an apparent misprint. The last equation of the line has this order.</fn>
                 <!-- Original: (8') -->
                 <md>
-                    <!-- As printed: "η_1 = y_1' = c'η_1'" (zoomed at 600 dpi, PDF 328), where the m'-th term reads η_{m'} = η'_{m'} = c'y'_m. -->
-                    <mrow xml:id="hellinger-1910-art-10-eq-8p">\eta_1 = y_1' = c' \eta_1', \cdots, \ \eta_{m'} = \eta_{m'}' = c' y_m', \quad \text{und} \quad \sum_{(p)} \eta_p^2 \leqq 1. \tag{8'}</mrow>
+                    <mrow xml:id="hellinger-1910-art-10-eq-8p">\eta_1 = \eta_1' = c' y_1', \cdots, \ \eta_{m'} = \eta_{m'}' = c' y_m', \quad \text{und} \quad \sum_{(p)} \eta_p^2 \leqq 1. \tag{8'}</mrow>
                 </md>
             </p>
             <p>
@@ -1324,10 +1317,9 @@
                 <md>
                     <mrow>\sum_{p=1}^{n''} x_p^2 \leqq 1, \quad \sum_{(q)} y_q^2 \leqq 1.</mrow>
                 </md>
-                Hierbei ist <m>c''</m> die zweite der Größen <xref ref="hellinger-1910-art-10-eq-3" text="custom">(3)</xref>, und es bedeuten <m>M'</m> und <m>m'</m> die absoluten Maxima der notwendig beschränkten Formen
+                Hierbei ist <m>c''</m> die zweite der Größen <xref ref="hellinger-1910-art-10-eq-3" text="custom">(3)</xref>, und es bedeuten <m>M'</m> und <m>m'</m> die absoluten Maxima der notwendig beschränkten Formen<fn xml:id="hellinger-1910-corrected-13">The original prints <m>n''</m> in the upper limit, an apparent misprint.</fn>
                 <md>
-                    <!-- As printed: the upper limit of the first sum is n'' (zoomed at 600 dpi, PDF 328); (9') has n'. -->
-                    <mrow>A_{n'}(x, y) = \sum_{p=1}^{n''} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr) \quad \text{und} \quad \sum_{p=n'+1}^{\infty} \left( \sum_{q=1}^{m'} a_{pq} x_p y_q \right)</mrow>
+                    <mrow>A_{n'}(x, y) = \sum_{p=1}^{n'} \Bigl( \sum_{(q)} a_{pq} x_p y_q \Bigr) \quad \text{und} \quad \sum_{p=n'+1}^{\infty} \left( \sum_{q=1}^{m'} a_{pq} x_p y_q \right)</mrow>
                 </md>
                 unter den üblichen Nebenbedingungen <mdash/> beschränkt darum, weil sie als Summen von endlichvielen (<m>n'</m> bzw. <m>m'</m>) beschränkten Linearformen
                 <md>
@@ -1359,7 +1351,7 @@
                     <mrow>\amp c''^2 \sum_{p=n'+1}^{n''} \Bigl( \sum_{(q)} a_{pq} x_p'' y_q'' \Bigr) + \sum_{p=n'+1}^{n''} \sum_{q=1}^{m'} a_{pq} \xi_p \bigl( \eta_q'' - c'' y_q'' \bigr)</mrow>
                     <mrow>\amp = c''^2 A_{n''}(x'', y'') - A_{n'}(c'' x'', c'' y'') + \sum_{p=n'+1}^{n''} \sum_{q=1}^{m'} a_{pq} \xi_p (\eta_q'' - c'' y_q'');</mrow>
                 </md>
-                er unterscheidet sich also von dem in <xref ref="hellinger-1910-art-10-eq-2pp" text="custom">(2'')</xref> abgeschätzten Werte <m>c''^2 A_{n''}(x'', y'')</m> nur um Werte der beiden in <xref ref="hellinger-1910-art-10-eq-9p" text="custom">(9')</xref> aufgestellten Formen (die für Wertsysteme <m>c'' x'', c'' y''</m>; <m>\xi, \eta''</m>; <m>\xi, c' y''</m><!-- As printed: "c'y''" with a single prime on c (PDF 329). --> sämtlich von einer Quadratsumme <m>\leqq 1</m> gebildet sind), und ist daher auch im ungünstigsten Falle noch größer als
+                er unterscheidet sich also von dem in <xref ref="hellinger-1910-art-10-eq-2pp" text="custom">(2'')</xref> abgeschätzten Werte <m>c''^2 A_{n''}(x'', y'')</m> nur um Werte der beiden in <xref ref="hellinger-1910-art-10-eq-9p" text="custom">(9')</xref> aufgestellten Formen (die für Wertsysteme <m>c'' x'', c'' y''</m>; <m>\xi, \eta''</m>; <m>\xi, c'' y''</m> sämtlich von einer Quadratsumme <m>\leqq 1</m> gebildet sind), und ist daher auch im ungünstigsten Falle noch größer als
                 <md>
                     <mrow>(2 + M' + 2m') - M' - 2m' = 2.</mrow>
                 </md>

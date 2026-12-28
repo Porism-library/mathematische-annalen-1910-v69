@@ -1,3 +1,13 @@
 entry: salkowski-1910
-decisions: []
+decisions:
+  - pdf_page: 581
+    where: 'p. 577'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'zugeordneten Kurve <m>(P)</m> nicht kongruent'
+    corrected: 'zugeordneten Kurve <m>(Q)</m> nicht kongruent'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked all twenty pages (PDF 564-583) and reported no findings, and I have no errors to add, so the transcription is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

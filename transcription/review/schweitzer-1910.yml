@@ -7,4 +7,32 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page clearly prints \"indicial\" all three times (\"indicial matrix\"); \"indieial\" is a misreading in the OCR text layer, not the print."
+  - pdf_page: 585
+    where: 'PDF 585'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'he perpendicular'
+    corrected: 'be perpendicular'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 585
+    where: 'PDF 585'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'fonction'
+    corrected: 'function'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 586
+    where: 'p. 582'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Cf. Grassman,'
+    corrected: 'Cf. Grassmann,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The Claude reviewer found nothing. The single checks finding (\"indicial\" taken for OCR damage) is rejected: the scan prints \"indicial\". The transcription is unchanged."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

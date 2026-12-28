@@ -14,4 +14,149 @@ decisions:
     verdict: rejected
     cause: settled
     note: "The page does print the small heading 'Seite' at the right, above the page-number column. It is a layout label of the printed table of contents. The book's practice, already used for koebe-1910's Inhaltsverzeichnis, keeps the page numbers in each line and records the 'Seite' column in the comment that opens the list, as this file does. Setting it as a paragraph of its own would print a stray word under 'Inhalt.'."
+  - pdf_page: 336
+    where: 'p. 332'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Sysem'
+    corrected: 'System'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 341
+    where: 'p. 337, the end of the second line'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '- f_{\nu_p}(t)\, dt\Bigr|'
+    corrected: '- f_{\nu_p}(t))\, dt\Bigr|'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 343
+    where: 'p. 339'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<mrow>|f_{\nu^{(q)}}(a)]_'
+    corrected: '<mrow>|[f_{\nu^{(q)}}(a)]_'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 343
+    where: 'p. 339, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'G^{q-1}.'
+    corrected: 'G^{(q-1)}.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 344
+    where: 'p. 340, the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ Qu + \lambda v = 0'
+    corrected: '+ Qv + \lambda v = 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 346
+    where: 'p. 342, the upper limit'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\omega_n = \int_0^\beta \Bigl|\sum'
+    corrected: '\omega_n = \int_0^\pi \Bigl|\sum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 347
+    where: 'p. 343, the first integral'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '}{\sin \vartheta}\right| dt \gt \int_0^'
+    corrected: '}{\sin \vartheta}\right| d\vartheta \gt \int_0^'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 348
+    where: 'p. 344, the exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'z = \int_\alpha^x (p(x))^{-\frac{1}{4}} dx</mrow>'
+    corrected: 'z = \int_\alpha^x (p(x))^{-\frac{1}{2}} dx</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 348
+    where: 'p. 344, the exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a = \int_\alpha^b p(x)^{-\frac{1}{4}} dx'
+    corrected: 'a = \int_\alpha^b p(x)^{-\frac{1}{2}} dx'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 350
+    where: 'p. 346'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Zweke'
+    corrected: 'Zwecke'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 350
+    where: 'p. 346'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'die Funktionen <m>a_n(\theta)</m>'
+    corrected: 'die Funktionen <m>\alpha_n(\theta)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 356
+    where: 'p. 352'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Funktionenmemge'
+    corrected: 'Funktionenmenge'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 360
+    where: 'p. 356'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'v_n(z) \int_0^\pi f(z)\, v_n(z)\, dt</mrow>'
+    corrected: 'v_n(z) \int_0^\pi f(z)\, v_n(z)\, dz</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 373
+    where: 'p. 369'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\overline{\chi}_2^{(1)}(0)</m> und'
+    corrected: '<m>\overline{\chi}_2^{(1)}(s)</m> und'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 374
+    where: 'p. 370, the last factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\overline{\chi}_n^{(p)}(s)\, \chi_n^{p)}(t)</mrow>'
+    corrected: '\overline{\chi}_n^{(p)}(s)\, \overline{\chi}_n^{(p)}(t)</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 375
+    where: 'p. 371'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'könnten wie dadurch'
+    corrected: 'könnten wir dadurch'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both reviewers found only layout matters on the opening page (the byline's 'in Göttingen' and the 'Seite' column heading of the table of contents). Both are on the page, but the book's practice, as in koebe-1910, records them in comments, so the transcription is unchanged."
+corrections: "2026-12-28: 16 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
