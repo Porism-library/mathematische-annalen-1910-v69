@@ -35,4 +35,14 @@ decisions:
     verdict: rejected
     cause: pretext-limit
     note: "The page does start a new indented paragraph there, but a PreTeXt fn cannot hold p elements. The break is recorded in a comment."
+  - pdf_page: 290
+    where: 'p. 286'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Nichtfortsetzbarkeit der Reihe <xref ref="knopp-1910-eq-2" text="custom">(3)</xref>'
+    corrected: 'Nichtfortsetzbarkeit der Reihe <xref ref="knopp-1910-eq-2" text="custom">(2)</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both reviewers found the transcription accurate. I fixed the quotation marks around the two Satz statements with lq/rq; the first Satz has an opening mark only, as printed. I rejected the byline location (the book's own practice) and the footnote display and paragraph break (a PreTeXt fn holds no md or p). The new lq/rq elements could not be checked against the schema here."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

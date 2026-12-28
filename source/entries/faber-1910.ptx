@@ -208,7 +208,7 @@
                 <md>
                     \frac{f_{n_\kappa}(x + h_1) - f_{n_\kappa}(x)}{h_1} = 2^{n_\kappa} \delta_{n_\kappa}
                 </md>
-                reduziert, das dem absoluten Betrage nach <m>> g</m> ist. Damit ist auch für die dyadrisch<!-- As printed: "dyadrisch" (PDF 383) --> rationalen <m>x</m> die Nichtexistenz einer endlichen Derivierten gezeigt, ja sogar die Nichtexistenz sowohl einer endlichen vorderen als einer endlichen hinteren Derivierten, da man ja die Wahl hat, die Inkremente <m>h_1</m> und <m>h_3</m> beide positiv oder beide negativ zu nehmen.
+                reduziert, das dem absoluten Betrage nach <m>> g</m> ist. Damit ist auch für die dyadisch<fn xml:id="faber-1910-corrected-1">The original prints <q>dyadrisch</q>, an apparent typo.</fn> rationalen <m>x</m> die Nichtexistenz einer endlichen Derivierten gezeigt, ja sogar die Nichtexistenz sowohl einer endlichen vorderen als einer endlichen hinteren Derivierten, da man ja die Wahl hat, die Inkremente <m>h_1</m> und <m>h_3</m> beide positiv oder beide negativ zu nehmen.
             </p>
 
             <p>
@@ -216,7 +216,7 @@
             </p>
 
             <p>
-                Setzt man dagegen statt <xref ref="faber-1910-eq-1"/><!-- As printed: "(1)"; the condition replaced is (7) (PDF 383) --> voraus, daß
+                Setzt man dagegen statt <xref ref="faber-1910-eq-7" text="custom">(7)</xref> voraus<fn xml:id="faber-1910-corrected-2">The original prints (1), an apparent typo. The condition replaced is (7).</fn>, daß
                 <md>
                     \mathop{\overline{\lim}}_{\nu = \infty} 2^\nu \underline{\delta}_\nu = \infty
                 </md>
@@ -295,7 +295,7 @@
                 <md>
                     y = F_n(x)
                 </md>
-                ein, die ihre Ecken in den Punkten <m>x = 0</m>, <m>y = f(0)</m>, <m>x = \frac{1}{2^n}</m>; <m>y = f\Bigl(\frac{1}{2^n}\Bigr)</m>; <m>x = \frac{2}{2^n}</m>, <m>x = f\Bigl(\frac{2}{2^n}\Bigr)</m><!-- As printed: "x =" for "y =" before f(2/2^n) (PDF 385) -->; <m>\cdots</m>; <m>x = 1</m>, <m>y = f(1)</m> hat; <m>n</m> sei so groß gewählt, daß die Länge <m>s_n(1)</m> von <m>L_n</m> sich von <m>S(1)</m> um weniger als die <m>5^{\text{te}}</m> Potenz eines gegebenen echten Bruchs <m>\varepsilon</m> unterscheidet:
+                ein, die ihre Ecken in den Punkten <m>x = 0</m>, <m>y = f(0)</m>, <m>x = \frac{1}{2^n}</m>; <m>y = f\Bigl(\frac{1}{2^n}\Bigr)</m>; <m>x = \frac{2}{2^n}</m>, <m>y = f\Bigl(\frac{2}{2^n}\Bigr)</m><fn xml:id="faber-1910-corrected-3">The original prints <m>x</m>, an apparent misprint.</fn>; <m>\cdots</m>; <m>x = 1</m>, <m>y = f(1)</m> hat; <m>n</m> sei so groß gewählt, daß die Länge <m>s_n(1)</m> von <m>L_n</m> sich von <m>S(1)</m> um weniger als die <m>5^{\text{te}}</m> Potenz eines gegebenen echten Bruchs <m>\varepsilon</m> unterscheidet:
                 <md number="yes" xml:id="faber-1910-eq-12">
                     S(1) - s_n(1) \lt \varepsilon^5.
                 </md>
@@ -315,7 +315,7 @@
             </p>
 
             <p>
-                Eine Zahl <m>x</m> gehört zur ersten Klasse, wenn sich zu ihr ein<!-- As printed: "ein Zahl" (PDF 386) --> Zahl <m>x'</m> von <m>J_k</m> finden läßt, sodaß
+                Eine Zahl <m>x</m> gehört zur ersten Klasse, wenn sich zu ihr eine Zahl<fn xml:id="faber-1910-corrected-4">The original prints <q>ein</q>, an apparent typo.</fn> <m>x'</m> von <m>J_k</m> finden läßt, sodaß
                 <md number="yes" xml:id="faber-1910-eq-13">
                     \Bigl|\alpha(x, x') - \alpha\Bigl(\frac{k}{2^n}, \frac{k + 1}{2^n}\Bigr)\Bigr| \geqq \varepsilon^2
                 </md>
@@ -329,7 +329,7 @@
             <p xml:id="faber-1910-p-obere-grenze">
                 Man sieht leicht ein, daß diese obere Grenze von mindestens einem der Intervalle <m>(x, x')</m> oder <m>(x', x)</m> erreicht wird. Wäre dies nicht der Fall, so gäbe es unendlich viele Intervalle <m>(x_1, x_1')</m>, <m>(x_2, x_2')</m>, <m>\cdots</m> (wo <m>x_i</m>
                 <!-- page 383 (PDF 387) -->
-                und <m>x_i' > x_i</m><!-- Original: footnote * (PDF 387) --><fn xml:id="faber-1910-fn-12">Diese Voraussetzung ist offenbar erlaubt.</fn> Zahlen der ersten Klasse von <m>J_k</m> sind), deren Längen die Zahl <m>g_1</m> zum Grenzwert haben. Es gibt dann mindestens eine Häufungsstellen<!-- As printed (PDF 387) --> <m>x</m> der Zahlen <m>x_i</m>, die also als Grenzwert einer unendlichen Menge von aus den <m>x_i</m> herausgegriffenen Zahlen <m>x_{n_1}, x_{n_2} \cdots</m> aufgefaßt werden kann:
+                und <m>x_i' > x_i</m><!-- Original: footnote * (PDF 387) --><fn xml:id="faber-1910-fn-12">Diese Voraussetzung ist offenbar erlaubt.</fn> Zahlen der ersten Klasse von <m>J_k</m> sind), deren Längen die Zahl <m>g_1</m> zum Grenzwert haben. Es gibt dann mindestens eine Häufungsstelle<fn xml:id="faber-1910-corrected-5">The original prints <q>Häufungsstellen</q>, an apparent typo.</fn> <m>x</m> der Zahlen <m>x_i</m>, die also als Grenzwert einer unendlichen Menge von aus den <m>x_i</m> herausgegriffenen Zahlen <m>x_{n_1}, x_{n_2} \cdots</m> aufgefaßt werden kann:
                 <md>
                     x = \lim_{\nu = \infty} x_{n_\nu}.
                 </md>
@@ -349,7 +349,7 @@
             </p>
 
             <p xml:id="faber-1910-p-streiche">
-                Man streiche nun dieses Intervall (oder falls mehrere Maximalintervalle <m>(x, x')</m> existieren, ein beliebiges derselben) aus <m>J_k</m> aus; das ausgestrichene Intervall (und zugleich seine Länge) möge mit dem Buchstaben <m>K_1</m> bezeichnet merden<!-- As printed: "merden" (PDF 387) -->.
+                Man streiche nun dieses Intervall (oder falls mehrere Maximalintervalle <m>(x, x')</m> existieren, ein beliebiges derselben) aus <m>J_k</m> aus; das ausgestrichene Intervall (und zugleich seine Länge) möge mit dem Buchstaben <m>K_1</m> bezeichnet werden<fn xml:id="faber-1910-corrected-6">The original prints <q>merden</q>, an apparent typo.</fn>.
             </p>
 
             <p>
@@ -390,7 +390,7 @@
                 <md number="yes" xml:id="faber-1910-eq-17">
                     \sigma(1) - s_n(1) \lt \varepsilon^5.
                 </md>
-                Da <m>s_n(x)</m> mit <m>x</m> monoton zunimmt und da <m>|s_n(x') - s(x)|</m><!-- As printed: s(x) without the subscript n (PDF 388) --> immer <m>\geqq |x' - x|</m> ist, entspricht jedem Intervalle <m>(x, x')</m> der <m>x</m>-Achse ein mindestens gleich langes <m>(s_n(x') - s_n(x))</m> einer irgendwo anzunehmenden <m>s_n</m>-Achse und der obigen Summe von Intervallen <m>K'</m> der <m>x</m>-Achse eine mindestens gleich große Summe <m>K''</m> der <m>s_n</m>-Achse. Und <xref ref="faber-1910-eq-16"/> wird bewiesen sein, wenn ich zeige, daß
+                Da <m>s_n(x)</m> mit <m>x</m> monoton zunimmt und da <m>|s_n(x') - s_n(x)|</m><fn xml:id="faber-1910-corrected-7">The original prints <m>s</m>, an apparent misprint.</fn> immer <m>\geqq |x' - x|</m> ist, entspricht jedem Intervalle <m>(x, x')</m> der <m>x</m>-Achse ein mindestens gleich langes <m>(s_n(x') - s_n(x))</m> einer irgendwo anzunehmenden <m>s_n</m>-Achse und der obigen Summe von Intervallen <m>K'</m> der <m>x</m>-Achse eine mindestens gleich große Summe <m>K''</m> der <m>s_n</m>-Achse. Und <xref ref="faber-1910-eq-16"/> wird bewiesen sein, wenn ich zeige, daß
                 <md number="yes" xml:id="faber-1910-eq-18">
                     K'' \leqq \varepsilon^2
                 </md>
@@ -552,7 +552,7 @@
             </p>
 
             <p>
-                Funktionen <m>F(x)</m>, deren Zuwachsverhältnisse <m>\frac{F(x) - F(x')}{x - x'}</m> dem absoluten Betrage nach nicht wie bisher angenommen <m>\lt 1</m>, sondern nur unterhalb einer endlichen Schranke <m>\mathsf{A}</m> bleiben, lassen sich in der Form <m>\mathsf{A} \cdot f(x)</m> darstellen, wo <m>f(x)</m> nun wieder der Bedingung <xref ref="faber-1910-eq-8"/><!-- As printed: "(8)"; the condition meant is (11) (PDF 392) --> genügt; für solche Funktionen gilt dann an allen Stellen <m>\xi</m>, ausgenommen diejenigen einer Menge, die sich in eine abzählbare Menge von Intervallen von der Gesamtlänge <m>2\varepsilon^2</m><!-- Original: footnote * (PDF 392) --><fn xml:id="faber-1910-fn-14">Außer der Menge <m>M_1 + M_2 + \cdots</m> sind noch die Endpunkte der Intervalle <m>J_k</m> auszuschließen, was ja durch Intervalle von der Gesamtlänge <m>\varepsilon^2</m> möglich ist.</fn> einschließen läßt:
+                Funktionen <m>F(x)</m>, deren Zuwachsverhältnisse <m>\frac{F(x) - F(x')}{x - x'}</m> dem absoluten Betrage nach nicht wie bisher angenommen <m>\lt 1</m>, sondern nur unterhalb einer endlichen Schranke <m>\mathsf{A}</m> bleiben, lassen sich in der Form <m>\mathsf{A} \cdot f(x)</m> darstellen, wo <m>f(x)</m> nun wieder der Bedingung <xref ref="faber-1910-eq-11" text="custom">(11)</xref> genügt<fn xml:id="faber-1910-corrected-8">The original prints (8), an apparent typo. The condition meant is (11).</fn>; für solche Funktionen gilt dann an allen Stellen <m>\xi</m>, ausgenommen diejenigen einer Menge, die sich in eine abzählbare Menge von Intervallen von der Gesamtlänge <m>2\varepsilon^2</m><!-- Original: footnote * (PDF 392) --><fn xml:id="faber-1910-fn-14">Außer der Menge <m>M_1 + M_2 + \cdots</m> sind noch die Endpunkte der Intervalle <m>J_k</m> auszuschließen, was ja durch Intervalle von der Gesamtlänge <m>\varepsilon^2</m> möglich ist.</fn> einschließen läßt:
                 <md number="yes" xml:id="faber-1910-eq-35">
                     \frac{\overline{dy}}{dx} - \frac{dy}{\underline{dx}} \lt 12 \mathsf{A} \varepsilon.
                 </md>
@@ -818,7 +818,7 @@
             </p>
 
             <p>
-                Es sei <m>V</m> die Gesamtschwankung von <m>f(x)</m> zwischen <m>x = 0</m> und <m>x = 1</m>. Ich teile die <m>y</m><!-- As printed: "die y" (PDF 398) --> in zwei Klassen, je nachdem zu <m>x</m> eine Zahl <m>x'</m> existiert, für die
+                Es sei <m>V</m> die Gesamtschwankung von <m>f(x)</m> zwischen <m>x = 0</m> und <m>x = 1</m>. Ich teile die <m>x</m> in zwei<fn xml:id="faber-1910-corrected-9">The original prints <m>y</m>, an apparent misprint.</fn> Klassen, je nachdem zu <m>x</m> eine Zahl <m>x'</m> existiert, für die
                 <md xml:id="faber-1910-eq-55">
                     \Bigl|\frac{f(x') - f(x)}{x' - x}\Bigr| \geqq \frac{V}{\varepsilon} \tag{55}
                 </md>
@@ -851,7 +851,7 @@
                 <md xml:id="faber-1910-eq-59">
                     \lim_{x' = x} \Bigl|\frac{f(x') - f(x)}{x' - x}\Bigr| \lt \frac{V}{\varepsilon}. \tag{59}
                 </md>
-                Die Punkte <m>x</m>, für die <m>\bigl|\frac{dy}{dx}\bigr| = \infty</m> ist, gehören daher alle den Intervallen <m>M_1, M_2, \cdots</m> an, deren Gesamtlange<!-- As printed: "Gesamtlange" without the umlaut (PDF 399) --> <m>\leqq \varepsilon</m> ist; damit ist unsere Behauptung bewiesen, daß die Mengen der Stellen <m>x</m>, für die <m>\bigl|\frac{dy}{dx}\bigr| = \infty</m> ist, vom Maße Null ist.
+                Die Punkte <m>x</m>, für die <m>\bigl|\frac{dy}{dx}\bigr| = \infty</m> ist, gehören daher alle den Intervallen <m>M_1, M_2, \cdots</m> an, deren Gesamtlänge<fn xml:id="faber-1910-corrected-10">The original prints <q>Gesamtlange</q>, an apparent typo.</fn> <m>\leqq \varepsilon</m> ist; damit ist unsere Behauptung bewiesen, daß die Mengen der Stellen <m>x</m>, für die <m>\bigl|\frac{dy}{dx}\bigr| = \infty</m> ist, vom Maße Null ist.
             </p>
         </subsection>
 
@@ -914,9 +914,9 @@
                 <md xml:id="faber-1910-eq-64">
                     |F_{n'}(x) - F_{n''}(x)| \tag{64}
                 </md>
-                Läßt sich <m>x</m> als Bruch mit dem Nenner <m>2^N</m> darstellen, so ist diese Differenz offenbar Null, da dann <m>F_N(x) = F_{N+1}(x) = \cdots = f(x)</m> ist. Liegt aber <m>x</m> zwischen <m>\frac{k}{2^N}</m> und <m>\frac{k + 1}{2^N}</m>, so ist die Differenz <xref ref="faber-1910-eq-64" text="custom">(65)</xref><!-- As printed: "(65)"; the difference meant is (64) (PDF 400) --> offenbar kleiner als
+                Läßt sich <m>x</m> als Bruch mit dem Nenner <m>2^N</m> darstellen, so ist diese Differenz offenbar Null, da dann <m>F_N(x) = F_{N+1}(x) = \cdots = f(x)</m> ist. Liegt aber <m>x</m> zwischen <m>\frac{k}{2^N}</m> und <m>\frac{k + 1}{2^N}</m>, so ist die Differenz <xref ref="faber-1910-eq-64" text="custom">(64)</xref> offenbar kleiner<fn xml:id="faber-1910-corrected-11">The original prints (65), an apparent typo. The difference meant is (64).</fn> als<fn xml:id="faber-1910-corrected-12">The original prints <m>2^N</m> in the first factor, an apparent misprint. The equality that follows needs it.</fn>
                 <md>
-                    <mrow>f\Bigl(\frac{k + 1}{2^N}\Bigr) - f\Bigl(\frac{k}{2^N}\Bigr) \amp \lt 2^N (1 + |\alpha_0|)(1 + |\alpha_1|)(1 + \overline{\alpha}_2)(1 + \overline{\alpha}_3) \cdots (1 + \overline{\alpha}_{N-1})</mrow>
+                    <mrow>f\Bigl(\frac{k + 1}{2^N}\Bigr) - f\Bigl(\frac{k}{2^N}\Bigr) \amp \lt 2^{-N} (1 + |\alpha_0|)(1 + |\alpha_1|)(1 + \overline{\alpha}_2)(1 + \overline{\alpha}_3) \cdots (1 + \overline{\alpha}_{N-1})</mrow>
                     <mrow>\amp = \Bigl(1 - \frac{1 - |\alpha_0|}{2}\Bigr)\Bigl(1 - \frac{1 - |\alpha_1|}{2}\Bigr)\Bigl(1 - \frac{1 - \overline{\alpha}_2}{2}\Bigr) \cdots \Bigl(1 - \frac{1 - \overline{\alpha}_{N-1}}{2}\Bigr)</mrow>
                     <mrow>\amp \lt \varepsilon \text{ für genügend großes } N,</mrow>
                 </md>
@@ -930,7 +930,7 @@
             </p>
 
             <p>
-                Setzt man sämtliche <m>\alpha_\nu</m> (<m>\nu = 0, 1, \cdots</m>) gleich <em>einer</em> Zahl <m>\alpha</m> zwischen Null und Eins, die Grenzen ausgeschlossen, so sind die Bedingungen <xref ref="faber-1910-eq-62-second" text="custom">(62)</xref>, <xref ref="faber-1910-eq-63" text="custom">(63)</xref> offenbar erfüllt und man erhält eine stetige Kurve <m>y = f(x)</m>, die monoton zunimmt, also sicher auch rektifizierbar ist. Daß es Stellen <m>x</m> gibt, an denen ein bestimmter Differentialquotient <m>\frac{dy}{dx}</m>, ja sogar solche, an denen ein endlicher Differentalquotient<!-- As printed: "Differentalquotient" (PDF 401) --> existiert, folgt aus dem<!-- As printed: "dem" (PDF 401) --> Entwickelungen der beiden letzten Paragraphen. Ich zeige nun, <em>daß <m>\frac{dy}{dx}</m> nur die zwei Werte 0 und <m>+ \infty</m> annehmen kann; dabei ist die Kurve <m>y = f(x)</m> in keinem noch so kleinen Intervall der X-Achse parallel, noch auch je unstetig (der Y-Achse parallel).</em>
+                Setzt man sämtliche <m>\alpha_\nu</m> (<m>\nu = 0, 1, \cdots</m>) gleich <em>einer</em> Zahl <m>\alpha</m> zwischen Null und Eins, die Grenzen ausgeschlossen, so sind die Bedingungen <xref ref="faber-1910-eq-62-second" text="custom">(62)</xref>, <xref ref="faber-1910-eq-63" text="custom">(63)</xref> offenbar erfüllt und man erhält eine stetige Kurve <m>y = f(x)</m>, die monoton zunimmt, also sicher auch rektifizierbar ist. Daß es Stellen <m>x</m> gibt, an denen ein bestimmter Differentialquotient <m>\frac{dy}{dx}</m>, ja sogar solche, an denen ein endlicher Differentialquotient<fn xml:id="faber-1910-corrected-13">The original prints <q>Differentalquotient</q>, an apparent typo.</fn> existiert, folgt aus den Entwickelungen<fn xml:id="faber-1910-corrected-14">The original prints <q>dem</q>, an apparent typo.</fn> der beiden letzten Paragraphen. Ich zeige nun, <em>daß <m>\frac{dy}{dx}</m> nur die zwei Werte 0 und <m>+ \infty</m> annehmen kann; dabei ist die Kurve <m>y = f(x)</m> in keinem noch so kleinen Intervall der X-Achse parallel, noch auch je unstetig (der Y-Achse parallel).</em>
             </p>
 
             <p>
@@ -1194,11 +1194,10 @@
             </theorem>
 
             <p>
-                Durch eine elementare Rechnung bringt man <m>T_N(R_n(x))</m> in die Form
+                Durch eine elementare Rechnung bringt man <m>T_N(R_n(x))</m> in die Form<fn xml:id="faber-1910-corrected-15">The original prints no closing parenthesis in the second term, an apparent typo.</fn>
                 <md xml:id="faber-1910-eq-85">
-                    T_N(R_n(x)) = \frac{1}{\pi} \int_0^{\frac{\pi}{2}} \frac{\sin(2N + 1)t}{\sin t} [R_n(x + 2t) + R_n(x - 2t] \, dt. \tag{85}
+                    T_N(R_n(x)) = \frac{1}{\pi} \int_0^{\frac{\pi}{2}} \frac{\sin(2N + 1)t}{\sin t} [R_n(x + 2t) + R_n(x - 2t)] \, dt. \tag{85}
                 </md>
-                <!-- As printed: the parenthesis after x - 2t is missing (PDF 408). -->
                 Die <em>gleichmäßige</em> Konvergenz von <m>\lim_{n = \infty} T_N(R_n(x))</m> nach Null für alle <m>x</m> eines Intervalls ist notwendig und hinreichend für die <em>gleichmäßige</em> Konvergenz der Fourierschen Reihe von <m>f(x)</m> für das betreffende Intervall.
             </p>
 
@@ -1230,17 +1229,16 @@
                 <md>
                     |f(\xi + h) - f(\xi)| \geqq m_n;
                 </md>
-                andererseits ist <m>|h| \lt \frac{1}{2^n}</m>, also <m>{}^2\!\log \frac{1}{|h|} > n</m>; demnach
+                andererseits ist <m>|h| \lt \frac{1}{2^n}</m>, also <m>{}^2\!\log \frac{1}{|h|} > n</m>; demnach<fn xml:id="faber-1910-corrected-16">The original prints <m>f(h)</m>, an apparent misprint.</fn>
                 <md xml:id="faber-1910-eq-88">
-                    |f(\xi + h) - f(h)| \, {}^2\!\log \frac{1}{|h|} > n \cdot m_n. \tag{88}
+                    |f(\xi + h) - f(\xi)| \, {}^2\!\log \frac{1}{|h|} > n \cdot m_n. \tag{88}
                 </md>
-                <!-- As printed: f(h) for f(xi), here and in (89) (PDF 409). -->
             </p>
 
             <p>
-                Die Bedingung <xref ref="faber-1910-eq-84" text="custom">(84)</xref> wird sicher erfüllt sein, wenn <em>gleichmäßig</em> für alle dyadisch rationalen <m>\xi</m>
+                Die Bedingung <xref ref="faber-1910-eq-84" text="custom">(84)</xref> wird sicher erfüllt sein, wenn <em>gleichmäßig</em> für alle dyadisch rationalen <m>\xi</m><fn xml:id="faber-1910-corrected-17">The original prints <m>\infty</m> in below the limit sign, an apparent misprint.</fn><fn xml:id="faber-1910-corrected-18">The original prints <m>f(h)</m>, an apparent misprint.</fn>
                 <md xml:id="faber-1910-eq-89">
-                    \lim_{h = \infty} |f(\xi + h) - f(h)| \, {}^2\!\log \frac{1}{|h|} = 0 \tag{89}
+                    \lim_{h = 0} |f(\xi + h) - f(\xi)| \, {}^2\!\log \frac{1}{|h|} = 0 \tag{89}
                 </md>
                 <!-- As printed: "h = \infty" under the lim, here and in the next display (PDF 409); the footnote mark *) stands at the end of the display. -->
                 <!-- Original: footnote * (PDF 409), its mark at the end of display (89) --><fn xml:id="faber-1910-fn-25">Natürlich kann hier und im folgenden <m>{}^2\!\log</m> durch <m>{}^a\!\log</m> ersetzt werden, wenn nur <m>a > 1</m> ist.</fn>
@@ -1251,9 +1249,9 @@
             <theorem xml:id="faber-1910-satz-lipschitz-dini">
                 <statement>
                     <p>
-                        Die Fouriersche Reihe der stetigen periodischen Funktion <m>f(x)</m> konvergiert gleichmäßig für alle <m>x</m>, wenn gleichmäßig für alle <m>x</m>
+                        Die Fouriersche Reihe der stetigen periodischen Funktion <m>f(x)</m> konvergiert gleichmäßig für alle <m>x</m>, wenn gleichmäßig für alle <m>x</m><fn xml:id="faber-1910-corrected-19">The original prints <m>\infty</m> in below the limit sign, an apparent misprint.</fn>
                         <md>
-                            \lim_{h = \infty} |f(x + h) - f(x)| \, {}^2\!\log \frac{1}{|h|} = 0
+                            \lim_{h = 0} |f(x + h) - f(x)| \, {}^2\!\log \frac{1}{|h|} = 0
                         </md>
                         ist.
                     </p>
@@ -1270,7 +1268,7 @@
             <theorem xml:id="faber-1910-satz-lipschitz-dini-intervall">
                 <statement>
                     <p>
-                        Die Fouriersche Reihe für die stetige periodische Funktion <m>f(x)</m> konvergiert gleichmäßig für alle <m>x</m>, die der Ungleichung <m>b \leqq x \leqq a</m> genügen, wenn für alle <m>x</m>, die der Ungleichung <m>b - \delta \leqq x \leqq a + \delta</m> genügen, gleichmäßig <m>\lim_{h = 0} |f(x) + h) - f(x)| \, {}^2\!\log \frac{1}{|h|} = 0</m><!-- As printed: "f(x) + h)" (PDF 410) --> ist (<m>\delta > 0</m> beliebig).
+                        Die Fouriersche Reihe für die stetige periodische Funktion <m>f(x)</m> konvergiert gleichmäßig für alle <m>x</m>, die der Ungleichung <m>b \leqq x \leqq a</m> genügen, wenn für alle <m>x</m>, die der Ungleichung <m>b - \delta \leqq x \leqq a + \delta</m> genügen, gleichmäßig <m>\lim_{h = 0} |f(x + h) - f(x)| \, {}^2\!\log \frac{1}{|h|} = 0</m><fn xml:id="faber-1910-corrected-20">The original prints a closing parenthesis after <m>x</m>, an apparent misprint.</fn> ist (<m>\delta > 0</m> beliebig).
                     </p>
                 </statement>
             </theorem>
@@ -1485,11 +1483,10 @@
                 <md xml:id="faber-1910-eq-108">
                     |t_N(\varphi(x))| \tag{108}
                 </md>
-                unterhalb der endlichen Grenze <m>G</m>, also auch
+                unterhalb der endlichen Grenze <m>G</m>, also auch<fn xml:id="faber-1910-corrected-21">The original prints no opening bar in the third member, an apparent typo.</fn>
                 <md xml:id="faber-1910-eq-109">
-                    |T_N(\varphi(x))| = |\varphi(x) - t_N(\varphi(x))| \lt |\varphi(x)| + t_N(\varphi(x))| \lt 2G. \tag{109}
+                    |T_N(\varphi(x))| = |\varphi(x) - t_N(\varphi(x))| \lt |\varphi(x)| + |t_N(\varphi(x))| \lt 2G. \tag{109}
                 </md>
-                <!-- As printed: the bar before t_N in the third member is missing (PDF 416). -->
                 Ist nämlich <m>N > 2^{n^2}(1 + \alpha)</m>, so ist
                 <md xml:id="faber-1910-eq-110">
                     |t_N(\varphi(x))| \lt |t_N(\varphi(0))|, \tag{110}
@@ -1547,11 +1544,10 @@
             </p>
 
             <p>
-                Setzt man andererseits
+                Setzt man andererseits<fn xml:id="faber-1910-corrected-22">The original prints <m>n^2</m> on the line, an apparent misprint.</fn>
                 <md>
-                    N = 2n^2,
+                    N = 2^{n^2},
                 </md>
-                <!-- As printed: "2n^2" with n on the line (2^{n^2} is meant) (PDF 418). -->
                 so bleibt an der Stelle <m>x_n</m>
                 <md>
                     t_N(\Phi_2(x_n))
@@ -1572,7 +1568,7 @@
             </p>
 
             <p>
-                Da <m>|t_N(\varphi(x))| \leqq T_N(\varphi(x))| + 1</m><!-- As printed: the first bar before T_N is missing (PDF 418). --> ist, genügt es zu zeigen, daß <m>|T_N(\varphi(x))|</m> höchstens von der Größenordnung <m>n</m> ist, falls <m>|x| > \frac{1}{2^{n-1}}</m> ist.
+                Da <m>|t_N(\varphi(x))| \leqq |T_N(\varphi(x))| + 1</m><fn xml:id="faber-1910-corrected-23">The original prints no opening bar, an apparent typo.</fn> ist, genügt es zu zeigen, daß <m>|T_N(\varphi(x))|</m> höchstens von der Größenordnung <m>n</m> ist, falls <m>|x| > \frac{1}{2^{n-1}}</m> ist.
             </p>
 
             <!-- page 415 (PDF 419) -->
@@ -1690,11 +1686,10 @@
                 <md xml:id="faber-1910-eq-125">
                     \begin{aligned} \alpha_\nu \amp = \frac{2}{M} \sum_{i=0}^{M-1} f\Bigl(\frac{2i\pi}{M}\Bigr) \cos \frac{2i\nu\pi}{M} \\ \beta_\nu \amp = \frac{2}{M} \sum_{i=0}^{M-1} f\Bigl(\frac{2i\pi}{M}\Bigr) \sin \frac{2i\nu\pi}{M}. \end{aligned} \tag{125}
                 </md>
-                Ist die Reihe der Fourier-Koeffizienten von <m>f(x)</m> absolut konvergent, so ergibt eine leichte Rechnung
+                Ist die Reihe der Fourier-Koeffizienten von <m>f(x)</m> absolut konvergent, so ergibt eine leichte Rechnung<fn xml:id="faber-1910-corrected-24">The original prints <m>1</m> in the last term, an apparent misprint.</fn>
                 <md xml:id="faber-1910-eq-126">
-                    \begin{aligned} \alpha_\nu \amp = a_\nu + a_{M-\nu} + a_{M+\nu} + a_{2M-\nu} + a_{2M+\nu} + \cdots + a_{qM-\nu} + a_{qM+\nu} + \cdots \\ \beta_\nu \amp = b_\nu - b_{M-\nu} + b_{M+\nu} - b_{2M-\nu} + b_{2M+\nu} - \cdots - b_{qM-\nu} + b_{qM+1} - \cdots \end{aligned} \tag{126}
+                    \begin{aligned} \alpha_\nu \amp = a_\nu + a_{M-\nu} + a_{M+\nu} + a_{2M-\nu} + a_{2M+\nu} + \cdots + a_{qM-\nu} + a_{qM+\nu} + \cdots \\ \beta_\nu \amp = b_\nu - b_{M-\nu} + b_{M+\nu} - b_{2M-\nu} + b_{2M+\nu} - \cdots - b_{qM-\nu} + b_{qM+\nu} - \cdots \end{aligned} \tag{126}
                 </md>
-                <!-- As printed: "b_{qM+1}" at the end of the second line (PDF 422). -->
                 Nur falls <m>M = 2N</m> ist, ist <m>\alpha_N</m> gleich der Hälfte des durch Formel <xref ref="faber-1910-eq-126" text="custom">(126)</xref> gelieferten Wertes, also:
                 <md xml:id="faber-1910-eq-127">
                     \alpha_N = a_N + a_{3N} + a_{5N} + \cdots \tag{127}
@@ -1713,11 +1708,10 @@
                         <md>
                             \frac{|a_0|}{2} + |a_1| + |a_2| + \cdots + |b_1| + |b_2| + \cdots
                         </md>
-                        <em>absolut</em>, so ist die Differenz
+                        <em>absolut</em>, so ist die Differenz<fn xml:id="faber-1910-corrected-25">The original prints <m>b_{N+2}</m> in the second term, an apparent misprint.</fn>
                         <md xml:id="faber-1910-eq-128">
-                            |J_N(f(x)) - T_N f(x)| \lt |a_{N+1}| + |b_{N+2}| + \cdots + |b_{N+1}| + |b_{N+2}| + \cdots, \tag{128}
+                            |J_N(f(x)) - T_N f(x)| \lt |a_{N+1}| + |a_{N+2}| + \cdots + |b_{N+1}| + |b_{N+2}| + \cdots, \tag{128}
                         </md>
-                        <!-- As printed: "|b_{N+2}|" as the second term (PDF 422). -->
                         also
                         <md xml:id="faber-1910-eq-129">
                             |J_N(f(x)) - f(x)| \lt 2(|a_{N+1}| + |a_{N+2}| + \cdots + |b_{N+1}| + |b_{N+2}| + \cdots) \tag{129}
@@ -1842,14 +1836,14 @@
             </p>
 
             <p>
-                Da also von den drei Gliedern der rechten Seite von <xref ref="faber-1910-eq-137" text="custom">(137)</xref> zwei mit <m>\frac{1}{N}</m> beliebig klein werden, immer das Bestehen von <xref ref="faber-1910-eq-138" text="custom">(138)</xref>, <xref ref="faber-1910-eq-139" text="custom">139)</xref><!-- As printed: "139)" without its opening parenthesis (PDF 425) --> vorausgesetzt, ist die für die Konvergenz der Interpolation notwendige und hinreichende Bedingung <xref ref="faber-1910-eq-136" text="custom">(136)</xref> äquivalent mit
+                Da also von den drei Gliedern der rechten Seite von <xref ref="faber-1910-eq-137" text="custom">(137)</xref> zwei mit <m>\frac{1}{N}</m> beliebig klein werden, immer das Bestehen von <xref ref="faber-1910-eq-138" text="custom">(138)</xref>, <xref ref="faber-1910-eq-139" text="custom">(139)</xref> vorausgesetzt<fn xml:id="faber-1910-corrected-26">The original prints <q>139)</q>, an apparent typo.</fn>, ist die für die Konvergenz der Interpolation notwendige und hinreichende Bedingung <xref ref="faber-1910-eq-136" text="custom">(136)</xref> äquivalent mit
                 <md xml:id="faber-1910-eq-141">
                     \lim_{\substack{n = \infty \\ N = \infty}} J_N(R_n(x)) = 0. \tag{141}
                 </md>
             </p>
 
             <p>
-                Ist <m>m_n</m> das Maximum von <m>|R_n(x)|</m>, so ist <m>|J_N(R_n(x))|</m> höchstens von der Größenodnung<!-- As printed: "Größenodnung" (PDF 425) --> <m>m_n \cdot \log N</m> oder <m>n \cdot m_n</m>.
+                Ist <m>m_n</m> das Maximum von <m>|R_n(x)|</m>, so ist <m>|J_N(R_n(x))|</m> höchstens von der Größenordnung<fn xml:id="faber-1910-corrected-27">The original prints <q>Größenodnung</q>, an apparent typo.</fn> <m>m_n \cdot \log N</m> oder <m>n \cdot m_n</m>.
             </p>
 
             <p>
@@ -2049,7 +2043,7 @@
                 <md xml:id="faber-1910-eq-153">
                     \Psi(x) = \sum_{\nu=1}^{\infty} \frac{1}{\log N_\nu} \psi_{N_\nu}(x), \tag{153}
                 </md>
-                wo die Funktionen <m>\psi</m> durch (151), <xref ref="faber-1910-eq-151p" text="custom">(151')</xref> definiert sind, und unterwerfe die <m>N_\nu</m> (<m>0 = 1, 2, \cdots</m>)<!-- As printed: "0 = 1, 2, ..." for "nu = 1, 2, ..." (PDF 430) --> folgenden drei Bedingungen:
+                wo die Funktionen <m>\psi</m> durch (151), <xref ref="faber-1910-eq-151p" text="custom">(151')</xref> definiert sind, und unterwerfe die <m>N_\nu</m> (<m>\nu = 1, 2, \cdots</m>) folgenden<fn xml:id="faber-1910-corrected-28">The original prints <m>0</m>, an apparent misprint.</fn> drei Bedingungen:
                 <ol marker="1)">
                     <li><p><m>\sum_{\nu=1}^{\infty} \frac{1}{\log N_\nu}</m> konvergiert.</p></li>
                     <li><p><m>i_{N_m}\Bigl[\sum_{\nu=m+1}^{\infty} \frac{1}{\log N_\nu} \psi_{N_\nu}(x)\Bigr]</m> wird gleichmäßig für alle <m>x</m> mit <m>\frac{1}{m}</m> beliebig klein.</p>
@@ -2191,7 +2185,7 @@
             </p>
 
             <p>
-                Wir haben bisher das singuläre Verhalten (Divergenz oder ungleichmäßige Konvergenz) nur an der einen Stelle <m>x = \pi</m> erzielt; es hat aber gar keine Schwierigkeit, stetige Funktionen herzustellen, bei denen an irgend einer abzählbaren Menge von Stellen die trigonometrische Interpolation divergiert; man kann nämlich die Funktionen <m>f_N(x)</m> in genau der gleichen Weise zur Kondensation der Singularitäten verwenden, wie es im sechsten Paragraphen mit den <m>\varphi_\nu(x)</m> geschehen ist; der Nerv des Beweises ist eben, daß es gelingt, unendlich viele Funktionen <m>c_\nu \psi_\nu(x)</m> (<m>x = 1, 2, \cdots</m>)<!-- As printed: "x = 1, 2, ..." (PDF 434) --> zu bilden, so daß an einer vorgeschriebenen Stelle <m>x'</m>: <m>i_\nu(c_\nu \psi_\nu(x'))</m> mit <m>\nu</m> unendlich groß wird oder wenigstens oberhalb einer endlichen Grenze bleibt. Dazu ist aber nach dem <xref ref="faber-1910-eq-150" text="custom">S. 425</xref> Bemerkten hinreichend, daß es unendlich viele Zahlen <m>\nu</m> gibt, derart, daß <m>x' = 2\pi \frac{k + \vartheta}{\nu}</m> ist, wo
+                Wir haben bisher das singuläre Verhalten (Divergenz oder ungleichmäßige Konvergenz) nur an der einen Stelle <m>x = \pi</m> erzielt; es hat aber gar keine Schwierigkeit, stetige Funktionen herzustellen, bei denen an irgend einer abzählbaren Menge von Stellen die trigonometrische Interpolation divergiert; man kann nämlich die Funktionen <m>f_N(x)</m> in genau der gleichen Weise zur Kondensation der Singularitäten verwenden, wie es im sechsten Paragraphen mit den <m>\varphi_\nu(x)</m> geschehen ist; der Nerv des Beweises ist eben, daß es gelingt, unendlich viele Funktionen <m>c_\nu \psi_\nu(x)</m> (<m>\nu = 1, 2, \cdots</m>) zu bilden<fn xml:id="faber-1910-corrected-29">The original prints <m>x</m>, an apparent misprint.</fn>, so daß an einer vorgeschriebenen Stelle <m>x'</m>: <m>i_\nu(c_\nu \psi_\nu(x'))</m> mit <m>\nu</m> unendlich groß wird oder wenigstens oberhalb einer endlichen Grenze bleibt. Dazu ist aber nach dem <xref ref="faber-1910-eq-150" text="custom">S. 425</xref> Bemerkten hinreichend, daß es unendlich viele Zahlen <m>\nu</m> gibt, derart, daß <m>x' = 2\pi \frac{k + \vartheta}{\nu}</m> ist, wo
                 <md>
                     0 \lt \vartheta' \leqq \vartheta \leqq 1 - \vartheta' \lt 1
                 </md>
@@ -2225,7 +2219,7 @@
             </p>
 
             <p>
-                Eine genauere Unsersuchung<!-- As printed: "Unsersuchung" (PDF 435) --> der Frage zeigt jedoch, daß die beiden Probleme, nämlich eine stetige Funktion in eine Fouriersche Reihe zu entwickeln oder sie als Grenzwert der trigonometrischen Interpolationsformel <xref ref="faber-1910-eq-130" text="custom">(130)</xref> darzustellen, wesentlich voneinander verschieden sind insofern, als die eine dieser Darstellungsformen konvergieren kann, während die andere divergiert.
+                Eine genauere Untersuchung<fn xml:id="faber-1910-corrected-30">The original prints <q>Unsersuchung</q>, an apparent typo.</fn> der Frage zeigt jedoch, daß die beiden Probleme, nämlich eine stetige Funktion in eine Fouriersche Reihe zu entwickeln oder sie als Grenzwert der trigonometrischen Interpolationsformel <xref ref="faber-1910-eq-130" text="custom">(130)</xref> darzustellen, wesentlich voneinander verschieden sind insofern, als die eine dieser Darstellungsformen konvergieren kann, während die andere divergiert.
             </p>
 
             <p>
@@ -2243,11 +2237,10 @@
 
             <!-- page 432 (PDF 436) -->
             <p>
-                Wir haben im vorigen Paragraphen, indem wir von gewissen Funktionen <m>f_N(x)</m> ausgingen, stetige Funktionen <m>\Psi_1(x)</m> konstruiert, deren trigonometrische Interpolation an irgend einer abzählbaren Menge von Stellen divergierte, auch solche Funktionen <m>\Psi_1(x)</m>, deren trigonometrische Interpolation überall konvergierte, jedoch ungleichmäßig in der Umgebung aller Stellen, die einer abzählbaren, nirgends dichten Menge angehören. Unter den zur Konstruktion benötigten Funktionen <m>f_M(x)</m> hatte man im allgemeinen noch die Wahl zwischen mehreren Beispielen (151); immer jedoch war es gestattet, für <m>f_M(x)</m> die Funktion <xref ref="faber-1910-eq-151c" text="custom">(151c)</xref> zu wählen, die folgendermaßen definiert war:
+                Wir haben im vorigen Paragraphen, indem wir von gewissen Funktionen <m>f_N(x)</m> ausgingen, stetige Funktionen <m>\Psi_1(x)</m> konstruiert, deren trigonometrische Interpolation an irgend einer abzählbaren Menge von Stellen divergierte, auch solche Funktionen <m>\Psi_1(x)</m>, deren trigonometrische Interpolation überall konvergierte, jedoch ungleichmäßig in der Umgebung aller Stellen, die einer abzählbaren, nirgends dichten Menge angehören. Unter den zur Konstruktion benötigten Funktionen <m>f_M(x)</m> hatte man im allgemeinen noch die Wahl zwischen mehreren Beispielen (151); immer jedoch war es gestattet, für <m>f_M(x)</m> die Funktion <xref ref="faber-1910-eq-151c" text="custom">(151c)</xref> zu wählen, die folgendermaßen definiert war:<fn xml:id="faber-1910-corrected-31">The original prints <m>\frac{4k\pi}{M}</m> in the second line, an apparent misprint.</fn>
                 <md xml:id="faber-1910-eq-169">
-                    \begin{aligned} \amp f_M(x) = \Bigl(\sin^2 \frac{Mx}{4}\Bigr)^{M^3} \cos \frac{x}{2} \amp \amp \text{für } 0 \leqq x \leqq \frac{4k\pi}{M}, \quad \text{wo } k = \Bigl[\frac{M}{\lg M}\Bigr] \\ \amp f_M(x) = -\Bigl(\sin^2 \frac{Mx}{4}\Bigr)^{M^3} \cos \frac{x}{2} \amp \amp \text{,,}\quad 0 \geqq x \geqq \frac{4k\pi}{M} \\ \amp f_M(x) \equiv 0 \amp \amp \text{,,}\quad \Bigl|\frac{4k\pi}{M}\Bigr| \leqq |x| \leqq \pi. \end{aligned} \tag{169}
+                    \begin{aligned} \amp f_M(x) = \Bigl(\sin^2 \frac{Mx}{4}\Bigr)^{M^3} \cos \frac{x}{2} \amp \amp \text{für } 0 \leqq x \leqq \frac{4k\pi}{M}, \quad \text{wo } k = \Bigl[\frac{M}{\lg M}\Bigr] \\ \amp f_M(x) = -\Bigl(\sin^2 \frac{Mx}{4}\Bigr)^{M^3} \cos \frac{x}{2} \amp \amp \text{,,}\quad 0 \geqq x \geqq -\frac{4k\pi}{M} \\ \amp f_M(x) \equiv 0 \amp \amp \text{,,}\quad \Bigl|\frac{4k\pi}{M}\Bigr| \leqq |x| \leqq \pi. \end{aligned} \tag{169}
                 </md>
-                <!-- The ditto marks ("für") are printed as low double commas; the lower limit of the second line is printed "4kpi/M" without its minus sign (PDF 436). -->
             </p>
 
             <p>
@@ -2263,16 +2256,15 @@
             </p>
 
             <p>
-                Da die Gesamtschwankung <m>V</m> von <m>f_M(x \pm 2t)</m> zwischen <m>t = 0</m> und <m>t = \delta</m> unterhalb einer von <m>M</m> und <m>x</m> unabhängigen Grenze bleibt, beweist man leicht, daß auch <m>\Bigl|\int_0^\delta\Bigr|</m> unterhalb einer endlichen Grenze bleibt; man hat nur die <xref ref="faber-1910-eq-91" text="custom">S. 406<ndash/>407</xref> bei einem ähnlichen Beweise gemachten Schlüsse zu wiederholen<!-- Original: footnote * (PDF 436) --><fn xml:id="faber-1910-fn-31">Die Bezeichnung von <xref ref="faber-1910-eq-91" text="custom">S. 406<ndash/>407</xref> ist hier folgendermaßen zu verändern. Man lese <m>f_M</m> statt <m>R_n</m>, ferner kanu<!-- As printed: "kanu" (PDF 436) --> man <m>k_n = 1</m> setzen, ebenso <m>m_n</m>; man vgl. dann insbesondere <xref ref="faber-1910-eq-93ppp" text="custom">(93''')</xref>.</fn>, und zu beachten, daß man hier nur das Endlichbleiben, nicht wie dort das Unendlichkleinwerden des Integrals zu beweisen hat.
+                Da die Gesamtschwankung <m>V</m> von <m>f_M(x \pm 2t)</m> zwischen <m>t = 0</m> und <m>t = \delta</m> unterhalb einer von <m>M</m> und <m>x</m> unabhängigen Grenze bleibt, beweist man leicht, daß auch <m>\Bigl|\int_0^\delta\Bigr|</m> unterhalb einer endlichen Grenze bleibt; man hat nur die <xref ref="faber-1910-eq-91" text="custom">S. 406<ndash/>407</xref> bei einem ähnlichen Beweise gemachten Schlüsse zu wiederholen<!-- Original: footnote * (PDF 436) --><fn xml:id="faber-1910-fn-31">Die Bezeichnung von <xref ref="faber-1910-eq-91" text="custom">S. 406<ndash/>407</xref> ist hier folgendermaßen zu verändern. Man lese <m>f_M</m> statt <m>R_n</m>, ferner kann man <m>k_n = 1</m> setzen, ebenso <m>m_n</m>; man vgl. dann insbesondere <xref ref="faber-1910-eq-93ppp" text="custom">(93''')</xref>.</fn><fn xml:id="faber-1910-corrected-32">The original prints <q>kanu</q>, an apparent typo.</fn>, und zu beachten, daß man hier nur das Endlichbleiben, nicht wie dort das Unendlichkleinwerden des Integrals zu beweisen hat.
             </p>
 
             <!-- page 433 (PDF 437) -->
             <p>
-                Das zweite Integral <m>\Bigl|\int_\delta^{\frac{\pi}{2}}\Bigr|</m> ist kleiner als
+                Das zweite Integral <m>\Bigl|\int_\delta^{\frac{\pi}{2}}\Bigr|</m> ist kleiner als<fn xml:id="faber-1910-corrected-33">The original prints <m>f_M(x - 2)t</m> in the first integral, an apparent misprint.</fn>
                 <md>
-                    \frac{1}{\sin \delta} \int_\delta^{\frac{\pi}{2}} (|f_M(x + 2t)| + |f_M(x - 2)t|)\, dt \lt \frac{\pi}{2\delta} \int_\delta^{\frac{\pi}{2}} (|f_M(x + 2t)| + |f_M(x - 2t)|)\, dt;
+                    \frac{1}{\sin \delta} \int_\delta^{\frac{\pi}{2}} (|f_M(x + 2t)| + |f_M(x - 2t)|)\, dt \lt \frac{\pi}{2\delta} \int_\delta^{\frac{\pi}{2}} (|f_M(x + 2t)| + |f_M(x - 2t)|)\, dt;
                 </md>
-                <!-- As printed: "|f_M(x-2)t|" in the first integral; no label (171) is printed anywhere, the run goes from (170) to (172) (PDF 437). -->
                 ich betrachte nur
                 <md xml:id="faber-1910-eq-172">
                     \frac{\pi}{2\delta} \int_\delta^{\frac{\pi}{2}} |f_M(x + 2t)|\, dt \tag{172}
@@ -2392,11 +2384,10 @@
             </p>
 
             <p>
-                Es ist
+                Es ist<fn xml:id="faber-1910-corrected-34">The original prints <m>k=1</m> in the last sum, an apparent misprint.</fn>
                 <md xml:id="faber-1910-eq-180">
-                    \begin{aligned} i_{N_k}(\mathsf{Z}(x)) \amp = \sum_{\nu=1}^{k-1} i_{N_k}\Bigl(\frac{1}{n_\nu^2} \xi_{n_\nu}(x)\Bigr) + i_{N_k}\Bigl(\frac{1}{n_k^2} \xi_{n_k}(x)\Bigr) + i_{N_k}\Bigl(\sum_{k=1}^{\infty} \frac{1}{n_\nu^2} \xi_{n_\nu}(x)\Bigr) \\ \amp = S_1 \qquad\qquad\qquad\qquad + S_2 \qquad\qquad\qquad + S_3. \end{aligned} \tag{180}
+                    \begin{aligned} i_{N_k}(\mathsf{Z}(x)) \amp = \sum_{\nu=1}^{k-1} i_{N_k}\Bigl(\frac{1}{n_\nu^2} \xi_{n_\nu}(x)\Bigr) + i_{N_k}\Bigl(\frac{1}{n_k^2} \xi_{n_k}(x)\Bigr) + i_{N_k}\Bigl(\sum_{\nu=k+1}^{\infty} \frac{1}{n_\nu^2} \xi_{n_\nu}(x)\Bigr) \\ \amp = S_1 \qquad\qquad\qquad\qquad + S_2 \qquad\qquad\qquad + S_3. \end{aligned} \tag{180}
                 </md>
-                <!-- As printed: the lower limit of the last sum reads "k = 1" (k + 1 is meant) (PDF 440). -->
             </p>
 
             <p>
@@ -2481,7 +2472,7 @@
             </tabular>
 
             <p>
-                uud<!-- As printed: "uud" (PDF 442) --> zwar darf bei dem Kombinationen 1), 3), 4), 5), 6), 7), 9) <m>\nu</m> in den zu bildenden Grenzwerten <m>T_\nu(f(x))</m>, <m>J_\nu(f(x))</m> sämtliche ganzzahligen Werte durchlaufen, während das Vorhandensein der Möglichkeiten 2), 8) bei stetigen Funktionen nur unter der Einschränkung bewiesen ist, daß <m>\nu</m> eine passende Reihe ganzer Zahlen <m>n_1, n_2, \cdots</m> durchläuft.
+                und<fn xml:id="faber-1910-corrected-35">The original prints <q>uud</q>, an apparent typo.</fn> zwar darf bei den Kombinationen<fn xml:id="faber-1910-corrected-36">The original prints <q>dem</q>, an apparent typo.</fn> 1), 3), 4), 5), 6), 7), 9) <m>\nu</m> in den zu bildenden Grenzwerten <m>T_\nu(f(x))</m>, <m>J_\nu(f(x))</m> sämtliche ganzzahligen Werte durchlaufen, während das Vorhandensein der Möglichkeiten 2), 8) bei stetigen Funktionen nur unter der Einschränkung bewiesen ist, daß <m>\nu</m> eine passende Reihe ganzer Zahlen <m>n_1, n_2, \cdots</m> durchläuft.
             </p>
         </subsection>
 
@@ -2561,7 +2552,7 @@
                 <md xml:id="faber-1910-eq-186">
                     \lim_{N = \infty} J_N(f(x)) = f(x) \tag{186}
                 </md>
-                ist. An den Unstetigkeitsstellen <m>x = 2k\pi</m> (<m>k = 0, 1 \cdots</m>) ist dies ohne weiteres klar, da an diesen Stellen durch die Interpolationsformel stets das Erfülltwerden der Gleichung <m>f(2k\pi) = J_N f(2k\pi)</m> erzwungen wird. An den übrigen Stellen aber folgt <xref ref="faber-1910-eq-185" text="custom">(185)</xref><!-- As printed: "(185)"; (186) is meant (PDF 445) --> ohne weiteres aus den allgemeinen Sätzen des 7. Paragraphen (s. insbesondere <xref ref="faber-1910-satz-rektifizierbar-interpolation" text="custom">S. 422</xref>).
+                ist. An den Unstetigkeitsstellen <m>x = 2k\pi</m> (<m>k = 0, 1 \cdots</m>) ist dies ohne weiteres klar, da an diesen Stellen durch die Interpolationsformel stets das Erfülltwerden der Gleichung <m>f(2k\pi) = J_N f(2k\pi)</m> erzwungen wird. An den übrigen Stellen aber folgt <xref ref="faber-1910-eq-186" text="custom">(186)</xref> ohne<fn xml:id="faber-1910-corrected-37">The original prints (185), an apparent typo.</fn> weiteres aus den allgemeinen Sätzen des 7. Paragraphen (s. insbesondere <xref ref="faber-1910-satz-rektifizierbar-interpolation" text="custom">S. 422</xref>).
             </p>
 
             <p>
@@ -2631,11 +2622,10 @@
 
             <!-- page 443 (PDF 447) -->
             <p>
-                Aus den zwei Ungleichungen <xref ref="faber-1910-eq-188" text="custom">(188)</xref>, <xref ref="faber-1910-eq-189" text="custom">(189)</xref> findet man nun, ebenfalls für <m>N > N'</m>:
+                Aus den zwei Ungleichungen <xref ref="faber-1910-eq-188" text="custom">(188)</xref>, <xref ref="faber-1910-eq-189" text="custom">(189)</xref> findet man nun, ebenfalls für <m>N > N'</m>:<fn xml:id="faber-1910-corrected-38">The original prints <m>=</m> in the left side, an apparent misprint.</fn>
                 <md xml:id="faber-1910-eq-190">
-                    \begin{aligned} |J_N(\Phi(x)) = \Phi(x)| \amp = \Bigl| J_N\Bigl(\sum_{\nu=1}^{k} c_\nu f(x - x_\nu) - \sum_{\nu=1}^{k} c_\nu f(x - x_\nu)\Bigr) \\ \amp \qquad + J_N\Bigl(\sum_{\nu=k}^{\infty} c_\nu f(x - x_\nu) - \sum_{\nu=k}^{\infty} c_\nu f(x - x_\nu)\Bigr) \Bigr| \\ \amp \lt \Bigl| i_N\Bigl(\sum_{\nu=1}^{k} c_\nu f(x - x_\nu)\Bigr) \Bigr| + \Bigl| i_N\Bigl(\sum_{\nu=k}^{\infty} c_\nu f(x - x_\nu)\Bigr) \Bigr| \lt \varepsilon. \end{aligned} \tag{190}
+                    \begin{aligned} |J_N(\Phi(x)) - \Phi(x)| \amp = \Bigl| J_N\Bigl(\sum_{\nu=1}^{k} c_\nu f(x - x_\nu) - \sum_{\nu=1}^{k} c_\nu f(x - x_\nu)\Bigr) \\ \amp \qquad + J_N\Bigl(\sum_{\nu=k}^{\infty} c_\nu f(x - x_\nu) - \sum_{\nu=k}^{\infty} c_\nu f(x - x_\nu)\Bigr) \Bigr| \\ \amp \lt \Bigl| i_N\Bigl(\sum_{\nu=1}^{k} c_\nu f(x - x_\nu)\Bigr) \Bigr| + \Bigl| i_N\Bigl(\sum_{\nu=k}^{\infty} c_\nu f(x - x_\nu)\Bigr) \Bigr| \lt \varepsilon. \end{aligned} \tag{190}
                 </md>
-                <!-- As printed: "|J_N(Phi(x)) = Phi(x)|" with "=" for the minus sign (PDF 447). -->
             </p>
 
             <p>

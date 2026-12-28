@@ -7,4 +7,14 @@ decisions:
     verdict: rejected
     cause: pretext-limit
     note: "The page does print 'Von Artur Rosenthal in München.', but a chapter's author element in PreTeXt holds only the name and has no affiliation child. Putting 'in München' into the name would make the place part of the author's name. The full byline is kept in the source comment, as in the book's other entries (field-1910, knopp-1910)."
+  - pdf_page: 230
+    where: 'p. 226'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Fassung von 1 3a!'
+    corrected: 'Fassung von I 3a!'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One finding from two reviewers, and the claude reviewer found nothing. The codex finding about the place in the byline is rejected: PreTeXt cannot express an affiliation for a chapter author, and the place is kept in a comment as elsewhere in the book. The transcription is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

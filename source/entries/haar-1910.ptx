@@ -66,7 +66,7 @@
                 nennen wir die <em>Fourier-Reihe</em> von <m>f(s)</m> in bezug auf das orthogonale Funktionensystem <m>\varphi_1(s), \varphi_2(s), \cdots</m>.
             </p>
             <p>
-                Das einfachste Orthogonalsystem ist das Sysem<!-- As printed: "Sysem" (PDF 336) --> der trigonometrischen Funktionen (für das Intervall <m>0 \leqq s \leqq 2\pi</m>)
+                Das einfachste Orthogonalsystem ist das System<fn xml:id="haar-1910-corrected-1">The original prints <q>Sysem</q>, an apparent typo.</fn> der trigonometrischen Funktionen (für das Intervall <m>0 \leqq s \leqq 2\pi</m>)
                 <md>
                     <mrow>\frac{1}{\sqrt{2\pi}},\ \frac{1}{\sqrt{\pi}} \cos s,\quad \frac{1}{\sqrt{\pi}} \sin s, \cdots,\quad \frac{1}{\sqrt{\pi}} \cos ns,\quad \frac{1}{\sqrt{\pi}} \sin ns, \cdots.</mrow>
                 </md>
@@ -229,10 +229,10 @@
             </p>
             <!-- page 337 (PDF 341) -->
             <p>
-                Bilden wir die <m>\nu_p^{\text{te}}</m> Teilsumme der Entwicklung von <m>f_{\nu_p}(s)</m>, so ist:
+                Bilden wir die <m>\nu_p^{\text{te}}</m> Teilsumme der Entwicklung von <m>f_{\nu_p}(s)</m>, so ist:<fn xml:id="haar-1910-corrected-2">The original prints no closing parenthesis in the end of the second line, an apparent typo.</fn>
                 <md>
                     <mrow>|[f_{\nu_p}(a)]_{\nu_p}| \amp = \Bigl|\int_\alpha^\beta K_{\nu_p}(a, t)\, f_{\nu_p}(t)\, dt\Bigr|</mrow>
-                    <mrow>\amp = \Bigl|\int_\alpha^\beta K_{\nu_p}(a, t)\, v_{\nu_p}(t)\, dt - \int_\alpha^\beta K_{\nu_p}(a, t)\, (v_{\nu_p}(t) - f_{\nu_p}(t)\, dt\Bigr|<!-- As printed: no closing parenthesis after f_{ν_p}(t) (PDF 341) --></mrow>
+                    <mrow>\amp = \Bigl|\int_\alpha^\beta K_{\nu_p}(a, t)\, v_{\nu_p}(t)\, dt - \int_\alpha^\beta K_{\nu_p}(a, t)\, (v_{\nu_p}(t) - f_{\nu_p}(t))\, dt\Bigr|</mrow>
                     <mrow>\amp \geqq \omega_{\nu_p} - \Bigl|\int_\alpha^\beta K_{\nu_p}(a, t)\, (v_{\nu_p}(t) - f_{\nu_p}(t))\, dt\Bigr|</mrow>
                     <mrow>\amp \geqq \omega_{\nu_p} - \sqrt{\int_\alpha^\beta (K_{\nu_p}(a, t))^2 dt \int_\alpha^\beta (v_{\nu_p}(t) - f_{\nu_p}(t))^2 dt}.</mrow>
                 </md>
@@ -313,13 +313,13 @@
                 </md>
                 durch die angebrachten Klammern angedeutet ist, und betrachten die <m>\nu^{(q)\text{te}}</m> Teilsumme der Fourier-Reihe jedes einzelnen Summanden an der Stelle <m>s = a</m>. Der erste Summand <mdash/> der in unserer Bezeichnungsweise <m>F^{(q-1)}(s)</m> ist <mdash/> liefert in dem Ausdrucke für <m>[F(a)]_{\nu^{(q)}}</m> einen Betrag, der wegen der Ungleichung <xref ref="haar-1910-eq-2"/> kleiner als <m>G^{(q-1)}</m> ist. Der letzte Summand ist dem Betrage nach kleiner als <m>\dfrac{1}{3 \cdot 4^{q-1}}</m> und der von ihm gelieferte Betrag ist daher kleiner als <m>\dfrac{\omega_{\nu^{(q)}}}{3 \cdot 4^{q-1}}</m><!-- Original: footnote *) (PDF 343) --><fn xml:id="haar-1910-fn-5">In der Tat, es ist, wenn <m>\varphi(s)</m> eine beliebige Funktion bedeutet, die im ganzen Intervall <m>[\alpha, \beta]</m> dem Betrage nach kleiner als <m>M</m> ist,
                 <!-- A display in the footnote (PDF 343) -->
-                <m>\displaystyle |[\varphi(a)]_{\nu^{(q)}}| = \Bigl|\int_\alpha^\beta K_{\nu^{(q)}}(a, t)\, \varphi(t)\, dt\Bigr| \leqq M \int_\alpha^\beta |K_{\nu^{(q)}}(a, t)|\, dt = M \omega_{\nu^{(q)}}.</m></fn>. Da schließlich
+                <m>\displaystyle |[\varphi(a)]_{\nu^{(q)}}| = \Bigl|\int_\alpha^\beta K_{\nu^{(q)}}(a, t)\, \varphi(t)\, dt\Bigr| \leqq M \int_\alpha^\beta |K_{\nu^{(q)}}(a, t)|\, dt = M \omega_{\nu^{(q)}}.</m></fn>. Da schließlich<fn xml:id="haar-1910-corrected-3">The original prints no opening bracket, an apparent typo.</fn>
                 <md>
-                    <mrow>|f_{\nu^{(q)}}(a)]_{\nu^{(q)}}| \gt \frac{\omega_{\nu^{(q)}}}{2}<!-- As printed: no opening bracket "[" before f (PDF 343) --></mrow>
+                    <mrow>|[f_{\nu^{(q)}}(a)]_{\nu^{(q)}}| \gt \frac{\omega_{\nu^{(q)}}}{2}</mrow>
                 </md>
-                ist, so folgt daraus
+                ist, so folgt daraus<fn xml:id="haar-1910-corrected-4">The original prints <m>q-1</m> in the last term, an apparent misprint.</fn>
                 <md>
-                    <mrow>|[F(a)]_{\nu^{(q)}}| \gt \frac{\omega_{\nu^{(q)}}}{2 \cdot 4^{q-1}} - G^{(q-1)} - \frac{\omega_{\nu^{(q)}}}{3 \cdot 4^{q-1}} = \frac{\omega_{\nu^{(q)}}}{6 \cdot 4^{q-1}} - G^{q-1}.<!-- As printed: G^{q-1} without the parentheses of G^{(q-1)} (PDF 343) --></mrow>
+                    <mrow>|[F(a)]_{\nu^{(q)}}| \gt \frac{\omega_{\nu^{(q)}}}{2 \cdot 4^{q-1}} - G^{(q-1)} - \frac{\omega_{\nu^{(q)}}}{3 \cdot 4^{q-1}} = \frac{\omega_{\nu^{(q)}}}{6 \cdot 4^{q-1}} - G^{(q-1)}.</mrow>
                 </md>
                 Zufolge der Ungleichung <xref ref="haar-1910-eq-3"/> ist daher
                 <md>
@@ -359,9 +359,9 @@
                 <md>
                     <mrow>z = \int_\alpha^x (p(x))^{-\frac{1}{2}} dx \qquad v(z) = (p(x))^{\frac{1}{4}}\, u(x).</mrow>
                 </md>
-                Unsere Differentialgleichung geht dann in die neue Differentialgleichung
+                Unsere Differentialgleichung geht dann in die neue Differentialgleichung<fn xml:id="haar-1910-corrected-5">The original prints <m>u</m> in the second term, an apparent misprint.</fn>
                 <md>
-                    <mrow xml:id="haar-1910-eq-4p">\frac{d^2 v}{dz^2} + Qu + \lambda v = 0<!-- As printed: "Qu" (PDF 344); a reader has pencilled a v over the u. --> \tag{4'}</mrow>
+                    <mrow xml:id="haar-1910-eq-4p">\frac{d^2 v}{dz^2} + Qv + \lambda v = 0 \tag{4'}</mrow>
                 </md>
                 über, wobei <m>Q(z)</m> eine durch die Funktionen <m>p(x)</m>, <m>q(x)</m> leicht ausdrückbare Funktion bedeutet.
             </p>
@@ -422,9 +422,9 @@
                 Da aber die Reihe <m>\sum\limits_{p = 1, 2, \cdots} \frac{\sin pt}{p}</m> die Fourier-Reihe der Funktion <m>\frac{\pi - t}{2}</m> ist, so bleiben die Summen <m>\Bigl|\sum\limits_{p = 1, \cdots, n} \frac{\sin pt}{p}\Bigr|</m> <mdash/> wie in der Theorie der trigonometrischen Reihen gelehrt wird<!-- Original: footnote *) (PDF 346) --><fn xml:id="haar-1910-fn-8">Vgl. etwa Kneser, <pubtitle>Math. Ann.</pubtitle> Bd. 60, S. 402.</fn> <mdash/> unterhalb einer von <m>t</m> und <m>n</m> unabhängigen oberen Grenze, und damit ist gezeigt, daß <m>|\Phi_n(a, t)|</m> endlich bleibt.
             </p>
             <p>
-                Es bleibt noch übrig zu beweisen, daß die Größen
+                Es bleibt noch übrig zu beweisen, daß die Größen<fn xml:id="haar-1910-corrected-6">The original prints <m>\beta</m> in the upper limit, an apparent misprint. The interval is from 0 to <m>\pi</m>.</fn>
                 <md>
-                    <mrow>\omega_n = \int_0^\beta \Bigl|\sum_{p = 1, \cdots, n} \cos pt \cos pa\Bigr|\, dt<!-- As printed (PDF 346, zoomed at 600 dpi): the upper limit is β, where the interval is [0, π]. --></mrow>
+                    <mrow>\omega_n = \int_0^\pi \Bigl|\sum_{p = 1, \cdots, n} \cos pt \cos pa\Bigr|\, dt</mrow>
                 </md>
                 mit wachsendem <m>n</m> unendlich groß werden. Wir verfahren zu diesem Zwecke ähnlich wie es Herr Lebesgue an der oben genannten Stelle tut.
             </p>
@@ -444,9 +444,9 @@
                 <md>
                     <mrow>\omega_n' = \int_0^\pi \left|\frac{\sin \frac{(2n + 1)(t - a)}{2}}{\sin \frac{t - a}{2}}\right| dt = \int_{-\frac{a}{2}}^{\frac{\pi - a}{2}} \left|\frac{\sin (2n + 1) \vartheta}{\sin \vartheta}\right| d\vartheta</mrow>
                 </md>
-                mit wachsendem <m>n</m> unendlich groß wird. Es ist nun offenbar
+                mit wachsendem <m>n</m> unendlich groß wird. Es ist nun offenbar<fn xml:id="haar-1910-corrected-7">The original prints <m>dt</m> in the first integral, an apparent misprint.</fn>
                 <md>
-                    <mrow>\int_{-\frac{a}{2}}^{\frac{\pi - a}{2}} \left|\frac{\sin (2n + 1) \vartheta}{\sin \vartheta}\right| dt \gt \int_0^{\frac{\pi - a}{2}} \left|\frac{\sin (2n + 1) \vartheta}{\vartheta}\right| d\vartheta.<!-- As printed: "dt" in the first integral, whose variable is ϑ (PDF 347) --></mrow>
+                    <mrow>\int_{-\frac{a}{2}}^{\frac{\pi - a}{2}} \left|\frac{\sin (2n + 1) \vartheta}{\sin \vartheta}\right| d\vartheta \gt \int_0^{\frac{\pi - a}{2}} \left|\frac{\sin (2n + 1) \vartheta}{\vartheta}\right| d\vartheta.</mrow>
                 </md>
                 Betrachten wir nun die Intervalle, in denen
                 <md>
@@ -496,11 +496,11 @@
                 <md>
                     <mrow>\sum_{n = 1, 2, \cdots} u_n(x) \int_\alpha^\beta \overline{F}(x)\, u_n(x)\, dx = (p(x))^{-\frac{1}{4}} \sum_{n = 1, 2, \cdots} v_n(z) \int_0^\pi F(z)\, v_n(z)\, dz</mrow>
                 </md>
-                an der Stelle <m>x = b</m>, die vermöge der Transformation
+                an der Stelle <m>x = b</m>, die vermöge der Transformation<fn xml:id="haar-1910-corrected-8">The original prints <m>-\frac{1}{4}</m> in the exponent, an apparent misprint. The substitution above has <m>-\frac{1}{2}</m>.</fn>
                 <md>
-                    <mrow>z = \int_\alpha^x (p(x))^{-\frac{1}{4}} dx<!-- As printed (PDF 348, zoomed at 600 dpi): the exponent is -1/4 here and in the footnote, where the substitution above has -1/2. --></mrow>
+                    <mrow>z = \int_\alpha^x (p(x))^{-\frac{1}{2}} dx</mrow>
                 </md>
-                der Stelle <m>z = a</m> entspricht<!-- Original: footnote *) (PDF 348) --><fn xml:id="haar-1910-fn-11">Daß es eine solche Stelle <m>b</m> gibt, für die <m>a = \int_\alpha^b p(x)^{-\frac{1}{4}} dx</m> ist, wenn <m>0 \lt a \lt \pi</m>, folgt unmittelbar daraus, daß die stetige Funktion <m>z = \int_\alpha^x p(x)^{-\frac{1}{4}} dx</m> an den Stellen <m>x = \alpha</m>, bezw. <m>x = \beta</m> die Werte 0 bezw. <m>\pi</m> annimmt; es muß daher zwischen <m>\alpha</m> und <m>\beta</m> eine Stelle <m>b</m> existieren, wo sie den zwischen 0 und <m>\pi</m> liegenden Wert <m>a</m> annimmt.</fn>. Damit ist unsere Behauptung bewiesen.
+                der Stelle <m>z = a</m> entspricht<!-- Original: footnote *) (PDF 348) --><fn xml:id="haar-1910-fn-11">Daß es eine solche Stelle <m>b</m> gibt, für die <m>a = \int_\alpha^b p(x)^{-\frac{1}{2}} dx</m> ist, wenn <m>0 \lt a \lt \pi</m>, folgt unmittelbar daraus, daß die stetige Funktion <m>z = \int_\alpha^x p(x)^{-\frac{1}{4}} dx</m> an den Stellen <m>x = \alpha</m>, bezw. <m>x = \beta</m> die Werte 0 bezw. <m>\pi</m> annimmt; es muß daher zwischen <m>\alpha</m> und <m>\beta</m> eine Stelle <m>b</m> existieren, wo sie den zwischen 0 und <m>\pi</m> liegenden Wert <m>a</m> annimmt.</fn><fn xml:id="haar-1910-corrected-9">The original prints <m>-\frac{1}{4}</m>, an apparent misprint. The substitution above has <m>-\frac{1}{2}</m>.</fn>. Damit ist unsere Behauptung bewiesen.
             </p>
         </subsection>
         <!-- page 345 (PDF 349) -->
@@ -543,11 +543,11 @@
                 <md>
                     <mrow>\omega_{2n} = \frac{2n + 1}{2} |P_{2n}(0)| \int_{-1}^{+1} \left|\frac{P_{2n+1}(t)}{t}\right| dt</mrow>
                 </md>
-                mit wachsendem <m>n</m> unendlich groß werden. Wir wenden zu diesem Zweke<!-- As printed: "Zweke" (PDF 350) --> die oft gebrauchte Approximationsformel an:
+                mit wachsendem <m>n</m> unendlich groß werden. Wir wenden zu diesem Zwecke<fn xml:id="haar-1910-corrected-10">The original prints <q>Zweke</q>, an apparent typo.</fn> die oft gebrauchte Approximationsformel an:
                 <md>
                     <mrow>P_n(\cos \theta) = \sqrt{\frac{2}{n\pi \sin \theta}} \Bigl[\cos \Bigl(\Bigl(n + \frac{1}{2}\Bigr) \theta - \frac{\pi}{4}\Bigr) + \frac{\alpha_n(\theta)}{n}\Bigr],</mrow>
                 </md>
-                die innerhalb des Intervalls <m>[-1 + \varepsilon, 1 - \varepsilon]</m> für jeden Wert des Index <m>n</m> die Kugelfunktionen darstellt, wobei <m>\varepsilon</m> eine von Null verschiedene positive Zahl bedeutet; die Funktionen <m>a_n(\theta)</m><!-- As printed: italic a here (zoomed at 600 dpi), Greek α in the formula above (PDF 350) --> bleiben unterhalb einer von <m>n</m> und <m>\theta</m> unabhängigen Grenze, wenn <m>\cos \theta</m> im Intervall <m>[-1 + \varepsilon, 1 - \varepsilon]</m> variiert. Diese Formel zeigt unmittelbar, daß
+                die innerhalb des Intervalls <m>[-1 + \varepsilon, 1 - \varepsilon]</m> für jeden Wert des Index <m>n</m> die Kugelfunktionen darstellt, wobei <m>\varepsilon</m> eine von Null verschiedene positive Zahl bedeutet; die Funktionen <m>\alpha_n(\theta)</m><fn xml:id="haar-1910-corrected-11">The original prints a Latin <m>a</m>, an apparent misprint.</fn> bleiben unterhalb einer von <m>n</m> und <m>\theta</m> unabhängigen Grenze, wenn <m>\cos \theta</m> im Intervall <m>[-1 + \varepsilon, 1 - \varepsilon]</m> variiert. Diese Formel zeigt unmittelbar, daß
                 <md>
                     <mrow>\mathop{L}\limits_{n = \infty} \sqrt{n\pi}\, |P_{2n}(0)| = 1</mrow>
                 </md>
@@ -755,7 +755,7 @@
                 <md>
                     <mrow>f_p(s) = [f(a)]_p = \int_\alpha^\beta K_p(a, t)\, f(t)\, dt.</mrow>
                 </md>
-                Diese Zuordnnng<!-- As printed: "Zuordnnng" (PDF 355, zoomed at 600 dpi) --> erfüllt offenbar die Bedingung <xref ref="haar-1910-annahme-a" text="custom">A)</xref>. Ist aber noch außerdem
+                Diese Zuordnung erfüllt offenbar die Bedingung <xref ref="haar-1910-annahme-a" text="custom">A)</xref>. Ist aber noch außerdem
                 <md>
                     <mrow>\int_\alpha^\beta |K_p(a, t)|\, dt \lt M,</mrow>
                 </md>
@@ -788,7 +788,7 @@
                 <md>
                     <mrow>f_r(s) = \frac{1}{2\pi} \int_0^{2\pi} \frac{1 - r^2}{1 - 2r \cos (s - t) + r^2} f(t)\, dt</mrow>
                 </md>
-                wird jeder Funktion <m>f(s)</m> eine Funktionenmemge<!-- As printed: "Funktionenmemge" (PDF 356, zoomed at 600 dpi) --> <m>f_r(s)</m> zugeordnet. Diese Zuordnung erfüllt offenbar die Annahme <xref ref="haar-1910-annahme-a" text="custom">A)</xref> unseres Hilfssatzes. Da aber
+                wird jeder Funktion <m>f(s)</m> eine Funktionenmenge<fn xml:id="haar-1910-corrected-12">The original prints <q>Funktionenmemge</q>, an apparent typo.</fn> <m>f_r(s)</m> zugeordnet. Diese Zuordnung erfüllt offenbar die Annahme <xref ref="haar-1910-annahme-a" text="custom">A)</xref> unseres Hilfssatzes. Da aber
                 <md>
                     <mrow>\frac{1 - r^2}{1 - 2r \cos (s - t) + r^2}</mrow>
                 </md>
@@ -917,9 +917,9 @@
                 Die Eigenfunktionen der vermöge der Liouvilleschen Transformation aus <xref ref="haar-1910-eq-4"/> entstehenden Differentialgleichung mögen wiederum mit <m>v_1(z), v_2(z), \cdots</m> bezeichnet werden. Wegen der <xref ref="haar-1910-p344" text="custom">S. 344</xref> abgeleiteten Relationen zwischen den beiden Orthogonalsystemen <m>u_n(x)</m> und <m>v_n(z)</m> genügt es offenbar, sich auf dieses letzte System zu beschränken, da die für diese erhaltenen Resultate ohne jede Schwierigkeit auf das Funktionensystem <m>u_n(x)</m> übertragbar sind.
             </p>
             <p>
-                Sei <m>f(z)</m> eine beliebige Funktion, deren Fourier-Reihe
+                Sei <m>f(z)</m> eine beliebige Funktion, deren Fourier-Reihe<fn xml:id="haar-1910-corrected-13">The original prints <m>dt</m>, an apparent misprint.</fn>
                 <md>
-                    <mrow>\sum_{n = 1, 2, \cdots} v_n(z) \int_0^\pi f(z)\, v_n(z)\, dt<!-- As printed: "f(z) v_n(z) dt" (PDF 360); the 2 of "1, 2" is broken and looks like a z. --></mrow>
+                    <mrow>\sum_{n = 1, 2, \cdots} v_n(z) \int_0^\pi f(z)\, v_n(z)\, dz</mrow>
                 </md>
                 ist; wir betrachten die <em>aus den Teilsummen dieser Reihe gebildeten arithmetischen Mittel</em>
                 <md>
@@ -1430,7 +1430,7 @@
                 <md>
                     <mrow>\int_0^1 \overline{\chi}_1(s)\, ds = 0, \quad \int_0^1 (\overline{\chi}_1(s))^2 ds = 1</mrow>
                 </md>
-                befriedigt. Wir wählen sodann zwei Stellen <m>\alpha_2^{(1)}</m><!-- The subscript is covered by a reader's pencilled 2 (PDF 373); read as 2, as in α_2^{(2)} and the lines below. --> und <m>\alpha_2^{(2)}</m> bezw. in den Intervallen <m>[0, \alpha_1]</m> und <m>[\alpha_1, 1]</m> beliebig, und bestimmen die Funktionen <m>\overline{\chi}_2^{(1)}(0)</m><!-- As printed: "(0)" for "(s)" (PDF 373, zoomed at 600 dpi) --> und <m>\overline{\chi}_2^{(2)}(s)</m> durch die folgende Regel: <m>\overline{\chi}_2^{(1)}(s)</m> verschwinde in <m>[\alpha_1, 1]</m> und nehme in den Intervallen <m>[0, \alpha_2^{(1)}]</m> und <m>[\alpha_2^{(1)}, \alpha_1]</m> je einen konstanten Wert an, die so gewählt sein mögen, daß
+                befriedigt. Wir wählen sodann zwei Stellen <m>\alpha_2^{(1)}</m><!-- The subscript is covered by a reader's pencilled 2 (PDF 373); read as 2, as in α_2^{(2)} and the lines below. --> und <m>\alpha_2^{(2)}</m> bezw. in den Intervallen <m>[0, \alpha_1]</m> und <m>[\alpha_1, 1]</m> beliebig, und bestimmen die Funktionen <m>\overline{\chi}_2^{(1)}(s)</m> und<fn xml:id="haar-1910-corrected-14">The original prints <m>0</m>, an apparent misprint.</fn> <m>\overline{\chi}_2^{(2)}(s)</m> durch die folgende Regel: <m>\overline{\chi}_2^{(1)}(s)</m> verschwinde in <m>[\alpha_1, 1]</m> und nehme in den Intervallen <m>[0, \alpha_2^{(1)}]</m> und <m>[\alpha_2^{(1)}, \alpha_1]</m> je einen konstanten Wert an, die so gewählt sein mögen, daß
                 <md>
                     <mrow>\int_0^1 \overline{\chi}_2^{(1)}(s)\, ds = 0, \quad \int_0^1 (\overline{\chi}_2^{(1)}(s))^2 ds = 1</mrow>
                 </md>
@@ -1442,9 +1442,9 @@
                 erfüllt sind. Nun wählen wir vier Stellen <m>\alpha_3^{(1)}, \alpha_3^{(2)}, \alpha_3^{(3)}, \alpha_3^{(4)}</m>, die bezw. in den Intervallen <m>[0, \alpha_2^{(1)}], \cdots, [\alpha_2^{(2)}, 1]</m> liegen mögen, und konstruieren in entsprechender Weise die Funktionen <m>\overline{\chi}_3^{(1)}(s), \cdots, \overline{\chi}_3^{(4)}(s)</m>; und so fahren wir fort. Wir setzen wiederum fest, daß an den Sprungstellen die Funktionen immer gleich dem arithmetischen Mittel der Werte seien, die sie in den daselbst zusammenstoßenden Intervallen annehmen.
             </p>
             <p>
-                Bilden die so gewählten Stellen <m>\alpha_n^{(p)}</m> eine überall dichte Punktmenge, so können wir in genau derselben Weise wie früher <xref ref="haar-1910-p362" text="custom">S. 362</xref> schließen, daß das so <em>definierte Orthogonalsystem vollständig ist.</em> Um zu zeigen, daß dieses Funktionensystem auch die Eigenschaft besitzt, daß alle stetigen Funktionen auf die Fouriersche Weise in eine Reihe entwickelbar sind, die nach den Funktionen dieses Systems fortschreitet, bemerken wir, daß die Funktionen
+                Bilden die so gewählten Stellen <m>\alpha_n^{(p)}</m> eine überall dichte Punktmenge, so können wir in genau derselben Weise wie früher <xref ref="haar-1910-p362" text="custom">S. 362</xref> schließen, daß das so <em>definierte Orthogonalsystem vollständig ist.</em> Um zu zeigen, daß dieses Funktionensystem auch die Eigenschaft besitzt, daß alle stetigen Funktionen auf die Fouriersche Weise in eine Reihe entwickelbar sind, die nach den Funktionen dieses Systems fortschreitet, bemerken wir, daß die Funktionen<fn xml:id="haar-1910-corrected-15">The original prints no bar, and no opening parenthesis before <m>p</m> in the last factor, an apparent misprint.</fn>
                 <md>
-                    <mrow>\overline{K}_n^{(p)}(s, t) = \overline{\chi}_0(s)\, \overline{\chi}_0(t) + \cdots + \overline{\chi}_n^{(1)}(s)\, \overline{\chi}_n^{(1)}(t) + \cdots + \overline{\chi}_n^{(p)}(s)\, \chi_n^{p)}(t)<!-- As printed (PDF 374, zoomed at 600 dpi): the last factor has no bar and no opening parenthesis in its superscript. --></mrow>
+                    <mrow>\overline{K}_n^{(p)}(s, t) = \overline{\chi}_0(s)\, \overline{\chi}_0(t) + \cdots + \overline{\chi}_n^{(1)}(s)\, \overline{\chi}_n^{(1)}(t) + \cdots + \overline{\chi}_n^{(p)}(s)\, \overline{\chi}_n^{(p)}(t)</mrow>
                 </md>
                 für jedes Wertepaar <m>n</m>, <m>p</m> positiv bleiben und daß
                 <md>
@@ -1462,7 +1462,7 @@
                 ist aber auch jede streckenweise konstante Funktion, die nur an endlich vielen Stellen <m>\alpha_n^{(p)}</m> einen Sprung erleidet und an einer solchen Stelle gleich dem arithmetischen Mittel der Werte ist, die sie in den daselbst zusammenstoßenden Intervallen annimmt, ein endliches Aggregat unserer Orthogonalfunktionen. Da aber die Sprungstellen <m>\alpha_n^{(p)}</m> überall dicht im Intervall <m>[0, 1]</m> verteilt sind, so sehen wir unmittelbar, daß man jede stetige Funktion durch eine solche streckenweise konstante Funktion beliebig approximieren kann. Damit ist aber gezeigt, daß <em>der Bereich unseres Orthogonalsystems alle stetigen Funktionen umfaßt, und daher konvergiert die Fourier-Reihe jeder stetigen Funktion gleichmäßig im ganzen Intervall.</em> Es macht auch gar keine weiteren Schwierigkeiten, den Beweis zu erbringen, daß die Reihe jeder integrierbaren Funktion mit Ausschluß einer Nullmenge überall konvergent ist.
             </p>
             <p>
-                Eine weitere Verallgemeinerung unseres Orthogonalsystems könnten wie<!-- As printed: "wie" for "wir" (PDF 375) --> dadurch erhalten, daß wir statt der Zweiteilung der Intervalle eine Dreiteilung oder Vierteilung usw. vornehmen; dann definieren wir in gleicher Weise wie früher ein vollständiges orthogonales Funktionensystem, indem wir bei jeder Teilung der Intervalle ein endliches System von streckenweise konstanten Funktionen konstruieren, die auf jeder vorhergehenden Funktion orthogonal stehen und die in den geteilten Intervallen je konstante Werte annehmen. Definiert man <mdash/> was ja stets möglich ist <mdash/> bei <em>jeder</em> Einteilung eine solche Anzahl von Funktionen, daß keine nicht identisch verschwindende streckenweise konstante Funktion existiert, die auf allen <em>bisher</em> definierten Funktionen orthogonal steht und nur an den Einteilungspunkten <em>dieser</em> Einteilung einen endlichen Sprung erleidet, so sind <mdash/> wenn die Einteilungspunkte eine überall dichte Punktmenge bilden <mdash/> die so erhaltenen Funktionensysteme in dem allgemeinen Sinne vollständig, daß jede im Lebesgueschen Sinne integrierbare Funktion, die auf allen Funktionen des Systems orthogonal steht, mit Ausnahme einer Menge vom Maße Null verschwindet. Sie alle besitzen die oben angegebene Konvergenzeigenschaft, und schließlich gilt auch der Satz, daß die Konvergenz der Fourier-Reihe (in bezug auf diese Funktionensysteme) einer Funktion an einer Stelle nur von dem Verhalten der Funktion in der Umgebung dieser Stelle abhängt.
+                Eine weitere Verallgemeinerung unseres Orthogonalsystems könnten wir dadurch<fn xml:id="haar-1910-corrected-16">The original prints <q>wie</q>, an apparent typo.</fn> erhalten, daß wir statt der Zweiteilung der Intervalle eine Dreiteilung oder Vierteilung usw. vornehmen; dann definieren wir in gleicher Weise wie früher ein vollständiges orthogonales Funktionensystem, indem wir bei jeder Teilung der Intervalle ein endliches System von streckenweise konstanten Funktionen konstruieren, die auf jeder vorhergehenden Funktion orthogonal stehen und die in den geteilten Intervallen je konstante Werte annehmen. Definiert man <mdash/> was ja stets möglich ist <mdash/> bei <em>jeder</em> Einteilung eine solche Anzahl von Funktionen, daß keine nicht identisch verschwindende streckenweise konstante Funktion existiert, die auf allen <em>bisher</em> definierten Funktionen orthogonal steht und nur an den Einteilungspunkten <em>dieser</em> Einteilung einen endlichen Sprung erleidet, so sind <mdash/> wenn die Einteilungspunkte eine überall dichte Punktmenge bilden <mdash/> die so erhaltenen Funktionensysteme in dem allgemeinen Sinne vollständig, daß jede im Lebesgueschen Sinne integrierbare Funktion, die auf allen Funktionen des Systems orthogonal steht, mit Ausnahme einer Menge vom Maße Null verschwindet. Sie alle besitzen die oben angegebene Konvergenzeigenschaft, und schließlich gilt auch der Satz, daß die Konvergenz der Fourier-Reihe (in bezug auf diese Funktionensysteme) einer Funktion an einer Stelle nur von dem Verhalten der Funktion in der Umgebung dieser Stelle abhängt.
             </p>
             <!-- The article ends with a short centred rule (PDF 375). -->
         </subsection>

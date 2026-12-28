@@ -7,4 +7,50 @@ decisions:
     verdict: rejected
     cause: settled
     note: "The page prints 'Von E. Holmgren in Upsala.' Every entry in this volume (brill, dehn, haar, klein, brouwer, faber, ...) puts only the name in <author> and keeps the full byline with the place in an XML comment. This entry does the same, so the file needs no change."
+  - pdf_page: 509
+    where: 'p. 505, the first equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'K(s, t)\, \psi_2(t)\, ds,</mrow>'
+    corrected: 'K(s, t)\, \psi_2(t)\, dt,</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 510
+    where: 'p. 506'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'A_{ik} = \int_a^b \varphi_i(s)'
+    corrected: 'A_{ik} = \int_a^b \psi_i(s)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 513
+    where: 'p. 509'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_a^b \psi_{-1}(s)\, u(s)\, ds \qquad'
+    corrected: '\int_a^b \psi_{-1}(s)\, u(s)\, ds = 0 \qquad'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 514
+    where: 'p. 510'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'uud'
+    corrected: 'und'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 514
+    where: 'p. 510, the second coefficient'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\psi^{(1)}(s) - c_1 \psi^{(2)}(s)'
+    corrected: '\psi^{(1)}(s) - c_2 \psi^{(2)}(s)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Claude reported nothing. Codex's one finding, the place 'in Upsala' in the byline, is rejected: the volume always keeps the place in a byline comment. The transcription is unchanged."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

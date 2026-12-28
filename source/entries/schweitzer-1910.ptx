@@ -43,8 +43,7 @@
         <title/>
 
         <p>
-            <!-- "he" for "be" as printed (PDF 585) -->
-            In two dimensions, let <m>E_1, E_2</m> he perpendicular unit vectors; then
+            In two dimensions, let <m>E_1, E_2</m> be perpendicular<fn xml:id="schweitzer-1910-corrected-1">The original prints <q>he</q>, an apparent typo.</fn> unit vectors; then
             we define the vectors
             <md>
                 <mrow number="yes" xml:id="schweitzer-1910-eq-1">\left\{\begin{aligned} X \amp = x_1 E_1 + x_2 E_2, \\ i' X \amp = \lambda x_a E_1 + \mu x_b E_2, \end{aligned}\right.</mrow>
@@ -74,14 +73,14 @@
             <md>
                 <mrow>X = x_1 E_1 + x_2 E_2 + x_3 E_3 + x_4 E_4</mrow>
             </md>
-            we define<!-- Original: footnote **) (PDF 585); "fonction" as printed --><fn xml:id="schweitzer-1910-fn-4">In connection with this definition the determination of the quaternions on the basis of the general linear vector function of <m>X</m> seems interesting; possibly such a determination may be based upon the invariance of the fonction <m>(x_1^2 + x_2^2 + x_3^2 + x_4^2)^2</m>; compare Lipschitz, l. c.</fn>
+            we define<!-- Original: footnote **) (PDF 585) --><fn xml:id="schweitzer-1910-fn-4">In connection with this definition the determination of the quaternions on the basis of the general linear vector function of <m>X</m> seems interesting; possibly such a determination may be based upon the invariance of the function <m>(x_1^2 + x_2^2 + x_3^2 + x_4^2)^2</m>; compare Lipschitz, l. c.</fn><fn xml:id="schweitzer-1910-corrected-2">The original prints <q>fonction</q>, an apparent typo.</fn>
             <md>
                 <mrow number="yes" xml:id="schweitzer-1910-eq-2">\left\{\begin{aligned} i' X \amp = \lambda\ x_{a^{(1)}} E_1 + \mu\ x_{b^{(1)}} E_2 + \nu\ x_{c^{(1)}} E_3 + \omega\ x_{d^{(1)}} E_4, \\ j' X \amp = \lambda'\, x_{a^{(2)}} E_1 + \mu'\, x_{b^{(2)}} E_2 + \nu'\, x_{c^{(2)}} E_3 + \omega'\, x_{d^{(2)}} E_4, \\ k' X \amp = \lambda'' x_{a^{(3)}} E_1 + \mu'' x_{b^{(3)}} E_2 + \nu'' x_{c^{(3)}} E_3 + \omega'' x_{d^{(3)}} E_4 \end{aligned}\right.</mrow>
             </md>
             where <m>\lambda, \lambda', \lambda'', \mu, \mu', \mu'', \nu, \nu', \nu'', \omega, \omega', \omega''</m> are constants and the indices
             <!-- page 582 (PDF 586) -->
             <m>a^{(i)}, b^{(i)}, c^{(i)}, d^{(i)}</m> (<m>i = 1, 2, 3, 4</m>), each have some one of the values <m>1, 2, 3, 4</m>;
-            also the operators <m>i', j', k'</m> represent matrices.<!-- Original: footnote *) (PDF 586); "Grassman" as printed --><fn xml:id="schweitzer-1910-fn-5">Cf. Grassman, <pubtitle>Gesammelte Werke</pubtitle>, Ausdehnungslehre 1862, p. 240.<!-- XREF: Grassmann, Gesammelte mathematische und physikalische Werke, not in this book --></fn>
+            also the operators <m>i', j', k'</m> represent matrices.<!-- Original: footnote *) (PDF 586); "Grassman" as printed --><fn xml:id="schweitzer-1910-fn-5">Cf. Grassmann, <pubtitle>Gesammelte Werke</pubtitle>, Ausdehnungslehre 1862, p. 240.<!-- XREF: Grassmann, Gesammelte mathematische und physikalische Werke, not in this book --></fn><fn xml:id="schweitzer-1910-corrected-3">The original prints <q>Grassman</q>, an apparent typo.</fn>
         </p>
 
         <p>

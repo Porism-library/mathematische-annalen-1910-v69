@@ -7,4 +7,131 @@ decisions:
     verdict: rejected
     cause: settled
     note: "Book-wide practice in every entry (brill, bernstein, brouwer, dehn, faber, haar, klein, hafen ...): <author> holds the name only, and the full printed byline with the place is kept in a 'Byline as printed' comment. The file already does this: \"Par Helge von Koch à Stockholm.\" Changing it here alone would break the book's consistency; a rule to render places would be a book-wide decision."
+  - pdf_page: 271
+    where: 'p. 267'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'demontrés'
+    corrected: 'démontrés'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 272
+    where: 'p. 268'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'est égal a <m>n''</m>'
+    corrected: 'est égal à <m>n''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 272
+    where: 'p. 268'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'dégre'
+    corrected: 'degré'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 272
+    where: 'p. 268'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'd''apres'
+    corrected: 'd''après'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 276
+    where: 'p. 272'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'comparé a <xref'
+    corrected: 'comparé à <xref'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 283
+    where: 'p. 279'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'supérieurs a tout'
+    corrected: 'supérieurs à tout'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 273
+    where: 'p. 269, the first denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{D(\lambda, x)}{D(\lambda)}'
+    corrected: '\frac{D(\lambda, x)}{\Delta(\lambda)}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 278
+    where: 'p. 274, the last superscript'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'E_{\nu+\nu''}^{(\nu)}'
+    corrected: 'E_{\nu+\nu''}^{(n)}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 280
+    where: 'p. 276'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(x, x) + \lambda f_n(x)'
+    corrected: '(x, x) + \lambda f(x)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 283
+    where: 'p. 279, the first numerator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\frac{x''^2}{\lambda_1^*}'
+    corrected: '<mrow>\frac{x_1''^2}{\lambda_1^*}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 283
+    where: 'p. 279, the second numerator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{x''^2}{\lambda_2^*} + \cdots.</mrow>'
+    corrected: '\frac{x_2''^2}{\lambda_2^*} + \cdots.</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 283
+    where: 'p. 279, the numerator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\dfrac{[L^*(x)]^2}{\lambda_p^*} \tag{48'''
+    corrected: '\dfrac{[L_p^*(x)]^2}{\lambda_p^*} \tag{48'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 286
+    where: 'p. 282'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'fonction entière <xref ref="koch-1910-eq-54" text="custom">(53)</xref> (chacun'
+    corrected: 'fonction entière <xref ref="koch-1910-eq-54" text="custom">(54)</xref> (chacun'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 286
+    where: 'p. 282'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'du déterminant <xref ref="koch-1910-eq-54" text="custom">(53)</xref> les formules'
+    corrected: 'du déterminant <xref ref="koch-1910-eq-54" text="custom">(54)</xref> les formules'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One finding (codex): the place 'à Stockholm' missing from the rendered byline. I rejected it because every entry in the book keeps the place in a byline comment, as this one does. Claude reported no findings. The transcription is unchanged."
+corrections: "2026-12-28: 14 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -62,4 +62,68 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The labels stand before each formula on the page, just like 1)-4) inside the G_Φ array, which cannot be tagged. The text refers to all nine of them alike as plain '4)', '6)'. Neither conventions.md nor the skill asks for \\tag here, so the inline labels faithfully keep one consistent form."
+  - pdf_page: 143
+    where: 'p. 139'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'gewönlichen'
+    corrected: 'gewöhnlichen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 145
+    where: 'p. 141, the third expression'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a_{k_1}^{-\varepsilon_2} a_{k_1}^{-\varepsilon_1} S_1'
+    corrected: 'a_{k_2}^{-\varepsilon_2} a_{k_1}^{-\varepsilon_1} S_1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 146
+    where: 'p. 142'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'eines Komplexes <m>C_2^i</m> ausgehen'
+    corrected: 'eines Komplexes <m>C_1^i</m> ausgehen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 146
+    where: 'p. 142'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Möge also <m>K</m> eine'
+    corrected: 'Möge also <m>k</m> eine'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 147
+    where: 'p. 143'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'verschieden sind, in einen <m>C_1^l</m>'
+    corrected: 'verschieden sind, in einem <m>C_1^l</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 150
+    where: 'p. 146'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'gegegeben'
+    corrected: 'gegeben'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 163
+    where: 'p. 159'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Kapitel III, § 3)'
+    corrected: 'Kapitel III, § 1)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Four real faults are fixed: the TOC's 'Seite', the Zusatz's upright lead-in, the printed labels Satz 1/Satz 2, and 'fort' wrongly marked as a printed 'for'. Five findings are rejected: the byline, figure numbering, the § 2 link target, the ∼ signs and the inline relation labels. No questions remain."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

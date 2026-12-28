@@ -362,9 +362,8 @@
     <!-- Statement set in italic, as a paragraph of its own, without a heading. -->
     <theorem xml:id="blaschke-1910-satz-1">
         <statement>
-            <!-- As printed: "N -> N" (no star on the second N). -->
             <p>
-                Die Transformation <m>N \rightarrow N</m> führt jeden geschlossenen Verein des
+                Die Transformation <m>N \rightarrow N^*</m> führt jeden<fn xml:id="blaschke-1910-corrected-1">The original prints <m>N</m>, an apparent misprint.</fn> geschlossenen Verein des
                 Bereiches <m>\{N\}</m> mit der Umlaufzahl Null und dem Umfange <m>u</m> in
                 einen geschlossenen Verein in <m>\{N^*\}</m> über, der die Umlaufzahl Null und
                 den Umfang <m>ku</m> hat.
@@ -397,7 +396,7 @@
         <m>\lambda \geqq 1</m> ziehen lassen, so kann man daraus folgern, daß die zugehörige
         Abbildung <m>N \rightarrow N^*</m> die Umfänge beliebiger geschlossener Kurven in den
         Gebieten <m>\{N\}</m>, <m>\{N^*\}</m> im konstanten Verhältnis <m>k</m> verändert.
-        Klarer werden diese Verhältnissse noch werden, wenn wir die Transformation
+        Klarer werden diese Verhältnisse<fn xml:id="blaschke-1910-corrected-2">The original prints <q>Verhältnissse</q>, an apparent typo.</fn> noch werden, wenn wir die Transformation
         <m>N \rightarrow N^*</m> aus einem anderen Gesichtspunkt betrachten.
     </p>
 
@@ -672,8 +671,7 @@
         unter den benachbarten <m>\underline{V}^*</m> statt, und umgekehrt. Ein solches
         Minimum für den Verein <m>V</m> tritt aber dann und nur dann ein, wenn <m>V</m>
         geradlinig ist. Dies hat daher zur Folge, daß dann auch
-        <!-- As printed: an underlined V without a star (PDF 218). -->
-        <m>\underline{V}</m> geradlinig sein muß.
+        <m>V^*</m> geradlinig sein muß<fn xml:id="blaschke-1910-corrected-3">The original prints an underlined <m>V</m>, an apparent misprint.</fn>.
     </p>
     <p>
         Wir haben also gefunden:
@@ -824,11 +822,10 @@
         <md>
             p = g(\varphi) \qquad \{g(\varphi) + g(\varphi + \pi) = 2\rho\}
         </md>
-        ein Verein konstanter Breite, so ist auch
+        ein Verein konstanter Breite, so ist auch<fn xml:id="blaschke-1910-corrected-4">The original prints no closing bracket in the second bracket, an apparent typo.</fn>
         <!-- page 217 (PDF 221) -->
-        <!-- As printed: the second bracket "[f(...)+g(...)" is never closed. -->
         <md>
-            p^* = f(\varphi^*) + g(\varphi^*), \quad \{[f(\varphi^*) + g(\varphi^*)] + [f(\varphi^* + \pi) + g(\varphi^* + \pi) = 2(r + \rho)\}
+            p^* = f(\varphi^*) + g(\varphi^*), \quad \{[f(\varphi^*) + g(\varphi^*)] + [f(\varphi^* + \pi) + g(\varphi^* + \pi)] = 2(r + \rho)\}
         </md>
         ein solcher. Zu diesen speziellen Abbildungen gehören auch die Dilatationen.
     </p>

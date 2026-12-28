@@ -53,7 +53,7 @@
             heraus, daß jeder Punkt von <m>z</m> gemeinschaftlicher Grenzpunkt von allen durch <m>z</m> begrenzten Gebieten ist, und für alle diese Gebiete allseitig erreichbar sein muß. Also ist <m>z</m> eine <em>einfache geschlossene Kurve</em>.
         </p>
         <p>
-            3. <em><m>T</m> ist in einem Gebiete der T. M. überall dicht.</em> Dann hat <m>P</m> für die Gruppe <m>H</m> ein Gebiet, und für die entprechende festgelegte Untergruppe eine endliche oder abzählbare Gebietsmenge zum Transformationsbereich.
+            3. <em><m>T</m> ist in einem Gebiete der T. M. überall dicht.</em> Dann hat <m>P</m> für die Gruppe <m>H</m> ein Gebiet, und für die entsprechende<fn xml:id="brouwer-1910-4-corrected-1">The original prints <q>entprechende</q>, an apparent typo.</fn> festgelegte Untergruppe eine endliche oder abzählbare Gebietsmenge zum Transformationsbereich.
         </p>
     </section>
 
@@ -70,7 +70,7 @@
             Sei weiter <m>P</m> in einer Gebietsmenge beweglich, so konstruieren wir in einem Teilquadrate <m>q</m> ein rechtwinkliges Koordinatensystem, wählen zu den Punkten einer Linie <m>y = c</m> ein System von zusammenhängenden Teilmengen <m>Z_{uc}</m>, welche eineindeutiges stetiges Bild der Punkte <m>(u, c)</m> sind, und analog zu den Punkten <em>jeder</em> Linie <m>x = c'</m> ein analoges System von Mengen <m>Z_{c'v}</m>, zu denen die Menge <m>Z_{c'c}</m> des ersten Systems gehört. Wir konstruieren in dieser Weise eine zusammenhängende Teilmenge <m>Y</m> von <m>\nu</m>, und behaupten, daß <em>alle</em> sie zusammensetzenden Mengen <m>Z</m> eineindeutiges stetiges Bild der entsprechenden Punkte von <m>q</m> sind.
         </p>
         <p>
-            Nehmen wir nämlich einen Augenblick an, daß dies nicht der Fall wäre, so gäbe es für <m>P(u, v)</m> beliebig nahe an <m>P_1(u_1, v_1)</m> entsprechende Mengen <m>Z_{uv}</m> in unbeschränkter Nähe einer mit <m>Z_{u_1 v_1}</m> <em>nicht</em> identischen Menge <m>Z_{u_1 v_1}</m><!-- As printed, without the prime the sense needs (the set is Z'_{u_1 v_1} a few lines below) (PDF 187). -->, und wir könnten die Menge <m>\lambda_{u_1 v_1}</m> zerlegen in zwei Teilmengen <m>T_{u_1 v_1}</m> und <m>T'_{u_1 v_1}</m> derart, daß <m>E(T_{u_1 v_1}, T'_{u_1 v_1})</m><!-- Original: footnote *) (PDF 187) --><fn xml:id="brouwer-1910-4-fn-5">D. h. das Minimum der Transformationen, durch welche ein Punkt von <m>T_{u_1 v_1}</m> in einen Punkt von <m>T'_{u_1 v_1}</m>, oder ein Punkt von <m>T'_{u_1 v_1}</m> in einen Punkt von <m>T_{u_1 v_1}</m> übergeführt werden kann.</fn> einen endlichen Wert besitzt, während <m>Z_{u_1 v_1}</m> zu <m>T_{u_1 v_1}</m> und <m>Z'_{u_1 v_1}</m> zu <m>T'_{u_1 v_1}</m> gehört.
+            Nehmen wir nämlich einen Augenblick an, daß dies nicht der Fall wäre, so gäbe es für <m>P(u, v)</m> beliebig nahe an <m>P_1(u_1, v_1)</m> entsprechende Mengen <m>Z_{uv}</m> in unbeschränkter Nähe einer mit <m>Z_{u_1 v_1}</m> <em>nicht</em> identischen Menge <m>Z'_{u_1 v_1}</m>, und wir könnten die Menge <m>\lambda_{u_1 v_1}</m> zerlegen in zwei Teilmengen <m>T_{u_1 v_1}</m> und <m>T'_{u_1 v_1}</m> derart, daß <m>E(T_{u_1 v_1}, T'_{u_1 v_1})</m><!-- Original: footnote *) (PDF 187) --><fn xml:id="brouwer-1910-4-fn-5">D. h. das Minimum der Transformationen, durch welche ein Punkt von <m>T_{u_1 v_1}</m> in einen Punkt von <m>T'_{u_1 v_1}</m>, oder ein Punkt von <m>T'_{u_1 v_1}</m> in einen Punkt von <m>T_{u_1 v_1}</m> übergeführt werden kann.</fn> einen endlichen Wert besitzt, während <m>Z_{u_1 v_1}</m> zu <m>T_{u_1 v_1}</m> und <m>Z'_{u_1 v_1}</m> zu <m>T'_{u_1 v_1}</m> gehört.
         </p>
 
         <!-- page 184 (PDF 188) -->
@@ -95,7 +95,7 @@
             Jeder Teilkurvenbogen <m>s</m> des T. B. von <m>R</m> erzeugt dann aus einer zusammenhängenden Teilmenge <m>Y</m> von <m>\nu</m> eine zusammenhängende Teilmenge von <m>\varrho</m>. Wir behaupten nun, daß man in jeder dieser Mengen <m>Y</m> eine Menge <m>Z</m> auserwählen kann derart, daß diese Mengen <m>Z</m> eineindeutiges stetiges Bild der entsprechenden Punkte von <m>s</m> sind.
         </p>
         <p>
-            Seien nämlich nämlich<!-- "nämlich" doubled as printed (PDF 188). --> <m>{}_1B</m> und <m>{}_2B</m> zwei Punkte von <m>s</m>, und bezeichnen wir mit <m>{}_1B_f</m> einen willkürlichen Punkt von <m>s</m> zwischen <m>{}_1B</m> und <m>{}_2B</m>. Wir wählen <m>{}_1B</m> und <m>{}_2B</m> so nahe aneinander, daß man, nachdem <m>{}_1Z</m> willkürlich angenommen ist, für jeden Punkt <m>{}_1B_f</m> eine Menge <m>Z</m> wählen kann, derart, daß
+            Seien nämlich<fn xml:id="brouwer-1910-4-corrected-2">The original prints <q>nämlich nämlich</q>, an apparent typo.</fn> <m>{}_1B</m> und <m>{}_2B</m> zwei Punkte von <m>s</m>, und bezeichnen wir mit <m>{}_1B_f</m> einen willkürlichen Punkt von <m>s</m> zwischen <m>{}_1B</m> und <m>{}_2B</m>. Wir wählen <m>{}_1B</m> und <m>{}_2B</m> so nahe aneinander, daß man, nachdem <m>{}_1Z</m> willkürlich angenommen ist, für jeden Punkt <m>{}_1B_f</m> eine Menge <m>Z</m> wählen kann, derart, daß
             <!-- Original: (1) -->
             <md>
                 <mrow xml:id="brouwer-1910-4-eq-1" number="yes">E({}_1Z, {}_1Z_f) \lt \varepsilon_0.</mrow>
@@ -169,7 +169,7 @@
             </md>
         </p>
         <p>
-            Transformationen <m>\tau_1, \tau_2, \tau_3, \cdots</m>, welche <m>{}_{\twoix{1}{1}}Z_{\twoix{q}{1}}, {}_{\twoix{1}{1}}Z_{\twoix{q}{2}}, {}_{\twoix{1}{1}}Z_{\twoix{q}{3}}, \cdots</m> in <m>{}_{\twoix{1}{1}}Z_2</m><!-- Misprint kept as printed (PDF 190): the page prints the right-hand index as 2 (upright, flat foot, as the 2s of the corner B's on this page); the sense needs q, cf. the chain beginning with 1,1 Z_q below and on PDF 191. --> überführen, führen <m>{}_{\twoix{1}{1}}Z'_{\twoix{q}{1}}, {}_{\twoix{1}{1}}Z'_{\twoix{q}{2}}, \cdots</m> über in <m>{}^1_{\twoix{1}{1}}Z_q, {}^2_{\twoix{1}{1}}Z_q, {}^3_{\twoix{1}{1}}Z_q, \cdots</m> Letztere Reihe
+            Transformationen <m>\tau_1, \tau_2, \tau_3, \cdots</m>, welche <m>{}_{\twoix{1}{1}}Z_{\twoix{q}{1}}, {}_{\twoix{1}{1}}Z_{\twoix{q}{2}}, {}_{\twoix{1}{1}}Z_{\twoix{q}{3}}, \cdots</m> in <m>{}_{\twoix{1}{1}}Z_q</m> überführen, führen <m>{}_{\twoix{1}{1}}Z'_{\twoix{q}{1}}, {}_{\twoix{1}{1}}Z'_{\twoix{q}{2}}, \cdots</m> über in <m>{}^1_{\twoix{1}{1}}Z_q, {}^2_{\twoix{1}{1}}Z_q, {}^3_{\twoix{1}{1}}Z_q, \cdots</m> Letztere Reihe
             <!-- page 187 (PDF 191) -->
             liegt ganz in einer und derselben Menge <m>{}_{\twoix{1}{1}}Y_q</m>, und auch für sie gelten die Relationen:
             <md>
@@ -484,7 +484,7 @@
     <section xml:id="brouwer-1910-4-section-7">
         <title>Zweiter Fall: Die Menge der <m>\sigma</m> ist linienartig</title>
         <p>
-            Die Menge der <m>\sigma</m> enthält in diesem Falle eine isolierte einfache Kurve <m>\varkappa</m> durch die Identität, welche eine invariante Uutergruppe<!-- As printed (turned n), PDF 202. --> der Gruppe <m>F</m> repräsentiert. Jede Transformation der Gruppe <m>F</m> führt diese Kurve über entweder in sich selbst oder in eine Kurve <m>\varkappa'</m>, welche gänzlich außerhalb <m>\varkappa</m> liegt. Die Fläche <m>F</m> wird in eine für die Gruppe <m>F</m> invariante Schar von gänzlich getrennt liegenden einfachen Kurven <m>\varkappa'</m> zerlegt.
+            Die Menge der <m>\sigma</m> enthält in diesem Falle eine isolierte einfache Kurve <m>\varkappa</m> durch die Identität, welche eine invariante Untergruppe<fn xml:id="brouwer-1910-4-corrected-3">The original prints <q>Uutergruppe</q>, an apparent typo.</fn> der Gruppe <m>F</m> repräsentiert. Jede Transformation der Gruppe <m>F</m> führt diese Kurve über entweder in sich selbst oder in eine Kurve <m>\varkappa'</m>, welche gänzlich außerhalb <m>\varkappa</m> liegt. Die Fläche <m>F</m> wird in eine für die Gruppe <m>F</m> invariante Schar von gänzlich getrennt liegenden einfachen Kurven <m>\varkappa'</m> zerlegt.
         </p>
         <p>
             Die Überlegungen des <xref ref="brouwer-1910-4-section-6" text="custom">§ 6</xref> bleiben nun weiter ungeändert in Kraft. Wenn wir aber das Schlußresultat erreicht haben, sehen wir, daß der Fall dieses Paragraphen unmöglich ist. Weil nämlich die Infinitesimaltransformation <m>\varphi_1</m>, welche die Untergruppe <m>\varkappa</m> erzeugt, und eine willkürliche andere Infinitesimaltransformation <m>\varphi_2</m> hinreichen, um jede Transformation der Gruppe <m>F</m> zu erzeugen, während <m>\varphi_1</m> und <m>\varphi_2</m> miteinander vertauschbar sind, so sind <em>alle</em> Transformationen der Gruppe, welche ja als Produkte von aus <m>\varphi_1</m> und aus <m>\varphi_2</m> erzeugten anzusehen sind, miteinander vertauschbar, d. h. wir sind im Falle des nächsten Paragraphen.
@@ -518,7 +518,7 @@
             Letzterer Fall kann aber gleich ausgeschlossen werden, denn wenn die Menge der <m>\tau</m> eine einfache Kurve <m>\beta</m> wäre, so gäbe es beliebig kleine nicht halbierbare Transformationen <m>t</m>, welche <m>\beta</m> in eine einfache Kurve <m>\beta'</m> außerhalb von <m>\beta</m>, z. B. rechts von <m>\beta</m>, überführten; <m>tt</m> führte sodann <m>\beta</m> über in <m>\beta''</m>, rechts von <m>\beta</m>, also ebenfalls außerhalb <m>\beta</m>. Andererseits ist aber <m>tt</m> halbierbar, müßte also geradezu zu <m>\beta</m> gehören.
         </p>
         <p>
-            Die Menge der <m>\tau</m> ist also jedenfalls ein Gebiet; von diesem aber zeigt man an genau derselben Weise, wie oben von dem von der Menge der <m>\sigma</m> gebildeten, daß es keine Grenze innerhalb der Fläche <m>F</m> aufweisen kann, also die ganze Fläche <m>F</m> überdeckt. <em>Mithin sind wieder alle Transformationen der Gruppe <m>F</m> halbierbar.</em>
+            Die Menge der <m>\tau</m> ist also jedenfalls ein Gebiet; von diesem aber zeigt man in genau derselben Weise<fn xml:id="brouwer-1910-4-corrected-4">The original prints <q>an</q>, an apparent typo.</fn>, wie oben von dem von der Menge der <m>\sigma</m> gebildeten, daß es keine Grenze innerhalb der Fläche <m>F</m> aufweisen kann, also die ganze Fläche <m>F</m> überdeckt. <em>Mithin sind wieder alle Transformationen der Gruppe <m>F</m> halbierbar.</em>
         </p>
         <p>
             Und in derselben Weise zeigen wir, daß es für jedes <m>n</m> zu jeder Transformation <m>T</m> eine Transformation <m>\frac{T}{n}</m> gibt.

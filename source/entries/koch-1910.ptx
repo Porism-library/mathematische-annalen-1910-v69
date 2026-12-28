@@ -45,7 +45,7 @@
             ne possède pas de méthode pour réaliser la substitution dont l'existence est assurée par le théorème cité.
         </p>
         <p>
-            Dans ce qui suit je veux montrer que certains résultats sur les déterminants infinis que j'ai demontrés<!-- As printed: "demontrés" without the first accent (PDF 271) --> précédemment<!-- Original: footnote *) (PDF 271) --><fn xml:id="koch-1910-fn-2">Sur la convergence des déterminants d'ordre infini (<pubtitle>Bihang till K. Svenska Vet.-Akad. Handlingar</pubtitle> Bd. 22, 1896). Sur la convergence des déterminants infinis (<pubtitle>Rendiconti del Circolo matematico di Palermo</pubtitle>, t. 28, 1909).</fn>, donnent un moyen simple non seulement pour la démonstration du théorème, mais aussi pour le calcul effectif de la substitution dans des cas étendus.
+            Dans ce qui suit je veux montrer que certains résultats sur les déterminants infinis que j'ai démontrés<fn xml:id="koch-1910-corrected-1">The original prints <q>demontrés</q>, an apparent typo.</fn> précédemment<!-- Original: footnote *) (PDF 271) --><fn xml:id="koch-1910-fn-2">Sur la convergence des déterminants d'ordre infini (<pubtitle>Bihang till K. Svenska Vet.-Akad. Handlingar</pubtitle> Bd. 22, 1896). Sur la convergence des déterminants infinis (<pubtitle>Rendiconti del Circolo matematico di Palermo</pubtitle>, t. 28, 1909).</fn>, donnent un moyen simple non seulement pour la démonstration du théorème, mais aussi pour le calcul effectif de la substitution dans des cas étendus.
         </p>
     </introduction>
 
@@ -96,7 +96,7 @@
         <p>
             Si le degré de <m>\Delta^{(n)}(\lambda)</m> par rapport à <m>\lambda</m>, c'est-à-dire la somme des
             <!-- page 268 (PDF 272) -->
-            nombres <xref ref="koch-1910-eq-9p" text="custom">(9')</xref> est égal a<!-- As printed: "a" without accent (PDF 272) --> <m>n'</m> <m>(n' \leqq n)</m> le degré de chaque <m>\Delta_{ik}^{(n)}</m> est au plus égal à <m>n''</m> <m>(n'' \leqq n',\ n - 1)</m>.
+            nombres <xref ref="koch-1910-eq-9p" text="custom">(9')</xref> est égal à <m>n'</m><fn xml:id="koch-1910-corrected-2">The original prints <q>a</q>, an apparent typo.</fn> <m>(n' \leqq n)</m> le degré de chaque <m>\Delta_{ik}^{(n)}</m> est au plus égal à <m>n''</m> <m>(n'' \leqq n',\ n - 1)</m>.
         </p>
         <p>
             <m>F_n(\lambda, x)</m> peut être mis sous la forme
@@ -127,7 +127,7 @@
             <md>
                 <mrow xml:id="koch-1910-eq-12" number="yes">F_n(\lambda, x) = \sum_{i=1}^{n} x_i^2 + \lambda f_n(x) + \cdots,</mrow>
             </md>
-            les termes non écrits étant de dégre<!-- As printed: "dégre" (PDF 272) --> <m>\geqq 2</m> par rapport à <m>\lambda</m>.
+            les termes non écrits étant de degré<fn xml:id="koch-1910-corrected-3">The original prints <q>dégre</q>, an apparent typo.</fn> <m>\geqq 2</m> par rapport à <m>\lambda</m>.
         </p>
         <p>
             La comparaison de <xref ref="koch-1910-eq-10" text="custom">(10)</xref>, <xref ref="koch-1910-eq-12" text="custom">(12)</xref> donne les formules
@@ -139,7 +139,7 @@
             <md>
                 <mrow xml:id="koch-1910-eq-13p">\sum_{i,k=1}^{n} a_{ik} x_i x_k = \sum_{\varrho=1}^{N} \frac{E_\varrho^{(n)}}{\lambda_\varrho^{(n)}}, \tag{13'}</mrow>
             </md>
-            d'apres<!-- As printed: "d'apres" without accent (PDF 272) --> lesquelles les <m>n</m> fonctions <m>L(x)</m> introduites plus haut définissent une substitution orthogonale des <m>x</m> qui transforme <m>f_n(x)</m> en une somme de <m>n'</m> carrés de formes linéaires par rapport aux <m>x</m>, multipliés par les <m>\dfrac{1}{\lambda_\varrho^{(n)}}</m>.
+            d'après<fn xml:id="koch-1910-corrected-4">The original prints <q>d'apres</q>, an apparent typo.</fn> lesquelles les <m>n</m> fonctions <m>L(x)</m> introduites plus haut définissent une substitution orthogonale des <m>x</m> qui transforme <m>f_n(x)</m> en une somme de <m>n'</m> carrés de formes linéaires par rapport aux <m>x</m>, multipliés par les <m>\dfrac{1}{\lambda_\varrho^{(n)}}</m>.
         </p>
     </section>
 
@@ -181,11 +181,10 @@
             </md>
         </p>
         <p>
-            Donc la résolvante <m>F_n(\lambda, x)</m> définie par l'égalité <xref ref="koch-1910-eq-8" text="custom">(8)</xref> tend pour <m>n = \infty</m> (<m>\lambda</m> restant dans un domaine fini quelconque), uniformément vers une limite <m>F(\lambda, x)</m> qui s'exprime sous la forme
+            Donc la résolvante <m>F_n(\lambda, x)</m> définie par l'égalité <xref ref="koch-1910-eq-8" text="custom">(8)</xref> tend pour <m>n = \infty</m> (<m>\lambda</m> restant dans un domaine fini quelconque), uniformément vers une limite <m>F(\lambda, x)</m> qui s'exprime sous la forme<fn xml:id="koch-1910-corrected-5">The original prints <m>D</m> in the first denominator, an apparent misprint.</fn>
             <!-- Original: (18) -->
             <md>
-                <!-- As printed: the denominator of the first fraction is "D(λ)", where Δ(λ) is meant (PDF 273). -->
-                <mrow xml:id="koch-1910-eq-18" number="yes">F(\lambda, x) = - \frac{D(\lambda, x)}{D(\lambda)} = \sum_{i,k} \frac{\Delta_{ki} x_i x_k}{\Delta}.</mrow>
+                <mrow xml:id="koch-1910-eq-18" number="yes">F(\lambda, x) = - \frac{D(\lambda, x)}{\Delta(\lambda)} = \sum_{i,k} \frac{\Delta_{ki} x_i x_k}{\Delta}.</mrow>
             </md>
         </p>
         <p>
@@ -335,7 +334,7 @@
             <md>
                 <mrow>\mu_1 \geqq \nu_1 - 1</mrow>
             </md>
-            ce qui, comparé a<!-- As printed: "a" without accent (PDF 276) --> <xref ref="koch-1910-eq-27" text="custom">(27)</xref>, donne
+            ce qui, comparé à <xref ref="koch-1910-eq-27" text="custom">(27)</xref><fn xml:id="koch-1910-corrected-6">The original prints <q>a</q>, an apparent typo.</fn>, donne
             <md>
                 <mrow>\mu_1 = \nu_1 - 1.</mrow>
             </md>
@@ -422,11 +421,10 @@
             <md>
                 <mrow>\lambda_{\nu+1}^{(n)},\ \lambda_{\nu+2}^{(n)},\ \cdots,\ \lambda_{\nu+\nu'}^{(n)}</mrow>
             </md>
-            ceux qui tendent vers <m>\lambda_2</m> et ainsi de suite. Un raisonnement simple, fondé sur le calcul des résidus, montre que l'on a
+            ceux qui tendent vers <m>\lambda_2</m> et ainsi de suite. Un raisonnement simple, fondé sur le calcul des résidus, montre que l'on a<fn xml:id="koch-1910-corrected-7">The original prints <m>\nu</m> in the last superscript, an apparent misprint.</fn>
             <md>
                 <mrow>E_1 = \lim_{n=\infty} \bigl(E_1^{(n)} + E_2^{(n)} + \cdots + E_\nu^{(n)}\bigr),</mrow>
-                <!-- As printed: the superscript of the last term reads "(ν)", where (n) is meant (PDF 278). -->
-                <mrow>E_2 = \lim_{n=\infty} \bigl(E_{\nu+1}^{(n)} + E_{\nu+2}^{(n)} + \cdots + E_{\nu+\nu'}^{(\nu)}\bigr)</mrow>
+                <mrow>E_2 = \lim_{n=\infty} \bigl(E_{\nu+1}^{(n)} + E_{\nu+2}^{(n)} + \cdots + E_{\nu+\nu'}^{(n)}\bigr)</mrow>
             </md>
             et ainsi de suite. Grâce à ces formules, la représentation de <m>F(\lambda, x)</m> d'après le théorème de M. Mittag-Leffler devient très simple.
         </p>
@@ -522,11 +520,10 @@
             </md>
         </p>
         <p>
-            D'autre part la combinaison des formules <xref ref="koch-1910-eq-12" text="custom">(12)</xref>, <xref ref="koch-1910-eq-17" text="custom">(17)</xref>, <xref ref="koch-1910-eq-17p" text="custom">(17')</xref> conduit à la formule
+            D'autre part la combinaison des formules <xref ref="koch-1910-eq-12" text="custom">(12)</xref>, <xref ref="koch-1910-eq-17" text="custom">(17)</xref>, <xref ref="koch-1910-eq-17p" text="custom">(17')</xref> conduit à la formule<fn xml:id="koch-1910-corrected-8">The original prints <m>f_n</m>, an apparent misprint.</fn>
             <!-- Original: (40) -->
             <md>
-                <!-- As printed: "f_n(x)" (PDF 280). -->
-                <mrow xml:id="koch-1910-eq-40" number="yes">F(\lambda, x) = (x, x) + \lambda f_n(x) + \cdots</mrow>
+                <mrow xml:id="koch-1910-eq-40" number="yes">F(\lambda, x) = (x, x) + \lambda f(x) + \cdots</mrow>
             </md>
             qui, comparée à <xref ref="koch-1910-eq-35" text="custom">(35)</xref>, nous donne
             <!-- Original: (41) -->
@@ -690,23 +687,21 @@
             <!-- Original: (48) -->
             <md>
                 <mrow xml:id="koch-1910-eq-48" number="yes">\sum x_i^2 = E + \textstyle\sum_p [L_p^*(x)]^2,</mrow>
-            </md>
+            </md><fn xml:id="koch-1910-corrected-9">The original prints <m>L^*</m> in the numerator, an apparent misprint.</fn>
             <!-- Original: (48') -->
             <md>
-                <!-- The subscript ik of a is broken on the page; read a_{ik}. The page shows no subscript p on L^* (a gap stands where it would be), kept as printed (PDF 283). -->
-                <mrow xml:id="koch-1910-eq-48p">\sum a_{ik} x_i x_k = \textstyle\sum_p \dfrac{[L^*(x)]^2}{\lambda_p^*} \tag{48'}</mrow>
+                <mrow xml:id="koch-1910-eq-48p">\sum a_{ik} x_i x_k = \textstyle\sum_p \dfrac{[L_p^*(x)]^2}{\lambda_p^*} \tag{48'}</mrow>
             </md>
             pour tout système de valeurs des <m>x</m> tel que la somme <m>(x, x)</m> soit finie.
         </p>
         <p>
-            D'après ce que nous avons vu plus haut, si on suppose le déterminant <xref ref="koch-1910-eq-38" text="custom">(38)</xref> différent de zéro pour des <m>n</m> supérieurs a<!-- As printed: "a" without accent (PDF 283) --> tout nombre donné on a <m>E = 0</m> identiquement, et <xref ref="koch-1910-eq-48" text="custom">(48)</xref> montre que la substitution
+            D'après ce que nous avons vu plus haut, si on suppose le déterminant <xref ref="koch-1910-eq-38" text="custom">(38)</xref> différent de zéro pour des <m>n</m> supérieurs à tout<fn xml:id="koch-1910-corrected-10">The original prints <q>a</q>, an apparent typo.</fn> nombre donné on a <m>E = 0</m> identiquement, et <xref ref="koch-1910-eq-48" text="custom">(48)</xref> montre que la substitution
             <md>
                 <mrow>x_p' = L_p^*(x)</mrow>
             </md>
-            est <em>orthogonale</em>. Cette substitution transforme, d'après <xref ref="koch-1910-eq-48p" text="custom">(48')</xref>, la forme donnée en l'expression
+            est <em>orthogonale</em>. Cette substitution transforme, d'après <xref ref="koch-1910-eq-48p" text="custom">(48')</xref>, la forme donnée en l'expression<fn xml:id="koch-1910-corrected-11">The original prints <m>x'^2</m> in the second numerator, an apparent misprint.</fn><fn xml:id="koch-1910-corrected-12">The original prints <m>x'^2</m> in the first numerator, an apparent misprint.</fn>
             <md>
-                <!-- As printed: no subscripts are visible on the numerators x'^2 (PDF 283). -->
-                <mrow>\frac{x'^2}{\lambda_1^*} + \frac{x'^2}{\lambda_2^*} + \cdots.</mrow>
+                <mrow>\frac{x_1'^2}{\lambda_1^*} + \frac{x_2'^2}{\lambda_2^*} + \cdots.</mrow>
             </md>
         </p>
         <p>
@@ -834,7 +829,7 @@
                     <md>
                         <mrow>\lambda_1, \lambda_2, \cdots</mrow>
                     </md>
-                    les zéros de la fonction entière <xref ref="koch-1910-eq-53" text="custom">(53)</xref><!-- As printed: "(53)", where the determinant (54) seems to be meant (PDF 286). --> (chacun d'eux répété le nombre de fois indiqué par son ordre de multiplicité), on peut former des coefficients réels
+                    les zéros de la fonction entière <xref ref="koch-1910-eq-54" text="custom">(54)</xref> (chacun<fn xml:id="koch-1910-corrected-13">The original prints (53), an apparent typo.</fn> d'eux répété le nombre de fois indiqué par son ordre de multiplicité), on peut former des coefficients réels
                     <md>
                         <mrow>E_{p1},\ E_{p2},\ \cdots \qquad (p = 1, 2, \cdots)</mrow>
                     </md>
@@ -858,7 +853,7 @@
             Comme application simple de ce résultat on peut déterminer une limite supérieure du module d'une forme quadratique quelconque dans un certain domaine des variables.
         </p>
         <p>
-            En effet, <m>\lambda_1</m> désignant le zéro de module minimum du déterminant <xref ref="koch-1910-eq-53" text="custom">(53)</xref><!-- As printed: "(53)" (PDF 286). --> les formules <xref ref="koch-1910-eq-55" text="custom">(55)</xref>, <xref ref="koch-1910-eq-55p" text="custom">(55')</xref> montrent que l'on a toujours
+            En effet, <m>\lambda_1</m> désignant le zéro de module minimum du déterminant <xref ref="koch-1910-eq-54" text="custom">(54)</xref> les formules<fn xml:id="koch-1910-corrected-14">The original prints (53), an apparent typo.</fn> <xref ref="koch-1910-eq-55" text="custom">(55)</xref>, <xref ref="koch-1910-eq-55p" text="custom">(55')</xref> montrent que l'on a toujours
             <!-- Original: (57) -->
             <md>
                 <mrow xml:id="koch-1910-eq-57" number="yes">|f(x)| \leqq \Bigl|\frac{1}{\lambda_1}\Bigr| \textstyle\sum_i \dfrac{x_i^2}{c_i^2}</mrow>

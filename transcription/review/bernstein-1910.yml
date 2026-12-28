@@ -68,4 +68,293 @@ decisions:
     cause: glyph
     glyphs: ["u", "u'"]
     note: "the page shows 1 − u′ with a prime; prime restored. (The similar display on PDF 128, z₁ = −M − α + α log 1/(1 − u), has no prime on the page and was left alone.)"
+  - pdf_page: 87
+    where: 'p. 83'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '62, on bien'
+    corrected: '62, ou bien'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 90
+    where: 'p. 86'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'géometrie'
+    corrected: 'géométrie'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 105
+    where: 'p. 101'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'des limites supérieurs des <em>normes'
+    corrected: 'des limites supérieures des <em>normes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 107
+    where: 'p. 103'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'éqation'
+    corrected: 'équation'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 115
+    where: 'p. 111'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'inégatités'
+    corrected: 'inégalités'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 117
+    where: 'p. 113'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'inégaltités'
+    corrected: 'inégalités'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 136
+    where: 'p. 132'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'éxistence'
+    corrected: 'existence'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 137
+    where: 'p. 133'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'de de M.'
+    corrected: 'de M.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 139
+    where: 'p. 135'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '</em> ou peut compléter'
+    corrected: '</em> on peut compléter'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 105
+    where: 'p. 101'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'circonference'
+    corrected: 'circonférence'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 90
+    where: 'p. 86, the numerator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '- 2b_1 de + e_1 d^2}{a_1 c_1'
+    corrected: '- 2b_1 de + c_1 d^2}{a_1 c_1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 92
+    where: 'p. 88, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{u \log u} [1 + \log u + \alpha a)'
+    corrected: '\frac{1}{u \log u} [(1 + \log u + \alpha a)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 96
+    where: 'p. 92, the last denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial x_1}{dy}}{\sqrt{AC - B^2}}\right)</mrow>'
+    corrected: '\frac{\partial x_1}{\partial y}}{\sqrt{AC - B^2}}\right)</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 100
+    where: 'p. 96, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\iint z(Ar + 2Bs + ct)'
+    corrected: '\iint z(Ar + 2Bs + Ct)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 100
+    where: 'p. 96, the second square'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(A_x''^2 + B''^2 + B_x''^2 + C_y''^2)'
+    corrected: '(A_x''^2 + B_y''^2 + B_x''^2 + C_y''^2)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 102
+    where: 'p. 98, the second bracket'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ 2 \Bigl[\Bigl(\frac{\partial^2 z_1}{\partial x^2}\Bigr)^2 -'
+    corrected: '+ 2 \Bigl[\Bigl(\frac{\partial^2 z_1}{\partial x \partial y}\Bigr)^2 -'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 105
+    where: 'p. 101'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>x_1 + iy_1 = (x_1'' + iy_1'')^{H + iG}</mrow>'
+    corrected: '<mrow>x_1 + iy_1 = (x_1'' + iy_1'') e^{H + iG}</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 108
+    where: 'p. 104, the second equation, first denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'y_1 = \frac{\partial y_1}{\partial y} x + \frac{\partial y_1}{\partial y} y'
+    corrected: 'y_1 = \frac{\partial y_1}{\partial x} x + \frac{\partial y_1}{\partial y} y'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 110
+    where: 'p. 106, the end of the line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\max_{a \leqq \varrho_1 \leqq b} |B_n(\varrho_1)</mrow>'
+    corrected: '\max_{a \leqq \varrho_1 \leqq b} |B_n(\varrho_1)|</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 110
+    where: 'p. 106, the fourth term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ 2D \frac{\partial z}{\partial y} + 2E \frac{\partial z}{\partial y} + Fz = M, \quad (F \leqq 0). \tag{$9^{\text{bis}}$}'
+    corrected: '+ 2D \frac{\partial z}{\partial x} + 2E \frac{\partial z}{\partial y} + Fz = M, \quad (F \leqq 0). \tag{$9^{\text{bis}}$}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 111
+    where: 'p. 107, the last inequality'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\lt k \}M\}_{0,1},</mrow>'
+    corrected: '\lt k \{M\}_{0,1},</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 113
+    where: 'p. 109'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'maintenant l''équation <xref ref="bernstein-1910-eq-2-10" text="custom">(18)</xref> sous la forme'
+    corrected: 'maintenant l''équation <xref ref="bernstein-1910-eq-2-10" text="custom">(10)</xref> sous la forme'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 120
+    where: 'p. 116, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x, y, \alpha]_{R_1'' r_1''}^{(0,1)}</mrow>'
+    corrected: 'x, y, \alpha)]_{R_1'' r_1''}^{(0,1)}</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 121
+    where: 'p. 117, the subscript'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'remplaçant dans <m>[A_n]_{R_1'' z_1''}'
+    corrected: 'remplaçant dans <m>[A_n]_{R_1'' r_1''}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 122
+    where: 'p. 118, the denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'limite supérieure de <m>\left|\frac{\partial^3 z}{\partial \theta^3}\right|'
+    corrected: 'limite supérieure de <m>\left|\frac{\partial^3 z}{\partial \varrho^3}\right|'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 124
+    where: 'p. 120, the first term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{2} \Bigl[\Bigl(A_y'' + A_z'' q + \frac{D}{C} A_q''\Bigr)\Bigr] p_1^2 + 2'
+    corrected: '\frac{1}{2} \Bigl[\Bigl(A_y'' + A_z'' q + \frac{D}{C} A_q''\Bigr) p_1^2 + 2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 124
+    where: 'p. 120, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'C_y'' + c_z'' q + \frac{D}{C} C_q'''
+    corrected: 'C_y'' + C_z'' q + \frac{D}{C} C_q'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 126
+    where: 'p. 122, the coefficient of $G_{(3)}$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\alpha}{(u \log u)^2} G_{(3)}'
+    corrected: '\frac{\alpha^2}{(u \log u)^2} G_{(3)}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 131
+    where: 'p. 127, the third term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ [1 + \alpha(C - 1)] = 0'
+    corrected: '+ [1 + \alpha(C - 1)] t = 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 131
+    where: 'p. 127, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ zD_z(x, y, \theta z, \theta p, \theta q)</mrow>'
+    corrected: '+ zD_z''(x, y, \theta z, \theta p, \theta q)</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 132
+    where: 'p. 128, the first of the two linear terms'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ 2d \frac{\partial u}{\partial y} + 2e'
+    corrected: '+ 2d \frac{\partial u}{\partial x} + 2e'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 139
+    where: 'p. 135, the conditions'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '4F_r'' F_t'' - (F_s'')^2 > 0 \tag{2}'
+    corrected: '4F_r'' F_t'' - (F_s'')^2 > 0) \tag{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "All four of the reviewer's findings were confirmed and fixed: two primes on u′ restored (PDF 90, 133), and two silent repairs undone and marked as printed (e₁ in the numerator on PDF 90, the missing parenthesis on PDF 120). The five word checks were all false alarms: the transcription has the correct French words and the suggested forms are OCR damage."
+corrections: "2026-12-28: 32 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -21,4 +21,347 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The sentence already points to its exact place with a linked page reference, (s. insbesondere S. 422), right after these words. The file leaves the ordinal prose forms unlinked throughout (\"im 7. Paragraphen\" on PDF 447, \"Im siebenten Paragraphen\" in the footnote on PDF 440), so a link here alone would be inconsistent."
+  - pdf_page: 383
+    where: 'p. 379'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'dyadrisch'
+    corrected: 'dyadisch'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 383
+    where: 'p. 379'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Setzt man dagegen statt <xref ref="faber-1910-eq-7" text="custom">(1)</xref> voraus'
+    corrected: 'Setzt man dagegen statt <xref ref="faber-1910-eq-7" text="custom">(7)</xref> voraus'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 385
+    where: 'p. 381'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>x = \frac{2}{2^n}</m>, <m>x = f\Bigl(\frac{2}{2^n}\Bigr)'
+    corrected: '<m>x = \frac{2}{2^n}</m>, <m>y = f\Bigl(\frac{2}{2^n}\Bigr)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 386
+    where: 'p. 382'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'zu ihr ein Zahl'
+    corrected: 'zu ihr eine Zahl'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 387
+    where: 'p. 383'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'eine Häufungsstellen'
+    corrected: 'eine Häufungsstelle'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 387
+    where: 'p. 383'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'merden'
+    corrected: 'werden'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 388
+    where: 'p. 384'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>|s_n(x'') - s(x)|'
+    corrected: '<m>|s_n(x'') - s_n(x)|'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 392
+    where: 'p. 388'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'der Bedingung <xref ref="faber-1910-eq-11" text="custom">(8)</xref> genügt'
+    corrected: 'der Bedingung <xref ref="faber-1910-eq-11" text="custom">(11)</xref> genügt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 398
+    where: 'p. 394'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Ich teile die <m>y</m> in zwei'
+    corrected: 'Ich teile die <m>x</m> in zwei'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 399
+    where: 'p. 395'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Gesamtlange'
+    corrected: 'Gesamtlänge'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 400
+    where: 'p. 396'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'so ist die Differenz <xref ref="faber-1910-eq-64" text="custom">(65)</xref> offenbar kleiner'
+    corrected: 'so ist die Differenz <xref ref="faber-1910-eq-64" text="custom">(64)</xref> offenbar kleiner'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 400
+    where: 'p. 396, the first factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\amp \lt 2^N (1 + |\alpha_0|)'
+    corrected: '\amp \lt 2^{-N} (1 + |\alpha_0|)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 401
+    where: 'p. 397'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Differentalquotient'
+    corrected: 'Differentialquotient'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 401
+    where: 'p. 397'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'aus dem Entwickelungen'
+    corrected: 'aus den Entwickelungen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 408
+    where: 'p. 404, the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'R_n(x - 2t] \, dt. \tag{85}'
+    corrected: 'R_n(x - 2t)] \, dt. \tag{85}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 409
+    where: 'p. 405'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '|f(\xi + h) - f(h)| \, {}^2\!\log \frac{1}{|h|} > n'
+    corrected: '|f(\xi + h) - f(\xi)| \, {}^2\!\log \frac{1}{|h|} > n'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 409
+    where: 'p. 405'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '|f(\xi + h) - f(h)| \, {}^2\!\log \frac{1}{|h|} = 0 \tag{89}'
+    corrected: '|f(\xi + h) - f(\xi)| \, {}^2\!\log \frac{1}{|h|} = 0 \tag{89}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 409
+    where: 'p. 405, below the limit sign'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\lim_{h = \infty} |f(\xi + h)'
+    corrected: '\lim_{h = 0} |f(\xi + h)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 409
+    where: 'p. 405, below the limit sign'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\lim_{h = \infty} |f(x + h) - f(x)| \, {}^2\!\log'
+    corrected: '\lim_{h = 0} |f(x + h) - f(x)| \, {}^2\!\log'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 410
+    where: 'p. 406'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '|f(x) + h) - f(x)| \, {}^2\!\log \frac{1}{|h|} = 0</m>'
+    corrected: '|f(x + h) - f(x)| \, {}^2\!\log \frac{1}{|h|} = 0</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 416
+    where: 'p. 412, the third member'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '|\varphi(x)| + t_N(\varphi(x))| \lt 2G'
+    corrected: '|\varphi(x)| + |t_N(\varphi(x))| \lt 2G'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 418
+    where: 'p. 414'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'N = 2n^2,'
+    corrected: 'N = 2^{n^2},'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 418
+    where: 'p. 414'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\leqq T_N(\varphi(x))| + 1</m>'
+    corrected: '\leqq |T_N(\varphi(x))| + 1</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 422
+    where: 'p. 418, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ b_{qM+1} - \cdots'
+    corrected: '+ b_{qM+\nu} - \cdots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 422
+    where: 'p. 418, the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\lt |a_{N+1}| + |b_{N+2}| + \cdots + |b_{N+1}|'
+    corrected: '\lt |a_{N+1}| + |a_{N+2}| + \cdots + |b_{N+1}|'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 425
+    where: 'p. 421'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'custom">139)</xref> vorausgesetzt'
+    corrected: 'custom">(139)</xref> vorausgesetzt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 425
+    where: 'p. 421'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Größenodnung'
+    corrected: 'Größenordnung'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 430
+    where: 'p. 426'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(<m>0 = 1, 2, \cdots</m>) folgenden'
+    corrected: '(<m>\nu = 1, 2, \cdots</m>) folgenden'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 434
+    where: 'p. 430'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(<m>x = 1, 2, \cdots</m>) zu bilden'
+    corrected: '(<m>\nu = 1, 2, \cdots</m>) zu bilden'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 435
+    where: 'p. 431'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Unsersuchung'
+    corrected: 'Untersuchung'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 436
+    where: 'p. 432'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'kanu'
+    corrected: 'kann'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 437
+    where: 'p. 433, the first integral'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '|f_M(x - 2)t|)\, dt'
+    corrected: '|f_M(x - 2t)|)\, dt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 440
+    where: 'p. 436, the last sum'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'i_{N_k}\Bigl(\sum_{k=1}^{\infty} \frac{1}{n_\nu^2}'
+    corrected: 'i_{N_k}\Bigl(\sum_{\nu=k+1}^{\infty} \frac{1}{n_\nu^2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 442
+    where: 'p. 438'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'uud'
+    corrected: 'und'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 442
+    where: 'p. 438'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'darf bei dem Kombinationen'
+    corrected: 'darf bei den Kombinationen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 445
+    where: 'p. 441'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'aber folgt <xref ref="faber-1910-eq-186" text="custom">(185)</xref> ohne'
+    corrected: 'aber folgt <xref ref="faber-1910-eq-186" text="custom">(186)</xref> ohne'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 447
+    where: 'p. 443, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '|J_N(\Phi(x)) = \Phi(x)|'
+    corrected: '|J_N(\Phi(x)) - \Phi(x)|'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 436
+    where: 'p. 432, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '0 \geqq x \geqq \frac{4k\pi}{M}'
+    corrected: '0 \geqq x \geqq -\frac{4k\pi}{M}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Three findings: one fixed and two rejected. Label 160) is now kept as printed. The exponent in (93'') reads 2, which the page image, the derivation and (93''') all support. The ordinal reference to § 7 already carries a linked page reference. The page images were read directly; zooms were not possible because Bash was unavailable."
+corrections: "2026-12-28: 38 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

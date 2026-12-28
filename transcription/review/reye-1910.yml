@@ -14,4 +14,14 @@ decisions:
     verdict: rejected
     cause: pretext-limit
     note: "PreTeXt's fn admits only inline content, no me/md; the equation is set inline with a comment recording that the page displays it on its own line."
+  - pdf_page: 555
+    where: 'p. 551'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Kongrenz'
+    corrected: 'Kongruenz'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Claude found nothing; Codex's two findings are rejected: the byline location follows the book-wide practice of keeping it in a comment, and a footnote cannot hold a display in PreTeXt. The transcription is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

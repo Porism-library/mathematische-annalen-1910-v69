@@ -204,10 +204,9 @@
             <mrow>f_3(m) = m(1 + e_1' - m)\left(\frac{9}{4} + e_2' - m\right),</mrow>
             <mrow>f_5(m) = (3 - m)(1 - e_1 - m)\left(\frac{7}{4} - e_2 - m\right)(a_1^2 + \overline{m + b_1}^2)k_1^2,</mrow>
             <mrow>f_4(m) = m(3 - m)\left(\frac{3}{2} - m\right)(4 - m);</mrow>
-        </md>
-        <!-- As printed: the parenthesis opened at "(1 - m" before the radical is not closed (PDF 225, zoomed); the y display below has "(1 - m)" -->
+        </md><fn xml:id="field-1910-corrected-1">The original prints no closing parenthesis in the first line, an apparent typo.</fn>
         <md>
-            <mrow>x = \frac{\varepsilon m(3 - m)\left(\frac{3}{2} - m\right)(4 - m) \pm (1 - m \sqrt{\left(\frac{7}{4} - m\right)\left(\frac{9}{4} - m\right)m(3 - m)(a_2^2 + \overline{m + b_2}^2)k_2^2}}{(3 - m)(1 - e_1 - m)\left(\frac{7}{4} - e_2 - m\right)(a_1^2 + \overline{m + b_1}^2)k_1^2}</mrow>
+            <mrow>x = \frac{\varepsilon m(3 - m)\left(\frac{3}{2} - m\right)(4 - m) \pm (1 - m) \sqrt{\left(\frac{7}{4} - m\right)\left(\frac{9}{4} - m\right)m(3 - m)(a_2^2 + \overline{m + b_2}^2)k_2^2}}{(3 - m)(1 - e_1 - m)\left(\frac{7}{4} - e_2 - m\right)(a_1^2 + \overline{m + b_1}^2)k_1^2}</mrow>
         </md>
         <md>
             <mrow>y = mx = m\frac{\varepsilon m(3 - m)\left(\frac{3}{2} - m\right)(4 - m) \pm (1 - m)\sqrt{\left(\frac{7}{4} - m\right)\left(\frac{9}{4} - m\right)m(3 - m)(a_2^2 + \overline{m + b_2}^2)k_2^2}}{(3 - m)(1 - e_1 - m)\left(\frac{7}{4} - e_2 - m\right)(a_1^2 + \overline{m + b_1}^2)k_1^2}.</mrow>
