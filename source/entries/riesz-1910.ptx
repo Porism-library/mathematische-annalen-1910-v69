@@ -41,7 +41,7 @@
             <!-- page 450 (PDF 454) -->
             Möglichkeit, in sehr allgemeinen Fällen entscheidende Kriterien zu entwickeln, ist erst seit kurzem gegeben, seitdem nämlich der Begriff des Integrals durch Lebesgue jene geistreiche und glückliche Erweiterung erfahren hat, welcher nun manche, bisher gescheiterte Probleme ihre sinngemäße Erledigung verdanken.
         </p>
-        <p>
+        <p xml:id="riesz-1910-page-451">
             Vor einigen Jahren haben E. Fischer und Verfasser gleichzeitig die Frage nach der Auflösbarkeit des Systems für den Fall beantwortet, daß die für irgend eine Strecke <m>(a, b)</m> erklärten, reellen, integrierbaren Funktionen <m>f(x)</m> ein <em>normiertes Orthogonalsystem</em> bilden, d. i. ihre Produktintegrale <m>= 0</m> und ihre<fn xml:id="riesz-1910-corrected-1">The original prints <q>and</q>, an apparent typo.</fn> Quadratintegrale <m>= 1</m> sind, und auch von der lösenden Funktion quadratische Integrierbarkeit gefordert wird.<!-- Original: footnote *) (PDF 454); two paragraphs on the page, joined here since a fn holds no p --><fn xml:id="riesz-1910-fn-1">E. Fischer, <q>Sur la convergence en moyenne</q>, <pubtitle>Paris Comptes Rendus</pubtitle> 13 mai 1907. F. Riesz, <q>Sur les systèmes orthogonaux de fonctions</q>, <pubtitle>C. R.</pubtitle> 18 mars 1907. <q>Über orthogonale Funktionensysteme</q>, <pubtitle>Göttingen, Nachrichten</pubtitle> 1907, S. 116<ndash/>122.</fn> <em>Als notwendige und hinreichende Bedingung für die Lösbarkeit des Systems</em>
             <md>
                 <mrow>\int_a^b f_k(x)\, \xi(x)\, dx = c_k \qquad (k = 1, 2, \cdots)</mrow>
