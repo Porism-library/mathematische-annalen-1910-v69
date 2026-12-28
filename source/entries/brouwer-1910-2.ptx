@@ -39,7 +39,7 @@
     </p>
 
     <!-- page 178 (PDF 182) -->
-    <p>
+    <p xml:id="brouwer-1910-2-page-178">
         Auf der Kontur eines <em>speziellen singulären Kurvenbogens</em> kann es mehr als zwei voneinander getrennte vollständige Teilkonturen geben. In meiner Note zur Analysis Situs finden sich Beispiele mit drei und mit vier vollständigen Teilkonturen. Eine solche vollständige Teilkontur enthält sodann immer einen Schnitt, welcher mit dem ganzen Kurvenbogen identisch ist.
     </p>
     <p>
@@ -71,7 +71,7 @@
     <p>
         Ist dann die Grenze von <m>R</m> die volle Grenze von <m>D</m>, so wird diese gebildet von zwei, zwischen denselben beiden <m>J</m>-Mengen als Enden oder zwischen einer und derselben <m>J</m>-Menge als Ende und einem und demselben Rande verlaufenden, außerhalb dieser Enden einfachen Kurvenbogen, deren einer das Bild des anderen ist.
     </p>
-    <p>
+    <p xml:id="brouwer-1910-2-page-179">
         Ist aber die Grenze von <m>R</m> nicht die volle Grenze von <m>D</m>, so wird
         <!-- page 179 (PDF 183) -->
         diese gebildet entweder von zwei zusammenziehbaren, einfachen, geschlossenen Kurven, deren eine das Bild der anderen ist, oder von zwei sich schließenden einfachen Kurvenbogen, deren einer das Bild des anderen ist.
