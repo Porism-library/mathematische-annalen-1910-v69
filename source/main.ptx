@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Transcribed from: Mathematische Annalen, Band 69, Leipzig, B. G. Teubner, 1910. -->
+<!-- Transcribed from: Mathematische Annalen, Volume 69, Leipzig, B. G. Teubner, 1910. -->
 <!-- Catalog record: books/mathematische-annalen-1910-v69.yml.  Scan: internet-archive sim_mathematische-annalen_1910_69. -->
 <!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
 <pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -15,7 +15,7 @@
     </docinfo>
 
     <book xml:id="book-mathematische-annalen-1910-v69">
-        <title>Mathematische Annalen, Band 69</title>
+        <title>Mathematische Annalen, Volume 69</title>
 
         <frontmatter>
             <!-- The authors and the colophon's text, kept up to date by the catalog. -->
