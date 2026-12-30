@@ -363,7 +363,7 @@
     <theorem xml:id="blaschke-1910-satz-1">
         <statement>
             <p>
-                Die Transformation <m>N \rightarrow N^*</m> führt jeden<fn xml:id="blaschke-1910-corrected-1">The original prints <m>N</m>, an apparent misprint.</fn> geschlossenen Verein des
+                Die Transformation <m>N \rightarrow N^*</m> führt jeden<fn xml:id="blaschke-1910-corrected-1">The original prints <m>N</m>, an apparent misprint for <m>N^*</m>.</fn> geschlossenen Verein des
                 Bereiches <m>\{N\}</m> mit der Umlaufzahl Null und dem Umfange <m>u</m> in
                 einen geschlossenen Verein in <m>\{N^*\}</m> über, der die Umlaufzahl Null und
                 den Umfang <m>ku</m> hat.
@@ -396,7 +396,7 @@
         <m>\lambda \geqq 1</m> ziehen lassen, so kann man daraus folgern, daß die zugehörige
         Abbildung <m>N \rightarrow N^*</m> die Umfänge beliebiger geschlossener Kurven in den
         Gebieten <m>\{N\}</m>, <m>\{N^*\}</m> im konstanten Verhältnis <m>k</m> verändert.
-        Klarer werden diese Verhältnisse<fn xml:id="blaschke-1910-corrected-2">The original prints <q>Verhältnissse</q>, an apparent typo.</fn> noch werden, wenn wir die Transformation
+        Klarer werden diese Verhältnisse<fn xml:id="blaschke-1910-corrected-2">The original prints <q>Verhältnissse</q>, an apparent typo for <q>Verhältnisse</q>.</fn> noch werden, wenn wir die Transformation
         <m>N \rightarrow N^*</m> aus einem anderen Gesichtspunkt betrachten.
     </p>
 
@@ -671,7 +671,7 @@
         unter den benachbarten <m>\underline{V}^*</m> statt, und umgekehrt. Ein solches
         Minimum für den Verein <m>V</m> tritt aber dann und nur dann ein, wenn <m>V</m>
         geradlinig ist. Dies hat daher zur Folge, daß dann auch
-        <m>V^*</m> geradlinig sein muß<fn xml:id="blaschke-1910-corrected-3">The original prints an underlined <m>V</m>, an apparent misprint.</fn>.
+        <m>V^*</m> geradlinig sein muß<fn xml:id="blaschke-1910-corrected-3">The original prints an underlined <m>V</m>, an apparent misprint for <m>V^*</m>.</fn>.
     </p>
     <p>
         Wir haben also gefunden:

@@ -151,7 +151,7 @@
             Koordinatenursprunge und von dem Kosinus <m>\tau</m> des Winkels <m>V</m> zwischen
             <m>r</m> und <m>r_1</m> abhängt. Bezeichnen wir mit <m>\mu</m> und <m>\mu_1</m> die
             Massen der Punkte und benutzen die Jacobischen Koordinaten<fn>ibidem S. 308.</fn>
-            <m>r, v, i;\; r_1, v_1, i_1;\; \Omega</m>, so ist:<fn xml:id="bilimowitsch-1910-corrected-1">The original prints <m>\Omega</m> in the second line, an apparent misprint.</fn>
+            <m>r, v, i;\; r_1, v_1, i_1;\; \Omega</m>, so ist:<fn xml:id="bilimowitsch-1910-corrected-1">The original prints <m>\Omega</m> in the second line, an apparent misprint for <m>\Omega'</m>.</fn>
             <md>
                 <mrow>2T = \mu\left[r'^2 + r^2(v' + \Omega'\cos i)^2 + r^2(i'\sin v - \Omega'\cos v\sin i)^2\right]</mrow>
                 <mrow>\qquad + \mu_1\left[r_1'^2 + r_1^2(v_1' + \Omega'\cos i_1)^2 + r_1^2(i_1'\sin v_1 - \Omega'\cos v_1\sin i_1)^2\right];</mrow>
@@ -161,7 +161,7 @@
         <!-- page 589 (PDF 593) -->
         <p>
             Die Veränderlichen <m>r, v, i;\; r_1, v_1, i_1;\; \Omega</m>
-            genügen<fn>C. G. J. Jacobi, l. c., S. 313.</fn> den Differentialgleichungen:<fn xml:id="bilimowitsch-1910-corrected-2">The original prints <m>c</m> in the last fraction, an apparent misprint. The text then says that <m>C</m> is an arbitrary constant.</fn><fn xml:id="bilimowitsch-1910-corrected-3">The original prints <m>c</m> in the last fraction, an apparent misprint. The text then says that <m>C</m> is an arbitrary constant.</fn>
+            genügen<fn>C. G. J. Jacobi, l. c., S. 313.</fn> den Differentialgleichungen:<fn xml:id="bilimowitsch-1910-corrected-2">The original prints <m>c</m> in the last fraction, an apparent misprint for <m>C</m>. The text then says that <m>C</m> is an arbitrary constant.</fn><fn xml:id="bilimowitsch-1910-corrected-3">The original prints <m>c</m> in the last fraction, an apparent misprint for <m>C</m>. The text then says that <m>C</m> is an arbitrary constant.</fn>
             <md>
                 <mrow>\Omega' = \frac{\sin^2 J}{C}\,\frac{\sin v\sin v_1}{\sin i\sin i_1}\,\frac{\partial U}{\partial\tau} = M_\Omega\,\frac{\partial U}{\partial\tau};</mrow>
                 <mrow>i' = \frac{\sin^2 J}{C}\,\frac{\cos v\sin v_1}{\sin i_1}\,\frac{\partial U}{\partial\tau} = M_i\,\frac{\partial U}{\partial\tau};\quad i_1' = \frac{\sin^2 J}{C}\,\frac{\cos v_1\sin v}{\sin i}\,\frac{\partial U}{\partial\tau} = M_{i_1}\frac{\partial U}{\partial\tau};</mrow>
@@ -185,7 +185,7 @@
             </md>
         </p>
         <p>
-            Setzen wir jetzt <m>k = \frac{r'}{r_1'} = \frac{dr}{dr_1}</m>, so ergibt sich:<fn xml:id="bilimowitsch-1910-corrected-4">The original prints <m>U_1</m>, an apparent misprint.</fn>
+            Setzen wir jetzt <m>k = \frac{r'}{r_1'} = \frac{dr}{dr_1}</m>, so ergibt sich:<fn xml:id="bilimowitsch-1910-corrected-4">The original prints <m>U_1</m>, an apparent misprint for <m>U</m>.</fn>
             <md>
                 <mrow>G = \frac{1}{2}(\mu k^2 + \mu_1);\quad R = \sqrt{\frac{1}{2}(\mu k^2 + \mu_1)\,(U + h - N)};</mrow>
                 <mrow>N = \frac{C^2}{2\sin^2 J}\left(\frac{\sin^2 i_1}{\mu r^2} + \frac{\sin^2 i}{\mu_1 r_1^2}\right).</mrow>
@@ -259,7 +259,7 @@
         </p>
         <p>
             Bezeichnen wir den Nutationswinkel durch <m>\varphi</m>, den Präzessionswinkel durch
-            <m>\psi</m> und den Winkel der reinen Drehung des Körpers durch <m>\theta</m>, so ist<fn xml:id="bilimowitsch-1910-corrected-5">The original prints <m>-</m> in the second term, an apparent misprint. A kinetic energy is a sum of squares with positive coefficients.</fn>
+            <m>\psi</m> und den Winkel der reinen Drehung des Körpers durch <m>\theta</m>, so ist<fn xml:id="bilimowitsch-1910-corrected-5">The original prints <m>-</m> in the second term, an apparent misprint for <m>+</m>. A kinetic energy is a sum of squares with positive coefficients.</fn>
             <md>
                 <mrow>2T = A(-\psi'\sin\varphi\cos\theta + \varphi'\sin\theta)^2 + B(\psi'\sin\varphi\sin\theta + \varphi'\cos\theta)^2 + C(\psi'\cos\varphi + \theta')^2;</mrow>
                 <mrow>U = -Mg[(a\cos\theta - b\sin\theta)\sin\varphi - c\cos\varphi],</mrow>

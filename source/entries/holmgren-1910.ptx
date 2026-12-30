@@ -338,7 +338,7 @@
             <md>
                 <mrow>\psi_2(t) = \lambda_2 \lim_{n = \infty} \int_a^b K(s, t)\, u_n(s)\, ds</mrow>
             </md>
-            eine eindeutige und stetige Funktion von <m>t</m> darstellt. Sie ist dann eine Lösung des Problems. Wir finden nämlich in derselben Weise wie bei dem Problem <xref ref="holmgren-1910-problem-A1" text="custom"><m>\mathrm{A}_1</m></xref><fn xml:id="holmgren-1910-corrected-1">The original prints <m>ds</m> in the first equation, an apparent misprint.</fn>
+            eine eindeutige und stetige Funktion von <m>t</m> darstellt. Sie ist dann eine Lösung des Problems. Wir finden nämlich in derselben Weise wie bei dem Problem <xref ref="holmgren-1910-problem-A1" text="custom"><m>\mathrm{A}_1</m></xref><fn xml:id="holmgren-1910-corrected-1">The original prints <m>ds</m> in the first equation, an apparent misprint for <m>dt</m>.</fn>
             <md>
                 <mrow xml:id="holmgren-1910-eq-16" number="yes">\psi_2(s) = \lambda_2 \int_a^b K(s, t)\, \psi_2(t)\, dt,</mrow>
                 <mrow>\int_a^b \psi_2^2(s)\, ds = 1, \quad J(\psi_2) = \frac{1}{\lambda_2}.</mrow>
@@ -382,7 +382,7 @@
             <m>\displaystyle \begin{vmatrix} A_{11} \amp \cdots \amp A_{1, n - 1} \\ \vdots \amp \amp \vdots \\ A_{n - 1, 1} \amp \cdots \amp A_{n - 1, n - 1} \end{vmatrix} \neq 0.</m>
             Wir bekommen dann
             <m>\displaystyle |J(u)| = \left| \sum_{i, k = 1}^{n} \int_{a_i}^{b_i} \int_{a_k}^{b_k} K(s, t)\, u(s)\, u(t)\, ds\, dt \right| \lt n^2 M \Delta,</m>
-            wenn <m>b_i - a_i \lt \Delta</m> und <m>|K(s, t)| \lt M</m>. Da <m>\Delta</m> sich beliebig klein nehmen läßt, so ist die Behauptung bewiesen.</fn><fn xml:id="holmgren-1910-corrected-2">The original prints <m>\varphi</m>, an apparent misprint. The functions are <m>\psi_i</m> in the rest of the text.</fn>.
+            wenn <m>b_i - a_i \lt \Delta</m> und <m>|K(s, t)| \lt M</m>. Da <m>\Delta</m> sich beliebig klein nehmen läßt, so ist die Behauptung bewiesen.</fn><fn xml:id="holmgren-1910-corrected-2">The original prints <m>\varphi</m>, an apparent misprint for <m>\psi</m>. The functions are <m>\psi_i</m> in the rest of the text.</fn>.
         </p>
     </section>
 
@@ -564,10 +564,10 @@
             Es sei <m>\lambda^{(r)}</m> die letzte positive und <m>\lambda^{(s)}</m> die letzte negative Zahl in der Reihe <xref ref="holmgren-1910-eq-23"/>.
         </p>
         <p>
-            Dann haben wir nach <xref ref="holmgren-1910-s6" text="custom">Nr. 6</xref> <m>\lambda \gt \lambda^{(r)}</m> und<fn xml:id="holmgren-1910-corrected-4">The original prints <q>uud</q>, an apparent typo.</fn> <m>\lambda' \lt \lambda^{(s)}</m>. Dieses führt zu einem Widerspruch, denn <m>\lambda</m> und <m>\lambda'</m> sind offenbar Eigenwerte, wenn sie endlich sind. Also muß <m>J(u) = 0</m> sein.
+            Dann haben wir nach <xref ref="holmgren-1910-s6" text="custom">Nr. 6</xref> <m>\lambda \gt \lambda^{(r)}</m> und<fn xml:id="holmgren-1910-corrected-4">The original prints <q>uud</q>, an apparent typo for <q>und</q>.</fn> <m>\lambda' \lt \lambda^{(s)}</m>. Dieses führt zu einem Widerspruch, denn <m>\lambda</m> und <m>\lambda'</m> sind offenbar Eigenwerte, wenn sie endlich sind. Also muß <m>J(u) = 0</m> sein.
         </p>
         <p>
-            Dieses vorausgeschickt, setzen wir<!-- Original: footnote *) (PDF 514) --><fn xml:id="holmgren-1910-fn-20">Wir nehmen an, daß <m>u(s)</m> nicht identisch gleich Null ist.</fn><fn xml:id="holmgren-1910-corrected-5">The original prints <m>c_1</m> in the second coefficient, an apparent misprint.</fn>
+            Dieses vorausgeschickt, setzen wir<!-- Original: footnote *) (PDF 514) --><fn xml:id="holmgren-1910-fn-20">Wir nehmen an, daß <m>u(s)</m> nicht identisch gleich Null ist.</fn><fn xml:id="holmgren-1910-corrected-5">The original prints <m>c_1</m> in the second coefficient, an apparent misprint for <m>c_2</m>.</fn>
             <md>
                 <mrow xml:id="holmgren-1910-eq-24" number="yes">u(s) = v(s) - c_1 \psi^{(1)}(s) - c_2 \psi^{(2)}(s) - \cdots - c_m \psi^{(m)}(s),</mrow>
             </md>

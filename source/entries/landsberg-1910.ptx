@@ -148,7 +148,7 @@
         </theorem>
         <!-- page 232 (PDF 236) -->
         <p>
-            In der Tat entwickelt man die auf der linken Seite der Gleichung stehende Determinante <m>\Delta</m>, so wird deren allgemeines Glied gleich dem <m>n</m>-fachen Integral:<fn xml:id="landsberg-1910-corrected-1">The original prints <m>\varphi</m> in the last factor, an apparent misprint.</fn>
+            In der Tat entwickelt man die auf der linken Seite der Gleichung stehende Determinante <m>\Delta</m>, so wird deren allgemeines Glied gleich dem <m>n</m>-fachen Integral:<fn xml:id="landsberg-1910-corrected-1">The original prints <m>\varphi</m> in the last factor, an apparent misprint for <m>\psi</m>.</fn>
             <md>
                 <mrow>\pm \int_a^b dx_1 \cdots dx_n\, \varphi_1(x_1)\, \psi_\alpha(x_1)\, \varphi_2(x_2)\, \psi_\beta(x_2) \cdots \varphi_n(x_n)\, \psi_\nu(x_n),</mrow>
             </md>
@@ -256,7 +256,7 @@
             Die erste adjungierte Integralform ist an Stelle einer etwas spezielleren Fredholmschen Bildung<!-- Original: footnote *) (PDF 239) --><fn xml:id="landsberg-1910-fn-10">Vgl. hierzu den folgenden Paragraphen.</fn> von Herrn Hilbert in seiner ersten Mitteilung über lineare Integralgleichungen eingeführt worden, und daselbst ist auch (S. 58<ndash/>60) der Beweis geführt, daß der Grenzprozeß in den Gleichungen <xref ref="landsberg-1910-s3-eq-3" text="custom">(3)</xref> und <xref ref="landsberg-1910-s3-eq-4" text="custom">(4)</xref> gleichmäßig konvergiert und eine beständig konvergente Potenzreihe liefert, wobei die dort zugrunde gelegte Beschränkung auf <em>stetige</em> und <em>symmetrische</em> Kerne für <em>diesen</em> Teil der Untersuchung ganz unerheblich ist. Der Nachweis, daß das gleiche auch für die höheren Integralformen zutrifft, kann nach dem gleichen Schema erfolgen und darf daher hier übergangen werden.
         </p>
         <p>
-            Ersetzt man in der ersten Adjungierten <m>f_n\left(\zeta, \stk{x}{y}\right)</m> die Variabeln <m>x_h</m> durch <m>\sum\limits_{g} k_{gh} x_g</m>, resp. <m>y_g</m> durch <m>\sum\limits_{h} k_{gh} y_h</m>, so erhält man die Identitäten:<fn xml:id="landsberg-1910-corrected-2">The original prints <m>f</m> in the second line, an apparent misprint.</fn><fn xml:id="landsberg-1910-corrected-3">The original prints <m>f</m> in the first line, an apparent misprint.</fn>
+            Ersetzt man in der ersten Adjungierten <m>f_n\left(\zeta, \stk{x}{y}\right)</m> die Variabeln <m>x_h</m> durch <m>\sum\limits_{g} k_{gh} x_g</m>, resp. <m>y_g</m> durch <m>\sum\limits_{h} k_{gh} y_h</m>, so erhält man die Identitäten:<fn xml:id="landsberg-1910-corrected-2">The original prints <m>f</m> in the second line, an apparent misprint for <m>f_n</m>.</fn><fn xml:id="landsberg-1910-corrected-3">The original prints <m>f</m> in the first line, an apparent misprint for <m>f_n</m>.</fn>
             <!-- Original: (9), one label for the braced pair -->
             <md>
                 <mrow xml:id="landsberg-1910-s3-eq-9">\left\{ \begin{aligned} \amp \zeta f_n\left(\zeta, \stk{\sum_g k_{gh} x_g}{y}\right) = f_n(\zeta) \sum_g x_g y_g + f_n\left(\zeta, \stk{x}{y}\right), \\ \amp \zeta f_n\left(\zeta, \stk{x}{\sum_h k_{gh} y_h}\right) = f_n(\zeta) \sum_g x_g y_g + f_n\left(\zeta, \stk{x}{y}\right). \end{aligned} \right. \tag{9}</mrow>
@@ -420,7 +420,7 @@
             Eine Integralkongruenz ist hiernach weiter nichts, als eine Zusammenfassung eines Gleichungssystemes zu einer einzigen Relation; diese Umformung erleichtert aber die Übersicht und erweist sich für die Bestimmung der Eigenfunktion <m>\varphi_h(s)</m>, resp. <m>\psi_h(t)</m><!-- The tiny subscript is the same glyph as in \psi_h(t) on PDF 247; read as h (a generic index), though at 600 dpi it could also be \lambda; listed for the reviewer. --> als zweckmäßig.
         </p>
         <p>
-            Um nun die obige Behauptung zu beweisen, ersetzen wir die erste der beiden Kongruenzen durch die Gleichung:<fn xml:id="landsberg-1910-corrected-4">The original prints <m>z</m> in the first term, an apparent misprint.</fn>
+            Um nun die obige Behauptung zu beweisen, ersetzen wir die erste der beiden Kongruenzen durch die Gleichung:<fn xml:id="landsberg-1910-corrected-4">The original prints <m>z</m> in the first term, an apparent misprint for <m>s</m>.</fn>
             <!-- Original: (5) -->
             <md>
                 <mrow xml:id="landsberg-1910-s5-eq-5">\varphi_z(s) - z \int_0^1 K(s, t)\, \varphi_z(t)\, dt = (z - \lambda)^p\, v(s), \tag{5}</mrow>
@@ -888,12 +888,12 @@
             <md>
                 <mrow xml:id="landsberg-1910-s6-eq-17b">\left\{ \begin{aligned} \amp \varphi_z^{(\varrho)}(s) - z \int_0^1 K(s, t)\, \varphi_z^{(\varrho)}(t)\, dt = - \bar{\alpha}_\varrho (z - \lambda)^{e_\varrho}, \\ \amp \psi_z^{(\varrho)}(t) - z \int_0^1 K(s, t)\, \psi_z^{(\varrho)}(s)\, ds = - \bar{\beta}_\varrho (z - \lambda)^{e_\varrho}, \end{aligned} \right. \tag{17b}</mrow>
             </md>
-            und wenn also<fn xml:id="landsberg-1910-corrected-5">The original prints <m>A_r</m> in the last coefficient, an apparent misprint.</fn>
+            und wenn also<fn xml:id="landsberg-1910-corrected-5">The original prints <m>A_r</m> in the last coefficient, an apparent misprint for <m>B_r</m>.</fn>
             <md>
                 <mrow>\varphi_z(s) \amp = A_1\, \varphi_z^{(1)}(s) + A_2\, \varphi_z^{(2)}(s) + \cdots + A_r\, \varphi_z^{(r)}(s),</mrow>
                 <mrow>\psi_z(t) \amp = B_1\, \psi_z^{(1)}(t) + B_2\, \psi_z^{(2)}(t) + \cdots + B_r\, \psi_z^{(r)}(t)</mrow>
             </md>
-            ist, so ist stets<fn xml:id="landsberg-1910-corrected-6">The original prints <m>\psi_z(t)\, dt</m> in the second line, an apparent misprint. The integral is over the first argument of <m>K</m>.</fn>
+            ist, so ist stets<fn xml:id="landsberg-1910-corrected-6">The original prints <m>\psi_z(t)\, dt</m> in the second line, an apparent misprint for <m>\psi_z(s)\, ds</m>. The integral is over the first argument of <m>K</m>.</fn>
             <!-- Original: (20), one label for the braced pair -->
             <md>
                 <mrow xml:id="landsberg-1910-s6-eq-20">\left\{ \begin{aligned} \amp \varphi_z(s) - z \int_0^1 K(s, t)\, \varphi_z(t)\, dt = - \sum_{\varrho=1}^{r} \bar{\alpha}_\varrho A_\varrho (z - \lambda)^{e_\varrho}, \\ \amp \psi_z(t) - z \int_0^1 K(s, t)\, \psi_z(s)\, ds = - \sum_{\varrho=1}^{r} \bar{\beta}_\varrho B_\varrho (z - \lambda)^{e_\varrho}. \end{aligned} \right. \tag{20}</mrow>
@@ -936,7 +936,7 @@
             Nachdem so das Problem der vollständigen Auflösung der linearen Integralkongruenzen erledigt ist, gehen wir nunmehr dazu über, auf Grund der gewonnenen Ergebnisse das zum Eigenwerte <m>\lambda</m> gehörige System reziproker Eigenfunktionen zu konstruieren, und stellen zunächst noch die folgenden Tatsachen fest:
         </p>
         <p>
-            I. Zwischen den <m>r</m> Fundamentallösungen <xref ref="landsberg-1910-s6-eq-21" text="custom">(21)</xref> der<fn xml:id="landsberg-1910-corrected-7">The original prints (19), an apparent typo. The fundamental solutions are (21).</fn> linearen Kongruenz <xref ref="landsberg-1910-s6-eq-10a" text="custom">(10a)</xref> kann modulo <m>(z - \lambda)^n</m> nur in der Weise eine lineare Relation mit konstanten, d. h. von <m>s</m> unabhängigen Koeffizienten:
+            I. Zwischen den <m>r</m> Fundamentallösungen <xref ref="landsberg-1910-s6-eq-21" text="custom">(21)</xref> der<fn xml:id="landsberg-1910-corrected-7">The original prints (19), an apparent typo for (21). The fundamental solutions are (21).</fn> linearen Kongruenz <xref ref="landsberg-1910-s6-eq-10a" text="custom">(10a)</xref> kann modulo <m>(z - \lambda)^n</m> nur in der Weise eine lineare Relation mit konstanten, d. h. von <m>s</m> unabhängigen Koeffizienten:
             <!-- Original: (23) -->
             <md>
                 <mrow xml:id="landsberg-1910-s6-eq-23">\amp C_1 (z - \lambda)^{n - e_1} \varphi_z^{(1)}(s) + C_2 (z - \lambda)^{n - e_2} \varphi_z^{(2)}(s) + \cdots + C_r (z - \lambda)^{n - e_r} \varphi_z^{(r)}(s) \equiv 0 \tag{23}</mrow>
@@ -993,7 +993,7 @@
             </md>
         </p>
         <p>
-            Es folgt dann, ganz ähnlich wie auf <xref ref="landsberg-1910-s5-unabhaengig" text="custom">S. 243</xref>, daß nicht bloß die Funktionen <m>\varphi_0^{(\varrho)}(s)</m> und <m>\psi_0^{(\varrho)}(t)</m>, sondern<fn xml:id="landsberg-1910-corrected-8">The original prints <m>\varphi</m>, an apparent misprint.</fn> auch jede der folgenden Funktionen
+            Es folgt dann, ganz ähnlich wie auf <xref ref="landsberg-1910-s5-unabhaengig" text="custom">S. 243</xref>, daß nicht bloß die Funktionen <m>\varphi_0^{(\varrho)}(s)</m> und <m>\psi_0^{(\varrho)}(t)</m>, sondern<fn xml:id="landsberg-1910-corrected-8">The original prints <m>\varphi</m>, an apparent misprint for <m>\psi</m>.</fn> auch jede der folgenden Funktionen
             <!-- page 256 (PDF 260) -->
             von Null verschieden ist und daß überhaupt eine lineare Relation der Form:
             <md>
@@ -1174,7 +1174,7 @@
             <md>
                 <mrow>L(s, t) + M(s, t) + z \int_0^1 L(s, r)\, M(r, t)\, dr.</mrow>
             </md>
-            Das hier auftretende Integral verschwindet aber; denn es setzt sich additiv aus Bestandteilen der Form<fn xml:id="landsberg-1910-corrected-9">The original prints <m>=</m>, an apparent misprint.</fn>
+            Das hier auftretende Integral verschwindet aber; denn es setzt sich additiv aus Bestandteilen der Form<fn xml:id="landsberg-1910-corrected-9">The original prints <m>=</m>, an apparent misprint for <m>-</m>.</fn>
             <md>
                 <mrow>\int_0^1 \psi_\alpha^{(\varrho)}(r)\, M(r, t)\, dr \qquad (\alpha = 0, 1, \cdots, e_\varrho - 1)</mrow>
             </md>
@@ -1182,11 +1182,11 @@
             <md>
                 <mrow>\int_0^1 \psi_\alpha^{(\varrho)}(r)\, K(r, t)\, dr - \int_0^1 \psi_\alpha^{(\varrho)}(r)\, L(r, t)\, dr = 0,</mrow>
             </md>
-            weil eben <m>K</m> und <m>L</m> dasselbe System von Gleichungen der Form <xref ref="landsberg-1910-s6-eq-27" text="custom">(27)</xref> besitzt. Daher ist das Produkt <m>G(z)\, H(z)</m> die Fredholmsche Funktion des Kernes <m>K(s, t)</m><fn xml:id="landsberg-1910-corrected-10">The original prints <q>Kerne</q>, an apparent typo.</fn>, also gleich <m>F(z)</m> und folglich ist
+            weil eben <m>K</m> und <m>L</m> dasselbe System von Gleichungen der Form <xref ref="landsberg-1910-s6-eq-27" text="custom">(27)</xref> besitzt. Daher ist das Produkt <m>G(z)\, H(z)</m> die Fredholmsche Funktion des Kernes <m>K(s, t)</m><fn xml:id="landsberg-1910-corrected-10">The original prints <q>Kerne</q>, an apparent typo for <q>Kernes</q>.</fn>, also gleich <m>F(z)</m> und folglich ist
             <md>
                 <mrow>H(z) = \frac{F(z)}{\left(1 - \frac{z}{\lambda}\right)^p},</mrow>
             </md>
-            d. h. die Restfunktion <m>M(s, t)</m><fn xml:id="landsberg-1910-corrected-11">The original prints <m>L</m>, an apparent misprint.</fn> hat den Eigenwert <m>\lambda</m> verloren, die übrigen Eigenwerte mit der ihnen zukommenden Multiplizität aber ungeändert behalten.
+            d. h. die Restfunktion <m>M(s, t)</m><fn xml:id="landsberg-1910-corrected-11">The original prints <m>L</m>, an apparent misprint for <m>M</m>.</fn> hat den Eigenwert <m>\lambda</m> verloren, die übrigen Eigenwerte mit der ihnen zukommenden Multiplizität aber ungeändert behalten.
         </p>
         <!-- page 261 (PDF 265) -->
         <p>
@@ -1268,7 +1268,7 @@
             <md>
                 <mrow xml:id="landsberg-1910-s8-eq-6">\int_0^1 \Theta K(s, t)\, \varphi_h(t)\, dt = \Theta\left(\frac{1}{\lambda}\right) \varphi_h(s) - \Theta_1\left(\frac{1}{\lambda}\right) \varphi_{h-1}(s) + \Theta_2\left(\frac{1}{\lambda}\right) \varphi_{h-2}(s) - \cdots \tag{6}</mrow>
             </md>
-            wobei<fn xml:id="landsberg-1910-corrected-12">The original prints <m>\lambda^2</m> in the third denominator, an apparent misprint.</fn>
+            wobei<fn xml:id="landsberg-1910-corrected-12">The original prints <m>\lambda^2</m> in the third denominator, an apparent misprint for <m>\lambda^3</m>.</fn>
             <!-- Original: (7), one label for the braced system -->
             <md>
                 <mrow xml:id="landsberg-1910-s8-eq-7">\left\{ \begin{aligned} \amp \Theta\left(\frac{1}{\lambda}\right) = \frac{c_1}{\lambda} + \frac{c_2}{\lambda^2} + \frac{c_3}{\lambda^3} + \frac{c_4}{\lambda^4} + \cdots \\ \amp \Theta_1\left(\frac{1}{\lambda}\right) = \frac{c_1}{\lambda} + \frac{2 c_2}{\lambda^2} + \frac{3 c_3}{\lambda^3} + \frac{4 c_4}{\lambda^4} + \cdots = \frac{1}{\lambda}\, \Theta'\left(\frac{1}{\lambda}\right) \\ \amp \Theta_2\left(\frac{1}{\lambda}\right) = \phantom{\frac{c_1}{\lambda} + {}} \frac{c_2}{\lambda^2} + \frac{3 c_3}{\lambda^3} + \frac{6 c_4}{\lambda^4} + \cdots = \frac{1}{2!\, \lambda^2}\, \Theta''\left(\frac{1}{\lambda}\right) \\ \amp \Theta_3\left(\frac{1}{\lambda}\right) = \phantom{\frac{c_1}{\lambda} + \frac{c_2}{\lambda^2} + {}} \frac{c_3}{\lambda^3} + \frac{4 c_4}{\lambda^4} + \cdots = \frac{1}{3!\, \lambda^3}\, \Theta'''\left(\frac{1}{\lambda}\right) \\ \amp \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \end{aligned} \right. \tag{7}</mrow>
@@ -1289,7 +1289,7 @@
             d. h. es ergibt sich für die absoluten Eigenwerte eine untere Schranke, welche allein von der oberen Grenze der Kernfunktion abhängt.<!-- Original: footnote *) (PDF 268) --><fn xml:id="landsberg-1910-fn-18">Diese (und einige weitergehende) Ungleichungen sind kürzlich auf ganz anderem Wege von Herrn I. Schur (<pubtitle>Math. Ann.</pubtitle> Bd. 66, S. 488<ndash/>510), allerdings unter Beschränkung auf die zugehörige endliche Bilinearform, erwiesen worden. Der entsprechende Satz für Integralgleichungen ergibt sich aber aus den dortigen Ungleichungen unmittelbar durch Grenzübergang.</fn>
         </p>
         <p>
-            Unterwirft man jetzt noch die Funktionen <m>\varphi_0(s), \varphi_1(s), \cdots, \varphi_{r-1}(s)</m> einer linearen Transformation, indem<fn xml:id="landsberg-1910-corrected-13">The original prints <q>Transformationen</q>, an apparent typo.</fn> man
+            Unterwirft man jetzt noch die Funktionen <m>\varphi_0(s), \varphi_1(s), \cdots, \varphi_{r-1}(s)</m> einer linearen Transformation, indem<fn xml:id="landsberg-1910-corrected-13">The original prints <q>Transformationen</q>, an apparent typo for <q>Transformation</q>.</fn> man
             <md>
                 <mrow>\varphi_h(s) = \sum_{i=0}^{r-1} c_{hi}\, \bar{\varphi}_i(s)</mrow>
             </md>

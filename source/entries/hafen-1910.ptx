@@ -333,7 +333,7 @@
                 <mrow>\amp = \frac{8}{\pi} \frac{z^2 h}{\sqrt{r^2 + (z + h)^2} \sqrt{r^2 + (z - h)^2}} \int_0^{\Psi(a)} \Biggl\{ \frac{1}{4 z^2 \operatorname{tang}^2 \Psi + \bigl[\sqrt{r^2 + (z + h)^2} - \sqrt{r^2 + (z - h)^2}\bigr]^2}</mrow>
                 <mrow>\amp \qquad - \frac{1}{4 z^2 \operatorname{tang}^2 \Psi + \bigl[\sqrt{r^2 + (z + h)^2} + \sqrt{r^2 + (z - h)^2}\bigr]^2} \Biggr\} d(\operatorname{tang} \Psi).</mrow>
             </md>
-            Setzt man der Kürze halber:<fn xml:id="hafen-1910-corrected-1">The original prints <m>\varrho_1</m> in the second equation, an apparent misprint.</fn>
+            Setzt man der Kürze halber:<fn xml:id="hafen-1910-corrected-1">The original prints <m>\varrho_1</m> in the second equation, an apparent misprint for <m>\varrho_2</m>.</fn>
             <md>
                 <mrow>\sqrt{r^2 + (z - h)^2} \amp = \varrho_1,</mrow>
                 <mrow>\sqrt{r^2 + (z + h)^2} \amp = \varrho_2,</mrow>
@@ -628,7 +628,7 @@
             <md>
                 <mrow>\int_0^x \frac{\sqrt{\eta}\, d\eta}{\sqrt{x - \eta}} \int_0^1 \frac{F'(\xi\eta)\, d\xi}{\sqrt{1 - \xi}} = \pi [F(x) - F(0)].</mrow>
             </md>
-            Setzt man nun noch <m>x\eta</m> statt <m>\eta</m>, so kann man nach Vertauschung der Integrationsfolge schreiben:<fn xml:id="hafen-1910-corrected-2">The original prints <m>dx</m> in the first integral, an apparent misprint.</fn>
+            Setzt man nun noch <m>x\eta</m> statt <m>\eta</m>, so kann man nach Vertauschung der Integrationsfolge schreiben:<fn xml:id="hafen-1910-corrected-2">The original prints <m>dx</m> in the first integral, an apparent misprint for <m>d\xi</m>.</fn>
             <md>
                 <mrow>F(x) = F(0) + \frac{x}{\pi} \int_0^1 \frac{d\xi}{\sqrt{1 - \xi}} \int_0^1 \sqrt{\frac{\eta}{1 - \eta}}\, F'(x\xi\eta)\, d\eta.</mrow>
             </md>
@@ -654,7 +654,7 @@
         </p>
         <!-- page 534 (PDF 538) -->
         <p>
-            Schreibt man in dieser Formel <m>\eta</m> statt <m>x</m>, multipliziert<fn xml:id="hafen-1910-corrected-3">The original prints <q>multiplizert</q>, an apparent typo.</fn> mit <m>\sqrt{\dfrac{\eta}{\eta - x}}\, d\eta</m> und integriert zwischen den Grenzen <m>x</m> und <m>2a</m>, so kommt:
+            Schreibt man in dieser Formel <m>\eta</m> statt <m>x</m>, multipliziert<fn xml:id="hafen-1910-corrected-3">The original prints <q>multiplizert</q>, an apparent typo for <q>multipliziert</q>.</fn> mit <m>\sqrt{\dfrac{\eta}{\eta - x}}\, d\eta</m> und integriert zwischen den Grenzen <m>x</m> und <m>2a</m>, so kommt:
             <md>
                 <mrow>\int_x^{2a} \sigma(\eta) \sqrt{\frac{\eta}{\eta - x}}\, d\eta \amp = \frac{1}{2\pi^2} [f(2a) - f(0)] \int_x^{2a} \frac{d\eta}{\sqrt{\eta - x} \sqrt{2a - \eta}}</mrow>
                 <mrow>\amp \qquad - \frac{1}{2\pi^2} \int_x^{2a} \frac{d\eta}{\sqrt{\eta - x}} \int_{\eta}^{2a} f'(\xi) \frac{d\xi}{\sqrt{\xi - \eta}}.</mrow>

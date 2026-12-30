@@ -51,7 +51,7 @@
                         <md>
                             <mrow xml:id="bernstein-1910-eq-1-1">\frac{\partial^2 z}{\partial x^2} + \frac{\partial^2 z}{\partial y^2} = f\Bigl(xyz\, \frac{\partial z}{\partial x}\, \frac{\partial z}{\partial y}\Bigr) \qquad \Bigl(\frac{\partial f}{\partial z} \geqq 0\Bigr) \tag{1}</mrow>
                         </md>
-                        dont les dérivées premières admettent des modules trigonométriques finis à l'intérieur d'un cercle <m>C</m>. Soit d'autre part une fonction <m>\varphi(\theta)</m> dont la dérivée première admet un développement trigonométrique absolument convergent. On peut dans ces conditions déterminer un nombre <m>\alpha</m> tel que, pour <m>|\varepsilon| \lt \alpha</m>, l'équation <xref ref="bernstein-1910-eq-1-1" text="custom">(1)</xref> admette une solution <m>u</m> dont les dérivées premières ont leurs modules trigonométriques<!-- Original: footnote ** (PDF 87) --><fn xml:id="bernstein-1910-fn-4">Voir pour cette notation mon mémoire des <pubtitle>Math. Ann.</pubtitle> 62, ou bien <xref ref="bernstein-1910-modules-trigonometriques" text="custom">p. 106</xref> du présent travail.</fn><fn xml:id="bernstein-1910-corrected-1">The original prints <q>on</q>, an apparent typo.</fn> finis, et qui, sur la circonférence <m>C</m>, se réduit à <m>z + \varepsilon \varphi(\theta)</m>.
+                        dont les dérivées premières admettent des modules trigonométriques finis à l'intérieur d'un cercle <m>C</m>. Soit d'autre part une fonction <m>\varphi(\theta)</m> dont la dérivée première admet un développement trigonométrique absolument convergent. On peut dans ces conditions déterminer un nombre <m>\alpha</m> tel que, pour <m>|\varepsilon| \lt \alpha</m>, l'équation <xref ref="bernstein-1910-eq-1-1" text="custom">(1)</xref> admette une solution <m>u</m> dont les dérivées premières ont leurs modules trigonométriques<!-- Original: footnote ** (PDF 87) --><fn xml:id="bernstein-1910-fn-4">Voir pour cette notation mon mémoire des <pubtitle>Math. Ann.</pubtitle> 62, ou bien <xref ref="bernstein-1910-modules-trigonometriques" text="custom">p. 106</xref> du présent travail.</fn><fn xml:id="bernstein-1910-corrected-1">The original prints <q>on</q>, an apparent typo for <q>ou</q>.</fn> finis, et qui, sur la circonférence <m>C</m>, se réduit à <m>z + \varepsilon \varphi(\theta)</m>.
                     </p>
                 </statement>
             </lemma>
@@ -137,7 +137,7 @@
                 </md>
             </p>
             <p>
-                Il en résulte que le second membre <m>Q</m> de l'équation ne peut pour aucunes valeurs de <m>\frac{\partial u}{\partial x}</m>, <m>\frac{\partial u}{\partial y}</m> devenir <em>inférieur</em> à un nombre négatif <m>-P</m>. La géométrie<fn xml:id="bernstein-1910-corrected-2">The original prints <q>géometrie</q>, an apparent typo.</fn> analytique nous apprend à calculer ce nombre <m>P</m>; c'est le maximum de l'expression<fn xml:id="bernstein-1910-corrected-3">The original prints <m>e_1</m> in the numerator, an apparent misprint.</fn>
+                Il en résulte que le second membre <m>Q</m> de l'équation ne peut pour aucunes valeurs de <m>\frac{\partial u}{\partial x}</m>, <m>\frac{\partial u}{\partial y}</m> devenir <em>inférieur</em> à un nombre négatif <m>-P</m>. La géométrie<fn xml:id="bernstein-1910-corrected-2">The original prints <q>géometrie</q>, an apparent typo for <q>géométrie</q>.</fn> analytique nous apprend à calculer ce nombre <m>P</m>; c'est le maximum de l'expression<fn xml:id="bernstein-1910-corrected-3">The original prints <m>e_1</m> in the numerator, an apparent misprint for <m>c_1</m>.</fn>
                 <md>
                     <!-- The page shows a stray mark, like a small raised ζ, after the first a_1 of the numerator (PDF 90); read as a_1 e^2. -->
                     <mrow>\frac{a_1 e^2 - 2b_1 de + c_1 d^2}{a_1 c_1 - b_1^2} + 8Mgu.</mrow>
@@ -409,7 +409,7 @@
                 <md>
                     <mrow>P(x_1, y_1) + iQ(x_1, y_1) = f(x_1 + iy_1),</mrow>
                 </md>
-                <m>P</m> et <m>Q</m> considérées comme fonctions de <m>x, y</m> satisfont également aux équations <xref ref="bernstein-1910-eq-2-11" text="custom">(11)</xref> et à l'équation <xref ref="bernstein-1910-eq-2-12" text="custom">(12)</xref> qui en résulte. En effet, on a<fn xml:id="bernstein-1910-corrected-5">The original prints <m>dy</m> in the last denominator, an apparent misprint.</fn>
+                <m>P</m> et <m>Q</m> considérées comme fonctions de <m>x, y</m> satisfont également aux équations <xref ref="bernstein-1910-eq-2-11" text="custom">(11)</xref> et à l'équation <xref ref="bernstein-1910-eq-2-12" text="custom">(12)</xref> qui en résulte. En effet, on a<fn xml:id="bernstein-1910-corrected-5">The original prints <m>dy</m> in the last denominator, an apparent misprint for <m>\partial y</m>.</fn>
                 <md>
                     <mrow>\frac{\partial P}{\partial x} \amp = \frac{\partial P}{\partial x_1} \frac{\partial x_1}{\partial x} + \frac{\partial P}{\partial y_1} \frac{\partial y_1}{\partial x} = \frac{\partial Q}{\partial y_1} \frac{\partial x_1}{\partial x} - \frac{\partial Q}{\partial x_1} \frac{\partial y_1}{\partial x}</mrow>
                     <mrow>\amp = \frac{\partial Q}{\partial y_1} \cdot \left(\frac{B \frac{\partial y_1}{\partial x} + C \frac{\partial y_1}{\partial y}}{\sqrt{AC - B^2}}\right) - \frac{\partial Q}{\partial x_1} \cdot \left(\frac{-B \frac{\partial x_1}{\partial x} - C \frac{\partial x_1}{\partial y}}{\sqrt{AC - B^2}}\right)</mrow>
@@ -598,12 +598,12 @@
                 <m>H</m> étant un nombre fixe qui dépend du module maximum de <m>z</m>, des coefficients <m>D</m>, <m>E</m>, <m>F</m>, <m>M</m>, ainsi que des dérivées de <m>D</m> et <m>E</m>.
             </p>
             <p>
-                Mais<fn xml:id="bernstein-1910-corrected-6">The original prints <m>ct</m> in the first line, an apparent misprint.</fn>
+                Mais<fn xml:id="bernstein-1910-corrected-6">The original prints <m>ct</m> in the first line, an apparent misprint for <m>Ct</m>.</fn>
                 <md>
                     <mrow>\iint z(Ar + 2Bs + Ct)\, dx\, dy \amp = -\iint (Ap^2 + 2Bpq + Cq^2)\, dx\, dy</mrow>
                     <mrow>\amp \quad - \iint z(A'_x p + B'_y p + B'_x q + C'_y q)\, dx\, dy.</mrow>
                 </md>
-                Et, en remarquant que<fn xml:id="bernstein-1910-corrected-7">The original prints <m>B'^2</m> in the second square, an apparent misprint. The next display has <m>B_y'^2</m>.</fn>
+                Et, en remarquant que<fn xml:id="bernstein-1910-corrected-7">The original prints <m>B'^2</m> in the second square, an apparent misprint for <m>B_y'^2</m>. The next display has <m>B_y'^2</m>.</fn>
                 <md>
                     <mrow>|z(A'_x p + B'_y p + B'_x q + C'_y q)| \lt \frac{k^2 z^2}{2} (A_x'^2 + B_y'^2 + B_x'^2 + C_y'^2) + \frac{p^2 + q^2}{k^2},</mrow>
                 </md>
@@ -654,7 +654,7 @@
                     <mrow xml:id="bernstein-1910-eq-2-16prime">A \frac{\partial^2 z_1}{\partial x^2} + 2B \frac{\partial^2 z_1}{\partial x \partial y} + C \frac{\partial^2 z_1}{\partial y^2} + a_1 r + b_1 s + c_1 t + d_1 p + e_1 q + f_1 z = g_1 \tag{16'}</mrow>
                 </md>
                 <!-- page 98 (PDF 102) -->
-                où <m>a_1</m>, <m>b_1</m>, <m>c_1</m>, <m>d_1</m>, <m>e_1</m>, <m>f_1</m>, <m>g_1</m> sont des fonctions finies de <m>x, y</m> qui ne dépendent que des coefficients de l'équation <xref ref="bernstein-1910-eq-2-9bis" text="custom">(<m>9^{\text{bis}}</m>)</xref> et de leurs dérivées premières. Mais puisque <m>z_1</m> s'annule sur la circonférence <m>C</m> nous aurons, en nous servant de l'inégalité <xref ref="bernstein-1910-eq-2-14" text="custom">(14)</xref>,<fn xml:id="bernstein-1910-corrected-8">The original prints <m>\frac{\partial^2 z_1}{\partial x^2}</m> in the second bracket, an apparent misprint.</fn>
+                où <m>a_1</m>, <m>b_1</m>, <m>c_1</m>, <m>d_1</m>, <m>e_1</m>, <m>f_1</m>, <m>g_1</m> sont des fonctions finies de <m>x, y</m> qui ne dépendent que des coefficients de l'équation <xref ref="bernstein-1910-eq-2-9bis" text="custom">(<m>9^{\text{bis}}</m>)</xref> et de leurs dérivées premières. Mais puisque <m>z_1</m> s'annule sur la circonférence <m>C</m> nous aurons, en nous servant de l'inégalité <xref ref="bernstein-1910-eq-2-14" text="custom">(14)</xref>,<fn xml:id="bernstein-1910-corrected-8">The original prints <m>\frac{\partial^2 z_1}{\partial x^2}</m> in the second bracket, an apparent misprint for <m>\frac{\partial^2 z_1}{\partial x \partial y}</m>.</fn>
                 <md>
                     <mrow>\amp \iint \Bigl\{\frac{1}{AC - B^2} \Bigl[A \frac{\partial^2 z_1}{\partial x^2} + 2B \frac{\partial^2 z_1}{\partial x \partial y} + C \frac{\partial^2 z_1}{\partial y^2}\Bigr]^2 + 2 \Bigl[\Bigl(\frac{\partial^2 z_1}{\partial x \partial y}\Bigr)^2 - \frac{\partial^2 z_1}{\partial x^2} \cdot \frac{\partial^2 z_1}{\partial y^2}\Bigr]\Bigr\} dx\, dy</mrow>
                     <mrow>\amp \quad \leqq \iint (a_1 r + b_1 s + c_1 t + d_1 p + e_1 q + f_1 z - g_1)^2\, dx\, dy.</mrow>
@@ -741,7 +741,7 @@
             <p>
                 En effet, en renvoyant le lecteur désireux de compléter la démonstration au chapitre IV du mémoire cité, je me bornerai à remarquer que <em>dans le cas des équations linéaires</em> la grandeur du rayon du cercle <m>\sigma</m>, où la méthode des approximations successives est applicable, dépend uniquement des <em>normes</em><!-- Original: footnote * (PDF 104) --><fn xml:id="bernstein-1910-fn-9">Je n'insiste pas ici sur la définition complète de ces normes qu'on trouvera à l'endroit cité. Je tiens à ajouter seulement qu'il est avantageux de modifier un peu, comme je le fais dans mon mémoire russe (Ch. II, § 8), cette définition: au lieu d'appeler <em>norme</em> reelle d'une fonction <m>\displaystyle f(x) = \sum_p^\infty \sum_q^\infty A_{p,q} x^p (1 - x)^q</m> l'expression <m>\displaystyle \sum_q^\infty \max. \Bigl[(1 - x)^q \sum_p^\infty |A_{p,q}| x^p\Bigr]</m>, on appelle ainsi l'expression <m>\displaystyle \sum_p^\infty \sum_q^\infty |A_{p,q}| \max. [x^p (1 - x)^q] = \sum_p^\infty \sum_q^\infty |A_{p,q}| \frac{p^p q^q}{(p + q)^{p + q}}</m>; les normes complexes et celles des fonctions de deux variables sont modifiées d'une façon analogue. Cette modification laisse subsister toutes les inégalités et les propriétés établies dans le mémoire <q>Sur la nature analytique des solutions etc.</q>, et rend absolument inattaquable la démonstration du théorème fondamental, tandis qu'avec l'ancienne définition il y avait un point qui pouvait soulever quelques objections.</fn><!-- The footnote prints its three formulas as displays; a PreTeXt fn holds no md, so they are inline here, set in display style. --> des coefficients de l'équation relative à ce cercle et ne dépend aucunement des valeurs de la solution considérée sur le contour. Le cercle <m>\sigma</m> peut donc être déterminé a priori, du moment que l'équation <xref ref="bernstein-1910-eq-2-9bis" text="custom">(<m>9^{\text{bis}}</m>)</xref> est donnée; et ensuite la connaissance des limites supérieures des dérivées des trois premiers ordres (à cause du raisonnement fait plus
                 <!-- page 101 (PDF 105) -->
-                haut) de <m>z</m> sur la circonférence de <m>\sigma</m> permet de calculer des limites supérieures des <em>normes</em><fn xml:id="bernstein-1910-corrected-9">The original prints <q>supérieurs</q>, an apparent typo.</fn> de <m>z</m> relatives au cercle <m>\sigma</m>. En tenant compte alors des propriétés des normes, on parvient sans peine à indiquer des limites supérieures des modules des dérivées de <m>z</m> à l'intérieur de <m>\sigma</m> jusqu'à l'ordre qu'on voudra. Notre lemme se trouve ainsi entièrement démontré.
+                haut) de <m>z</m> sur la circonférence de <m>\sigma</m> permet de calculer des limites supérieures des <em>normes</em><fn xml:id="bernstein-1910-corrected-9">The original prints <q>supérieurs</q>, an apparent typo for <q>supérieures</q>.</fn> de <m>z</m> relatives au cercle <m>\sigma</m>. En tenant compte alors des propriétés des normes, on parvient sans peine à indiquer des limites supérieures des modules des dérivées de <m>z</m> à l'intérieur de <m>\sigma</m> jusqu'à l'ordre qu'on voudra. Notre lemme se trouve ainsi entièrement démontré.
             </p>
         </subsection>
 
@@ -755,7 +755,7 @@
                 En admettant l'existence de la solution <m>x_1'</m> de l'équation <xref ref="bernstein-1910-eq-2-12" text="custom">(12)</xref>, introduite précédemment, on voit que, si l'on connaît les limites supérieures des modules de <m>\frac{A}{\sqrt{AC - B^2}}</m>, <m>\frac{B}{\sqrt{AC - B^2}}</m>, <m>\frac{C}{\sqrt{AC - B^2}}</m> ainsi que celles de leurs dérivées des <m>n + 1</m> premiers ordres, il sera possible d'indiquer des limites supérieures des modules des dérivées des <m>n</m> premiers ordres de <m>x_1'</m>; et, en particulier, on déterminera les limites supérieures des modules des dérivées des <m>n</m> premiers ordres par rapport à <m>\theta</m> de la fonction <m>-\frac{1}{2} \log (x_1'^2 + y_1'^2)</m> sur la circonférence <m>C</m>.
             </p>
             <p>
-                Donc, en appliquant de nouveau le même lemme à la solution <m>H</m> (si elle existe) de l'équation <xref ref="bernstein-1910-eq-2-12" text="custom">(12)</xref> qui sur la circonférence<fn xml:id="bernstein-1910-corrected-10">The original prints <q>circonference</q>, an apparent typo.</fn> <m>C</m> se réduit à <m>-\frac{1}{2} \log (x_1'^2 + y_1'^2)</m>, on constate que <m>H</m> a toutes ses dérivées des <m>n - 3</m> premiers ordres bornées sur la circonférence <m>C</m> aussi bien qu'à son intérieur. Et enfin de l'égalité<fn xml:id="bernstein-1910-corrected-11">The original prints <m>H + iG</m> as the exponent of the bracket, an apparent misprint. The same relation stands on page 93 with the factor <m>e^{H + iG}</m>.</fn>
+                Donc, en appliquant de nouveau le même lemme à la solution <m>H</m> (si elle existe) de l'équation <xref ref="bernstein-1910-eq-2-12" text="custom">(12)</xref> qui sur la circonférence<fn xml:id="bernstein-1910-corrected-10">The original prints <q>circonference</q>, an apparent typo for <q>circonférence</q>.</fn> <m>C</m> se réduit à <m>-\frac{1}{2} \log (x_1'^2 + y_1'^2)</m>, on constate que <m>H</m> a toutes ses dérivées des <m>n - 3</m> premiers ordres bornées sur la circonférence <m>C</m> aussi bien qu'à son intérieur. Et enfin de l'égalité<fn xml:id="bernstein-1910-corrected-11">The original prints <m>H + iG</m> as the exponent of the bracket, an apparent misprint for the exponent of <m>e</m>. The same relation stands on page 93 with the factor <m>e^{H + iG}</m>.</fn>
                 <md>
                     <mrow>x_1 + iy_1 = (x_1' + iy_1') e^{H + iG}</mrow>
                 </md>
@@ -877,9 +877,9 @@
                 </md>
             </p>
             <p>
-                L'équation <xref ref="bernstein-1910-eq-2-21" text="custom">(21)</xref> est de la même forme que l'équation<fn xml:id="bernstein-1910-corrected-12">The original prints <q>éqation</q>, an apparent typo.</fn> <xref ref="bernstein-1910-eq-2-20bis" text="custom">(<m>20^{\text{bis}}</m>)</xref>, mais elle en diffère par la propriété que son second membre devient <em>infini</em> pour
+                L'équation <xref ref="bernstein-1910-eq-2-21" text="custom">(21)</xref> est de la même forme que l'équation<fn xml:id="bernstein-1910-corrected-12">The original prints <q>éqation</q>, an apparent typo for <q>équation</q>.</fn> <xref ref="bernstein-1910-eq-2-20bis" text="custom">(<m>20^{\text{bis}}</m>)</xref>, mais elle en diffère par la propriété que son second membre devient <em>infini</em> pour
                 <!-- page 104 (PDF 108) -->
-                <m>\varrho = 0</m>. La difficulté qui en résulte, pour appliquer notre procédé, peut être levée de la façon suivante: <m>x_1</m> et <m>y_1</m> s'annulent en même temps que <m>x</m> et <m>y</m>; on a donc en vertu du théorème des accroisements finis<fn xml:id="bernstein-1910-corrected-13">The original prints <m>y</m> in the second equation, first denominator, an apparent misprint.</fn>
+                <m>\varrho = 0</m>. La difficulté qui en résulte, pour appliquer notre procédé, peut être levée de la façon suivante: <m>x_1</m> et <m>y_1</m> s'annulent en même temps que <m>x</m> et <m>y</m>; on a donc en vertu du théorème des accroisements finis<fn xml:id="bernstein-1910-corrected-13">The original prints <m>y</m> in the second equation, first denominator, an apparent misprint for <m>x</m>.</fn>
                 <md>
                     <mrow>x_1 = \frac{\partial x_1}{\partial x} x + \frac{\partial x_1}{\partial y} y, \quad y_1 = \frac{\partial y_1}{\partial x} x + \frac{\partial y_1}{\partial y} y,</mrow>
                 </md>
@@ -1003,7 +1003,7 @@
             <lemma xml:id="bernstein-1910-lemme-3">
                 <statement>
                     <p>
-                        Si <m>z</m> est une solution de l'équation<fn xml:id="bernstein-1910-corrected-15">The original prints <m>y</m> in the fourth term, an apparent misprint.</fn>
+                        Si <m>z</m> est une solution de l'équation<fn xml:id="bernstein-1910-corrected-15">The original prints <m>y</m> in the fourth term, an apparent misprint for <m>x</m>.</fn>
                         <!-- Original: (9 bis), printed again -->
                         <md>
                             <mrow xml:id="bernstein-1910-eq-2-9bis-again">A \frac{\partial^2 z}{\partial x^2} + 2B \frac{\partial^2 z}{\partial x \partial y} + C \frac{\partial^2 z}{\partial y^2} + 2D \frac{\partial z}{\partial x} + 2E \frac{\partial z}{\partial y} + Fz = M, \quad (F \leqq 0). \tag{$9^{\text{bis}}$}</mrow>
@@ -1095,7 +1095,7 @@
                 </md>
             </p>
             <p>
-                En mettant maintenant l'équation <xref ref="bernstein-1910-eq-2-10" text="custom">(10)</xref> sous la forme<fn xml:id="bernstein-1910-corrected-17">The original prints (18), an apparent typo. The equation put in this form is (10).</fn>
+                En mettant maintenant l'équation <xref ref="bernstein-1910-eq-2-10" text="custom">(10)</xref> sous la forme<fn xml:id="bernstein-1910-corrected-17">The original prints (18), an apparent typo for (10). The equation put in this form is (10).</fn>
                 <md>
                     <mrow>\frac{\partial^2 z}{\partial x_1^2} + \frac{\partial^2 z}{\partial y_1^2} = -a \frac{\partial z}{\partial x_1} - b \frac{\partial z}{\partial y_1} - Fz + M = M_1,</mrow>
                 </md>
@@ -1182,7 +1182,7 @@
                     <mrow>\amp \Bigl[\frac{\partial z}{\partial y_1}\Bigr]_{R_1' r_1'}^{(0,1)} \lt \lambda_1 [M]_{R_1' r_1'}^{(0,1)}; \amp \amp \Bigl[\frac{\partial^2 z}{\partial x_1^2}\Bigr]_{R_1' r_1'}^{(0,1)} \lt \lambda_1 [M]_{R_1' r_1'}^{(0,1)};</mrow>
                     <mrow>\amp \Bigl[\frac{\partial^2 z}{\partial x_1 \partial y_1}\Bigr]_{R_1' r_1'}^{(0,1)} \lt \lambda_1 [M]_{R_1' r_1'}^{(0,1)}; \amp \amp \Bigl[\frac{\partial^2 z}{\partial y_1^2}\Bigr]_{R_1' r_1'}^{(0,1)} \lt \lambda_1 [M]_{R_1' r_1'}^{(0,1)};</mrow>
                 </md>
-                d'où, en remarquant que les dérivées partielles de <m>x_1</m>, <m>y_1</m> par rapport à <m>x, y</m> ont des modules normalisés finis, nous obtenons, enfin, les <em>inégalités fondamentales:</em><fn xml:id="bernstein-1910-corrected-18">The original prints <q>inégatités</q>, an apparent typo.</fn>
+                d'où, en remarquant que les dérivées partielles de <m>x_1</m>, <m>y_1</m> par rapport à <m>x, y</m> ont des modules normalisés finis, nous obtenons, enfin, les <em>inégalités fondamentales:</em><fn xml:id="bernstein-1910-corrected-18">The original prints <q>inégatités</q>, an apparent typo for <q>inégalités</q>.</fn>
                 <!-- Original: (23), printed again -->
                 <md>
                     <mrow>\amp [z]_{R_1' r_1'}^{(0,1)} \lt \lambda [M]_{R_1' r_1'}^{(0,1)}; \amp \amp \Bigl[\frac{\partial z}{\partial x}\Bigr]_{R_1' r_1'}^{(0,1)} \lt \lambda [M]_{R_1' r_1'}^{(0,1)};</mrow>
@@ -1267,7 +1267,7 @@
                 </md>
             </p>
             <p>
-                D'autre part, on déduit facilement des inégalités<fn xml:id="bernstein-1910-corrected-19">The original prints <q>inégaltités</q>, an apparent typo.</fn> <xref ref="bernstein-1910-eq-2-23-again" text="custom">(23)</xref> que, si on connaît des limites supérieures des modules des dérivées des six premiers ordres de la fonction à laquelle <m>v_0</m> se réduit sur le contour (ce qui a lieu lorsqu'il s'agit de la détermination de <m>x_1'</m> et <m>H</m>), on peut fixer un nombre <m>s</m> tel que
+                D'autre part, on déduit facilement des inégalités<fn xml:id="bernstein-1910-corrected-19">The original prints <q>inégaltités</q>, an apparent typo for <q>inégalités</q>.</fn> <xref ref="bernstein-1910-eq-2-23-again" text="custom">(23)</xref> que, si on connaît des limites supérieures des modules des dérivées des six premiers ordres de la fonction à laquelle <m>v_0</m> se réduit sur le contour (ce qui a lieu lorsqu'il s'agit de la détermination de <m>x_1'</m> et <m>H</m>), on peut fixer un nombre <m>s</m> tel que
                 <!-- Original: (31) -->
                 <md>
                     <mrow xml:id="bernstein-1910-eq-2-31">[v_0]_{R_1' r_1'}^{(0,1)} \lt s, \quad \Bigl[\frac{\partial v_0}{\partial x}\Bigr]_{R_1' r_1'}^{(0,1)} \lt s, \quad \Bigl[\frac{\partial v_0}{\partial y}\Bigr]_{R_1' r_1'}^{(0,1)} \lt s, \quad \Bigl[\frac{\partial^2 v_0}{\partial x^2}\Bigr]_{R_1' r_1'}^{(0,1)} \lt s, \tag{31}</mrow>
@@ -1422,7 +1422,7 @@
                 <md>
                     <mrow>[A_n]_{R_1' r_1'}^{(0,1)} \lt \frac{d^n \varphi(0, \alpha_0)}{d\alpha^n},</mrow>
                 </md>
-                où le second membre de l'inégalité représente la dérivée <m>n^{\text{ième}}</m> complète de <m>\varphi</m> par rapport à <m>\alpha</m> pour <m>\alpha = \alpha_0</m>, car cette dérivée s'obtient précisément en remplaçant dans <m>[A_n]_{R_1' r_1'}^{(0,1)}</m><fn xml:id="bernstein-1910-corrected-21">The original prints <m>z_1'</m>, an apparent misprint.</fn>
+                où le second membre de l'inégalité représente la dérivée <m>n^{\text{ième}}</m> complète de <m>\varphi</m> par rapport à <m>\alpha</m> pour <m>\alpha = \alpha_0</m>, car cette dérivée s'obtient précisément en remplaçant dans <m>[A_n]_{R_1' r_1'}^{(0,1)}</m><fn xml:id="bernstein-1910-corrected-21">The original prints <m>z_1'</m>, an apparent misprint for <m>r_1'</m>.</fn>
                 <md>
                     <mrow>[z_i]_{R_1' r_1'}^{(0,1)}, \quad \Bigl[\frac{\partial z_i}{\partial x}\Bigr]_{R_1' r_1'}^{(0,1)} \cdots \Bigl[\frac{\partial^2 z_i}{\partial y^2}\Bigr]_{R_1' r_1'}^{(0,1)} \quad \text{par} \quad v_i (i \leqq n).</mrow>
                 </md>
@@ -1454,7 +1454,7 @@
                 En différentiant successivement par rapport à <m>\theta</m> on obtiendra toujours des équations linéaires dont les premiers membres sont identiques et les seconds ne dépendent que de quantités dont ont connaît déjà des limites supérieures des modules trigonométriques normalisés.
             </p>
             <p>
-                On trouvera ainsi des limites supérieures des modules des dérivées <m>\frac{\partial^n z}{\partial \theta^n}</m>, <m>\frac{\partial^n z}{\partial \theta^{n-1} \partial \varrho}</m>, <m>\frac{\partial^n z}{\partial \theta^{n-2} \partial \varrho^2}</m>, quel que soit <m>n</m>. En différentiant par rapport à <m>\varrho</m> l'équation donnée <xref ref="bernstein-1910-eq-3-2" text="custom">(2)</xref>, on en tirera immédiatement une limite supérieure de <m>\left|\frac{\partial^3 z}{\partial \varrho^3}\right|</m><fn xml:id="bernstein-1910-corrected-22">The original prints <m>\theta</m>, an apparent misprint. The third derivative with respect to <m>\theta</m> is among those already known.</fn> à l'intérieur d'une couronne circulaire <m>S</m> formée par la circonférence <m>C</m> et une autre circonférence fixe <m>C'</m> suffisamment petite (puisqu'on connaît <m>\frac{\partial^3 z}{\partial \theta^3}</m>, <m>\frac{\partial^3 z}{\partial \varrho \partial \theta^2}</m>, <m>\frac{\partial^3 z}{\partial \varrho^2 \partial \theta}</m>). En différentiant plusieurs fois, on obtiendra toujours une équation où il n'entrera qu'une seule dérivée dont la limite supérieure n'est pas connue dans la couronne considérée; cette dérivée n'entrant qu'au premier degré avec un coefficient non nul (dans <m>S</m>), on déterminera également la limite supérieure de son module dans <m>S</m>.
+                On trouvera ainsi des limites supérieures des modules des dérivées <m>\frac{\partial^n z}{\partial \theta^n}</m>, <m>\frac{\partial^n z}{\partial \theta^{n-1} \partial \varrho}</m>, <m>\frac{\partial^n z}{\partial \theta^{n-2} \partial \varrho^2}</m>, quel que soit <m>n</m>. En différentiant par rapport à <m>\varrho</m> l'équation donnée <xref ref="bernstein-1910-eq-3-2" text="custom">(2)</xref>, on en tirera immédiatement une limite supérieure de <m>\left|\frac{\partial^3 z}{\partial \varrho^3}\right|</m><fn xml:id="bernstein-1910-corrected-22">The original prints <m>\theta</m>, an apparent misprint for <m>\varrho</m>. The third derivative with respect to <m>\theta</m> is among those already known.</fn> à l'intérieur d'une couronne circulaire <m>S</m> formée par la circonférence <m>C</m> et une autre circonférence fixe <m>C'</m> suffisamment petite (puisqu'on connaît <m>\frac{\partial^3 z}{\partial \theta^3}</m>, <m>\frac{\partial^3 z}{\partial \varrho \partial \theta^2}</m>, <m>\frac{\partial^3 z}{\partial \varrho^2 \partial \theta}</m>). En différentiant plusieurs fois, on obtiendra toujours une équation où il n'entrera qu'une seule dérivée dont la limite supérieure n'est pas connue dans la couronne considérée; cette dérivée n'entrant qu'au premier degré avec un coefficient non nul (dans <m>S</m>), on déterminera également la limite supérieure de son module dans <m>S</m>.
             </p>
             <p>
                 Quant à la petite aire limitée par la circonférence <m>C'</m> nous n'avons pas à nous en préoccuper, car la méthode que j'ai employée autrefois pour établir le caractère analytique (loc. cit.) de la solution donne manifestement des limites supérieures des dérivées de tous les ordres dans cette région.
@@ -1528,7 +1528,7 @@
                 <md>
                     <mrow>X = \amp \frac{1}{2} [(A_x' + A_z' p) p_1^2 + 2(B_x' + B_z' p) p_1 q_1 + (C_x' + C_z' q) q_1^2]</mrow>
                     <mrow>\amp + \frac{\alpha}{2u \log u} [A_p' p_1^3 + (A_q' + 2B_p') p_1^2 q_1 + (2B_q' + C_p') p_1 q_1^2 + C_q' q_1^3],</mrow>
-                </md><fn xml:id="bernstein-1910-corrected-23">The original prints <m>c_z'</m> in the second line, an apparent misprint.</fn><fn xml:id="bernstein-1910-corrected-24">The original prints a closing square bracket after the first term in the first term, an apparent typo.</fn>
+                </md><fn xml:id="bernstein-1910-corrected-23">The original prints <m>c_z'</m> in the second line, an apparent misprint for <m>C_z'</m>.</fn><fn xml:id="bernstein-1910-corrected-24">The original prints a closing square bracket after the first term in the first term, an apparent typo.</fn>
                 <md>
                     <mrow>Y = \amp \frac{1}{2} \Bigl[\Bigl(A_y' + A_z' q + \frac{D}{C} A_q'\Bigr) p_1^2 + 2 \Bigl(B_y' + B_z' q + \frac{D}{C} B_q'\Bigr) p_1 q_1</mrow>
                     <mrow>\amp + \Bigl(C_y' + C_z' q + \frac{D}{C} C_q'\Bigr) q_1^2\Bigr] + \frac{\alpha}{2u \log u} \Bigl[-\frac{A}{C} A_q' p_1^3 + \Bigl(A_p' - \frac{2B}{C} A_q' - \frac{2A}{C} B_q'\Bigr) p_1^2 q</mrow>
@@ -1579,7 +1579,7 @@
                     <mrow>A \frac{\partial^2 p_1}{\partial x^2} + 2B \frac{\partial^2 p_1}{\partial x \partial y} + C \frac{\partial^2 p_1}{\partial y^2} \amp = -\frac{1 + \log u + (\log u)^2}{(u \log u)^2} p_1 w + \frac{\alpha (1 + \log u)}{(u \log u)^2} G_1</mrow>
                     <mrow>\amp \qquad + \frac{\alpha}{u \log u} G_2 + \frac{\alpha^2}{(u \log u)^2} G_3 + G_4 + \frac{u \log u}{\alpha} G_5</mrow>
                 </md>
-                et<fn xml:id="bernstein-1910-corrected-25">The original prints <m>\alpha</m> in the coefficient of <m>G_{(3)}</m>, an apparent misprint. The equation above has <m>\alpha^2</m>.</fn>
+                et<fn xml:id="bernstein-1910-corrected-25">The original prints <m>\alpha</m> in the coefficient of <m>G_{(3)}</m>, an apparent misprint for <m>\alpha^2</m>. The equation above has <m>\alpha^2</m>.</fn>
                 <md>
                     <mrow>A \frac{\partial^2 q_1}{\partial x^2} + 2B \frac{\partial^2 q_1}{\partial x \partial y} + C \frac{\partial^2 q_1}{\partial y^2} \amp = -\frac{1 + \log u + (\log u)^2}{(u \log u)^2} q_1 w + \frac{\alpha (1 + \log u)}{(u \log u)^2} G_{(1)}</mrow>
                     <mrow>\amp \qquad + \frac{\alpha}{u \log u} G_{(2)} + \frac{\alpha^2}{(u \log u)^2} G_{(3)} + G_{(4)} + \frac{u \log u}{\alpha} G_{(5)},</mrow>
@@ -1814,7 +1814,7 @@
                 </statement>
             </theorem>
             <p>
-                Pour le voir, il suffit d'indiquer a priori des limites supérieures de <m>|z|</m>, <m>|p|</m>, <m>|q|</m>. Dans ce but mettons notre équation sous la forme<fn xml:id="bernstein-1910-corrected-27">The original prints <m>D_z</m> in the first line, an apparent misprint.</fn>
+                Pour le voir, il suffit d'indiquer a priori des limites supérieures de <m>|z|</m>, <m>|p|</m>, <m>|q|</m>. Dans ce but mettons notre équation sous la forme<fn xml:id="bernstein-1910-corrected-27">The original prints <m>D_z</m> in the first line, an apparent misprint for <m>D_z'</m>.</fn>
                 <md>
                     <mrow>Ar + 2Bs + Ct = \lambda [\amp D(x, y, 0, 0, 0) + zD_z'(x, y, \theta z, \theta p, \theta q)</mrow>
                     <mrow>\amp + pD_p'(x, y, \theta z, \theta p, \theta q) + qD_q'(x, y, \theta z, \theta p, \theta q)],</mrow>
@@ -1841,7 +1841,7 @@
                 <md>
                     <mrow>z = -n - \alpha + \alpha \log u</mrow>
                 </md>
-                on trouvera l'équation suivante à laquelle satisfait <m>u</m>:<fn xml:id="bernstein-1910-corrected-28">The original prints <m>y</m> in the first of the two linear terms, an apparent misprint.</fn>
+                on trouvera l'équation suivante à laquelle satisfait <m>u</m>:<fn xml:id="bernstein-1910-corrected-28">The original prints <m>y</m> in the first of the two linear terms, an apparent misprint for <m>x</m>.</fn>
                 <md>
                     <mrow>A \frac{\partial^2 u}{\partial x^2} + 2B \frac{\partial^2 u}{\partial x \partial y} + C \frac{\partial^2 u}{\partial y^2} = \frac{1}{u} \Bigl[A \Bigl(\frac{\partial u}{\partial x}\Bigr)^2 + 2B \Bigl(\frac{\partial u}{\partial x}\Bigr) \Bigl(\frac{\partial u}{\partial y}\Bigr) + C \Bigl(\frac{\partial u}{\partial y}\Bigr)^2\Bigr]</mrow>
                     <mrow>+ \frac{\alpha}{u} \Bigl[a \Bigl(\frac{\partial u}{\partial x}\Bigr)^2 + 2b \Bigl(\frac{\partial u}{\partial x}\Bigr) \Bigl(\frac{\partial u}{\partial y}\Bigr) + c \Bigl(\frac{\partial u}{\partial y}\Bigr)^2\Bigr] + 2d \frac{\partial u}{\partial x} + 2e \frac{\partial u}{\partial y} + f \frac{u}{\alpha} = Q.</mrow>
@@ -2017,7 +2017,7 @@
                 Je remarquerai, en passant, que toutes les fois où cette méthode est applicable, on peut affirmer, d'après ce qui précède, que la solution qu'elle donne est analytique <em>sans faire appel à l'hypothèse de l'existence des dérivées troisièmes,</em> que j'ai été obligé d'admettre dans mon mémoire <q>Sur la nature analytique des solutions etc.</q> Il y aurait intérêt à se débarrasser de cette restriction dans le cas général; on y parviendra, je pense, en perfectionnant encore en quelques points la méthode exposée. Quoi qu'il en soit, et même si des solutions non analytiques ayant des dérivées continues des deux premiers ordres (ce qui est peu probable) pouvaient exister pour certaines équations, nous les laisserons de côté dans ce qui va suivre.
             </p>
             <p>
-                Le point important à signaler est que, réciproquement, toutes les fois qu'<em>un problème particulier de Dirichlet admet une solution régulière, son existence peut être prouvée par notre méthode</em><fn xml:id="bernstein-1910-corrected-29">The original prints <q>éxistence</q>, an apparent typo.</fn> qui donne en même temps un moyen pour la calculer.
+                Le point important à signaler est que, réciproquement, toutes les fois qu'<em>un problème particulier de Dirichlet admet une solution régulière, son existence peut être prouvée par notre méthode</em><fn xml:id="bernstein-1910-corrected-29">The original prints <q>éxistence</q>, an apparent typo for <q>existence</q>.</fn> qui donne en même temps un moyen pour la calculer.
             </p>
             <p>
                 D'une façon plus précise, je dis que, si l'équation
@@ -2037,7 +2037,7 @@
                 supérieure des modules de leurs derivées des deux premiers ordres soit une fonction bornée de <m>R</m> et <m>K</m>, où <m>R</m> est le rayon du cercle <m>C</m>, <m>n!\, K^n</m> étant la limite supérieure du module de la dérivée d'ordre <m>n</m> (pour toute valeur de <m>n</m>) de la fonction de l'arc à laquelle la solution se réduit sur le contour. Nous appellerons de telles équations <em>équations régulières.</em> Il est aisé de voir que <em>le problème de Dirichlet pour une équation régulière est toujours possible.</em>
             </p>
             <p>
-                En effet, en appliquant les principes exposés dans ce travail, on peut démontrer la généralisation suivante d'une proposition bien connue de M.<fn xml:id="bernstein-1910-corrected-30">The original prints <q>de de M.</q>, an apparent typo.</fn> Schwarz: <em>Une solution du problème de Dirichlet régulière (sur la circonférence <m>C</m> de rayon <m>R</m>, où elle se réduit à une fonction analytique de l'arc) peut être prolongée analytiquement à l'extérieur de la circonférence, au moins jusqu'à une circonférence <m>C_1</m> de rayon <m>R_1</m>, tel que l'inverse de la différence <m>R_1 - R</m> soit une fonction bornée de <m>R</m>, <m>K</m></em> (voir plus haut la signification de <m>K</m>) <em>et des limites supérieures des modules des dérivées des deux premiers ordres de la solution</em> (dans le cas des équations régulières ces dernières sont elles-mêmes, par définition, des fonctions bornées de <m>R</m> et <m>K</m>).
+                En effet, en appliquant les principes exposés dans ce travail, on peut démontrer la généralisation suivante d'une proposition bien connue de M.<fn xml:id="bernstein-1910-corrected-30">The original prints <q>de de M.</q>, an apparent typo for <q>de M.</q>.</fn> Schwarz: <em>Une solution du problème de Dirichlet régulière (sur la circonférence <m>C</m> de rayon <m>R</m>, où elle se réduit à une fonction analytique de l'arc) peut être prolongée analytiquement à l'extérieur de la circonférence, au moins jusqu'à une circonférence <m>C_1</m> de rayon <m>R_1</m>, tel que l'inverse de la différence <m>R_1 - R</m> soit une fonction bornée de <m>R</m>, <m>K</m></em> (voir plus haut la signification de <m>K</m>) <em>et des limites supérieures des modules des dérivées des deux premiers ordres de la solution</em> (dans le cas des équations régulières ces dernières sont elles-mêmes, par définition, des fonctions bornées de <m>R</m> et <m>K</m>).
             </p>
             <p>
                 D'autre part, il résulte du lemme fondamental (<xref ref="bernstein-1910-art-14" text="custom">§ 14</xref>) que, si une équation régulière admet une solution du problème de Dirichlet pour des données particulières sur la circonférence <m>C</m>, elle admettra également une solution, quelle que soit la fonction (analytique) donnée sur cette circonférence. Or, choisissant une circonférence <m>\sigma</m> de rayon <m>\delta</m> suffisamment petit, on est certain qu'il existe au moins une fonction donnée sur ce contour, pour laquelle le problème de Dirichlet est possible. En vertu de la dernière remarque, le problème de Dirichlet sera possible, quelle que soit la fonction donnée sur cette circonférence. Mais, à cause de la proposition rappelée plus haut, en prenant la solution qui s'annule sur la circonférence <m>\sigma</m> on est certain qu'on pourra la prolonger au delà d'une circonférence <m>\sigma_1</m> de rayon <m>\delta + \delta_1</m>. En raisonnant de la même manière sur la circonférence <m>\sigma_1</m>, on verra que le problème de Dirichlet est toujours possible sur cette circonférence, et ensuite sur la circonférence <m>\sigma_2</m> de rayon <m>\delta + \delta_1 + \delta_2</m>. On arrivera ainsi de proche en proche à démontrer la possibilité du problème sur un cercle quelconque de rayon fini, car la différence des rayons de deux cercles consécutifs ne tend jamais vers zéro.
@@ -2083,7 +2083,7 @@
                 En effet, si le problème de Dirichlet admet une solution régulière déterminée, ses dérivées des deux premiers ordres sont bornées, par définition; il doit donc être possible d'en indiquer des limites supérieures; si on pouvait affirmer que de telles limites ne peuvent pas être trouvées, cela prouverait que le problème est impossible. Mais, même quand ces limites supérieures sont trouvées, et quoique ce soit le plus souvent la seule condition essentielle, l'existence de la solution n'est pas encore assurée. S'il n'est pas possible d'introduire le paramètre <m>\alpha</m> comme l'exige notre théorème <xref ref="bernstein-1910-theoreme-c" text="custom">C</xref> (<xref ref="bernstein-1910-art-20" text="custom">§ 20</xref>), la solution n'existe pas; car, si elle existait, il serait manifestement possible d'y arriver, en partant d'une solution régulière quelconque dans le voisinage de l'origine et en passant par des solutions uniformément régulières, au moyen de la variation continue<!-- Original: footnote * (PDF 139) --><fn xml:id="bernstein-1910-fn-15">Je n'ai pas à insister sur la transformation évidente par laquelle on peut faire passer le paramètre dans l'équation.</fn> d'un paramètre <m>\alpha</m>.
             </p>
             <p>
-                En résumé, en se bornant aux solutions <em>régulières</em> on peut compléter<fn xml:id="bernstein-1910-corrected-31">The original prints <q>ou</q>, an apparent typo.</fn> le théorème du <xref ref="bernstein-1910-art-20" text="custom">§ 20</xref> et lui donner la forme suivante.
+                En résumé, en se bornant aux solutions <em>régulières</em> on peut compléter<fn xml:id="bernstein-1910-corrected-31">The original prints <q>ou</q>, an apparent typo for <q>on</q>.</fn> le théorème du <xref ref="bernstein-1910-art-20" text="custom">§ 20</xref> et lui donner la forme suivante.
             </p>
             <!-- Original: unnumbered Théorème, page 135 -->
             <theorem xml:id="bernstein-1910-theoreme-22">
