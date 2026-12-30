@@ -1,4 +1,4 @@
-# Mathematische Annalen, Band 69
+# Mathematische Annalen, Volume 69
 
 1910
 
